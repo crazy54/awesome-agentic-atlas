@@ -3225,6 +3225,11 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-11-20"
   },
+  "Root0ne/gguf-radar": {
+   "id": 1474678664,
+   "section": "Sandbox, Security & Governance",
+   "since": "2026-11-29"
+  },
   "RunMaestro/Maestro": {
    "id": 1102197464,
    "section": "Assistants & Domain Agents",
@@ -3284,6 +3289,11 @@
    "id": 1414114267,
    "section": "MCP Servers",
    "since": "2026-10-31"
+  },
+  "SamuelZ12/research-sources": {
+   "id": 1465801358,
+   "section": "Agent Skills",
+   "since": "2026-11-29"
   },
   "SamurAIGPT/llm-wiki-agent": {
    "id": 630824392,
@@ -5045,6 +5055,11 @@
    "section": "MCP Servers",
    "since": "2026-10-11"
   },
+  "atuizz/posewear": {
+   "id": 1440131709,
+   "section": "MCP Servers",
+   "since": "2026-11-29"
+  },
   "auscaster/frantic-board": {
    "id": 1266155997,
    "section": "Assistants & Domain Agents",
@@ -5925,6 +5940,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
+  "cyberxiaowan/cyber-xiaowan": {
+   "id": 1294763003,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-11-29"
+  },
   "cynicalight/NeoRead": {
    "id": 1403317270,
    "section": "Plugins, Themes & Clients",
@@ -6260,6 +6280,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
+  "dryforge-ai/dryforge-plugin": {
+   "id": 1255328803,
+   "section": "Agent Skills",
+   "since": "2026-10-11"
+  },
   "dshplugin/dsh-plugin-hub": {
    "id": 1340244547,
    "section": "Assistants & Domain Agents",
@@ -6404,6 +6429,11 @@
    "id": 1287460663,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
+  },
+  "electricsheephq/lcm-x": {
+   "id": 1333049175,
+   "section": "Context, Memory & RAG",
+   "since": "2026-11-29"
   },
   "elementalsouls/Claude-BugHunter": {
    "id": 1229774092,
@@ -6919,6 +6949,11 @@
    "id": 1151205052,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
+  },
+  "gitroomhq/postiz-app": {
+   "id": 664013991,
+   "section": "MCP Servers",
+   "since": "2026-11-29"
   },
   "glincker/thesvg": {
    "id": 1175458728,
@@ -9995,11 +10030,6 @@
    "section": "MCP Servers",
    "since": "2026-11-20"
   },
-  "prekuter/dryforge": {
-   "id": 1255328803,
-   "section": "Agent Skills",
-   "since": "2026-10-11"
-  },
   "prevalentWare/opencode-goal-plugin": {
    "id": 1230167645,
    "section": "Coding Agents",
@@ -10890,6 +10920,11 @@
    "section": "MCP Servers",
    "since": "2026-11-20"
   },
+  "sol1560/Captae": {
+   "id": 1473475459,
+   "section": "MCP Servers",
+   "since": "2026-11-29"
+  },
   "solo-agent/solo": {
    "id": 1266808913,
    "section": "Orchestrators & Multi-Agent",
@@ -10949,6 +10984,11 @@
    "id": 1337657531,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
+  },
+  "sresarehumantoo/ARTEX-CC": {
+   "id": 1466709643,
+   "section": "MCP Servers",
+   "since": "2026-11-29"
   },
   "stablyai/orca": {
    "id": 1183888342,

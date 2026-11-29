@@ -1,66 +1,66 @@
 {
   "dims": 96,
-  "doc_scale": 0.9089475870132446,
-  "fingerprint": "192140978550eaa0",
-  "indexed_from_readme": 11530,
+  "doc_scale": 0.9086897969245911,
+  "fingerprint": "e2149622e8da3498",
+  "indexed_from_readme": 11663,
   "model": "minishlab/potion-base-8M",
   "near": 8,
   "probe": [
     [
       "sandbox",
       [
-        596,
-        457
+        594,
+        453
       ]
     ],
     [
       "orchestration",
       [
-        382,
-        541
+        391,
+        540
       ]
     ],
     [
       "zzqxwv",
       [
-        311,
-        451,
-        244,
-        67,
-        383,
-        52
+        308,
+        452,
+        245,
+        68,
+        384,
+        53
       ]
     ],
     [
       "caf\u00e9",
       [
-        7515
+        7336
       ]
     ],
     [
       "chat with my pdfs.",
       [
         153,
-        723,
+        728,
         0
       ]
     ],
     [
       "gpt-4o",
       [
-        400,
+        403,
         18,
-        121,
+        122,
         91
       ]
     ],
     [
       "Observability Dashboards",
       [
-        497,
-        429,
-        481,
-        516,
+        489,
+        424,
+        475,
+        506,
         449,
         0
       ]
@@ -70,13 +70,13 @@
       [
         22,
         17,
-        801
+        790
       ]
     ]
   ],
-  "rows": 12238,
+  "rows": 12377,
   "schema": 1,
-  "snapshot": "2026-11-28",
+  "snapshot": "2026-11-29",
   "stop": [
     "a",
     "about",
@@ -316,6 +316,6 @@
     "your"
   ],
   "vocab": 12960,
-  "vocab_scale": 121.7987289428711,
-  "xy_scale": 240.44223022460938
+  "vocab_scale": 120.04603576660156,
+  "xy_scale": 130.91290283203125
 }
