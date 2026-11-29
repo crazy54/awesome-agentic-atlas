@@ -45,7 +45,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 94.5k · TypeScript · MIT · npm · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @openhands/agent-canvas`</sub>
 - **[Lobe Chat](https://github.com/lobehub/lobehub)** — Lobe Chat is an open-source UI framework for building ChatGPT/LLM-based chat applications, featuring modern design, speech synthesis, multi-modal support, extensible plugins, and free one-click deployment for various AI agents github | website
-  <sub>★ 86.2k · TypeScript · npx · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
+  <sub>★ 86.3k · TypeScript · npx · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @lobehub/market-cli login`</sub>
 - **[Cline](https://github.com/cline/cline)** — Open-source AI coding agent giving developers direct access to frontier models with full transparency. github
   <sub>★ 72k · TypeScript · Apache-2.0 · npm · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1407,7 +1407,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 4.4k · Python · Apache-2.0 · source · pushed 2026-11-26 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/modelscope/modelscope-agent.git`</sub>
 - **[Neural-Compressor](https://github.com/intel/neural-compressor)** — SOTA low-bit LLM quantization (INT8/FP8/INT4/FP4/NF4) &amp; sparsity; leading model compression techniques on TensorFlow, PyTorch, and ONNX R…
-  <sub>★ 2.7k · Python · Apache-2.0 · pip · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 2.7k · Python · Apache-2.0 · pip · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install neural-compressor-pt`</sub>
 - **[Llms-Txt](https://github.com/AnswerDotAI/llms-txt)** — The /llms.txt file, helping language models use your website
   <sub>★ 2.7k · Jupyter Notebook · Apache-2.0 · source · pushed 2026-11-28</sub>
@@ -2187,7 +2187,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 690 · TypeScript · AGPL-3.0 · clone · pushed 2025-07-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/rnadigital/agentcloud.git`</sub>
 - **[Awesome-Ai-Tools](https://github.com/eudk/awesome-ai-tools)** — VERY LARGE AI TOOL LIST! 🔴 Curated list of AI Tools - Updated December 2024
-  <sub>★ 620 · CC0-1.0 · source · pushed 2026-06-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 621 · CC0-1.0 · source · pushed 2026-06-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/eudk/awesome-ai-tools.git`</sub>
 - **[Awesome-Rust-Llm](https://github.com/jondot/awesome-rust-llm)** — A curated list of Rust tools, libraries, and frameworks for working with LLMs, GPT, AI
   <sub>★ 605 · source · pushed 2024-03-06</sub>
@@ -2238,7 +2238,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 212 · Python · clone · pushed 2025-06-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/EdwardDali/erag.git`</sub>
 - **[Repo-To-Text](https://github.com/kirill-markin/repo-to-text)** — Convert a repository structure and its contents into a single text file, including the tree output and file contents in markdown code blo…
-  <sub>★ 209 · Python · MIT · pip · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 209 · Python · MIT · pip · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install repo-to-text`</sub>
 - **[Awesome_Ai_For_Programmers](https://github.com/rodion-m/awesome_ai_for_programmers)** — Сборник AI-инструментов, кейсов и всяких других полезностей для программистов
   <sub>★ 205 · MIT · source · pushed 2024-08-26</sub>

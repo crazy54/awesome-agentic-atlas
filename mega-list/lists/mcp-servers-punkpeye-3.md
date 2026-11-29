@@ -660,7 +660,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 275 · Rust · MIT · cargo · pushed 2026-11-29 · Win · WSL2 · macOS · Linux</sub>
   <sub>`cargo install smart-tree`</sub>
 - **[woodfishhhh/obituary](https://github.com/woodfishhhh/obituary)** — Gives the files an AI agent writes an expiry date: debug scripts, logs and screenshots are buried in a restorable graveyard when their lifespan runs out and can be brought back for seven days; Git-tracked files are never touched
-  <sub>★ 121 · Go · MIT · source · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 122 · Go · MIT · source · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/woodfishhhh/obituary.git`</sub>
 - **[efforthye/fast-filesystem-mcp](https://github.com/efforthye/fast-filesystem-mcp)** — Filesystem operations with large-file support: read and write files, sequential reads, directory operations, search and streaming writes with backup
   <sub>★ 66 · TypeScript · Apache-2.0 · npm · pushed 2026-05-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -912,7 +912,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 206 · Python · Apache-2.0 · uv · pushed 2026-11-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`uvx opentelemetry-mcp --backend jaeger --url http://localhost:16686`</sub>
 - **[jjlabsio/korea-stock-mcp](https://github.com/jjlabsio/korea-stock-mcp)** — Korean stock analysis using the OpenDART and KRX APIs
-  <sub>★ 187 · TypeScript · ISC · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 188 · TypeScript · ISC · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/jjlabsio/korea-stock-mcp.git`</sub>
 - **[armorwallet/armor-crypto-mcp](https://github.com/armorwallet/armor-crypto-mcp)** — Interface with multiple blockchains: staking, DeFi, swaps, bridging, wallet management, DCA, limit orders, coin lookup and tracking
   <sub>★ 178 · Python · GPL-3.0 · source · pushed 2025-07-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1095,7 +1095,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 24 · TypeScript · MIT · npm · pushed 2026-10-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @t2000/cli`</sub>
 - **[hive-intel/hive-crypto-mcp](https://github.com/hive-intel/hive-sdk)** — Hive Intelligence: unified access to crypto, DeFi and Web3 analytics
-  <sub>★ 22 · JavaScript · MIT · npx · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 22 · JavaScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add hive-intel/hive-sdk # every skill`</sub>
 - **[kukapay/token-minter-mcp](https://github.com/kukapay/token-minter-mcp)** — Mint ERC-20 tokens across multiple blockchains
   <sub>★ 22 · JavaScript · MIT · clone · pushed 2025-04-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1308,7 +1308,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6 · TypeScript · MIT · clone · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/martinhavel/cz-agents-mcp.git`</sub>
 - **[AlvisoOculus/optionsahoy-mcp](https://github.com/AlvisoOculus/optionsahoy-mcp)** — US equity-compensation planning: ISO/AMT exercise schedules, NSO sell-vs-hold, RSU vesting, concentration sell-downs, collars and QSBS checks
-  <sub>★ 6 · TypeScript · MIT · npx · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6 · TypeScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @smithery/cli install alphalatitude/optionsahoy --client claude`</sub>
 - **[aranjan/kite-mcp](https://github.com/aranjan/kite-mcp)** — Trade Indian stocks on Zerodha Kite: holdings, orders, quotes and GTT triggers, with automated TOTP login
   <sub>★ 6 · Python · MIT · pip · pushed 2026-03-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1319,9 +1319,6 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[IndigoProtocol/indigo-mcp](https://github.com/IndigoProtocol/indigo-mcp)** — Indigo Protocol on Cardano: iAsset prices, CDP and loan analytics, stability pools, INDY staking, governance and DEX data
   <sub>★ 6 · TypeScript · MIT · npm · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @indigoprotocol/indigo-mcp`</sub>
-- **[kukapay/sui-trader-mcp](https://github.com/kukapay/sui-trader-mcp)** — Optimal token swaps on the Sui blockchain
-  <sub>★ 6 · JavaScript · MIT · clone · pushed 2025-05-10 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/kukapay/sui-trader-mcp.git`</sub>
 - **[Liquidiction/liquidiction-mcp](https://github.com/Liquidiction/liquidiction-mcp)** — Live Hyperliquid HIP-4 prediction market data: odds, order books, candles, trades and portfolio positions
   <sub>★ 6 · TypeScript · MIT · clone · pushed 2026-09-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Liquidiction/liquidiction-mcp.git`</sub>
@@ -1367,6 +1364,9 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[kukapay/polymarket-predictions-mcp](https://github.com/kukapay/polymarket-predictions-mcp)** — Real-time market odds from Polymarket
   <sub>★ 5 · Python · MIT · clone · pushed 2025-09-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kukapay/polymarket-predictions-mcp.git`</sub>
+- **[kukapay/sui-trader-mcp](https://github.com/kukapay/sui-trader-mcp)** — Optimal token swaps on the Sui blockchain
+  <sub>★ 5 · JavaScript · MIT · clone · pushed 2025-05-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/kukapay/sui-trader-mcp.git`</sub>
 - **[kukapay/token-revoke-mcp](https://github.com/kukapay/token-revoke-mcp)** — Check and revoke ERC-20 token allowances across multiple blockchains
   <sub>★ 5 · JavaScript · MIT · clone · pushed 2025-03-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kukapay/token-revoke-mcp.git`</sub>
@@ -1500,7 +1500,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3 · Python · AGPL-3.0 · npx · pushed 2026-10-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx wrangler d1 create koreanpulse_db # paste returned id into wrangler.toml`</sub>
 - **[cammac-creator/ibanforge-mcp](https://github.com/cammac-creator/ibanforge)** — Pre-payout counterparty screening: IBAN validation, OFAC/EU/UN sanctions screening, Swiss BC-Nummer clearing, SEPA/VoP reachability and a risk score
-  <sub>★ 3 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 3 · TypeScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y ibanforge-mcp`</sub>
 - **[calintzy/evmscope](https://github.com/calintzy/evmscope)** — Token prices, gas comparison, swap quotes, yield rates, honeypot detection and transaction simulation on Ethereum, Polygon, Arbitrum, Base and Optimism
   <sub>★ 3 · TypeScript · MIT · npx · pushed 2026-07-21 · Win? · WSL2? · macOS? · Linux?</sub>

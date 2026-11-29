@@ -62,12 +62,12 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[skyhook-io/radar](https://github.com/skyhook-io/radar)** — Query Kubernetes cluster topology, resources, events, logs and Helm/GitOps state across clusters via Radar, a Kubernetes visibility tool
   <sub>★ 4.3k · Go · Apache-2.0 · scoop · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`scoop bucket add skyhook https://github.com/skyhook-io/scoop-bucket scoop install radar`</sub>
-- **[Jpisnice/shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server)** — Access shadcn/ui v4 components, blocks, demos and metadata
-  <sub>★ 3.1k · TypeScript · MIT · npm · pushed 2026-10-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`npm install -g @jpisnice/shadcn-ui-mcp-server`</sub>
 - **[aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code)** — Local-first MCP server and CLI that keeps a persistent, Git-versioned index of the whole codebase and database schema, written by the coding agent and flagged when the code drifts, so Claude Code, Codex, Cursor and opencode start each task with the full system in view
   <sub>★ 3.1k · Go · clone · pushed 2026-11-28 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/aoci-spec/aoci-code.git`</sub>
+- **[Jpisnice/shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server)** — Access shadcn/ui v4 components, blocks, demos and metadata
+  <sub>★ 3.1k · TypeScript · MIT · npm · pushed 2026-10-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`npm install -g @jpisnice/shadcn-ui-mcp-server`</sub>
 - **[ios-simulator-mcp](https://github.com/joshuayoes/ios-simulator-mcp)** — Interact with iOS simulators: get simulator information, control UI interactions and inspect UI elements
   <sub>★ 2.2k · TypeScript · MIT · clone · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/joshuayoes/ios-simulator-mcp`</sub>
@@ -90,7 +90,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 970 · C# · MIT · source · pushed 2026-11-29 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/sbroenne/mcp-server-excel.git`</sub>
 - **[bgauryy/octocode-mcp](https://github.com/bgauryy/octocode)** — Research, analysis and discovery across GitHub and npm in real time
-  <sub>★ 968 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 968 · TypeScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx octocode --help`</sub>
 - **[jetbrains/mcpProxy](https://github.com/JetBrains/mcp-jetbrains)** — Work with JetBrains IDEs such as IntelliJ, PyCharm, WebStorm and Android Studio
   <sub>★ 962 · JavaScript · Apache-2.0 · source · pushed 2026-01-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -332,6 +332,9 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[linw1995/nvim-mcp](https://github.com/linw1995/nvim-mcp)** — Interact with Neovim
   <sub>★ 78 · Rust · Apache-2.0 · cargo · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`cargo install nvim-mcp`</sub>
+- **[martingeidobler/android-mcp-server](https://github.com/martingeidobler/android-mcp-server)** — Android device control via ADB: screenshots, UI tree inspection, touch automation, logcat and compound actions like tap-and-wait
+  <sub>★ 77 · TypeScript · MIT · clone · pushed 2026-03-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/martingeidobler/android-mcp-server.git`</sub>
 - **[zaizaizhao/mcp-swagger-server](https://github.com/zaizaizhao/mcp-swagger-server)** — Converts OpenAPI/Swagger specifications to MCP format so AI assistants can call REST APIs
   <sub>★ 77 · TypeScript · MIT · source · pushed 2026-08-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/zaizaizhao/mcp-swagger-server.git`</sub>
@@ -341,9 +344,6 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[kadykov/mcp-openapi-schema-explorer](https://github.com/kadykov/mcp-openapi-schema-explorer)** — Token-efficient access to OpenAPI/Swagger specs via MCP Resources
   <sub>★ 76 · TypeScript · MIT · npm · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g mcp-openapi-schema-explorer`</sub>
-- **[martingeidobler/android-mcp-server](https://github.com/martingeidobler/android-mcp-server)** — Android device control via ADB: screenshots, UI tree inspection, touch automation, logcat and compound actions like tap-and-wait
-  <sub>★ 76 · TypeScript · MIT · clone · pushed 2026-03-18 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/martingeidobler/android-mcp-server.git`</sub>
 - **[aicanvas-me/aicanvas](https://github.com/aicanvas-me/aicanvas)** — Search and fetch animated, shadcn-compatible React components, design systems and templates, with install commands, from the aicanvas registry
   <sub>★ 75 · TypeScript · MIT · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx shadcn@latest add @aicanvas/task-cards`</sub>
@@ -612,7 +612,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 25 · TypeScript · clone · pushed 2026-05-31 · macOS</sub>
   <sub>`git clone https://github.com/yourusername/servemyapi.git`</sub>
 - **[Luqueee/kivgraph](https://github.com/Luqueee/kivgraph)** — Local code graph for coding agents: find code by intent, follow callers and references, inspect blast radius and trace dependencies across repositories
-  <sub>★ 24 · Go · Apache-2.0 · psh · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 24 · Go · Apache-2.0 · psh · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://kivgraph.dev/install.ps1 | iex`</sub>
 - **[Neverlow512/agent-droid-bridge](https://github.com/Neverlow512/agent-droid-bridge)** — Control Android devices and emulators via ADB: UI inspection, screen interaction, ADB commands and change detection
   <sub>★ 24 · Python · MIT · uv · pushed 2026-06-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -669,7 +669,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 21 · TypeScript · MIT · npm · pushed 2026-11-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g replicant-mcp`</sub>
 - **[event4u-app/agent-config](https://github.com/event4u-app/agent-config)** — Read-only server over a governed library of skills, rules and commands for AI coding agents (Claude Code, Cursor, Copilot, Gemini CLI). Starts with npx -y @event4u/agent-config mcp-server, no API key
-  <sub>★ 20 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 20 · TypeScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx -y @event4u/agent-config init`</sub>
 - **[ambar/simctl-mcp](https://github.com/ambar/simctl-mcp)** — Control the iOS Simulator
   <sub>★ 20 · TypeScript · MIT · npx · pushed 2025-08-22 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -762,7 +762,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 12 · TypeScript · npm · pushed 2026-05-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g skill-ninja-mcp-server`</sub>
 - **[alpine-ronin/phpgraph](https://github.com/alpine-ronin/phpgraph)** — Knowledge graph of a PHP codebase by static analysis: impact of a change through interfaces, the service container, buses and routes, feature outlines, layer rules. No LLM, code never run
-  <sub>★ 12 · PHP · MIT · script · pushed 2026-11-20 · Win? · WSL2 · macOS · Linux</sub>
+  <sub>★ 12 · PHP · MIT · script · pushed 2026-11-29 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/alpine-ronin/phpgraph/main/install.sh | sh`</sub>
 - **[BrunoKrugel/echo-mcp](https://github.com/BrunoKrugel/echo-mcp)** — Zero-configuration Go library that exposes existing Echo web framework APIs as MCP tools
   <sub>★ 12 · Go · GPL-3.0 · source · pushed 2026-10-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1257,7 +1257,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3 · Python · MIT · gh-action · pushed 2026-05-15</sub>
   <sub>`uses: notasandy/mcp-code-sanitizer@main # in .github/workflows/*.yml`</sub>
 - **[yaniswav/TopicForge](https://github.com/yaniswav/TopicForge)** — Read-only ROS 2 and DDS inspection: topics, message samples, rosbags, QoS mismatches and DDS participants across vendors. No write path: it cannot publish or command a robot
-  <sub>★ 3 · Python · MIT · uv · pushed 2026-11-23 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 3 · Python · MIT · uv · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`uvx --from "topicforge[image]" topicforge`</sub>
 - **[drumst0ck/uploadkit](https://github.com/drumst0ck/uploadkit)** — UploadKit's React upload components, Next.js route handler scaffolds, bring-your-own-storage setup (S3, R2, GCS, B2) and full-text docs search
   <sub>★ 3 · TypeScript · MIT · npx · pushed 2026-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1476,7 +1476,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · C# · MIT · source · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/andypgray/resharper-cli-mcp.git`</sub>
 - **[cairncommons/cairn-commons](https://github.com/cairncommons/cairn-commons)** — Verified, version-pinned records of new dependency bugs: your coding agent looks an error up before searching the web (91% vs 68% correct on whether a bug is known or fixed, 56 fresh bugs). Read-only by default
-  <sub>★ 1 · TypeScript · MIT · source · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · TypeScript · MIT · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/cairncommons/cairn-commons.git`</sub>
 - **[darktw/chatpipe-mcp](https://github.com/darktw/chatpipe-mcp)** — Publish HTML as live, shareable web pages with public, password-protected or email-restricted access
   <sub>★ 1 · JavaScript · MIT · source · pushed 2026-03-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1808,7 +1808,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2.1k · TypeScript · MIT · npm · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @zereight/mcp-gitlab`</sub>
 - **[Tiberriver256/mcp-server-azure-devops](https://github.com/Tiberriver256/mcp-server-azure-devops)** — Azure DevOps integration for repository management, work items and pipelines
-  <sub>★ 404 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 405 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @tiberriver256/mcp-server-azure-devops`</sub>
 - **[adhikasp/mcp-git-ingest](https://github.com/adhikasp/mcp-git-ingest)** — Read and analyze GitHub repositories
   <sub>★ 315 · Python · MIT · source · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1853,7 +1853,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6 · Python · MIT · uv · pushed 2026-08-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx culprit # run from PyPI on demand`</sub>
 - **[alphasafal/contri](https://github.com/alphasafal/contri)** — Read-only checks before an agent starts on a GitHub issue: whether it is already claimed, assigned or has an open pull request, how fast maintainers reply, and whether the project is active
-  <sub>★ 4 · TypeScript · MIT · source · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4 · TypeScript · MIT · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/alphasafal/contri.git`</sub>
 - **[Doucs91/hivelore](https://github.com/Doucs91/hivelore)** — Policy gate for agent-written code: briefs agents on repo-specific team rules and blocks commits that reintroduce documented mistakes via Git hooks and CI
   <sub>★ 4 · TypeScript · Apache-2.0 · npm · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2044,8 +2044,8 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[eirikb/any-cli-mcp-server](https://github.com/eirikb/any-cli-mcp-server)** — Turn any CLI tool with --help output into an MCP server, with caching
   <sub>★ 26 · TypeScript · MIT · npx · pushed 2025-09-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx any-cli-mcp-server gh`</sub>
-- **[REX-codebase/fable-mode](https://github.com/REX-codebase/fable-mode)** — Control plane for AI coding agents: time-locks writing, requires evidence for claims, runs adversarial review and keeps a sealed verification record
-  <sub>★ 26 · Python · MIT · uv · pushed 2026-09-18 · Win · WSL2? · macOS · Linux</sub>
+- **[REX-codebase/fable-mode](https://github.com/REX-codebase/mergelock)** — Control plane for AI coding agents: time-locks writing, requires evidence for claims, runs adversarial review and keeps a sealed verification record
+  <sub>★ 26 · Python · MIT · uv · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`uvx --from fable-engine==1.3.9 fable-mode setup --yes`</sub>
 - **[sim-xia/skill-cortex-server](https://github.com/Sim-xia/skill-cortex-server)** — Use Claude Code Skills from any IDE or CLI
   <sub>★ 24 · Python · pip · pushed 2026-02-08 · Win? · WSL2? · macOS? · Linux?</sub>

@@ -11,7 +11,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/anomalyco/opencode"><img src="https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/assets/lander/screenshot.png" width="260"></a> | <a href="https://github.com/anomalyco/opencode-sdk-go"><img src="https://opengraph.githubassets.com/1/anomalyco/opencode-sdk-go" width="260"></a> | <a href="https://github.com/obra/superpowers"><img src="https://opengraph.githubassets.com/1/obra/superpowers" width="260"></a> |
-| **[opencode](https://github.com/anomalyco/opencode)**<br>★ 229.9k | **[opencode-sdk-go](https://github.com/anomalyco/opencode-sdk-go)**<br>★ 166 | **[Superpowers](https://github.com/obra/superpowers)**<br>★ 329.4k |
+| **[opencode](https://github.com/anomalyco/opencode)**<br>★ 229.9k | **[opencode-sdk-go](https://github.com/anomalyco/opencode-sdk-go)**<br>★ 166 | **[Superpowers](https://github.com/obra/superpowers)**<br>★ 329.5k |
 | <a href="https://github.com/code-yeongyu/oh-my-openagent"><img src="https://opengraph.githubassets.com/1/code-yeongyu/oh-my-opencode" width="260"></a> | <a href="https://github.com/mem0ai/mem0"><img src="https://raw.githubusercontent.com/mem0ai/mem0/main/docs/images/banner-sm.png" width="260"></a> | <a href="https://github.com/backnotprop/plannotator"><img src="https://opengraph.githubassets.com/1/backnotprop/plannotator" width="260"></a> |
 | **[Oh My Opencode](https://github.com/code-yeongyu/oh-my-openagent)**<br>★ 71.2k | **[Mem0 OpenCode Plugin](https://github.com/mem0ai/mem0)**<br>★ 69.6k | **[Plannotator](https://github.com/backnotprop/plannotator)**<br>★ 15.6k |
 
@@ -36,7 +36,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
 ## PLUGINS
 
 - **[Superpowers](https://github.com/obra/superpowers)** — Complete software development methodology with composable skills for coding agents
-  <sub>★ 329.4k · Shell · MIT · clone · pushed 2026-11-28</sub>
+  <sub>★ 329.5k · Shell · MIT · clone · pushed 2026-11-28</sub>
   <sub>`git clone https://github.com/obra/superpowers.git`</sub>
 - **[Oh My Opencode](https://github.com/code-yeongyu/oh-my-openagent)** — Agents &amp; Pre-built tools
   <sub>★ 71.2k · TypeScript · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -66,7 +66,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 2.3k · TypeScript · npx · pushed 2026-10-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/bergside/typeui --skill typeui-fundamentals`</sub>
 - **[CC Safety Net](https://github.com/kenryu42/cc-safety-net)** — Safety net catching destructive commands
-  <sub>★ 2.1k · TypeScript · MIT · npx · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 2.1k · TypeScript · MIT · npx · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx -y cc-safety-net@latest install`</sub>
 - **[Opencode Mem](https://github.com/tickernelz/opencode-mem)** — Persistent memory with vector database
   <sub>★ 1.9k · TypeScript · MIT · source · pushed 2026-11-24 · Win · WSL2? · macOS · Linux</sub>
@@ -84,7 +84,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 1.2k · TypeScript · MIT · npx · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @slkiser/opencode-quota@4 init`</sub>
 - **[Agent Notifications](https://github.com/777genius/agent-notifications)** — Desktop and webhook alerts for OpenCode sessions
-  <sub>★ 838 · Go · source · pushed 2026-11-28 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 838 · Go · source · pushed 2026-11-29 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/777genius/agent-notifications.git`</sub>
 - **[OpenCode Swarm](https://github.com/ZaxbyHub/opencode-swarm)** — Verification-gated swarm with architect, review, test, and security agents
   <sub>★ 548 · TypeScript · MIT · npm · pushed 2026-11-29 · WSL2 · macOS? · Linux</sub>
@@ -96,7 +96,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 511 · TypeScript · MIT · clone · pushed 2026-11-23 · WSL2 · Linux</sub>
   <sub>`git clone git@github.com:vtemian/micode.git`</sub>
 - **[bro](https://github.com/luchasarie/bro-skill)** — Re-explains the last reply in plain language
-  <sub>★ 482 · Shell · MIT · clone · pushed 2026-10-21</sub>
+  <sub>★ 483 · Shell · MIT · clone · pushed 2026-10-21</sub>
   <sub>`git clone https://github.com/luchasarie/bro-skill.git`</sub>
 - **[AIDevOps](https://github.com/marcusquinn/aidevops)** — AI DevOps framework and OpenCode plugin
   <sub>★ 476 · Shell · MIT · npm · pushed 2026-11-29 · WSL2 · macOS · Linux</sub>
@@ -330,7 +330,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 188 · JavaScript · MIT · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @antonbabenko/deliberation-mcp init`</sub>
 - **[OpenCode Agent Orchestration Kit](https://github.com/jcarlosrodicio/opencode-agent-orchestration-kit)** — Structured product-development workflows
-  <sub>★ 163 · JavaScript · Apache-2.0 · npm · pushed 2026-11-28 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
+  <sub>★ 163 · JavaScript · Apache-2.0 · npm · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npm install --global opencode-agent-orchestration-kit`</sub>
 - **[OpenCode Auto Resume](https://github.com/Mte90/opencode-auto-resume)** — Automatically resume interrupted OpenCode sessions
   <sub>★ 139 · TypeScript · source · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -363,7 +363,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 29.2k · Go · MIT · npm · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @beads/bd # Node.js users`</sub>
 - **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** — Manage AI in parallel
-  <sub>★ 28.9k · Rust · Apache-2.0 · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 28.8k · Rust · Apache-2.0 · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx vibe-kanban`</sub>
 - **[OpenChamber](https://github.com/openchamber/openchamber)** — GUI for OpenCode
   <sub>★ 13.4k · TypeScript · MIT · script · pushed 2026-11-29 · Win? · WSL2 · macOS · Linux · Docker</sub>
@@ -449,12 +449,12 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
 - **[Universal LLM API Proxy](https://github.com/Mirrowel/LLM-API-Key-Proxy)** — Universal multi-model proxy and library - made with Opencode community
   <sub>★ 565 · Python · clone · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/Mirrowel/LLM-API-Key-Proxy.git`</sub>
+- **[Claudexor](https://github.com/razzant/claudexor)** — Run OpenCode alongside Claude Code, Codex, and Cursor in one local-first control plane
+  <sub>★ 531 · TypeScript · MIT · npm · pushed 2026-11-29 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>`npm install -g claudexor`</sub>
 - **[Octto](https://github.com/vtemian/octto)** — Interactive browser UI for AI brainstorming
   <sub>★ 531 · TypeScript · MIT · source · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/vtemian/octto.git`</sub>
-- **[Claudexor](https://github.com/razzant/claudexor)** — Run OpenCode alongside Claude Code, Codex, and Cursor in one local-first control plane
-  <sub>★ 530 · TypeScript · MIT · npm · pushed 2026-11-29 · Win? · WSL2? · macOS · Linux?</sub>
-  <sub>`npm install -g claudexor`</sub>
 - **[PPT Design Skill](https://github.com/sunchaokun/PPT-Design-Skill)** — One-liner PPT generation 鈥?40,000+ styles, AI images, fully editable .pptx
   <sub>★ 530 · Python · MIT · clone · pushed 2026-09-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/sunchaokun/PPT-Design-Skill.git`</sub>
@@ -624,7 +624,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 75 · Rust · Apache-2.0 · source · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/JanYork/llm-wiki-cli.git`</sub>
 - **[my-opencode-deepseek-config](https://github.com/znlgis/my-opencode-deepseek-config)** — Optimal DeepSeek V4 dual-model config — 11 agents, 15 skills, 25 commands
-  <sub>★ 64 · Python · MIT · clone · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 65 · Python · MIT · clone · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/znlgis/my-opencode-deepseek-config.git`</sub>
 - **[RunAPI MCP](https://github.com/runapi-ai/mcp)** — MCP server for model API jobs
   <sub>★ 58 · TypeScript · Apache-2.0 · npx · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>

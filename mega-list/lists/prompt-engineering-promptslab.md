@@ -11,7 +11,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/openai/codex"><img src="https://raw.githubusercontent.com/openai/codex/main/.github/codex-cli-splash.png" width="260"></a> | <a href="https://github.com/google-gemini/gemini-cli"><img src="https://raw.githubusercontent.com/google-gemini/gemini-cli/main/docs/assets/gemini-screenshot.png" width="260"></a> | <a href="https://github.com/zed-industries/zed"><img src="https://opengraph.githubassets.com/1/zed-industries/zed" width="260"></a> |
-| **[OpenAI Codex CLI](https://github.com/openai/codex)**<br>★ 136.7k | **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>★ 109.4k | **[Zed](https://github.com/zed-industries/zed)**<br>★ 95.9k |
+| **[OpenAI Codex CLI](https://github.com/openai/codex)**<br>★ 136.7k | **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>★ 109.4k | **[Zed](https://github.com/zed-industries/zed)**<br>★ 96k |
 | <a href="https://github.com/OpenHands/OpenHands"><img src="https://opengraph.githubassets.com/1/OpenHands/OpenHands" width="260"></a> | <a href="https://github.com/cline/cline"><img src="https://opengraph.githubassets.com/1/cline/cline" width="260"></a> | <a href="https://github.com/aaif-goose/goose"><img src="https://opengraph.githubassets.com/1/block/goose" width="260"></a> |
 | **[OpenHands](https://github.com/OpenHands/OpenHands)**<br>★ 94.5k | **[Cline](https://github.com/cline/cline)**<br>★ 72k | **[Goose](https://github.com/aaif-goose/goose)**<br>★ 57.1k |
 
@@ -41,7 +41,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 109.4k · TypeScript · Apache-2.0 · npm · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @google/gemini-cli`</sub>
 - **[Zed](https://github.com/zed-industries/zed)** — High-performance editor in Rust with native AI features, Zeta edit prediction, and Agent Client Protocol support. ~77K+ ⭐
-  <sub>★ 95.9k · Rust · source · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 96k · Rust · source · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/zed-industries/zed.git`</sub>
 - **[OpenHands](https://github.com/OpenHands/OpenHands)** — Leading open-source platform for cloud coding agents; consistently top on SWE-bench. Formerly OpenDevin. ~69K+ ⭐
   <sub>★ 94.5k · TypeScript · MIT · npm · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
@@ -698,7 +698,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 ## Related Resources
 
 - **[VoltAgent/awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers)** — Curated AI agent papers from 2026 — agent engineering, memory, evaluation, workflows, and autonomous systems
-  <sub>★ 1.9k · MIT · source · pushed 2026-11-17 · Win?</sub>
+  <sub>★ 1.9k · MIT · source · pushed 2026-11-29 · Win?</sub>
   <sub>`git clone https://github.com/VoltAgent/awesome-ai-agent-papers.git`</sub>
 - **[masamasa59/ai-agent-papers](https://github.com/masamasa59/ai-agent-papers)** — AI agent research papers updated biweekly via automated arxiv search with curated selection
   <sub>★ 1.7k · Python · source · pushed 2026-10-17 · Win? · WSL2? · macOS? · Linux?</sub>

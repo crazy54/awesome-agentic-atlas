@@ -2,20 +2,21 @@
 
 The Model Context Protocol ecosystem: reference and third-party servers, inspectors, gateways, transports, and the sibling agent-to-agent protocols.
 
-**5,689 projects** · 4,722 with stars to rank by · 2,680,434 combined stars
+**5,689 projects** · 4,723 with stars to rank by · 2,681,075 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers)
 
-✨ **16 new to the atlas** in the 11/29/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
+✨ **17 new to the atlas** in the 11/29/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
 
 Page **5** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers.md) · [2](mcp-servers-2.md) · [3](mcp-servers-3.md) · [4](mcp-servers-4.md) · **5** · [6](mcp-servers-6.md) · [7](mcp-servers-7.md) — [continue on page 6 →](mcp-servers-6.md)
 
-## Ranked by stars (4,722)
+## Ranked by stars (4,723)
 
-<sub>Projects 3,282–4,075 of 4,722. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 3,281–4,074 of 4,723. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Plugs into | Runs on | Install / Run | What it does |
 |--:|---|--:|--:|---|---|---|---|
+| 3281 | **[AIOProductOS/studio-mcp](https://github.com/AIOProductOS/studio-mcp)**<br><sub>AIOProductOS/studio-mcp</sub> | 3 | 1 | <sub>MCP, Cursor</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/AIOProductOS/studio-mcp.git` | Local, scripted screen recordings of your web app with a moving pointer, zooms, callouts, captions and transitions, plus screenshots and MP4/GIF export |
 | 3282 | **[airblackbox/air-blackbox-mcp](https://github.com/airblackbox/air-blackbox-mcp)**<br><sub>airblackbox/air-blackbox-mcp</sub> | 3 | 1 | <sub>Claude / Anthropic, MCP, Codex / OpenAI, Cursor, LangChain / LangGraph</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install air-blackbox-mcp[full]` | EU AI Act compliance scanner for Python AI agents (LangChain, CrewAI, AutoGen, OpenAI) with prompt injection detection, risk classification and fix generation |
 | 3283 | **[AirSaiga/Precis](https://github.com/AirSaiga/Precis)**<br><sub>AirSaiga/Precis</sub> | 3 | 1 | <sub>MCP</sub> | <sub>Win · WSL2? · macOS · Linux?</sub> | `pip install "precis-cli[mcp]" # 安装后获得 precis-mcp 命令` | Local-first data quality workbench for Excel/CSV: validate against schemas and 10 zero-code constraint types (uniqueness, ranges, foreign keys, allowed values and more), with row-… |
 | 3284 | **[akalongman/nbg-rates-mcp](https://github.com/akalongman/nbg-rates-mcp)**<br><sub>akalongman/nbg-rates-mcp</sub> | 3 | 1 | <sub>Claude / Anthropic, MCP</sub> | <sub>Win? · WSL2 · macOS? · Linux?</sub> | `git clone https://github.com/akalongman/nbg-rates-mcp.git` | Independent server, not affiliated with NBG, for the National Bank of Georgia's official lari exchange rates: the rate on any date, exact conversions, batches and up to a year of… |
@@ -809,7 +810,6 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 | 4072 | **[autonsol/sol-mcp](https://github.com/autonsol/sol-mcp)**<br><sub>autonsol/sol-mcp</sub> | 1 | 1 | <sub>MCP</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/autonsol/sol-mcp.git` | Solana token risk scoring by mint address, pump.fun graduation momentum signals and trust attestation queries |
 | 4073 | **[avansaber/tailtest-cline](https://github.com/avansaber/tailtest-cline)**<br><sub>avansaber/tailtest-cline</sub> | 1 | 1 | <sub>MCP, Cline / Roo</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/avansaber/tailtest-cline.git` | Adversarial test generation in Cline: detects the stack, writes and runs tests, and classifies failures as real bugs, environment problems or test bugs |
 | 4074 | **[avi-aggarwal14/dare-mcp-server](https://github.com/avi-aggarwal14/dare-mcp-server)**<br><sub>avi-aggarwal14/dare-mcp-server</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic, MCP</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx dare-mcp-server setup` | Generate video and images on Dare (Seedance 2.5 and 2.0, Veo 3.1, Kling 3.0 Pro, Hailuo 2.3, Nano Banana 2, GPT Image 2, Seedream 5 Pro) from Claude, billed to your own Dare credi… |
-| 4075 | **[ayushagrawal288/memex](https://github.com/ayushagrawal288/memex)**<br><sub>ayushagrawal288/memex</sub> | 1 | 1 | <sub>MCP</sub> | <sub>WSL2 · Linux · Docker</sub> | `git clone https://github.com/ayushagrawal288/memex` | Persistent agent memory with semantic search and recency decay, local ONNX embeddings, background summarization and Prometheus/Grafana observability |
 
 Page **5** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers.md) · [2](mcp-servers-2.md) · [3](mcp-servers-3.md) · [4](mcp-servers-4.md) · **5** · [6](mcp-servers-6.md) · [7](mcp-servers-7.md) — [continue on page 6 →](mcp-servers-6.md)
 

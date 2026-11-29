@@ -11,7 +11,7 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/obra/superpowers"><img src="https://opengraph.githubassets.com/1/obra/superpowers" width="260"></a> | <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"><img src="https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png" width="260"></a> | <a href="https://github.com/tt-a1i/archify"><img src="https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-demo-reach.png" width="260"></a> |
-| **[superpowers](https://github.com/obra/superpowers)**<br>★ 329.4k | **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>★ 155.7k | **[archify](https://github.com/tt-a1i/archify)**<br>★ 101.3k |
+| **[superpowers](https://github.com/obra/superpowers)**<br>★ 329.5k | **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>★ 155.8k | **[archify](https://github.com/tt-a1i/archify)**<br>★ 101.3k |
 | <a href="https://github.com/coreyhaines31/marketingskills"><img src="https://opengraph.githubassets.com/1/coreyhaines31/marketingskills" width="260"></a> | <a href="https://github.com/K-Dense-AI/scientific-agent-skills"><img src="https://opengraph.githubassets.com/1/K-Dense-AI/claude-scientific-skills" width="260"></a> | <a href="https://github.com/op7418/guizang-ppt-skill"><img src="https://github.com/user-attachments/assets/5dc316a2-401c-4e37-9123-ea081b6ae470" width="260"></a> |
 | **[marketingskills](https://github.com/coreyhaines31/marketingskills)**<br>★ 63.3k | **[scientific-skills](https://github.com/K-Dense-AI/scientific-agent-skills)**<br>★ 58.9k | **[guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)**<br>★ 30.6k |
 
@@ -29,10 +29,10 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
 ## Programming &amp; Development
 
 - **[superpowers](https://github.com/obra/superpowers)** — Complete programming project workflow
-  <sub>★ 329.4k · Shell · MIT · clone · pushed 2026-11-28</sub>
+  <sub>★ 329.5k · Shell · MIT · clone · pushed 2026-11-28</sub>
   <sub>`git clone https://github.com/obra/superpowers.git`</sub>
 - **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — More refined and personalized UI/UX design
-  <sub>★ 155.7k · Python · MIT · clone · pushed 2026-11-28 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 155.8k · Python · MIT · clone · pushed 2026-11-28 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git`</sub>
 - **[archify](https://github.com/tt-a1i/archify)** — Verifiable, exportable architecture and workflow diagrams
   <sub>★ 101.3k · JavaScript · Apache-2.0 · npx · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>

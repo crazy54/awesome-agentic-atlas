@@ -140,7 +140,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
 ## Parallel Coding Agents — Desktop &amp; Web
 
 - **[Orca](https://github.com/stablyai/orca)** — Agentic development environment for running a fleet on your own subscription, available on desktop and mobile.
-  <sub>★ 144.4k · TypeScript · MIT · brew · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 144.5k · TypeScript · MIT · brew · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install --cask stablyai/orca/orca`</sub>
 - **[t3code](https://github.com/pingdotgg/t3code)** — Harness control surface available as web, mobile, and desktop app. Claude Code, Codex, Cursor, Grok Build, OpenCode.
   <sub>★ 83.4k · TypeScript · MIT · winget · pushed 2026-11-29 · Win · WSL2 · macOS · Linux</sub>
@@ -191,7 +191,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 3.6k · Rust · Apache-2.0 · psh · pushed 2026-11-29 · macOS</sub>
   <sub>`irm https://releases.herdr.dev/app/install.ps1 | iex`</sub>
 - **[Maestro](https://github.com/RunMaestro/Maestro)** — Cross-platform desktop command center for orchestrating a fleet of AI agents and projects; spec-driven Auto Run executes each task in a fresh session, built for long unattended runs. AGPL.
-  <sub>★ 3.6k · TypeScript · AGPL-3.0 · clone · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 3.6k · TypeScript · AGPL-3.0 · clone · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/RunMaestro/Maestro.git`</sub>
 - **[automaker](https://github.com/AutoMaker-Org/automaker)** — Describe features on a Kanban board and agents implement them in isolated worktrees, running tests and committing as they go.
   <sub>★ 3.2k · TypeScript · clone · pushed 2026-05-22 · Win · WSL2 · macOS · Linux · Docker</sub>
@@ -272,7 +272,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 861 · TypeScript · MIT · psh · pushed 2026-11-29 · Win · WSL2 · macOS? · Linux?</sub>
   <sub>`irm https://raw.githubusercontent.com/23blocks-OS/ai-maestro/main/install.ps1 | iex`</sub>
 - **[Nuphos](https://github.com/nuphos/nuphos)** — Desktop and web workspace where a team runs Claude Code and Codex via ACP adapters across people and machines, with sessions that outlive any single laptop.
-  <sub>★ 827 · TypeScript · source · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 828 · TypeScript · source · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/nuphos/nuphos.git`</sub>
 - **[Runner](https://github.com/yicheng47/runner)** — Native macOS and Windows app running CLI agents side by side in split panes, each keeping its own TUI in a real terminal, and putting them on one mission as a crew with a lead. Claude Code, Codex, Copilot CLI, pi.
   <sub>★ 584 · Rust · MIT · source · pushed 2026-11-29 · Win? · WSL2? · macOS · Linux?</sub>
@@ -311,7 +311,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 342 · Go · MIT · brew · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install dualface/tap/kander`</sub>
 - **[Termic](https://github.com/simion/termic)** — Open-source Conductor.build alternative that runs the real claude/gemini/codex CLIs in real terminals, no SDK middleman. AGPL.
-  <sub>★ 341 · TypeScript · AGPL-3.0 · brew · pushed 2026-11-29 · macOS</sub>
+  <sub>★ 342 · TypeScript · AGPL-3.0 · brew · pushed 2026-11-29 · macOS</sub>
   <sub>`brew install --cask simion/termic/termic`</sub>
 - **[dev-3.0](https://github.com/h0x91b/dev-3.0)** — Mission control for the one-person studio: kanban, git worktrees, and tmux running a fleet of AI coding agents in parallel. Claude Code, Codex, Gemini CLI, OpenCode, and any shell agent. Apache.
   <sub>★ 337 · TypeScript · Apache-2.0 · brew · pushed 2026-11-29 · WSL2 · macOS · Linux</sub>
@@ -328,12 +328,12 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
 - **[Sculptor](https://github.com/imbue-ai/sculptor)** — Imbue's open-source tool for building product with grounded, parallel coding agents. MIT.
   <sub>★ 288 · Python · MIT · source · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/imbue-ai/sculptor.git`</sub>
+- **[Antumi](https://github.com/flyhero/antumi)** — Multi-agent workbench for Claude Code, Codex, Cursor and more: see your quota, keep working when it runs out, run tasks in parallel, and let agents delegate. Apache.
+  <sub>★ 282 · TypeScript · Apache-2.0 · clone · pushed 2026-11-29 · Win · WSL2 · macOS · Linux?</sub>
+  <sub>`git clone https://github.com/flyhero/antumi.git`</sub>
 - **[MulmoTerminal](https://github.com/receptron/mulmoterminal)** — Browser grid of live Claude Code / Codex sessions started with one `npx` command. Each cell is a real PTY with a colour-coded status, tmux-backed persistence, and a git worktree per cell. For Claude Code, needs-you is shown separately from done, read from the CLI's own hooks.
   <sub>★ 282 · TypeScript · MIT · npm · pushed 2026-11-29 · WSL2 · macOS? · Linux</sub>
   <sub>`npm install -g mulmoterminal`</sub>
-- **[Antumi](https://github.com/flyhero/antumi)** — Multi-agent workbench for Claude Code, Codex, Cursor and more: see your quota, keep working when it runs out, run tasks in parallel, and let agents delegate. Apache.
-  <sub>★ 281 · TypeScript · Apache-2.0 · clone · pushed 2026-11-29 · Win · WSL2 · macOS · Linux?</sub>
-  <sub>`git clone https://github.com/flyhero/antumi.git`</sub>
 - **[vibe-tree](https://github.com/sahithvibudhi/vibe-tree)** — One git worktree per agent, delivered as desktop, web, and CLI.
   <sub>★ 273 · TypeScript · MIT · brew · pushed 2026-07-25 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install --cask --no-quarantine sahithvibudhi/tap/vibetree`</sub>
@@ -551,7 +551,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
 ## Multi-Agent Swarms
 
 - **[paperclip](https://github.com/paperclipai/paperclip)** — Self-hosted platform where agents wake on heartbeats to claim tickets, governed by org charts, budgets, and approval gates.
-  <sub>★ 118k · TypeScript · MIT · npx · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 118.1k · TypeScript · MIT · npx · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx paperclipai@latest onboard --yes`</sub>
 - **[ruflo](https://github.com/ruvnet/ruflo)** — Meta-harness for deploying coordinated swarms and conversational multi-agent workflows. Formerly claude-flow.
   <sub>★ 82.6k · TypeScript · MIT · npm · pushed 2026-11-29 · Win · WSL2 · macOS · Linux</sub>
@@ -677,7 +677,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 30 · Shell · MIT · clone · pushed 2026-04-13 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/CorellisOrg/corellis.git`</sub>
 - **[OmegaStar](https://github.com/itsfutsy/OmegaStar)** — Desktop app that runs Claude Code agents as a team of employees, with roles, an org chart, schedules and one Inbox for decisions.
-  <sub>★ 19 · Rust · AGPL-3.0 · clone · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 20 · Rust · AGPL-3.0 · clone · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/itsfutsy/OmegaStar.git`</sub>
 - **[squad](https://github.com/bradygaster/squad)** — Human-led AI agent teams for any project built on GitHub Copilot: repo-native specialist agents, coordinator routing, and parallel work, with persistent memory across sessions.
   <sub>★ 9 · TypeScript · MIT · winget · pushed 2026-11-07 · Win · WSL2? · macOS · Linux</sub>
@@ -851,7 +851,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 11.6k · Python · Apache-2.0 · uv · pushed 2026-11-29 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`uv tool install omnigent # or: pip install "omnigent"`</sub>
 - **[sandcastle](https://github.com/mattpocock/sandcastle)** — Orchestrate sandboxed coding agents in TypeScript with sandcastle.run().
-  <sub>★ 9.3k · TypeScript · MIT · source · pushed 2026-11-27 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 9.3k · TypeScript · MIT · source · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mattpocock/sandcastle.git`</sub>
 - **[Flue](https://github.com/withastro/flue)** — Sandbox agent framework from the Astro team: give each coding agent its own isolated environment with the tools and access it needs.
   <sub>★ 8.7k · TypeScript · Apache-2.0 · source · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -890,7 +890,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 926 · Go · Apache-2.0 · source · pushed 2026-11-27 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/LazyAGI/LazyMind.git`</sub>
 - **[Claudexor](https://github.com/razzant/claudexor)** — Routes one coding thread across harnesses with quota-aware rotation between subscription profiles, Best-of-N runs, and cross-family review.
-  <sub>★ 530 · TypeScript · MIT · npm · pushed 2026-11-29 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>★ 531 · TypeScript · MIT · npm · pushed 2026-11-29 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`npm install -g claudexor`</sub>
 - **[Cotal](https://github.com/Cotal-AI/Cotal)** — Open pub/sub standard over NATS JetStream where mixed coding agents share a space with presence, channels, durable direct messages, and role-addressed anycast, in any topology you wire. Claude Code, Codex, OpenCode, Hermes, Jcode, and pi.
   <sub>★ 413 · TypeScript · Apache-2.0 · npm · pushed 2026-11-29 · WSL2 · macOS? · Linux</sub>
@@ -998,7 +998,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 50.4k · Python · MIT · psh · pushed 2026-11-29 · Win · WSL2? · macOS? · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/HKUDS/nanobot/main/scripts/install.ps1 | iex`</sub>
 - **[OpenHuman](https://github.com/tinyhumansai/openhuman)** — Open-source personal agent harness: desktop app and Rust library with built-in memory, token compression, and instant tool search, efficient enough to run hundreds of agents on a $10 server.
-  <sub>★ 42.9k · Rust · GPL-3.0 · psh · pushed 2026-11-24 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 43k · Rust · GPL-3.0 · psh · pushed 2026-11-24 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/tinyhumansai/openhuman/main/scripts/install.ps1 | iex`</sub>
 - **[QwenPaw](https://github.com/agentscope-ai/QwenPaw)** — Personal assistant that deploys to your own machine or the cloud and plugs into multiple chat apps. Formerly CoPaw.
   <sub>★ 38.3k · Python · Apache-2.0 · psh · pushed 2026-11-27 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -1007,13 +1007,13 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 33.6k · Rust · Apache-2.0 · script · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/master/install.sh | sh`</sub>
 - **[nanoclaw](https://github.com/nanocoai/nanoclaw)** — Lightweight OpenClaw alternative running in containers, connecting to WhatsApp, Telegram, Slack, Discord, and Gmail.
-  <sub>★ 31.2k · TypeScript · MIT · clone · pushed 2026-11-28 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 31.2k · TypeScript · MIT · clone · pushed 2026-11-29 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/nanocoai/nanoclaw.git`</sub>
 - **[picoclaw](https://github.com/sipeed/picoclaw)** — Tiny and fast assistant deployable anywhere.
   <sub>★ 30.2k · Go · MIT · clone · pushed 2026-11-26 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/sipeed/picoclaw.git`</sub>
 - **[OpenMausBot](https://github.com/milind-soni/OpenMausBot)** — Open-source Grok Bot-style team of bots in a chat-app sidebar, where every bot is a real local agent — Claude or Codex — with its own personality, model, cloud computer, and connected apps, behind approval gates. Local-first, bring-your-own-agent.
-  <sub>★ 28.9k · TypeScript · Apache-2.0 · npm · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 29k · TypeScript · Apache-2.0 · npm · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g openmausbot`</sub>
 - **[OpenWorker](https://github.com/andrewyng/openworker)** — Open-source desktop AI coworker that delivers finished work — security review with re-scanned fixes, cloud posture audits, triaged inboxes — from specialist coworkers, with every action governed and logged. BYO model key or fully local via Ollama.
   <sub>★ 19.7k · Python · MIT · clone · pushed 2026-11-25 · Win · WSL2 · macOS · Linux?</sub>
@@ -1064,7 +1064,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 1.5k · TypeScript · MIT · npx · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx create-talorys@latest`</sub>
 - **[Comma](https://github.com/AFK-surf/Comma)** — Sessionless personal agent that breaks goals into tasks and keeps working through agentic loops across your computer, phone, and browser, with computer use, files, and remote control; self-hostable (AGPL-3.0).
-  <sub>★ 754 · Elixir · AGPL-3.0 · source · pushed 2026-11-28 · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 756 · Elixir · AGPL-3.0 · source · pushed 2026-11-28 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/AFK-surf/Comma.git`</sub>
 - **[kwant](https://github.com/alexsergivan/kwant)** — Self-hosted team of AI bots in one binary, with separate spaces for work and home, @mention handoffs between bots, approvals, and scheduled routines. Runs on a laptop, a VPS, or as a Mac app, with cloud or local models.
   <sub>★ 702 · Rust · AGPL-3.0 · script · pushed 2026-11-29 · Win? · WSL2 · macOS · Linux · Docker</sub>
@@ -1139,7 +1139,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
 ## Resting
 
 - **[vibe-kanban](https://github.com/BloopAI/vibe-kanban)** — Kanban board for managing AI coding agents.
-  <sub>★ 28.9k · Rust · Apache-2.0 · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 28.8k · Rust · Apache-2.0 · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx vibe-kanban`</sub>
 - **[1code](https://github.com/21st-dev/1code)** — Orchestration layer for Claude Code and Codex.
   <sub>★ 5.6k · TypeScript · Apache-2.0 · source · pushed 2026-03-06 · Win · WSL2? · macOS · Linux</sub>

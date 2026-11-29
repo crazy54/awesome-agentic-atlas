@@ -4,7 +4,7 @@
 
 Sometimes the requirement is not cost or latency but that the code, the documents and the prompts stay on hardware you own. That rules out most of the atlas. What is left is a genuine stack: an engine, a runner in front of it, a chat surface, a serving layer for when one machine is not enough, and retrieval over your own files. Every project below names a local runtime as a target, and the build checks it.
 
-7 picks · 706,135 combined stars · snapshot 2026-11-20
+7 picks · 708,918 combined stars · snapshot 2026-11-29
 
 [Open all 7 in the atlas](https://aaa.jeremyfhall.com/#list=ollama/ollama,ggml-org/llama.cpp,mozilla-ai/llamafile,open-webui/open-webui,nomic-ai/gpt4all,PromtEngineer/localGPT,vllm-project/vllm) — from there you can save them to your own projects or export the set as Markdown, HTML or a PDF.
 
@@ -24,7 +24,7 @@ Pull a model, run it, done. It is the layer that made local models an afternoon 
 irm https://ollama.com/install.ps1 | iex
 ```
 
-**187,727** stars · 4 of 39 lists · Go · MIT · pushed 2026-11-19
+**188,471** stars · 4 of 39 lists · Go · MIT · pushed 2026-11-29
 
 Platforms: Win Y WSL L mac Y Lin Y Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -44,9 +44,9 @@ CPU, GPU and Apple Silicon inference in C++, and the foundation most of the rest
 irm https://llama.app/install.ps1 | iex
 ```
 
-**135,819** stars · 3 of 39 lists · C++ · MIT · pushed 2026-11-20
+**136,586** stars · 3 of 39 lists · C++ · MIT · pushed 2026-11-29
 
-Platforms: Win Y WSL N mac Y Lin N Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
+Platforms: Win Y WSL L mac Y Lin Y Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
 Topic: Harnesses & Runtime Infra · Targets: Local / Ollama
 
@@ -64,7 +64,7 @@ A model and its runtime as one executable file. Nothing to install and nothing t
 git clone https://github.com/Mozilla-Ocho/llamafile.git
 ```
 
-**26,673** stars · 2 of 39 lists · C++ · no licence stated · pushed 2026-11-09
+**26,747** stars · 2 of 39 lists · C++ · no licence stated · pushed 2026-11-09
 
 Platforms: Win Y WSL L mac Y Lin Y Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -84,7 +84,7 @@ A self-hosted interface with access control and extensions, so the local stack h
 pip install open-webui
 ```
 
-**159,135** stars · 2 of 39 lists · Svelte · no licence stated · pushed 2026-11-20
+**159,785** stars · 2 of 39 lists · Svelte · no licence stated · pushed 2026-11-27
 
 Platforms: Win L WSL L mac L Lin L Doc Y  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -104,7 +104,7 @@ Built for the machine you already have rather than the one you would need. Worth
 pip install gpt4all
 ```
 
-**77,332** stars · 1 list · C++ · MIT · pushed 2025-05-27
+**77,339** stars · 1 list · C++ · MIT · pushed 2025-05-27
 
 Platforms: Win Y WSL L mac Y Lin Y Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -124,7 +124,7 @@ Retrieval over local files with a local model doing the reading, which is the wh
 git clone https://github.com/PromtEngineer/localGPT.git
 ```
 
-**22,190** stars · 3 of 39 lists · Python · MIT · pushed 2026-08-26
+**22,185** stars · 3 of 39 lists · Python · MIT · pushed 2026-08-26
 
 Platforms: Win L WSL Y mac L Lin Y Doc Y  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -144,7 +144,7 @@ High-throughput serving with paged attention. This is the step after a laptop --
 git clone https://github.com/vllm-project/vllm.git
 ```
 
-**97,259** stars · 3 of 39 lists · Python · Apache-2.0 · pushed 2026-11-20
+**97,805** stars · 3 of 39 lists · Python · Apache-2.0 · pushed 2026-11-29
 
 Platforms: Win L WSL L mac L Lin L Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 

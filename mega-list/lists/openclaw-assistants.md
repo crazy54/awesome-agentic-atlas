@@ -37,7 +37,7 @@ Curated by **[machinae/awesome-claws](https://github.com/machinae/awesome-claws)
   <sub>★ 33.6k · Rust · Apache-2.0 · script · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/master/install.sh | sh`</sub>
 - **[NanoClaw](https://github.com/nanocoai/nanoclaw)** — TypeScript - Lightweight container-sandboxed assistant designed to be simple to understand and extend via skills
-  <sub>★ 31.2k · TypeScript · MIT · clone · pushed 2026-11-28 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 31.2k · TypeScript · MIT · clone · pushed 2026-11-29 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/nanocoai/nanoclaw.git`</sub>
 - **[PicoClaw](https://github.com/sipeed/picoclaw)** — Go - Ultra-efficient assistant for low-cost hardware with AI-bootstrapped migration, single-binary deploy, and support for old Android phones
   <sub>★ 30.2k · Go · MIT · clone · pushed 2026-11-26 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -85,7 +85,7 @@ Curated by **[machinae/awesome-claws](https://github.com/machinae/awesome-claws)
   <sub>★ 286 · Python · MIT · pipx · pushed 2026-09-22 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`pipx install "git+https://github.com/princezuda/safestclaw.git#egg=safestclaw[ml]"`</sub>
 - **[subzeroclaw](https://github.com/genlayerlabs/subzeroclaw)** — C - A skill-driven agentic daemon for edge hardware
-  <sub>★ 140 · C · MIT · clone · pushed 2026-10-10 · WSL2? · Linux?</sub>
+  <sub>★ 140 · C · MIT · clone · pushed 2026-11-29 · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/genlayerlabs/subzeroclaw`</sub>
 - **[SupaClaw](https://github.com/vincenzodomina/supaclaw)** — Typescript - Built entirely on Supabase built-in features. Use within your Supabase account or fully self-host
   <sub>★ 61 · TypeScript · MIT · source · pushed 2026-03-15 · Win? · WSL2? · macOS? · Linux?</sub>

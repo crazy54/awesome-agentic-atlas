@@ -65,7 +65,7 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 211 · Python · gh-action · pushed 2026-11-14</sub>
   <sub>`uses: alexgreensh/repo-forensics@main # in .github/workflows/*.yml`</sub>
 - **[CybeDefend](https://github.com/CybeDefend/cybedefend)** — Open source Snyk alternative: one command in your coding agent runs SAST, SCA and secrets scanners, then the agent hunts business logic flaws and proves each with an exploit test
-  <sub>★ 162 · TypeScript · AGPL-3.0 · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 164 · TypeScript · AGPL-3.0 · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add CybeDefend/cybedefend -g`</sub>
 - **[How Could I Be Hacked](https://github.com/sandhiveio/How-Could-I-Be-Hacked)** — Coding-agent skill that adapts security checks from open-source reviews to PR diffs and reports local results and coverage beyond existing tests
   <sub>★ 35 · Python · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>

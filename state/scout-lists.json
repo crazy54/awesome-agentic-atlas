@@ -22,7 +22,7 @@
    "description": "Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app, and which ones really used REA. Unofficial, bilingual, every case checked.",
    "first_seen": "2026-10-31",
    "pushed_at": "2026-11-26",
-   "stars": 985
+   "stars": 988
   },
   "AbdelStark/awesome-typesafe-jev": {
    "description": "Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SDKs, live demos, agent tools, and independent evaluations.",
@@ -76,13 +76,13 @@
    "description": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-27",
-   "stars": 744
+   "stars": 745
   },
   "Arindam200/awesome-ai-apps": {
    "description": "A collection of projects showcasing RAG, agents, workflows, and other AI use cases",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-29",
-   "stars": 17202
+   "stars": 17201
   },
   "AspirinCode/awesome-AI4MolConformation-MD": {
    "description": "List of molecules (small molecules, RNA, peptide, protein, enzymes, antibody,  and PPIs)  conformations and molecular dynamics (force fields) using generative artificial intelligence and deep learning",
@@ -136,7 +136,7 @@
    "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-09-18",
-   "stars": 80553
+   "stars": 80558
   },
   "CryptoAILab/Awesome-LM-SSP": {
    "description": "A reading list for large models safety, security, and privacy (including Awesome LLM Security, Safety, etc.).",
@@ -154,7 +154,7 @@
    "description": "Open-source AI companions, desktop pets, long-term memory & proactive chat. 人机恋开源项目大全。让你的家机能够脱离官端自主存在，拥有记忆和主动性。",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-29",
-   "stars": 1301
+   "stars": 1303
   },
   "Dominic789654/awesome-deepseek-harness": {
    "description": "A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · Coding · Agents · Loops (auto-research) and more. #dsh",
@@ -166,7 +166,7 @@
    "description": "ChatGPT 中文指南🔥，ChatGPT 中文调教指南，指令指南，应用开发指南，精选资源清单，更好的使用 chatGPT 让你的生产力 up up up! 🚀",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-29",
-   "stars": 11887
+   "stars": 11889
   },
   "Engineering4AI/awesome-spec-driven-development": {
    "description": "A curated list of awesome resources for spec-driven development (SDD)",
@@ -255,7 +255,7 @@
   "OmniJev/awesome-jev-gallery": {
    "description": "🔥🔥 Awesome Jev:  open-source models, projects, benchmarks, and independent evaluations for Jev and System One models.",
    "first_seen": "2026-10-11",
-   "pushed_at": "2026-11-28",
+   "pushed_at": "2026-11-29",
    "stars": 495
   },
   "OpenDataBox/awesome-data-llm": {
@@ -346,13 +346,13 @@
    "description": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts",
    "first_seen": "2026-10-21",
    "pushed_at": "2026-11-29",
-   "stars": 2955
+   "stars": 2957
   },
   "UnderleveledBuilder/awesome-social-media-skills": {
    "description": "自媒体运营 Skill（技能包）精选：小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布和数据，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for social media: Xiaohongshu (RedNote), Douyin, WeChat, X, YouTube, TikTok and LinkedIn",
    "first_seen": "2026-11-20",
    "pushed_at": "2026-11-23",
-   "stars": 345
+   "stars": 346
   },
   "ValueByte-AI/Awesome-LLM-in-Social-Science": {
    "description": "Awesome papers involving LLMs in Social Science.",
@@ -363,8 +363,8 @@
   "VoltAgent/awesome-ai-agent-papers": {
    "description": "A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous systems.",
    "first_seen": "2026-10-11",
-   "pushed_at": "2026-11-17",
-   "stars": 1924
+   "pushed_at": "2026-11-29",
+   "stars": 1925
   },
   "VoltAgent/awesome-codex-subagents": {
    "description": "A collection of 130+ specialized Codex subagents covering a wide range of development use cases.",
@@ -376,13 +376,13 @@
    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-10-28",
-   "stars": 129692
+   "stars": 129695
   },
   "VoltAgent/awesome-openclaw-skills": {
    "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
    "first_seen": "2026-10-11",
-   "pushed_at": "2026-11-18",
-   "stars": 54042
+   "pushed_at": "2026-11-29",
+   "stars": 54043
   },
   "WangJingyao07/Awesome-GRPO": {
    "description": "Codebase of GRPO: Implementations and Resources of GRPO and Its Variants",
@@ -393,7 +393,7 @@
   "WangRongsheng/awesome-LLM-resources": {
    "description": "🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources.",
    "first_seen": "2026-10-11",
-   "pushed_at": "2026-11-21",
+   "pushed_at": "2026-11-29",
    "stars": 9112
   },
   "WecoAI/awesome-autoresearch": {
@@ -460,7 +460,7 @@
    "description": "🚀 World's largest GPT Image 2 prompt library, updated daily — 2000+ curated prompts with preview images, 16 languages. OpenAI's next-gen image model with pixel-perfect text rendering, cross-image consistency, and commercial-grade illustration. Free & open source.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-28",
-   "stars": 10341
+   "stars": 10342
   },
   "YouMind-OpenLab/awesome-nano-banana-pro-prompts": {
    "description": "🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
@@ -490,7 +490,7 @@
    "description": "A curated collection of the best GPT Image 2 and GPT Image 2.5 prompts and examples. The prompts come from top creators on X.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-29",
-   "stars": 2311
+   "stars": 2312
   },
   "ZeroLu/awesome-nanobanana-pro": {
    "description": "🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano banana pro(Nano banana 2) AI image model.",
@@ -676,7 +676,7 @@
    "description": "🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.",
    "first_seen": "2026-10-21",
    "pushed_at": "2026-10-21",
-   "stars": 22655
+   "stars": 22656
   },
   "e2b-dev/awesome-mcp-gateways": {
    "description": "A list of MCP gateways",
@@ -694,7 +694,7 @@
    "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-09-12",
-   "stars": 26628
+   "stars": 26631
   },
   "felladrin/awesome-ai-web-search": {
    "description": "List of software that allows searching the web with the assistance of AI: https://hf.co/spaces/felladrin/awesome-ai-web-search",
@@ -706,13 +706,13 @@
    "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 258 live works (every link checked) + 157 video demos, each with a GIF preview and creator credit. Updated daily.",
    "first_seen": "2026-11-20",
    "pushed_at": "2026-11-28",
-   "stars": 1144
+   "stars": 1161
   },
   "frankxai/awesome-motion-design-agent-skills": {
    "description": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.",
    "first_seen": "2026-11-27",
    "pushed_at": "2026-11-28",
-   "stars": 309
+   "stars": 310
   },
   "freestylefly/awesome-gpt-image-2": {
    "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
@@ -730,7 +730,7 @@
    "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-12",
-   "stars": 12158
+   "stars": 12182
   },
   "gavischneider/awesome-llm-wiki": {
    "description": "A curated list of foundational blueprints, functional frameworks, and technical guides for building compounding, AI-compiled knowledge bases.",
@@ -916,7 +916,7 @@
    "description": "This repo includes Claude prompt curation to use Claude better.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-14",
-   "stars": 5606
+   "stars": 5607
   },
   "langgptai/awesome-gemini-prompts": {
    "description": "Gemini Prompts, Gemini 3 Prompts, jailbreak, LLM Prompts, LangGPT —— by 云中江树",
@@ -939,7 +939,7 @@
   "legeling/awesome-codex-pet": {
    "description": "A curated gallery of community-made Codex pets, with generated action previews and one-command installation. codex宠物，codex 小宠物，像素宠物，桌宠，桌面宠物",
    "first_seen": "2026-10-11",
-   "pushed_at": "2026-11-27",
+   "pushed_at": "2026-11-29",
    "stars": 1308
   },
   "leoncuhk/awesome-quant-ai": {
@@ -970,7 +970,7 @@
    "description": "Vibe coding website templates: 340+ original websites and 720+ live demos built by 13 AI models (GLM, GPT, Gemini, Kimi, Claude, Grok, DeepSeek). Each has the exact prompt and DESIGN.md — paste into Claude Code, Cursor or Codex to build landing pages, SaaS sites, portfolios, stores, dashboards and 3",
    "first_seen": "2026-11-26",
    "pushed_at": "2026-11-29",
-   "stars": 383
+   "stars": 385
   },
   "llm-jp/awesome-japanese-llm": {
    "description": "日本語LLMまとめ - Overview of Japanese LLMs",
@@ -1006,7 +1006,7 @@
    "description": "Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-05",
-   "stars": 340
+   "stars": 341
   },
   "maxbogo/awesome-ai-tools-for-ui": {
    "description": "Curated list of awesome AI tools to build beautiful UI/UX.",
@@ -1024,7 +1024,7 @@
    "description": "197 production-ready AI agent templates for OpenClaw. SOUL.md configs across 24 categories. Submit yours!",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-04",
-   "stars": 4093
+   "stars": 4094
   },
   "mliu98/awesome-human-distillation": {
    "description": "A curated catalog of human distillliation agent skills",
@@ -1035,14 +1035,14 @@
   "mnfst/awesome-free-llm-apis": {
    "description": "List of Permanent Free LLM API  (API Keys)",
    "first_seen": "2026-10-11",
-   "pushed_at": "2026-11-28",
-   "stars": 14424
+   "pushed_at": "2026-11-29",
+   "stars": 14426
   },
   "modoojunko/awesome-novel-agent": {
    "description": "让 AI agent成为你的小说创作搭档。从世界观搭建到角色塑造，从章节规划到正文写作，一步步陪你完成整部小说。",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-09-25",
-   "stars": 901
+   "stars": 900
   },
   "momozi1996/awesome-ai-persona-skills": {
    "description": "全网最全的、持续更新的、最火爆的 100+ 人格 蒸馏skills 合集｜ 多agent系统 ｜名人/导演/天涯大神/古籍/二次元/职场/情感全品类",
@@ -1120,7 +1120,7 @@
    "description": "A collection of remote MCP servers.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-29",
-   "stars": 4396
+   "stars": 4404
   },
   "qianlima-lab/awesome-lifelong-llm-agent": {
    "description": "TPAMI 2026 | This repository collects awesome survey, resource, and paper for lifelong learning LLM agents",
@@ -1138,19 +1138,19 @@
    "description": "A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-27",
-   "stars": 3103
+   "stars": 3104
   },
   "reacher-z/Awesome-CUA": {
    "description": "Open, source-backed catalog of computer-use agents: reviewed papers, GUI models, datasets, benchmarks, tools, and reusable JSONL/SQLite data.",
    "first_seen": "2026-10-31",
    "pushed_at": "2026-11-29",
-   "stars": 1416
+   "stars": 1418
   },
   "reacher-z/Awesome-REA": {
    "description": "Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, English and Chinese.",
    "first_seen": "2026-10-31",
    "pushed_at": "2026-11-29",
-   "stars": 3739
+   "stars": 3742
   },
   "reasoning-survey/Awesome-Reasoning-Foundation-Models": {
    "description": "✨✨Latest Papers and Benchmarks in Reasoning with Foundation Models",
@@ -1162,7 +1162,7 @@
    "description": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-24",
-   "stars": 1784
+   "stars": 1785
   },
   "selfimproving-agent/Awesome-Self-Improving-Agents": {
    "description": "A curated list for Self-Improvement in Foundation Model Based Agentic Systems.",
@@ -1180,7 +1180,7 @@
    "description": "Awesome list of 300+ agentic AI resources",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-29",
-   "stars": 2972
+   "stars": 2973
   },
   "snwfdhmp/awesome-ralph": {
    "description": "A curated list of resources about Ralph, the AI coding technique that runs AI coding agents in automated loops until specifications are fulfilled.",
@@ -1192,7 +1192,7 @@
    "description": "🔌 A curated list of OSINT MCP servers. Pull requests are welcomed!",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-28",
-   "stars": 559
+   "stars": 560
   },
   "steel-dev/awesome-web-agents": {
    "description": "🔥 A list of tools, frameworks, and resources for building AI web agents",
@@ -1360,7 +1360,7 @@
    "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-10-13",
-   "stars": 16754
+   "stars": 16760
   },
   "youart-open-source/awesome-gpt-image-2-5-prompts": {
    "description": "GPT Image 2.5 prompts, verbatim and credited: 150 community prompts across 9 use cases, each with the author who wrote it and their post. Free to run.",
@@ -1396,7 +1396,7 @@
    "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-28",
-   "stars": 2995
+   "stars": 3001
   },
   "zhuyansen/awesome-opus-5.5-video": {
    "description": "Videos, motion graphics, 3D scenes and games made with Claude Opus 5.5 — original posts, prompts and sources. English / 中文.",

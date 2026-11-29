@@ -24,12 +24,12 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[claude-status-bar](https://github.com/m1ckc3s/claude-status-bar)** — Menu bar status indicator for Claude Code
   <sub>★ 743 · Swift · MIT · brew · pushed 2026-10-20 · macOS</sub>
   <sub>`brew install --cask claude-status-bar`</sub>
+- **[NeoRead](https://github.com/cynicalight/NeoRead)** — NeoRead: a local-first EPUB/PDF reader with annotations, side-by-side translation, and AI assistance through Claude Code, Codex CLI, and Kimi CLI.
+  <sub>★ 735 · TypeScript · clone · pushed 2026-11-29 · Win · WSL2? · macOS · Linux?</sub>
+  <sub>`git clone https://github.com/cynicalight/NeoRead.git`</sub>
 - **[OpenCodex](https://github.com/RyensX/OpenCodex)** — OpenCodex is a middleware layer for Codex/ChatGPT Desktop. It lets you use a phone, tablet, or another computer to access and operate Codex on a target machine through a browser, making it suitable for continuous AI Coding in LAN or remote LAN environments.
   <sub>★ 735 · JavaScript · AGPL-3.0 · source · pushed 2026-11-13 · Win · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/RyensX/OpenCodex.git`</sub>
-- **[NeoRead](https://github.com/cynicalight/NeoRead)** — NeoRead: a local-first EPUB/PDF reader with annotations, side-by-side translation, and AI assistance through Claude Code, Codex CLI, and Kimi CLI.
-  <sub>★ 732 · TypeScript · clone · pushed 2026-11-29 · Win · WSL2? · macOS · Linux?</sub>
-  <sub>`git clone https://github.com/cynicalight/NeoRead.git`</sub>
 - **[grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes)** — Rules, playbooks, bot roles and a failure log from the xAI Grok Bot team's 72-hour live build. Drop AGENTS.md into your repo and go.
   <sub>★ 731 · Python · MIT · source · pushed 2026-09-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/unicodef1wn/grokbot-field-notes.git`</sub>
@@ -55,7 +55,7 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 623 · TypeScript · MIT · npm · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g mimo2codex # 1. install (Node ≥ 18)`</sub>
 - **[CodexSaver](https://github.com/fendouai/CodexSaver)** — Make Codex cheaper without making it dumber with DeepSeek.
-  <sub>★ 619 · Python · clone · pushed 2026-05-31 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 620 · Python · clone · pushed 2026-05-31 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/fendouai/CodexSaver`</sub>
 - **[oral-paper-skill](https://github.com/Adkid-Zephyr/oral-paper-skill)** — 向顶会优秀论文学科研｜Oral Paper Skill — 从 883 篇 Oral 论文摘要中“蒸馏”共通做法，用于论文对照改进与学习复盘 · Skill + prompt pack (CN/EN). Learn from 883 Oral paper abstracts to improve your research and writing.
   <sub>★ 616 · Python · clone · pushed 2026-09-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -103,7 +103,7 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 534 · TypeScript · MIT · clone · pushed 2026-10-25 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Hainrixz/open-carrusel.git`</sub>
 - **[PrintLab](https://github.com/AFangTeam/PrintLab)** — A 3D printing workbench for Codex on Mac and Windows. Track designs, slices, materials and print results.
-  <sub>★ 531 · Python · clone · pushed 2026-11-26 · macOS</sub>
+  <sub>★ 532 · Python · clone · pushed 2026-11-26 · macOS</sub>
   <sub>`git clone https://github.com/AFangTeam/PrintLab.git`</sub>
 - **[syrtis](https://github.com/Nanako0129/syrtis)** — AI token usage &amp; quota monitor for the macOS menu bar — native Swift, Liquid Glass, 3D contribution graph. Tracks Claude Code, Codex, Cursor, OpenCode &amp; 25+ agents locally.
   <sub>★ 525 · Swift · MIT · brew · pushed 2026-11-29 · Win? · macOS</sub>
@@ -118,10 +118,10 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 485 · Python · source · pushed 2026-06-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AI272/speaker.git`</sub>
 - **[OpenDirector](https://github.com/ThinkFlowLab/OpenDirector)** — Build an easy-to-use workflow for the next generation of video creation with agent
-  <sub>★ 484 · TypeScript · Apache-2.0 · clone · pushed 2026-11-29 · macOS</sub>
+  <sub>★ 485 · TypeScript · Apache-2.0 · clone · pushed 2026-11-29 · macOS</sub>
   <sub>`git clone https://github.com/ThinkFlowLab/OpenDirector.git`</sub>
 - **[chatgpt-plus-pro-codex-cn-guide](https://github.com/Romeroc751700/chatgpt-plus-pro-codex-cn-guide)** — ChatGPT Pro100（10x，原5x）/Pro200（20x）国内购买与续费指南：Pro100 的 Work／Codex 套餐内用量翻倍、售价不变；本人账号、支付宝、自助或人工办理及30天订阅保障。含中文、English、Русский。
-  <sub>★ 480 · HTML · MIT · source · pushed 2026-11-27</sub>
+  <sub>★ 482 · HTML · MIT · source · pushed 2026-11-27</sub>
   <sub>`git clone https://github.com/Romeroc751700/chatgpt-plus-pro-codex-cn-guide.git`</sub>
 - **[cache-tax](https://github.com/karanb192/cache-tax)** — Keep Claude Code’s prompt cache warm during breaks and show the estimated cost before a cold send.
   <sub>★ 471 · TypeScript · MIT · source · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -148,7 +148,7 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 432 · Python · MIT · clone · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/A-cat-with-carrots/OnlyShot`</sub>
 - **[antigem](https://github.com/SantoshKurmi/antigem)** — A mobile IDE wrapping antigravity cli, opencode , codex and claude cli to provide a full Android coding environment. Features an advanced code editor, integrated AI chat, built-in Git client, and full Termux terminal access for on-the-go development.
-  <sub>★ 420 · Kotlin · GPL-3.0 · clone · pushed 2026-11-29 · WSL2 · macOS? · Linux</sub>
+  <sub>★ 423 · Kotlin · GPL-3.0 · clone · pushed 2026-11-29 · WSL2 · macOS? · Linux</sub>
   <sub>`git clone https://github.com/santoshkurmi/antigem.git`</sub>
 - **[k-style-ui-ux](https://github.com/vmc-inner-circle/k-style-ui-ux)** — PRD 한 장으로 한국 앱 스타일 모바일 화면 초안을 15분 안팎에 만드는 Claude Code·Codex 플러그인
   <sub>★ 419 · Python · MIT · source · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -160,7 +160,7 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 409 · JavaScript · source · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/vibepm666/cursor-localization-zh.git`</sub>
 - **[factory](https://github.com/addyosmani/factory)** — A reference software factory for Claude Code and Codex
-  <sub>★ 401 · Shell · MIT · clone · pushed 2026-08-21</sub>
+  <sub>★ 402 · Shell · MIT · clone · pushed 2026-08-21</sub>
   <sub>`git clone https://github.com/addyosmani/factory.git`</sub>
 - **[codex-tmux-scroll](https://github.com/GuanhuaYe/codex-tmux-scroll)** — Mouse-first fullscreen scrolling for Codex CLI, tuned for tmux workflows
   <sub>★ 401 · Shell · Apache-2.0 · script · pushed 2026-06-10 · WSL2 · macOS · Linux</sub>
@@ -175,19 +175,19 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 393 · JavaScript · MIT · npm · pushed 2026-11-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g github:rubenhassid1/remake`</sub>
 - **[codex-bailong-desktop-pet](https://github.com/Wunsch2048/codex-bailong-desktop-pet)** — Codex&amp;GPT桌宠数据中心 | 你桌面的龙娘小助手
-  <sub>★ 385 · Python · source · pushed 2026-11-28 · Win · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 386 · Python · source · pushed 2026-11-28 · Win · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Wunsch2048/codex-bailong-desktop-pet.git`</sub>
 - **[usage](https://github.com/aqua5230/usage)** — Keep your Claude Code, Codex, Antigravity, Grok CLI and Muse Code quota on screen: 5-hour and weekly limits with reset countdowns, in the macOS menu bar or Windows tray. Free, open source, no telemetry.
   <sub>★ 384 · Python · AGPL-3.0 · uv · pushed 2026-11-27 · WSL2 · macOS? · Linux</sub>
   <sub>`uvx usage-cli`</sub>
 - **[antigravity-bypass-russia](https://github.com/vezlin1/antigravity-bypass-russia)** — Google Antigravity &amp; Gemini bypass in Russia (Windows &amp; macOS, No VPN, SmartDNS NRPT &amp; SIMD binary patcher)
-  <sub>★ 373 · Rust · MIT · script · pushed 2026-11-27 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 377 · Rust · MIT · script · pushed 2026-11-27 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/vezlin1/antigravity-bypass-russia/main/scripts/install.sh | bash`</sub>
 - **[codex-island](https://github.com/ericjypark/codex-island)** — CodexIsland - AI usage limits in your MacBook notch
   <sub>★ 369 · Swift · MIT · brew · pushed 2026-10-23 · macOS</sub>
   <sub>`brew install --cask ericjypark/tap/codexisland`</sub>
 - **[Turbo-IO](https://github.com/Turbo1123/Turbo-IO)** — 雷鸟 iO / RayNeo iO 非官方 SDK：原生鸿蒙 HarmonyOS SDK/客户端、iOS 客户端及 iOS/Android 官方 App 扩展。自有模型、联网搜索、眼镜导航、录音研究、Codex 与 Web 预览，各平台能力以文档为准。面向开发者，仅供非商业学习研究；只提供源码，不提供 IPA/APK/HAP 或签名包。
-  <sub>★ 366 · Objective-C · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 367 · Objective-C · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Turbo1123/Turbo-IO --skill turboio-developer -g`</sub>
 - **[quota-float](https://github.com/change-42-yhmm/quota-float)** — A lightweight Windows/macOS desktop widget that keeps your Codex quota visible from your local Codex Desktop session.
   <sub>★ 364 · Rust · MIT · source · pushed 2026-09-21 · Win · WSL2? · macOS · Linux</sub>
@@ -231,12 +231,12 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[claude-skins](https://github.com/hellosverre/claude-skins)** — Skins for Claude Code: tool rows with icons, diff, table and Mermaid chart cards, a usage band and fifteen themes. /skin swaps them live.
   <sub>★ 338 · TypeScript · MIT · clone · pushed 2026-11-22 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/hellosverre/claude-skins`</sub>
+- **[chums](https://github.com/lcoutodemos/chums)** — Talk to Claude Code and Codex agents from an Apple Watch and an iPhone. Each agent is a character on the watch.
+  <sub>★ 327 · Swift · Apache-2.0 · clone · pushed 2026-10-13 · macOS</sub>
+  <sub>`git clone https://github.com/lcoutodemos/chums.git`</sub>
 - **[macaron-artifacts](https://github.com/MindLab-Research/macaron-artifacts)** — Token-efficient tsx-based GenUI for Claude Code, Codex, OpenCode, OpenClaw, Hermes.
   <sub>★ 327 · TypeScript · Apache-2.0 · source · pushed 2026-10-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/MindLab-Research/macaron-artifacts.git`</sub>
-- **[chums](https://github.com/lcoutodemos/chums)** — Talk to Claude Code and Codex agents from an Apple Watch and an iPhone. Each agent is a character on the watch.
-  <sub>★ 326 · Swift · Apache-2.0 · clone · pushed 2026-10-13 · macOS</sub>
-  <sub>`git clone https://github.com/lcoutodemos/chums.git`</sub>
 - **[opencode-visual-cache](https://github.com/Hotakus/opencode-visual-cache)** — OpenCode TUI 插件 · 实时 Token 缓存命中率 · 侧边栏可视化 / Real-time Token Cache Hit Rate Sidebar Plugin for OpenCode TUI
   <sub>★ 318 · TypeScript · MIT · npm · pushed 2026-09-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g opencode-visual-cache@latest`</sub>
@@ -283,7 +283,7 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 267 · Rust · Apache-2.0 · cargo · pushed 2026-11-23 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`cargo install --git https://github.com/pleaseai/shunt`</sub>
 - **[grip](https://github.com/guilyx/grip)** — A git hook that won't let you push code you can't explain. Quizzes you on your own diff. Works with Claude Code, Codex, Cursor.
-  <sub>★ 116 · Python · BSD-3-Clause · pipx · pushed 2026-10-28 · Win? · WSL2? · macOS · Linux</sub>
+  <sub>★ 115 · Python · BSD-3-Clause · pipx · pushed 2026-10-28 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`pipx install grip-hook # or: uv tool install grip-hook`</sub>
 
 Page **4** of 4, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](scouted-on-github.md) · [2](scouted-on-github-2.md) · [3](scouted-on-github-3.md) · **4**.
