@@ -13,7 +13,7 @@ Curated by **[Merit-Systems/awesome-agentic-commerce](https://github.com/Merit-S
 | <a href="https://github.com/x402-foundation/x402"><img src="https://raw.githubusercontent.com/x402-foundation/x402/main/static/flow.png" width="260"></a> | <a href="https://github.com/x402-foundation/x402/issues"><img src="https://raw.githubusercontent.com/x402-foundation/x402/main/static/flow.png" width="260"></a> | <a href="https://github.com/solana-foundation/pay"><img src="https://raw.githubusercontent.com/solana-foundation/pay/main/docs/assets/banner-main-light.png" width="260"></a> |
 | **[x402 Foundation GitHub repo](https://github.com/x402-foundation/x402)**<br>★ 6.8k | **[Issues](https://github.com/x402-foundation/x402/issues)**<br>★ 6.8k | **[Solana Foundation Pay (x402/MPP CLI and MCP)](https://github.com/solana-foundation/pay)**<br>★ 1.8k |
 | <a href="https://github.com/google-agentic-commerce/a2a-x402"><img src="https://opengraph.githubassets.com/1/google-agentic-commerce/a2a-x402" width="260"></a> | <a href="https://github.com/x402-rs/x402-rs"><img src="https://opengraph.githubassets.com/1/x402-rs/x402-rs" width="260"></a> | <a href="https://github.com/coinbase/x402"><img src="https://raw.githubusercontent.com/coinbase/x402/main/static/flow.png" width="260"></a> |
-| **[A2A x402 Extension](https://github.com/google-agentic-commerce/a2a-x402)**<br>★ 573 | **[x402-rs (Rust Facilitator &amp; SDK)](https://github.com/x402-rs/x402-rs)**<br>★ 293 | **[Coinbase x402 development fork](https://github.com/coinbase/x402)**<br>★ 185 |
+| **[A2A x402 Extension](https://github.com/google-agentic-commerce/a2a-x402)**<br>★ 573 | **[x402-rs (Rust Facilitator &amp; SDK)](https://github.com/x402-rs/x402-rs)**<br>★ 293 | **[Coinbase x402 development fork](https://github.com/coinbase/x402)**<br>★ 186 |
 
 ## Contents
 
@@ -35,7 +35,7 @@ Curated by **[Merit-Systems/awesome-agentic-commerce](https://github.com/Merit-S
   <sub>★ 6.8k · TypeScript · Apache-2.0 · pip · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install x402`</sub>
 - **[Coinbase x402 development fork](https://github.com/coinbase/x402)** — A payments protocol for the internet. Built on HTTP.
-  <sub>★ 185 · TypeScript · Apache-2.0 · pip · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 186 · TypeScript · Apache-2.0 · pip · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install x402`</sub>
 - **[x402 Official Website](https://www.x402.org)** — 
   <sub>website</sub>
@@ -257,7 +257,7 @@ Curated by **[Merit-Systems/awesome-agentic-commerce](https://github.com/Merit-S
   <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-11-19</sub>
   <sub>`git clone https://github.com/coinbase/x402.git && cd x402/examples`</sub>
 - **[Cloudflare Agents x402 Example](https://github.com/cloudflare/agents/tree/main/examples/x402)** — Official example showing how to gate Cloudflare Agents endpoints with x402 payments
-  <sub>TypeScript · MIT · in-repo · pushed 2026-11-29</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-11-30</sub>
   <sub>`git clone https://github.com/cloudflare/agents.git && cd agents/examples/x402`</sub>
 - **[x402 Analytics Examples](https://github.com/RemsLabs/x402-analytics-examples)** — Practical examples demonstrating x402-analytics usage with buyer and seller implementations
   <sub>TypeScript · MIT · source · pushed 2025-10-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -389,6 +389,6 @@ Curated by **[Merit-Systems/awesome-agentic-commerce](https://github.com/Merit-S
 
 ---
 
-Snapshot 2026-11-29. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-11-30. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

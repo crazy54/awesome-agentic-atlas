@@ -373,7 +373,7 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 ## Voice AI Agents
 
 - **[🎙️ OpenSource Voice Dictation Agent (Wispr Flow clone)](https://github.com/akshayaggarwal99/jarvis-ai-assistant)** — external - Open-source dictation that types where you talk
-  <sub>★ 677 · TypeScript · MIT · clone · pushed 2026-09-23 · Win? · macOS</sub>
+  <sub>★ 681 · TypeScript · MIT · clone · pushed 2026-09-23 · Win? · macOS</sub>
   <sub>`git clone https://github.com/akshayaggarwal99/jarvis-ai-assistant.git`</sub>
 - **[🗣️ AI Audio Tour Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/voice_ai_agents/ai_audio_tour_agent)** — Self-guided audio tours from your location, interests, and pace
   <sub>in-repo</sub>
@@ -414,7 +414,7 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 
 ## Standalone Apps &amp; Tools
 
-- **[✏️ Excaliflow - Hand-Drawn Diagrams with Live Animated Flows](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/advanced_llm_apps/excaliflow)** — Sketch system architectures and AI agent workflows on an Excalidraw-style canvas with live animated arrows and video export
+- **[✏️ ExcaliFlow - Hand-Drawn Diagrams with Live Animated Flows &amp; MCP App](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/advanced_llm_apps/excaliflow)** — Sketch system architectures and AI agent workflows as a standalone studio or an interactive MCP App for MCP Apps–compatible clients
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/advanced_llm_apps/excaliflow`</sub>
 - **[🪡 Needle - A New Way to Find](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/advanced_llm_apps/needle)** — Search webpages by meaning and highlight the strongest source sentence, using a Chrome extension powered by TypeSafe Jev
@@ -457,6 +457,6 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 
 ---
 
-Snapshot 2026-11-29. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-11-30. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

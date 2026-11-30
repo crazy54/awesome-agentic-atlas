@@ -2,20 +2,27 @@
 
 Capability bundles an agent loads on demand — SKILL.md packages, subagents, slash commands, and the directories that collect them.
 
-**1,653 projects** · 1,488 with stars to rank by · 8,128,812 combined stars
+**1,661 projects** · 1,493 with stars to rank by · 8,159,447 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills)
 
-✨ **22 new to the atlas** in the 11/29/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills&new=1).
+✨ **11 new to the atlas** in the 11/30/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills&new=1).
 
 Page **3** of 3, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](agent-skills.md) · [2](agent-skills-2.md) · **3**.
 
-## Also here, unranked (165)
+## Also here, unranked (168)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 66–165 of 165. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 60–168 of 168. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[Fair Value Calculator](https://github.com/petz00711/fair-value-calculator-mcp)** — CC BY 4.0 skill for model-based stock valuation and comparisons. The hosted MCP uses OAuth and offers limited free access and a paid subscription. Submitted by a member of the Fair Value Calculator t…
+- **[fclairamb/solidping-plugin](https://github.com/fclairamb/solidping-plugin/tree/main/skills/solidping-monitoring)** — SolidPing plugin for Codex and Claude Code: uptime monitoring through the SolidPing MCP server
+- **[figma/figma-generate-library](https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library)** — A guide on how to use the Figma MCP server
+- **[Find Similar Jobs](https://github.com/johnisanerd/claude-skill-find-similar-jobs)** — Agent skill that takes one job posting and returns about ten similar roles, each checked against the employer's own careers board (Ashby, Greenhouse, JazzHR, Workday, Oracle, iCIMS) and labeled open…
+- **[finom/vovk](https://github.com/finom/vovk/tree/main/skills)** — Make your Next.js app agent-ready: MCP tools, OpenAPI and typed TS/Python/Rust clients from route handlers
+- **[gal-a/qikly](https://github.com/gal-a/qikly/tree/main/.claude/skills/qikly)** — Generates a test suite from acceptance criteria, then converges code against it with an agent that never sees those criteria.
+- **[GarethManning/regenerative-project-design-orchestrator](https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/regenerative-project-design-orchestrator)** — Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigravity, OpenAI Codex &amp; Hermes.
 - **[getchordlabs/chord](https://github.com/getchordlabs/chord/tree/main/skills/chord)** — MIT official source for the chord-onchain-trading skill - DEX market data, best-route swap quotes and unsigned swap transactions on eight EVM chains through the Chord API; the skill never signs or se…
 - **[GiaSip/giasip-research](https://github.com/GiaSip/giasip-skills/tree/main/skills/giasip-research)** — Turn research questions into reports with source links and open questions: Research for Codex and Claude Code, plus multi-model dispatch tooling for Claude Code.
 - **[googleworkspace/gws-drive](https://github.com/googleworkspace/cli/tree/main/skills/gws-drive)** — Community CLI for Google Workspace APIs.
@@ -44,6 +51,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[Linked-API/linkedin](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin)** — LinkedIn automation skills for AI agents – sales, social selling, data extraction, and more.
 - **[lliu56/minicut-skills](https://github.com/lliu56/minicut-skills)** — Source for minicut-film-studio
 - **[lmammino/c4-codebase-architecture](https://github.com/lmammino/c4-codebase-architecture-skill/tree/main/skills/c4-codebase-architecture)** — An agent skill for turning codebases into clear, evidence-based C4 architecture documentation
+- **[ludditenoti-maker/nameio-plugin](https://github.com/ludditenoti-maker/nameio-plugin)** ✨ <sub>Added 11/30/26</sub> — Source for nameio-ai-visibility
 - **[lumifyai/sports-intelligence-skills](https://github.com/lumifyai/sports-intelligence-skills)** — Source for lumify-odds
 - **[lydiatools/show-the-change](https://github.com/LydiaTools/show-the-change)** — Source for show-the-change
 - **[makenotion/knowledge-capture](https://github.com/makenotion/cursor-notion-plugin/tree/main/skills/knowledge-capture)** — Notion Skills + Notion MCP server packaged as a Cursor plugin
@@ -53,7 +61,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[mdrbx/nerv-ui](https://github.com/mdrbx/nerv-ui/tree/master/skills/nerv-ui)** — Typed React command-center components, live examples, and a portable coding-agent skill.
 - **[merabtinenadirb-png/no-free-work](https://github.com/merabtinenadirb-png/no-free-work)** — Source for no-free-work
 - **[MetaMask/metamask-agent-wallet](https://github.com/MetaMask/agent-skills/tree/main/skills/metamask-agent-wallet)** — Skills for MM agentic cli
-- **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** ✨ <sub>Added 11/29/26</sub> — Democratizing AI scientists with ToolUniverse
+- **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** — Democratizing AI scientists with ToolUniverse
 - **[mnemoverse/agent-memory-discipline](https://github.com/mnemoverse/agent-memory-discipline)** — Source for the agent-memory-discipline skill, with backend-neutral rules for when an agent recalls from long-term memory before acting and when it saves decisions, corrections and failures afterwards…
 - **[moooai/movie-coupon](https://github.com/moooai/movie-coupon)** — MIT source for the movie-coupon skill - movie-ticket discount feeds for Chinese cinema platforms with verbatim codes and claim links
 - **[moooai/obtain-coupons-all-in-one](https://github.com/moooai/obtain-coupons-all-in-one)** — MIT source for the obtain-coupons-all-in-one skill - one aggregated coupon feed across the four categories above
@@ -61,13 +69,13 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[moooai/trip-coupon](https://github.com/moooai/trip-coupon)** — MIT source for the trip-coupon skill - Didi ride-hailing and hotel coupon feeds with verbatim codes and claim pages
 - **[netlify/netlify-functions](https://github.com/netlify/context-and-tools/tree/main/skills/netlify-functions)** — Build serverless API endpoints and background tasks
 - **[noamshorts22-prog/usage-engineer](https://github.com/noamshorts22-prog/usage-engineer)** — Source for usage-engineer
-- **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** ✨ <sub>Added 11/29/26</sub> — Real-time Apache-2.0 people &amp; object tracking — ONNX RT-DETRv2/RF-DETR/D-FINE, ByteTrack/BoT-SORT, natural-language Track Card search, visual debugger, floorplan homography &amp; WebGPU playground.
+- **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** — Real-time Apache-2.0 people &amp; object tracking — ONNX RT-DETRv2/RF-DETR/D-FINE, ByteTrack/BoT-SORT, natural-language Track Card search, visual debugger, floorplan homography &amp; WebGPU playground.
 - **[omkamal/pypict-skill](https://github.com/omkamal/pypict-claude-skill/blob/main/SKILL.md)** — A claude skill that generate test cases using N-wise test cases using the pypict library
 - **[open-salesblink/cold-email-salesblink](https://github.com/open-salesblink/skill/tree/main/skills/cold-email-salesblink)** — Agent Skill so that your AI Assistant can help you setup cold email sequences &amp; more.
 - **[opencanviz/opencanviz-skills-repo](https://github.com/opencanviz/opencanviz-skills-repo)** — Official openCanviz source for the opencanviz-json skill - write an openCanviz video project as JSON with a standard-library Python builder and validator (text entrances, 22 scene transitions, motion…
 - **[orziz/odai](https://github.com/orziz/odai/tree/main/skills/odai)** — AI agent 通用任务治理框架：对齐目标与事实，规划和调度能力，守住授权与风险边界，治理任务执行到真实验收与交付。Governance framework for evidence-driven planning, orchestration, and verified delivery.
 - **[Outreachgenie/outreachgenie-linkedin-mcp](https://github.com/Outreachgenie/outreachgenie-linkedin-mcp)** — MIT source for outreachgenie-list-audit, a read-only saved-list and template audit with local Python reports. Connected use requires an OutreachGenie workspace and compatible MCP host
-- **[OyadotAI/oya-browser](https://github.com/OyadotAI/oya-browser/tree/main/skills/oya-browser)** ✨ <sub>Added 11/29/26</sub> — HIPAA-compliant browser for AI agents: an AI browser on desktop, agentic browsers in the cloud, every action audited.
+- **[OyadotAI/oya-browser](https://github.com/OyadotAI/oya-browser/tree/main/skills/oya-browser)** — HIPAA-compliant browser for AI agents: an AI browser on desktop, agentic browsers in the cloud, every action audited.
 - **[pachca/pachca](https://github.com/pachca/openapi/tree/main/plugins/pachca/skills/pachca)** — Pachca API platform: MCP server and plugin for AI agents (Claude Code, Codex, VS Code, Cursor) with skills and commands, OpenAPI spec, CLI, SDKs (TypeScript, Python, Go, Kotlin, Swift, C#) and n8n no…
 - **[paperandbeyond23-gif/restosignals-mcp](https://github.com/paperandbeyond23-gif/restosignals-mcp)** — Source for restosignals
 - **[penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera)** — Offline cyber security agent for your apps and AI coding tools. Open R&amp;D: measured in public, improved every release.
@@ -78,15 +86,15 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[reliefeai/browser-relay](https://github.com/reliefeai/browser-relay/tree/v1.4.1/skills/browser-relay)** — Let AI agents share your everyday, logged-in Chrome through a Skill + CLI — locally or across multiple machines.
 - **[resend/resend](https://github.com/resend/resend-skills/tree/main/skills/resend)** — Agent Skills for working with Resend to send and receive emails.
 - **[rhiever/evident-charts](https://github.com/rhiever/evident-charts/tree/main/skills/evident-charts)** — Teaches AI coding agents to make clear, honest charts, and checks each one before you see it. For Claude Code, Codex, Cursor, and more.
-- **[rnthking/redya-xiaohongshu](https://github.com/rnthking/redya-skills/tree/main/skill/redya-xiaohongshu)** ✨ <sub>Added 11/29/26</sub> — 把红鸦（RedYA）的小红书图文创作、Live 实况制作和敏感词检测接入你的 AI Agent。提供 Skill、MCP 和 OpenAPI 文档。
+- **[rnthking/redya-xiaohongshu](https://github.com/rnthking/redya-skills/tree/main/skill/redya-xiaohongshu)** — 把红鸦（RedYA）的小红书图文创作、Live 实况制作和敏感词检测接入你的 AI Agent。提供 Skill、MCP 和 OpenAPI 文档。
 - **[robinfaraj/postel-mcp](https://github.com/robinfaraj/postel-mcp)** — Source for postel-writing
 - **[ruslanlap/cavemenko](https://github.com/ruslanlap/cavemenko/tree/main/skills/cavemenko)** — 🦴 Ukrainian caveman mode for Claude Code — native Ukrainian pro-drop, real measured token stats, no invented numbers. Measured savings published.
-- **[SandeepAi369/agent-first-browse](https://github.com/SandeepAi369/Agent-first-browse/tree/main/.claude/skills/agent-first-browse)** ✨ <sub>Added 11/29/26</sub> — Fast, token-efficient AI browser agent that sees, clicks, types, and completes real web tasks autonomously - with native MCP &amp; CLI control.
+- **[SandeepAi369/agent-first-browse](https://github.com/SandeepAi369/Agent-first-browse/tree/main/.claude/skills/agent-first-browse)** — Fast, token-efficient AI browser agent that sees, clicks, types, and completes real web tasks autonomously - with native MCP &amp; CLI control.
 - **[sanity-io/sanity-best-practices](https://github.com/sanity-io/agent-toolkit/tree/main/skills/sanity-best-practices)** — Collection of resources to help AI agents build better with Sanity.
 - **[santowilem/clone-ui](https://github.com/santowilem/skills/tree/main/skills/clone-ui)** — Pixel-faithful UI cloning skill for Claude Code, Cursor, Codex CLI, ChatGPT, and Copilot. Anti-hallucination contract + adversarial verification. Built on the SKILL.md open standard.
 - **[seankwon816/foragent-skills](https://github.com/seankwon816/foragent-skills)** — Source for foragent-call
 - **[Search-3D/electron-drive-skill](https://github.com/Search-3D/electron-drive-skill)** — Source for the electron-drive-skill skill - launching and driving Electron apps under Playwright on a scratch profile (MIT)
-- **[shivanshmehendiratta/groundsocial-skills](https://github.com/shivanshmehendiratta/groundsocial-skills)** ✨ <sub>Added 11/29/26</sub> — Source for groundsocial-subreddit-research
+- **[shivanshmehendiratta/groundsocial-skills](https://github.com/shivanshmehendiratta/groundsocial-skills)** — Source for groundsocial-subreddit-research
 - **[Sketchjar/stipple-agent-skills](https://github.com/Sketchjar/stipple-agent-skills)** — Source for seven Stipple-backed document trust skills covering document forensics, identity-pack gaps, grounded extraction, citation checks, AI-text triage, adverse-media review, and AU/NZ tender mat…
 - **[SkillNav](https://github.com/skillnav-dev/skillnav-skill)** — Search 3,900+ MCP servers with install commands, get daily AI brief, query arXiv papers, and discover trending tools -- all in Chinese. Curated by skillnav.dev editorial team
 - **[skulitom/pixelbolt-pixel-art](https://github.com/skulitom/Pixelbolt/tree/main/skills/pixel-art)** — Agent-first pixel art and animation toolkit. JSON recipes to PNG, APNG and sprite atlases via CLI, MCP server and local studio. Zero dependencies. MIT.
@@ -100,6 +108,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[tinybirdco/tinybird-best-practices](https://github.com/tinybirdco/tinybird-agent-skills/tree/main/skills/tinybird-best-practices)** — Tinybird project guidelines for datasources, pipes, endpoints, and SQL
 - **[tiptreesystems/lacuna-code-to-paper](https://github.com/tiptreesystems/lacuna-research-mcp/tree/main/skills/lacuna-code-to-paper)** — MCP server for Lacuna, a research map for machine learning: search directions, papers, authors, venues, and AI-generated research proposals.
 - **[tomelias10/mcp-drift-check](https://github.com/tomelias10/mcp-drift-check)** — MIT source for the mcp-dependency-drift-audit skill — zero-execution review of mutable npm/npx package references in MCP configuration, with a manual static fallback and CI/SARIF guidance
+- **[tomoyaf/tiktok-slideshow-skill](https://github.com/tomoyaf/tiktok-slideshow-skill)** ✨ <sub>Added 11/30/26</sub> — Source for tiktok-slideshows
 - **[tw93/mole](https://github.com/tw93/Mole/tree/main/skills/mole)** — 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
 - **[twoicewoo/awesome-copilot](https://github.com/twoicewoo/awesome-copilot/tree/886bf799bb05501bfd1afa7aae9cc5a77dedb03e/skills/break-ai-fix-loops)** — Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 - **[typefully/typefully](https://github.com/typefully/agent-skills/tree/main/skills/typefully)** — AI agent skills for drafting and scheduling social media posts via Typefully
@@ -121,6 +130,6 @@ Page **3** of 3, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-11-29. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-11-30. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

@@ -60,6 +60,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "100yenadmin/hermes-plan-mode": {
+   "id": 1383187182,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-11-30"
+  },
   "1186258278/OpenClawChineseTranslation": {
    "id": 1145977416,
    "section": "Assistants & Domain Agents",
@@ -204,6 +209,11 @@
    "id": 1211084450,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
+  },
+  "AIpRoBuilder/FlowX": {
+   "id": 1323569556,
+   "section": "MCP Servers",
+   "since": "2026-11-30"
   },
   "AMAP-ML/LongHorizon-Harness": {
    "id": 1322509558,
@@ -1245,11 +1255,6 @@
    "section": "MCP Servers",
    "since": "2026-11-01"
   },
-  "Fangx-AI/geo-doctor": {
-   "id": 1418204947,
-   "section": "Agent Skills",
-   "since": "2026-10-21"
-  },
   "FankChen/tracecrate": {
    "id": 1363827742,
    "section": "Assistants & Domain Agents",
@@ -1644,6 +1649,11 @@
    "id": 1329163060,
    "section": "Coding Agents",
    "since": "2026-10-11"
+  },
+  "Haruhi764/OmniCAD-Skill": {
+   "id": 1464213796,
+   "section": "Agent Skills",
+   "since": "2026-11-30"
   },
   "Harvil1/codeAgent": {
    "id": 1401123204,
@@ -2642,7 +2652,7 @@
   },
   "NB-Corp/gpt-with-taste": {
    "id": 1415870680,
-   "section": "Assistants & Domain Agents",
+   "section": "Coding Agents",
    "since": "2026-10-21"
   },
   "NVIDIA-AI-Blueprints/video-search-and-summarization": {
@@ -3905,6 +3915,11 @@
    "section": "MCP Servers",
    "since": "2026-11-20"
   },
+  "WNLUO/dsh-mobile-plugin": {
+   "id": 1414092901,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-11-30"
+  },
   "WSK-build/DSHBox": {
    "id": 1336708336,
    "section": "Assistants & Domain Agents",
@@ -4835,6 +4850,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "android2linux/android2linux": {
+   "id": 1466834747,
+   "section": "Agent Skills",
+   "since": "2026-11-30"
+  },
   "androoAGI/starnet": {
    "id": 1269603321,
    "section": "Orchestrators & Multi-Agent",
@@ -5004,11 +5024,6 @@
    "id": 1069465928,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
-  },
-  "asdfaedfae/fade": {
-   "id": 1203185600,
-   "section": "Agent Skills",
-   "since": "2026-11-26"
   },
   "asdfgh1445/ctf-super-hub": {
    "id": 1219151193,
@@ -5265,6 +5280,11 @@
    "section": "MCP Servers",
    "since": "2026-10-11"
   },
+  "blotato/contentskills": {
+   "id": 1466778426,
+   "section": "Agent Skills",
+   "since": "2026-11-30"
+  },
   "bojieli/ai-agent-book": {
    "id": 1053118194,
    "section": "Context, Memory & RAG",
@@ -5299,6 +5319,11 @@
    "id": 1330468709,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning": {
+   "id": 1469563197,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-11-30"
   },
   "braintrustdata/agentbehavior": {
    "id": 1263317286,
@@ -5865,6 +5890,11 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-11-26"
   },
+  "crabtalk/cydonia": {
+   "id": 1335336610,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-11-30"
+  },
   "crafter-station/petdex": {
    "id": 1227102698,
    "section": "Plugins, Themes & Clients",
@@ -6195,7 +6225,7 @@
    "section": "Agent Skills",
    "since": "2026-11-26"
   },
-  "digitalsamba/claude-code-video-toolkit": {
+  "digitalsamba/agent-video-toolkit": {
    "id": 1113327297,
    "section": "Agent Skills",
    "since": "2026-10-11"
@@ -6750,6 +6780,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
+  "fishaudio/fish-audio-hermes": {
+   "id": 1405168737,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-11-30"
+  },
   "fitchmultz/pi-cursor-sdk": {
    "id": 1229268651,
    "section": "Plugins, Themes & Clients",
@@ -6774,6 +6809,11 @@
    "id": 1403590652,
    "section": "MCP Servers",
    "since": "2026-10-31"
+  },
+  "flyhero/antumi": {
+   "id": 1387088139,
+   "section": "Orchestrators & Multi-Agent",
+   "since": "2026-11-30"
   },
   "flyl1u/fly-island": {
    "id": 1289484140,
@@ -7360,6 +7400,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "htrftygbyun/ftgu": {
+   "id": 1203185600,
+   "section": "Agent Skills",
+   "since": "2026-11-26"
+  },
   "huangjia2019/agent-design-patterns": {
    "id": 1242415623,
    "section": "Orchestrators & Multi-Agent",
@@ -7784,6 +7829,11 @@
    "id": 1298110150,
    "section": "MCP Servers",
    "since": "2026-10-21"
+  },
+  "jihe520/sci-box": {
+   "id": 1286163119,
+   "section": "Agent Skills",
+   "since": "2026-11-30"
   },
   "jiwoochris/artex-global": {
    "id": 1403307052,
@@ -8970,6 +9020,11 @@
    "section": "MCP Servers",
    "since": "2026-10-31"
   },
+  "mocasus/unprompted": {
+   "id": 1476749632,
+   "section": "Agent Skills",
+   "since": "2026-11-30"
+  },
   "modelcontextprotocol/csharp-sdk": {
    "id": 946174307,
    "section": "MCP Servers",
@@ -9692,7 +9747,7 @@
   },
   "openlit/openlit": {
    "id": 747319327,
-   "section": "Coding Agents",
+   "section": "Observability & Evals",
    "since": "2026-10-11"
   },
   "openqa-cn/codexqa": {
@@ -9779,6 +9834,11 @@
    "id": 1225186502,
    "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "owoevan-dev/music-skill": {
+   "id": 1442818066,
+   "section": "Agent Skills",
+   "since": "2026-11-30"
   },
   "oxbshw/watch-skill": {
    "id": 1290410846,
@@ -10590,7 +10650,7 @@
    "section": "MCP Servers",
    "since": "2026-11-20"
   },
-  "secureagentics/Adrian": {
+  "secureagentics/Adrian-OSS": {
    "id": 1236053139,
    "section": "Sandbox, Security & Governance",
    "since": "2026-10-11"
@@ -12342,7 +12402,7 @@
   },
   "ysunyang4/Nexus": {
    "id": 1456652206,
-   "section": "MCP Servers",
+   "section": "Coding Agents",
    "since": "2026-11-20"
   },
   "ythx-101/live-panel-skill": {
