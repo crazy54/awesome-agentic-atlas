@@ -790,6 +790,11 @@
    "section": "Coding Agents",
    "since": "2026-10-11"
   },
+  "Claude-Guardian/Claude-Guardian": {
+   "id": 1420259750,
+   "section": "Agent Skills",
+   "since": "2026-10-31"
+  },
   "ClaudioDrews/memory-os": {
    "id": 1255412388,
    "section": "Context, Memory & RAG",
@@ -939,11 +944,6 @@
    "id": 600068422,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
-  },
-  "DUNHKpcc/Claude-Guardian": {
-   "id": 1420259750,
-   "section": "Agent Skills",
-   "since": "2026-10-31"
   },
   "DY-2026/GameDesignOS": {
    "id": 1247256864,
@@ -1392,7 +1392,7 @@
   },
   "FuRongJun-1999/dsh-memory": {
    "id": 1334211162,
-   "section": "Orchestrators & Multi-Agent",
+   "section": "MCP Servers",
    "since": "2026-10-11"
   },
   "FullAgent/fulling": {
@@ -1860,6 +1860,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "Jakeschincariol/seed-skill": {
+   "id": 1442179828,
+   "section": "Agent Skills",
+   "since": "2026-12-01"
+  },
   "Jakeschincariol/trader-skill": {
    "id": 1419857441,
    "section": "Agent Skills",
@@ -2099,6 +2104,11 @@
    "id": 1271800796,
    "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "KettuAI/Kettu": {
+   "id": 1427352205,
+   "section": "Coding Agents",
+   "since": "2026-12-01"
   },
   "KevRojo/Dulus": {
    "id": 1229492049,
@@ -2370,6 +2380,11 @@
    "section": "MCP Servers",
    "since": "2026-10-21"
   },
+  "LuminaBench/lumina-sfx": {
+   "id": 1466619169,
+   "section": "Agent Skills",
+   "since": "2026-12-01"
+  },
   "LumosLab-Innovation/OpenHunterAI": {
    "id": 1249448747,
    "section": "Sandbox, Security & Governance",
@@ -2413,11 +2428,6 @@
   "MageByte-Zero/spec-superflow": {
    "id": 1280958966,
    "section": "Coding Agents",
-   "since": "2026-10-11"
-  },
-  "Mahanaicoach/google-maps-scraper-kit": {
-   "id": 1275972890,
-   "section": "Agent Skills",
    "since": "2026-10-11"
   },
   "Mai-with-u/MaiBot": {
@@ -3469,6 +3479,11 @@
    "id": 1248011103,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "StashDock/StashDock": {
+   "id": 1425507661,
+   "section": "MCP Servers",
+   "since": "2026-12-01"
   },
   "Storybloq/storybloq": {
    "id": 1213015951,
@@ -4995,6 +5010,11 @@
    "section": "Coding Agents",
    "since": "2026-10-11"
   },
+  "ardia-browser/ardia": {
+   "id": 1274703665,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-01"
+  },
   "areal-project/AReaL": {
    "id": 937952934,
    "section": "Assistants & Domain Agents",
@@ -5055,7 +5075,7 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-21"
   },
-  "atilaahmettaner/tradingview-mcp": {
+  "atilaahmettaner/tradingmcp": {
    "id": 1034736943,
    "section": "MCP Servers",
    "since": "2026-10-11"
@@ -5975,11 +5995,6 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-11-29"
   },
-  "cynicalight/NeoRead": {
-   "id": 1403317270,
-   "section": "Plugins, Themes & Clients",
-   "since": "2026-10-31"
-  },
   "cytostack/openwolf": {
    "id": 1182594286,
    "section": "Context, Memory & RAG",
@@ -6299,6 +6314,11 @@
    "id": 1353408336,
    "section": "Coding Agents",
    "since": "2026-10-14"
+  },
+  "dreiachse-cyber/image-cockpit-for-codex-workflows": {
+   "id": 1277530987,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-01"
   },
   "droidrun/mobile-harness": {
    "id": 1256168258,
@@ -6645,6 +6665,11 @@
    "section": "Agent Skills",
    "since": "2026-11-27"
   },
+  "failsafe-security/artex": {
+   "id": 1452639214,
+   "section": "Orchestrators & Multi-Agent",
+   "since": "2026-12-01"
+  },
   "fancyboi999/ai-engineering-from-scratch-zh": {
    "id": 1250240320,
    "section": "MCP Servers",
@@ -6870,6 +6895,11 @@
    "section": "Coding Agents",
    "since": "2026-10-11"
   },
+  "fuseairflow57/codex-executor": {
+   "id": 1477211907,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-01"
+  },
   "future-agi/future-agi": {
    "id": 1219087723,
    "section": "Observability & Evals",
@@ -6899,6 +6929,11 @@
    "id": 1215774013,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
+  },
+  "garrytan/gstack": {
+   "id": 1179264259,
+   "section": "Agent Skills",
+   "since": "2026-12-01"
   },
   "gastownhall/beads": {
    "id": 1074561042,
@@ -7695,6 +7730,11 @@
    "section": "MCP Servers",
    "since": "2026-11-26"
   },
+  "jackulau/coding.sh": {
+   "id": 1448971213,
+   "section": "Observability & Evals",
+   "since": "2026-12-01"
+  },
   "jackwener/DSH-Android": {
    "id": 1436184001,
    "section": "Assistants & Domain Agents",
@@ -8145,6 +8185,11 @@
    "section": "Context, Memory & RAG",
    "since": "2026-10-31"
   },
+  "koala73/worldmonitor": {
+   "id": 1130564872,
+   "section": "MCP Servers",
+   "since": "2026-12-01"
+  },
   "kociden/sakurai-skill": {
    "id": 1455515238,
    "section": "Agent Skills",
@@ -8249,6 +8294,11 @@
    "id": 676672661,
    "section": "Frameworks & SDKs",
    "since": "2026-10-11"
+  },
+  "langchain4j/langchain4j": {
+   "id": 656264456,
+   "section": "MCP Servers",
+   "since": "2026-12-01"
   },
   "langfengQ/verl-agent": {
    "id": 953478769,
@@ -8655,6 +8705,11 @@
    "section": "Agent Skills",
    "since": "2026-11-26"
   },
+  "mankidev/codixel": {
+   "id": 1441146511,
+   "section": "Agent Skills",
+   "since": "2026-12-01"
+  },
   "mariagorskikh/open-instinct": {
    "id": 1403597414,
    "section": "Assistants & Domain Agents",
@@ -8679,6 +8734,11 @@
    "id": 1405248424,
    "section": "Agent Skills",
    "since": "2026-11-26"
+  },
+  "matheusmongarde/garimpo": {
+   "id": 1471003006,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-01"
   },
   "mathomhaus/guild": {
    "id": 1215642753,
@@ -9307,7 +9367,7 @@
   },
   "netease-youdao/LobsterAI": {
    "id": 1156137396,
-   "section": "MCP Servers",
+   "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
   },
   "neuron-core/neuron-ai": {
@@ -10330,6 +10390,11 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
   },
+  "rickhayashi296/codex-executor-luau": {
+   "id": 1477363539,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-01"
+  },
   "ringhyacinth/Star-Office-UI": {
    "id": 1167209519,
    "section": "Orchestrators & Multi-Agent",
@@ -10635,6 +10700,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "scrolltide/ai-studio-skill": {
+   "id": 1468939449,
+   "section": "Agent Skills",
+   "since": "2026-12-01"
+  },
   "seacen/meetcap": {
    "id": 1403864447,
    "section": "Assistants & Domain Agents",
@@ -10647,7 +10717,7 @@
   },
   "secfoo-com/secfoo": {
    "id": 1343960452,
-   "section": "MCP Servers",
+   "section": "Sandbox, Security & Governance",
    "since": "2026-11-20"
   },
   "secureagentics/Adrian-OSS": {
@@ -10700,6 +10770,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
+  "shader-effects-inc/shaders": {
+   "id": 1395994653,
+   "section": "MCP Servers",
+   "since": "2026-12-01"
+  },
   "shanggqm/codexU": {
    "id": 1284744373,
    "section": "Plugins, Themes & Clients",
@@ -10749,6 +10824,11 @@
    "id": 1356581450,
    "section": "Assistants & Domain Agents",
    "since": "2026-11-20"
+  },
+  "sherwinvishesh/clara": {
+   "id": 1473781940,
+   "section": "MCP Servers",
+   "since": "2026-12-01"
   },
   "shinshin86/live2d-add-motion-sample-web-ui": {
    "id": 1299323883,

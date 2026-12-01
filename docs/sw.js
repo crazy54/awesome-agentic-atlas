@@ -2,8 +2,8 @@
 // version stops describing the bytes: the next build overwrites whatever was changed here, and until it
 // does, readers hold a cache whose name no longer matches its contents. Change the generator.
 //
-// Version e17806888757 -- a hash of the precached files, so it moves when they do and not otherwise.
-const VERSION = "e17806888757";
+// Version 8caf30ddf2bb -- a hash of the precached files, so it moves when they do and not otherwise.
+const VERSION = "8caf30ddf2bb";
 const SHELL = "atlas-shell-" + VERSION;
 // Unversioned, and never deleted on activate, which is the difference between an offline reader and a
 // broken one. A version-keyed data cache would be emptied by the very update that proves the reader is
