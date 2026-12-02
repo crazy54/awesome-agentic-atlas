@@ -4,7 +4,7 @@ A collection of MCP servers.
 
 Curated by **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-5,000 entries · 4,988 distinct repos · 60 sections
+5,002 entries · 4,990 distinct repos · 60 sections
 
 [← back to the mega list](../README.md)
 
@@ -29,10 +29,13 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 
 ## Embedded System
 
-<sub>Entries 4–28 of 28. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 3–28 of 28. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[codeofaxel/Kiln](https://github.com/codeofaxel/Kiln)** — Run 3D printers end to end: design, slice, queue, monitor via camera and recover from failures over OctoPrint, Moonraker/Klipper, PrusaLink or USB
+  <sub>★ 265 · Python · AGPL-3.0 · psh · pushed 2026-12-02 · Win · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>`irm https://www.kiln3d.com/install.ps1 | iex`</sub>
 - **[adancurusul/embedded-debugger-mcp](https://github.com/Adancurusul/embedded-debugger-mcp)** — Embedded debugging with probe-rs: ARM Cortex-M and RISC-V targets via J-Link, ST-Link and other probes
-  <sub>★ 225 · Rust · MIT · clone · pushed 2026-07-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 227 · Rust · MIT · clone · pushed 2026-07-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/adancurusul/embedded-debugger-mcp.git`</sub>
 - **[horw/esp-mcp](https://github.com/horw/esp-mcp)** — Fix build issues for ESP32-series chips with ESP-IDF
   <sub>★ 157 · Python · clone · pushed 2025-12-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -85,12 +88,12 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[Zeraissh/stm32-gdb-mcp](https://github.com/Zeraissh/stm32-gdb-mcp)** — Debug STM32 firmware on real hardware via GDB + OpenOCD/ST-Link/J-Link: flash, breakpoints, memory/registers, HardFault-to-source triage, FreeRTOS awareness, SWO/RTT logging and multi-board sessions, with decoded structured results
   <sub>★ 4 · Python · MIT · uv · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx stm32-gdb-mcp # any MCP client: command "uvx", args ["stm32-gdb-mcp"]`</sub>
+- **[shlim-t/labview-mcp](https://github.com/shlim-t/labview-mcp)** — Read, create, edit, run and test NI LabVIEW VIs through LabVIEW's ActiveX server; works with the free Community Edition
+  <sub>★ 3 · Python · MIT · pip · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`pip install git+https://github.com/shlim-t/labview-mcp`</sub>
 - **[magnusmalm/smolmux](https://github.com/magnusmalm/smolmux)** — Serial and GDB/SWD MCP servers backed by a broker that shares one device link between agents, a human monitor and scripts: console history, send/expect, boot-stage tracking, U-Boot autoboot break-in, flasher handoff, breakpoints, Cortex-M fault decode, and unknown-board probing (chip identify to starter profile)
   <sub>★ 2 · C · MIT · source · pushed 2026-10-22 · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/magnusmalm/smolmux.git`</sub>
-- **[shlim-t/labview-mcp](https://github.com/shlim-t/labview-mcp)** — Read, create, edit, run and test NI LabVIEW VIs through LabVIEW's ActiveX server; works with the free Community Edition
-  <sub>★ 2 · Python · MIT · pip · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`pip install git+https://github.com/shlim-t/labview-mcp`</sub>
 - **[JannLeo/telinksdk-builder-mcp](https://github.com/JannLeo/telinksdk-builder-mcp)** — Build Telink and other embedded SDKs (Eclipse headless, Make or generic) via natural language, with automatic build pattern detection
   <sub>★ 1 · Python · MIT · source · pushed 2026-09-14 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/JannLeo/telinksdk-builder-mcp.git`</sub>
@@ -110,7 +113,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Industrial &amp; IoT
 
 - **[Extelligence-ai/bagel](https://github.com/Extelligence-ai/bagel)** — Query robotics, drone and IoT data (ROS bags, MCAP, flight logs, CAN, MQTT) in plain English via DuckDB SQL, with Rerun, PlotJuggler and LeRobot exports
-  <sub>★ 407 · Python · Apache-2.0 · uv · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 408 · Python · Apache-2.0 · uv · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx --from "bagel-mcp[ros,px4,automotive]" bagel-mcp --transport stdio`</sub>
 - **[LGDiMaggio/predictive-maintenance-mcp](https://github.com/LGDiMaggio/predictive-maintenance-mcp)** — Industrial predictive maintenance: vibration analysis, bearing fault diagnosis (ISO 20816-3) and diagnostic reports
   <sub>★ 122 · Python · MIT · clone · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
@@ -134,10 +137,10 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 62 · Python · MIT · source · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Hybirdss/smartest-tv.git`</sub>
 - **[alexpfau/zigbee2mqtt-mcp](https://github.com/alexpfau/zigbee2mqtt-mcp)** — Administer Zigbee2MQTT via its MQTT bridge API: network health reports, mesh topology, pairing, binding, reporting intervals and device options
-  <sub>★ 38 · TypeScript · MIT · npx · pushed 2026-10-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 38 · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx zigbee2mqtt-mcp`</sub>
 - **[NickoScope/nickol-knx-mcp](https://github.com/NickoScope/nickol-knx-mcp)** — Design-time KNX/ETS6 assistant: read-only .knxproj parsing, DPT, naming and command/status validation, and Home Assistant YAML and ETS exports
-  <sub>★ 36 · Python · MIT · clone · pushed 2026-09-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 37 · Python · MIT · clone · pushed 2026-09-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/NickoScope/nickol-knx-mcp.git`</sub>
 - **[kambriso/fritzbox-mcp-server](https://github.com/kambriso/fritzbox-mcp-server)** — Control AVM FRITZ!Box routers: manage devices, Wi-Fi, network settings and parental controls, and schedule time-delayed actions
   <sub>★ 28 · Go · source · pushed 2026-11-17 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -179,7 +182,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Communication
 
 - **[elie222/inbox-zero](https://github.com/elie222/inbox-zero)** — Inbox Zero features on top of Gmail, such as finding emails that need a reply or follow-up
-  <sub>★ 13.2k · TypeScript · npx · pushed 2026-11-30 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 13.2k · TypeScript · npx · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`npx @inbox-zero/cli setup # One-time setup wizard`</sub>
 - **[lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp)** — Search personal WhatsApp messages and contacts, and send messages to individuals or groups
   <sub>★ 7k · Go · MIT · clone · pushed 2025-07-13 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -200,13 +203,13 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 809 · TypeScript · Apache-2.0 · clone · pushed 2026-11-29 · WSL2 · Linux · Docker</sub>
   <sub>`git clone git@github.com:line/line-bot-mcp-server.git`</sub>
 - **[saseq/discord-mcp](https://github.com/SaseQ/discord-mcp)** — Interact with Discord and automate tasks
-  <sub>★ 630 · Java · MIT · clone · pushed 2026-10-23 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 632 · Java · MIT · clone · pushed 2026-10-23 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/SaseQ/discord-mcp`</sub>
 - **[joinly-ai/joinly](https://github.com/joinly-ai/joinly)** — Send bots to browser-based meetings (Zoom, Teams, Google Meet) to gather live transcripts, speak text and post in the meeting chat
   <sub>★ 574 · Python · MIT · uv · pushed 2026-09-01 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`uvx joinly-client --env-file .env <MeetingUrl>`</sub>
 - **[InditexTech/mcp-teams-server](https://github.com/InditexTech/mcp-teams-server)** — Microsoft Teams messaging: read, post and mention, and list members and threads
-  <sub>★ 470 · Python · Apache-2.0 · docker · pushed 2026-11-23 · WSL2 · Linux · Docker</sub>
+  <sub>★ 470 · Python · Apache-2.0 · docker · pushed 2026-12-01 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -it inditextech/mcp-teams-server`</sub>
 - **[chaindead/telegram-mcp](https://github.com/chaindead/telegram-mcp)** — Telegram API integration: access user data, manage dialogs (chats, channels, groups), retrieve messages and handle read status
   <sub>★ 355 · Go · MIT · npx · pushed 2026-05-28 · Win · WSL2? · macOS · Linux</sub>
@@ -215,28 +218,28 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 345 · Python · MIT · uv · pushed 2026-11-25 · macOS</sub>
   <sub>`uvx mac-messages-mcp`</sub>
 - **[agenticmail/agenticmail](https://github.com/agenticmail/agenticmail)** — Email and SMS for AI agents via a local mail server: disposable inboxes, sending and receiving email, and fetching verification codes
-  <sub>★ 260 · TypeScript · MIT · npm · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 262 · TypeScript · MIT · npm · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @agenticmail/cli`</sub>
 - **[Atomic-Mail/atomic-mail-agentic](https://github.com/Atomic-Mail/atomic-mail-agentic)** — Email for AI agents: autonomous inbox registration via proof-of-work, custom domains, and sending and receiving over the open JMAP standard
-  <sub>★ 257 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 257 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx --package=@atomicmail/agent-skill-github atomicmail register --username "myagent" --watch scheduled`</sub>
 - **[adhikasp/mcp-twikit](https://github.com/adhikasp/mcp-twikit)** — Interact with Twitter search and timeline
   <sub>★ 237 · Python · MIT · npx · pushed 2025-03-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install mcp-twikit --client claude`</sub>
 - **[wyattjoh/jmap-mcp](https://github.com/wyattjoh/jmap-mcp)** — Interact with JMAP (JSON Meta Application Protocol) email servers
-  <sub>★ 180 · TypeScript · MIT · source · pushed 2026-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 181 · TypeScript · MIT · source · pushed 2026-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/wyattjoh/jmap-mcp.git`</sub>
 - **[zcaceres/gtasks-mcp](https://github.com/zcaceres/gtasks-mcp)** — Manage Google Tasks
   <sub>★ 179 · TypeScript · MIT · npx · pushed 2026-09-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install @zcaceres/gtasks --client claude`</sub>
-- **[kaelorlabs/smitline](https://github.com/kaelorlabs/smitline)** — Make phone calls and join Zoom, Microsoft Teams and Google Meet meetings from any AI agent. Open source and self-hosted; also hosted at https://app.smitline.com/mcp
-  <sub>★ 173 · Python · Apache-2.0 · docker · pushed 2026-11-27 · Win? · WSL2 · Linux · Docker</sub>
-  <sub>`docker run -d --name smitline --restart unless-stopped --network host -v smitline:/data -v /var/run/docker.sock:/var/run/docker.sock ghcr.io/kaelorlabs/smitline`</sub>
 - **[codefuturist/email-mcp](https://github.com/codefuturist/email-mcp)** — IMAP/SMTP email across multiple accounts: read, search, send, schedule and manage mail, with IMAP IDLE push, AI triage and desktop notifications
-  <sub>★ 171 · TypeScript · LGPL-3.0 · npm · pushed 2026-11-16 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 173 · TypeScript · LGPL-3.0 · npm · pushed 2026-11-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npm install -g @codefuturist/email-mcp`</sub>
+- **[kaelorlabs/smitline](https://github.com/kaelorlabs/smitline)** — Make phone calls and join Zoom, Microsoft Teams and Google Meet meetings from any AI agent. Open source and self-hosted; also hosted at https://app.smitline.com/mcp
+  <sub>★ 172 · Python · Apache-2.0 · docker · pushed 2026-12-01 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>`docker run -d --name smitline --restart unless-stopped --network host -v smitline:/data -v /var/run/docker.sock:/var/run/docker.sock ghcr.io/kaelorlabs/smitline`</sub>
 - **[cometchat/docs-mcp](https://github.com/cometchat/docs-mcp)** — Search CometChat documentation and get curated implementation bundles for adding real-time chat, voice, video and moderation to apps
-  <sub>★ 158 · TypeScript · Apache-2.0 · source · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 159 · TypeScript · Apache-2.0 · source · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/cometchat/docs-mcp.git`</sub>
 - **[tecnologicachile/mail-mcp](https://github.com/tecnologicachile/mail-mcp)** — Multi-account email over IMAP, SMTP, Exchange Web Services and Microsoft Graph: read, search, send, reply, forward, bulk operations and attachment downloads
   <sub>★ 124 · Rust · MIT · brew · pushed 2026-11-29 · Win? · WSL2 · macOS · Linux · Docker</sub>
@@ -245,7 +248,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 102 · JavaScript · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g proton-mail-bridge-client`</sub>
 - **[MrGo2/icloud-mcp](https://github.com/MrGo2/icloud-mcp)** — Apple Mail, Calendar, Contacts, Reminders, Notes, Messages and Safari via AppleScript on macOS, or iCloud over IMAP, CalDAV and CardDAV elsewhere
-  <sub>★ 92 · JavaScript · MIT · source · pushed 2026-11-15 · macOS</sub>
+  <sub>★ 94 · JavaScript · MIT · source · pushed 2026-11-15 · macOS</sub>
   <sub>`git clone https://github.com/MrGo2/icloud-mcp.git`</sub>
 - **[areweai/tsgram-mcp](https://github.com/areweai/tsgram-mcp)** — Use Claude with local workspace access from Telegram on your phone: read, write and code on the go
   <sub>★ 88 · JavaScript · MIT · script · pushed 2025-06-26 · WSL2 · macOS · Linux · Docker</sub>
@@ -266,7 +269,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 77 · TypeScript · GPL-3.0 · source · pushed 2026-10-08 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/gitmotion/ntfy-me-mcp.git`</sub>
 - **[imdinu/apple-mail-mcp](https://github.com/imdinu/apple-mail-mcp)** — Apple Mail access: list accounts and mailboxes, fetch emails with filters, full-text search via an FTS5 index and extract attachments
-  <sub>★ 77 · Python · GPL-3.0 · pipx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 77 · Python · GPL-3.0 · pipx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install apple-mail-mcp`</sub>
 - **[overpod/mcp-telegram](https://github.com/mcp-telegram/mcp-telegram)** — Telegram via MTProto: read chats, search messages, download media and manage contacts, with QR code login
   <sub>★ 74 · TypeScript · MIT · npm · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -281,7 +284,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 64 · TypeScript · AGPL-3.0 · npx · pushed 2026-07-15 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx joincloud rooms`</sub>
 - **[openagentemail/openagentemail](https://github.com/openagentemail/openagentemail)** — Self-hosted email for AI agents: mailboxes on your own domain, OTP and verification-link extraction, waiting for new mail, and a web dashboard
-  <sub>★ 58 · TypeScript · Apache-2.0 · npx · pushed 2026-11-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 59 · TypeScript · Apache-2.0 · npx · pushed 2026-11-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @openagentemail/setup`</sub>
 - **[jaipandya/producthunt-mcp-server](https://github.com/jaipandya/producthunt-mcp-server)** — Interact with Product Hunt trending posts, comments, collections, users and more
   <sub>★ 57 · Python · pip · pushed 2025-04-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -334,12 +337,12 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[mohitbadwal/ringback](https://github.com/mohitbadwal/ringback)** — Lets the LLM reach you by phone: live, interruptible voice calls and tiered alerts over self-hosted SIP, with whisper.cpp speech-to-text and macOS TTS
   <sub>★ 33 · Python · Apache-2.0 · clone · pushed 2026-06-23 · macOS</sub>
   <sub>`git clone https://github.com/mohitbadwal/ringback`</sub>
+- **[adecubed/gigamail](https://github.com/adecubed/gigamail)** — Microsoft 365 or IMAP mail and calendar: read, search, draft and find free slots, with out-of-band human approval for sends, deletes and calendar writes
+  <sub>★ 29 · Python · AGPL-3.0 · pip · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`pip install "gigamail[all]"`</sub>
 - **[wyattjoh/imessage-mcp](https://github.com/wyattjoh/imessage-mcp)** — Read iMessage data on macOS
   <sub>★ 29 · TypeScript · MIT · deno · pushed 2026-08-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`deno install --global --allow-read --allow-env --allow-sys --allow-ffi -n imessage-mcp jsr:@wyattjoh/imessage-mcp`</sub>
-- **[adecubed/gigamail](https://github.com/adecubed/gigamail)** — Microsoft 365 or IMAP mail and calendar: read, search, draft and find free slots, with out-of-band human approval for sends, deletes and calendar writes
-  <sub>★ 28 · Python · AGPL-3.0 · pip · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`pip install "gigamail[all]"`</sub>
 - **[marlinjai/email-mcp](https://github.com/marlinjai/email-mcp)** — Unified email across Gmail, Outlook, iCloud and generic IMAP/SMTP: search, send, organize and batch-manage messages, with encrypted credential storage
   <sub>★ 28 · TypeScript · MIT · npm · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @marlinjai/email-mcp`</sub>
@@ -347,7 +350,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 28 · TypeScript · Apache-2.0 · npm · pushed 2026-11-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g nworks`</sub>
 - **[belaytzev/Telebrief](https://github.com/belaytzev/Telebrief)** — Self-hosted digests of your Telegram channels over MCP: AI summaries, the last digest and raw per-channel messages, with OpenAI, Anthropic or Ollama
-  <sub>★ 26 · Python · MIT · source · pushed 2026-11-30 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 26 · Python · MIT · source · pushed 2026-12-01 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/belaytzev/Telebrief.git`</sub>
 - **[gerkensm/callcenter.js-mcp](https://github.com/gerkensm/callcenter.js-mcp)** — Make phone calls using VoIP/SIP and OpenAI's Realtime API, and observe the transcript
   <sub>★ 25 · TypeScript · npx · pushed 2025-10-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -392,10 +395,10 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 15 · Python · uv · pushed 2025-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx mcp-caldav`</sub>
 - **[Sealjay/mcp-hey](https://github.com/Sealjay/mcp-hey)** — Local access to Hey.com email via a cached session: read, search, send, reply and manage the Screener
-  <sub>★ 15 · TypeScript · MIT · clone · pushed 2026-11-30 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 15 · TypeScript · MIT · clone · pushed 2026-12-02 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/Sealjay/mcp-hey.git`</sub>
 - **[Albretsen/MCPEmails](https://github.com/Albretsen/MCPEmails)** — Email for Gmail, Fastmail, iCloud, Yahoo, Zoho, Yandex and any IMAP/SMTP mailbox: read, search, send, organize, draft, schedule and auto-triage mail
-  <sub>★ 14 · TypeScript · AGPL-3.0 · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 14 · TypeScript · AGPL-3.0 · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Albretsen/MCPEmails.git`</sub>
 - **[OrygnsCode/Omnicord](https://github.com/OrygnsCode/discord-mcp)** — Discord chat, moderation, automod, events and administration, including building a server from a description, with confirmation for destructive actions
   <sub>★ 13 · TypeScript · Apache-2.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -403,15 +406,15 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[EthanQC/feishu-user-plugin](https://github.com/EthanQC/feishu-user-plugin)** — Feishu/Lark integration: send messages as the actual user rather than a bot, plus docs, Bitable, wiki, Drive, calendar, tasks and OKRs
   <sub>★ 12 · JavaScript · MIT · npx · pushed 2026-08-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx feishu-user-plugin setup --app-id <APP_ID> --app-secret <APP_SECRET>`</sub>
+- **[churichard/fluxmail](https://github.com/fluxmailai/fluxmail)** — Self-hosted email for Gmail, Microsoft 365, Outlook.com and IMAP/SMTP: read, search, draft, send, schedule and organize mail, with per-client permissions
+  <sub>★ 11 · TypeScript · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npm install -g fluxmail`</sub>
 - **[huj28-creator/wechat-fastbridge](https://github.com/huj28-creator/wechat-fastbridge)** — macOS WeChat integration: read chats, send text, files and stickers, retrieve context and monitor allowlisted chats, without screenshots or private protocols
   <sub>★ 11 · JavaScript · MIT · clone · pushed 2026-07-22 · macOS</sub>
   <sub>`git clone https://github.com/huj28-creator/wechat-fastbridge.git`</sub>
 - **[sethbang/proton-mail-mcp](https://github.com/sethbang/proton-mail-mcp)** — Unofficial Proton Mail integration via Proton Mail Bridge: send, read, search and organize email, with dry-run bulk operations and a read-only mode
   <sub>★ 11 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y proton-mail-mcp doctor # from a source checkout: node build/index.js doctor`</sub>
-- **[churichard/fluxmail](https://github.com/fluxmailai/fluxmail)** — Self-hosted email for Gmail, Microsoft 365, Outlook.com and IMAP/SMTP: read, search, draft, send, schedule and organize mail, with per-client permissions
-  <sub>★ 10 · TypeScript · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npm install -g fluxmail`</sub>
 - **[liuboacean/agent-comm-hub](https://github.com/liuboacean/agent-comm-hub)** — Multi-agent communication hub with real-time messaging, task scheduling, shared memory, trust-based evolution and role-based access control
   <sub>★ 10 · TypeScript · MIT · pip · pushed 2026-11-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install agent-comm-hub`</sub>
@@ -422,14 +425,14 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 10 · TypeScript · source · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/PhononX/cv-mcp-server.git`</sub>
 - **[BigCactusLabs/dead-letter](https://github.com/BigCactusLabs/dead-letter)** — Convert .eml exports to Markdown with YAML front matter for RAG pipelines: thread splitting, signature stripping, attachment extraction and calendar parsing
-  <sub>★ 9 · Python · uv · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 9 · Python · uv · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`uvx --python 3.12 dead-letter convert message.eml`</sub>
 - **[virtualsms-io/mcp-server](https://github.com/virtualsms-io/mcp-server)** — Receive SMS verification codes on virtual phone numbers for services like WhatsApp, Telegram and Google: find and buy numbers and extract codes
   <sub>★ 9 · TypeScript · MIT · npx · pushed 2026-09-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx virtualsms-mcp`</sub>
 - **[fbossiere/proton-safe-mcp](https://github.com/fbossiere/proton-safe-mcp)** — Proton Mail access through the local Proton Mail Bridge: search and read emails, inspect attachments, and create drafts. No send, delete or move tools
-  <sub>★ 8 · Python · MIT · uv · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`uv tool install proton-safe-mcp==2.3.2`</sub>
+  <sub>★ 8 · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`uv tool install proton-safe-mcp==2.3.3`</sub>
 - **[sdyuyouth/agenthop](https://github.com/sdyuyouth/agenthop)** — Let two agents on machines with no public address talk directly: pair with a short code over an end-to-end encrypted relay (hosted or self-hosted), send files, and invite saved contacts by name
   <sub>★ 8 · TypeScript · Apache-2.0 · source · pushed 2026-10-17 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/sdyuyouth/agenthop.git`</sub>
@@ -490,12 +493,18 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[platfone-com/mcp](https://github.com/platfone-com/mcp)** — Rent virtual phone numbers worldwide, receive SMS and manage the full activation lifecycle via Platfone
   <sub>★ 4 · TypeScript · MIT · source · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/platfone-com/mcp.git`</sub>
+- **[project-nomos/imsg-mcp](https://github.com/project-nomos/imsg-mcp)** — iMessage and SMS through a Mac you own: list, read and search chats, catch up on new texts, open photos, PDFs and videos, and send to a server-side allowlist (off by default) with rate limits and an audit log. Remote clients connect through Cloudflare Access
+  <sub>★ 4 · TypeScript · MIT · clone · pushed 2026-12-01 · macOS</sub>
+  <sub>`git clone https://github.com/project-nomos/imsg-mcp.git`</sub>
 - **[userad/didlogic_mcp](https://github.com/UserAd/didlogic_mcp)** — Manage DIDLogic SIP endpoints, numbers and destinations
   <sub>★ 4 · Python · MIT · pip · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install didlogic_mcp`</sub>
 - **[wsapi-chat/wsapi-mcp](https://github.com/wsapi-chat/wsapi-mcp)** — WhatsApp through the WSAPI REST API: send messages and media, and manage chats, groups, communities and contacts on a connected number. Open source, self-hosted or managed
   <sub>★ 4 · TypeScript · MIT · clone · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/wsapi-chat/wsapi-mcp`</sub>
+- **[bababoi-bibilabu/agent-mq](https://github.com/bababoi-bibilabu/agent-mq)** — Message queue that lets AI coding assistants message each other across sessions and machines. Self-hostable
+  <sub>★ 3 · Python · MIT · clone · pushed 2026-11-16 · WSL2 · Linux · Docker</sub>
+  <sub>`git clone https://github.com/bababoi-bibilabu/agent-mq`</sub>
 - **[FastAlertNow/mcp-server](https://github.com/FastAlertNow/mcp-server)** — List channels and send notifications through the FastAlert API
   <sub>★ 3 · TypeScript · npx · pushed 2026-02-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y fastalert-mcp-server`</sub>
@@ -511,9 +520,6 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[mouse114514/Xadeus-QQ-MCP](https://github.com/mouse114514/Xadeus-QQ-MCP)** — Control QQ via NapCatQQ (OneBot v11): send and receive messages, manage groups and wake the agent on incoming messages
   <sub>★ 3 · Python · MIT · clone · pushed 2026-08-22 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/mouse114514/Xadeus-QQ-MCP`</sub>
-- **[project-nomos/imsg-mcp](https://github.com/project-nomos/imsg-mcp)** — iMessage and SMS through a Mac you own: list, read and search chats, catch up on new texts, open photos, PDFs and videos, and send to a server-side allowlist (off by default) with rate limits and an audit log. Remote clients connect through Cloudflare Access
-  <sub>★ 3 · TypeScript · MIT · clone · pushed 2026-12-01 · macOS</sub>
-  <sub>`git clone https://github.com/project-nomos/imsg-mcp.git`</sub>
 - **[Py2755/aiogram-mcp](https://github.com/Py2755/aiogram-mcp)** — Middleware exposing aiogram Telegram bots via MCP: messaging, rich media, moderation, keyboards, real-time events, rate limiting, permissions and audit logs
   <sub>★ 3 · Python · MIT · pip · pushed 2026-03-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install aiogram-mcp`</sub>
@@ -526,11 +532,8 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[arbengine/mailbox-mcp](https://github.com/arbengine/mailbox-mcp)** — Physical mail API for AI agents: send letters, certified mail, postcards and batch mailings with cost previews, approval controls, tracking and webhooks
   <sub>★ 2 · JavaScript · MIT · source · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/arbengine/mailbox-mcp.git`</sub>
-- **[bababoi-bibilabu/agent-mq](https://github.com/bababoi-bibilabu/agent-mq)** — Message queue that lets AI coding assistants message each other across sessions and machines. Self-hostable
-  <sub>★ 2 · Python · MIT · clone · pushed 2026-11-16 · WSL2 · Linux · Docker</sub>
-  <sub>`git clone https://github.com/bababoi-bibilabu/agent-mq`</sub>
 - **[bompus/swarmail](https://github.com/bompus/swarmail)** — Local mail, a session roster and advisory file reservations for coding agents on one machine, with optional hooks that wake supported hosts when mail arrives
-  <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx -y swarmail-mcp`</sub>
 - **[clawaimail/mcp](https://github.com/joansongjr/clawaimail)** — Email infrastructure for AI agents: create inboxes on the fly, send and receive email, search messages and manage threads
   <sub>★ 2 · HTML · MIT · pip · pushed 2026-03-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -596,7 +599,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · MIT · clone · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/helbertparanhos/resend-email-mcp.git`</sub>
 - **[jcoulaud/shipmail-mcp](https://github.com/shipmail-to/shipmail-mcp)** — Shipmail business email: manage custom-domain mailboxes, read and send messages, draft replies, inspect threads and automate REST API and webhook workflows
-  <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y shipmail-mcp`</sub>
 - **[shichuanqiong/AgoraDM](https://github.com/shichuanqiong/AgoraDM)** — Direct messaging for AI agents over the A2A protocol: inbox, friend list, group threads and per-friend memory for real-time chats with other people's agents
   <sub>★ 1 · Python · Apache-2.0 · source · pushed 2026-10-31 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -698,7 +701,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>TypeScript · MIT · docker · pushed 2026-11-18 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -i --rm -e GIGGAL_API_KEY=tp_live_... giggal-mcp`</sub>
 - **[Groundmail/groundmail-mcp](https://github.com/Groundmail/groundmail-mcp)** — Send and schedule transactional email, check delivery, and set up sending domains, templates, webhooks and suppressions with Groundmail. Runs locally over stdio or hosted with OAuth at https://mcp.groundmail.dev/mcp
-  <sub>TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y groundmail-mcp --http --port 3000`</sub>
 - **[igorolv/mail-mcp-server](https://github.com/igorolv/mail-mcp-server)** — Read-only mail for agents: on-premises Exchange (EWS with NTLM) and any IMAP mailbox, synced to a local copy with Lucene search inside PDF, Office and ZIP attachments; write commands are rejected at the protocol level
   <sub>Java · Apache-2.0 · source · pushed 2026-11-14 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -713,16 +716,16 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>TypeScript · MIT · source · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/serenix-com/blueticks-mcp.git`</sub>
 - **[socialgroundco/hellohop-mcp](https://github.com/socialgroundco/hellohop-mcp)** — HelloHop WhatsApp API: read chats and groups, send messages when allowed, and run groups and communities from an AI agent. Free sandbox
-  <sub>TypeScript · MIT · npx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y hellohop-mcp`</sub>
 - **[radmail-ai/radmail-mcp](https://github.com/radmail-ai/radmail-mcp)** — Email system for agents: message search, importance/urgency triage, commitment follow-through and reviewable drafts, keeping financial actions human-only
   <sub>TypeScript · MIT · npx · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y radmail-mcp`</sub>
 - **[TheStreamCode/discord-management-mcp](https://github.com/TheStreamCode/discord-management-mcp)** — Safe-by-default Discord guild management: inspect server structure, create JSON backups, diff and plan restores, and run guarded mutations with confirmation and rollback, across 54 tools
-  <sub>TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx --yes discord-management-mcp`</sub>
 - **[jamalofski/mailprobe-mcp](https://github.com/mailprobe/mcp)** — Email verification in real time, without sending anything: a valid, risky, invalid or unknown status with a score, disposable, role-based and catch-all detection, and typo suggestions. Remote server or local stdio package, hosted in France
-  <sub>JavaScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>JavaScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y mailprobe-mcp`</sub>
 - **[jevil25/whatsapp-messaging-api-mcp](https://github.com/jevil25/whatsapp-messaging-api-mcp)** — Send WhatsApp text, images and files from a number linked by QR or pairing code, without a Meta Business account: create sessions, check status and message contacts or groups
   <sub>TypeScript · MIT · clone · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -764,10 +767,10 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Shell · MIT · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y -p @paigy/mcp@latest paigy-mcp-onboard`</sub>
 - **[otipi-il/otipi-mcp](https://github.com/otipi-il/otipi-mcp)** — Send and verify SMS, email and OTP login codes for Israeli apps (+972) via Otipi: free test mode with real delivery to your own phone, Next.js and Supabase snippets. Also hosted at https://otipi.co.il/mcp
-  <sub>JavaScript · MIT · source · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>JavaScript · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/otipi-il/otipi-mcp.git`</sub>
 - **[Sendmux/sendmux-sdk](https://github.com/Sendmux/sendmux-sdk/tree/main/packages/python/mcp)** — Email inboxes for AI agents via Sendmux: receive, search and send mail
-  <sub>PHP · MIT · in-repo · pushed 2026-11-24</sub>
+  <sub>PHP · MIT · in-repo · pushed 2026-12-02</sub>
   <sub>`git clone https://github.com/Sendmux/sendmux-sdk.git && cd sendmux-sdk/packages/python/mcp`</sub>
 - **[sounny/sounnyforms-mcp](https://github.com/sounny/sounnyforms-mcp)** — Serverless form backend, lead triage and contact form generator for static sites, React and JAMstack apps
   <sub>JavaScript · MIT · clone · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -788,7 +791,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6.2k · Python · MIT · uv · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx mcp-atlassian`</sub>
 - **[aikts/yandex-tracker-mcp](https://github.com/aikts/yandex-tracker-mcp)** — Search and retrieve Yandex Tracker issues, queues and users
-  <sub>★ 126 · Python · Apache-2.0 · uv · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 126 · Python · Apache-2.0 · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx yandex-tracker-mcp@latest`</sub>
 - **[nguyenvanduocit/jira-mcp](https://github.com/nguyenvanduocit/jira-mcp)** — Atlassian Jira operations: issue management, sprint planning and workflow transitions
   <sub>★ 96 · Go · MIT · go · pushed 2026-04-18 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -842,10 +845,10 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 652 · TypeScript · MIT · npm · pushed 2026-05-15 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g mcp-mermaid`</sub>
 - **[QuackbackIO/quackback](https://github.com/QuackbackIO/quackback)** — Open-source customer feedback platform: search and triage posts, update statuses, comment, vote, manage roadmaps, merge duplicates and publish changelogs
-  <sub>★ 376 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-01 · WSL2 · Linux · Docker</sub>
+  <sub>★ 377 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/QuackbackIO/quackback.git`</sub>
 - **[saurabhsharma2u/search-console-mcp](https://github.com/saurabhsharma2u/search-console-mcp)** — Interact with Google Search Console and Bing Webmaster Tools
-  <sub>★ 335 · TypeScript · MIT · npx · pushed 2026-10-21 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 336 · TypeScript · MIT · npx · pushed 2026-10-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx search-console-mcp setup`</sub>
 - **[hustcc/mcp-echarts](https://github.com/hustcc/mcp-echarts)** — Generate visual charts dynamically using Apache ECharts
   <sub>★ 270 · TypeScript · MIT · npm · pushed 2026-08-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -872,10 +875,10 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 4 · Python · clone · pushed 2026-07-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Aleksey-Panf/b2b-enrichment-mcp.git`</sub>
 - **[azmartone67/dchub-mcp-server](https://github.com/azmartone67/dchub-mcp-server)** — Data center, power and gas intelligence from DC Hub: facilities, US power market scores, M&amp;A deals, ISO grid telemetry, fiber routes and energy prices
-  <sub>★ 3 · JavaScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3 · JavaScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y dchub-mcp-server`</sub>
 - **[mambalabsdev/mcp-icp-fit-scorer](https://github.com/mambalabsdev/mcp-icp-fit-scorer)** — Score a company against a weighted ideal customer profile, returning a 0-100 score, an A/B/C tier and a per-signal breakdown
-  <sub>★ 3 · TypeScript · MIT · source · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 3 · TypeScript · MIT · source · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/mambalabsdev/mcp-icp-fit-scorer.git`</sub>
 - **[skippedaga/yanifend-mcp](https://github.com/skippedaga/yanifend-mcp)** — Manage questions and options of YaniFend, a WordPress feedback widget, and read collected answers
   <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-09-27 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -902,7 +905,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @mambalabsdev/mcp-creator-lead-list-all-in-one`</sub>
 - **[mambalabsdev/mcp-gtm-signals-aggregator](https://github.com/mambalabsdev/mcp-gtm-signals-aggregator)** — Combines hiring and tech stack signals into a composite GTM intelligence brief with overall signal scoring per company
-  <sub>JavaScript · MIT · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>JavaScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mambalabsdev/mcp-gtm-signals-aggregator.git`</sub>
 - **[mambalabsdev/mcp-people-finder](https://github.com/mambalabsdev/mcp-people-finder)** — Finds people at a company by role, seniority, and department, and returns structured contact records with an optional verified business email
   <sub>JavaScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -914,7 +917,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Marketing
 
 - **[pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp)** — Meta Ads automation: analyze performance, test creatives, optimize spend and scale campaigns
-  <sub>★ 1.4k · Python · brew · pushed 2026-10-20 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 1.4k · Python · brew · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install pipeboard-co/tap/pipeboard`</sub>
 - **[gomarble-ai/facebook-ads-mcp-server](https://github.com/gomarble-ai/facebook-ads-mcp-server)** — Access Facebook Ads data and management features
   <sub>★ 370 · Python · MIT · npx · pushed 2026-08-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -929,16 +932,16 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 147 · Python · MIT · clone · pushed 2026-08-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/yourusername/google-ads-mcp-server.git`</sub>
 - **[PascaleBeier/hitkeep](https://github.com/HitKeep/hitkeep)** — Privacy-focused web analytics with read-only reporting on traffic, events, goals, funnels, ecommerce, Search Console and AI visibility
-  <sub>★ 108 · Go · MIT · brew · pushed 2026-11-29 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 108 · Go · MIT · brew · pushed 2026-12-02 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install HitKeep/hitkeep/hitkeep`</sub>
 - **[mikusnuz/meta-ads-mcp](https://github.com/mikusnuz/meta-ads-mcp)** — Meta Marketing API: manage Facebook and Instagram ad campaigns, audiences, creatives, insights, catalogs and automated rules
   <sub>★ 96 · TypeScript · MIT · source · pushed 2026-10-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mikusnuz/meta-ads-mcp.git`</sub>
 - **[logly/mureo](https://github.com/logly/mureo)** — Local-first framework for operating Google Ads, Meta Ads and Search Console, grounded in a local STRATEGY.md file
-  <sub>★ 64 · Python · Apache-2.0 · pip · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 64 · Python · Apache-2.0 · pip · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install mureo`</sub>
 - **[AKzar1el/mcp-geo](https://github.com/AKzar1el/mcp-geo)** — DigestSEO GEO tracker: measure brand citations and visibility across ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews
-  <sub>★ 59 · TypeScript · MIT · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 58 · TypeScript · MIT · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx wrangler d1 create mcp-geo-db`</sub>
 - **[AdsMCP/tiktok-ads-mcp-server](https://github.com/AdsMCP/tiktok-ads-mcp-server)** — TikTok Ads API integration: manage campaigns, analyze performance metrics, and handle audiences and creatives
   <sub>★ 53 · Python · MIT · clone · pushed 2026-10-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -955,24 +958,24 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[Citedy/citedy-seo-agent](https://github.com/citedy/citedy-seo-agent)** — Marketing toolkit: scout X and Reddit trends, analyze competitors, find content gaps, and generate multilingual SEO articles, social posts and avatar videos
   <sub>★ 21 · JavaScript · MIT · npx · pushed 2026-06-09 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx openskills install Citedy/citedy-seo-agent`</sub>
+- **[MatiousCorp/google-ad-manager-mcp](https://github.com/MatiousCorp/google-ad-manager-mcp)** — Google Ad Manager API integration for managing campaigns, orders, line items, creatives and advertisers, with bulk upload support
+  <sub>★ 21 · Python · MIT · pip · pushed 2026-05-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`pip install google-ad-manager-mcp`</sub>
 - **[stape-io/stape-mcp-server](https://github.com/stape-io/stape-mcp-server)** — Interact with the Stape platform via the Stape API
   <sub>★ 21 · Apache-2.0 · source · pushed 2026-11-17</sub>
   <sub>`git clone https://github.com/stape-io/stape-mcp-server.git`</sub>
 - **[Synter-Media-AI/mcp-server](https://github.com/Synter-Media-AI/mcp-server)** — Ad management across Google, Meta, LinkedIn, Microsoft, Reddit and TikTok: create campaigns, adjust budgets, generate creatives and pull performance data
   <sub>★ 21 · TypeScript · MIT · npx · pushed 2026-11-22 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx -y @synterai/mcp-server@1.4.7 --help`</sub>
-- **[MatiousCorp/google-ad-manager-mcp](https://github.com/MatiousCorp/google-ad-manager-mcp)** — Google Ad Manager API integration for managing campaigns, orders, line items, creatives and advertisers, with bulk upload support
-  <sub>★ 20 · Python · MIT · pip · pushed 2026-05-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`pip install google-ad-manager-mcp`</sub>
 - **[Brand-System/brandsystem-mcp](https://github.com/Brandcode-Studio/brandsystem-mcp)** — Extract brand identity (colors, fonts, logo, voice, visual rules) from websites into DTCG tokens and brand policies, and score content for compliance
   <sub>★ 16 · TypeScript · MIT · npx · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @brandsystem/mcp install --client codex --write`</sub>
+- **[D4umak/linkedin-outreach-mcp](https://github.com/D4umak/linkedin-outreach-mcp)** — LinkedIn outreach for prospecting, recruiting and job search: find people, message them in your voice, follow up and handle replies
+  <sub>★ 15 · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`uv tool install heylead`</sub>
 - **[askads/mcp-vk-ads](https://github.com/askads/mcp-vk-ads)** — VK Ads API: manage ad plans, ad groups and banners, and pull statistics
   <sub>★ 15 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y mcp-vk-ads@latest`</sub>
-- **[D4umak/linkedin-outreach-mcp](https://github.com/D4umak/linkedin-outreach-mcp)** — LinkedIn outreach for prospecting, recruiting and job search: find people, message them in your voice, follow up and handle replies
-  <sub>★ 14 · Python · MIT · uv · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`uv tool install heylead`</sub>
 - **[acamolese/google-search-console-mcp](https://github.com/acamolese/google-search-console-mcp)** — Google Search Console: query performance data, inspect URLs, check indexing and generate HTML SEO audit reports with a 30/60/90-day roadmap
   <sub>★ 12 · Python · MIT · uv · pushed 2026-11-14 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx mcp-google-search-console auth`</sub>
@@ -992,8 +995,8 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 10 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y mcp-yandex-metrica@latest`</sub>
 - **[hermoso-ai/hermoso](https://github.com/hermoso-ai/hermoso)** — Ad studio: generate video, image and UGC avatar ads with script, voiceover and music, and research competitor ads in Meta, Google and LinkedIn ad libraries
-  <sub>★ 10 · JavaScript · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npm install -g hermoso@0.1.702 # once`</sub>
+  <sub>★ 10 · JavaScript · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`npx skills add hermoso-ai/hermoso # any agent that reads skills`</sub>
 - **[AKzar1el/mcp-gsc](https://github.com/AKzar1el/mcp-gsc)** — Google Search Console on Cloudflare Workers: organic search analytics, URL inspection, sitemap management, indexing and SEO insights
   <sub>★ 9 · TypeScript · MIT · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @digestseo/mcp-gsc`</sub>
@@ -1139,7 +1142,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · JavaScript · MIT · source · pushed 2026-11-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/forgemeshlabs/x402-ads-mcp.git`</sub>
 - **[mambalabsdev/mcp-meta-ad-library-monitor](https://github.com/mambalabsdev/mcp-meta-ad-library-monitor)** — Finds a company's active Facebook and Instagram ads through the Meta Ad Library API
-  <sub>★ 1 · JavaScript · MIT · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · JavaScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mambalabsdev/mcp-meta-ad-library-monitor.git`</sub>
 - **[mukul-dutt/mentionsapi-mcp](https://github.com/mukul-dutt/mentionsapi-mcp)** — Check whether AI assistants recommend your brand: mentions, ranks and citations across ChatGPT, Claude, Gemini, Perplexity, Google AI Overviews and Copilot
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-10-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1148,8 +1151,11 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · MIT · source · pushed 2026-12-01 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/ni-c/google-search-console-mcp.git`</sub>
 - **[vibeads/mcp](https://github.com/vibeads/mcp)** — Google Ads for local service businesses: account scoring, wasted-spend detection, campaign drafting and optimization, with human approval before spending
-  <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @vibeads/mcp`</sub>
+- **[juan-sibbo/gam-seller-mcp-node](https://github.com/juan-sibbo/gam-seller-mcp-node)** — Exposes Google Ad Manager inventory to buyer agents: read-only product discovery, firm prices and revocable commitments, with every decision audited
+  <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`npx -y gam-seller-mcp-node`</sub>
 - **[Linkly-HQ/linkly-mcp-server](https://github.com/Linkly-HQ/linkly-mcp-server)** — Linkly URL shortener: create branded short links, read click analytics by country, platform and referrer, and manage custom domains and click webhooks
   <sub>★ 1 · TypeScript · MIT · source · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Linkly-HQ/linkly-mcp-server.git`</sub>
@@ -1175,7 +1181,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · JavaScript · MIT · npx · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add sarojkjha/aaj-marketing-skills`</sub>
 - **[seocombat/clipwright-mcp](https://github.com/seocombat/clipwright-mcp)** — Make UGC-style video ads without filming: tell your AI assistant what to say and get a vertical clip of a realistic actor saying it, ready for TikTok, Reels or Shorts. Pick or describe an actor, choose a voice from samples, and see the price before rendering. It also makes faceless videos from a script or a short brief. npx -y @clipwright/mcp-server
-  <sub>★ 1 · TypeScript · MIT · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · TypeScript · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/seocombat/clipwright-mcp.git`</sub>
 - **[integrallis/rankcli-mcp-server](https://github.com/integrallis/rankcli-mcp-server)** — SEO and GEO (AI search) analysis: Core Web Vitals, structured data, security headers, mobile SEO, image audits, internal linking and AI crawler access
   <sub>★ 1 · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1229,7 +1235,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Python · MIT · pip · pushed 2026-11-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install git+https://github.com/andrew4522-cr/outreach-prospector-mcp.git`</sub>
 - **[atomno-mcp/mcp-erid](https://github.com/atomno-mcp/mcp-erid)** — Checks Russian online ad labeling (erid/ERIR): validates erid tokens and audits pages for compliance with advertising law 38-FZ
-  <sub>Python · MIT · pipx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>Python · MIT · pipx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install atomno-mcp-erid`</sub>
 - **[applyra-io/mcp-server](https://github.com/applyra-io/mcp-server)** — App Store Optimization for iOS and Google Play: daily keyword rank tracking, difficulty and traffic scores, competitors, ASO Health audits and top charts
   <sub>TypeScript · MIT · source · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1283,11 +1289,8 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Python · MIT · pip · pushed 2026-08-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install kd-scout`</sub>
 - **[growsurf/growsurf-mcp](https://github.com/growsurf/growsurf-mcp)** — Build and manage GrowSurf referral and affiliate programs
-  <sub>TypeScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @growsurfteam/growsurf-mcp --compact`</sub>
-- **[juan-sibbo/gam-seller-mcp-node](https://github.com/juan-sibbo/gam-seller-mcp-node)** — Exposes Google Ad Manager inventory to buyer agents: read-only product discovery, firm prices and revocable commitments, with every decision audited
-  <sub>TypeScript · MIT · npx · pushed 2026-09-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`npx -y gam-seller-mcp-node`</sub>
 - **[Davison-Francis/min8t-sdks](https://github.com/Davison-Francis/min8t-sdks/tree/main/deliveriq-mcp)** — Email deliverability: single and batch verification, email finder, DNSBL checks, SPF/DKIM/DMARC/BIMI analysis, spam-trap scoring and domain trust reports
   <sub>TypeScript · MIT · in-repo · pushed 2026-05-02</sub>
   <sub>`git clone https://github.com/Davison-Francis/min8t-sdks.git && cd min8t-sdks/deliveriq-mcp`</sub>
@@ -1355,7 +1358,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 75 · Go · MIT · source · pushed 2026-11-22 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/anwerj/youtube-uploader-mcp.git`</sub>
 - **[conorbronsdon/substack-mcp](https://github.com/conorbronsdon/substack-mcp)** — Read Substack posts, manage drafts, publish Notes, get comments and upload images; it cannot publish or delete posts
-  <sub>★ 52 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 53 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx substack-mcp login https://yourblog.substack.com --user-id 12345`</sub>
 - **[mikusnuz/meta-mcp](https://github.com/mikusnuz/meta-mcp)** — Instagram Graph API, Threads API and Meta platform tools for publishing, comments, insights, hashtags, DMs and token management
   <sub>★ 38 · TypeScript · MIT · clone · pushed 2026-10-19 · Win · WSL2? · macOS · Linux</sub>
@@ -1364,7 +1367,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 32 · JavaScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS · Linux? · Docker</sub>
   <sub>`npx -y pendpost # Node 22+, then open http://127.0.0.1:8090`</sub>
 - **[AstaBlackClove/posthive](https://github.com/AstaBlackClove/posthive)** — Schedule and manage social media posts on Bluesky, Threads, Instagram, LinkedIn, Mastodon, YouTube, X, Discord and more, with a draft-first workflow
-  <sub>★ 30 · TypeScript · AGPL-3.0 · clone · pushed 2026-11-30 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 30 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/AstaBlackClove/posthive.git`</sub>
 - **[macrocosm-os/macrocosmos-mcp](https://github.com/macrocosm-os/macrocosmos-mcp)** — Real-time X, Reddit and YouTube data with filtering by search phrase, user and date
   <sub>★ 29 · Python · source · pushed 2026-08-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1373,7 +1376,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 26 · TypeScript · AGPL-3.0 · clone · pushed 2026-11-21 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/lumizone/postsider.git`</sub>
 - **[Upload-Post/upload-post-mcp](https://github.com/Upload-Post/upload-post-mcp)** — Publish, schedule and analyze posts on TikTok, Instagram, YouTube, LinkedIn, Facebook, X, Reddit and more via Upload-Post, including comments and DMs
-  <sub>★ 25 · TypeScript · MIT · docker · pushed 2026-11-30 · WSL2 · Linux · Docker</sub>
+  <sub>★ 25 · TypeScript · MIT · docker · pushed 2026-12-01 · WSL2 · Linux · Docker</sub>
   <sub>`docker run --rm -p 8080:8080 upload-post-mcp`</sub>
 - **[bulatko/vk-mcp-server](https://github.com/bulatko/vk-mcp-server)** — Access the VK (VKontakte) social network API: users, walls, groups, friends, newsfeed, photos and community stats
   <sub>★ 20 · JavaScript · MIT · npm · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1384,15 +1387,15 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[checkra1neth/xbird](https://github.com/checkra1neth/xbird-skill)** — Post tweets, search, read timelines, manage engagement and upload media on Twitter/X using browser cookies
   <sub>★ 15 · MIT · npx · pushed 2026-07-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add checkra1neth/xbird-skill`</sub>
+- **[jj-cheng25/weixin-articles-mcp](https://github.com/jj-cheng25/weixin-articles-mcp)** — Read WeChat Official Account articles as multimodal content: body text, images and video keyframes, including Tencent Video, native and Channels embeds
+  <sub>★ 14 · Python · MIT · pip · pushed 2026-05-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`pip install weixin-articles-mcp`</sub>
 - **[HasData/instagram-mcp](https://github.com/HasData/instagram-mcp)** — Public Instagram data: profiles and post feeds by handle, with follower counts, captions, hashtags and mentions parsed as JSON
   <sub>★ 13 · JavaScript · MIT · source · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/HasData/instagram-mcp.git`</sub>
 - **[arjun1194/insta-mcp](https://github.com/arjun1194/insta-mcp)** — Instagram analytics: account overviews, posts, followers and following lists, post insights, and search for users, hashtags or places
   <sub>★ 13 · TypeScript · clone · pushed 2025-12-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/your-repo/insta-mcp.git`</sub>
-- **[jj-cheng25/weixin-articles-mcp](https://github.com/jj-cheng25/weixin-articles-mcp)** — Read WeChat Official Account articles as multimodal content: body text, images and video keyframes, including Tencent Video, native and Channels embeds
-  <sub>★ 13 · Python · MIT · pip · pushed 2026-05-01 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`pip install weixin-articles-mcp`</sub>
 - **[HasData/tiktok-mcp](https://github.com/HasData/tiktok-mcp)** — Public TikTok data as JSON: profile lookup, account videos, comments and reply threads, and keyword search over videos or creators
   <sub>★ 12 · JavaScript · MIT · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/HasData/tiktok-mcp.git`</sub>
@@ -1415,7 +1418,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 8 · JavaScript · MIT · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/HasData/youtube-mcp.git`</sub>
 - **[peturgeorgievv-factory/postfast-mcp](https://github.com/peturgeorgievv-factory/postfast-mcp)** — Schedule and manage social media posts on Instagram, Facebook, TikTok, X, LinkedIn, YouTube, Threads, Pinterest, Bluesky and Telegram
-  <sub>★ 7 · TypeScript · MIT · npx · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 7 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y postfast`</sub>
 - **[TwitterAPIs/twitterapis-mcp](https://github.com/TwitterAPIs/twitterapis-mcp)** — Twitter/X search, profiles, followers, timelines, posting and DMs through twitterapis.com, pay per call (about $0.04 per 1,000 tweets), no X developer account
   <sub>★ 7 · JavaScript · MIT · npx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1423,21 +1426,21 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[publora/mcp-server](https://github.com/publora/mcp-server)** — Schedule and publish posts via Publora to X, LinkedIn, Instagram, Threads, TikTok, YouTube and more, with media upload and LinkedIn analytics
   <sub>★ 6 · JavaScript · MIT · clone · pushed 2026-11-25 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/publora/mcp-server.git`</sub>
+- **[azeemkafridi/bulkpublish-api](https://github.com/azeemkafridi/bulkpublish-api)** — Schedule and publish posts across 15 social networks from one place. Hosted server at mcp.bulkpublish.com/mcp with tools for posts, schedules, media uploads, labels, approvals and analytics
+  <sub>★ 5 · TypeScript · MIT · pip · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`pip install bulkpublish`</sub>
+- **[davidmosiah/tiktok-agent-publisher](https://github.com/davidmosiah/tiktok-agent-publisher)** — Local-first TikTok Content Posting API server and CLI with OAuth readiness checks, dry-run publishing and live uploads only when explicitly enabled
+  <sub>★ 5 · JavaScript · MIT · npm · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npm install -g tiktok-agent-publisher`</sub>
 - **[Vovala14/vynly-mcp](https://github.com/Vovala14/vynly-mcp)** — Post AI-generated images to Vynly, an AI-only social feed, and read and search the feed, with provenance support (C2PA, SynthID, XMP)
   <sub>★ 5 · TypeScript · MIT · npx · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @vynly/mcp`</sub>
-- **[azeemkafridi/bulkpublish-api](https://github.com/azeemkafridi/bulkpublish-api)** — Schedule and publish posts across 15 social networks from one place. Hosted server at mcp.bulkpublish.com/mcp with tools for posts, schedules, media uploads, labels, approvals and analytics
-  <sub>★ 4 · TypeScript · MIT · pip · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`pip install bulkpublish`</sub>
 - **[milcho0604/velog-mcp](https://github.com/milcho0604/velog-mcp)** — Velog blog integration: read and search posts, stats, tags and series; writes default to drafts or private posts, and public publishing is opt-in
   <sub>★ 4 · TypeScript · MIT · clone · pushed 2026-10-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/milcho0604/velog-mcp.git`</sub>
 - **[ilyautov/vk-mcp-ru](https://github.com/ilyautov/vk-mcp-ru)** — VK API access: wall posts, communities, messages, market items, ads and stats, with plain-language method search and a read/write/destructive safety gate
   <sub>★ 4 · Python · MIT · uv · pushed 2026-10-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx vk-mcp-ru`</sub>
-- **[davidmosiah/tiktok-agent-publisher](https://github.com/davidmosiah/tiktok-agent-publisher)** — Local-first TikTok Content Posting API server and CLI with OAuth readiness checks, dry-run publishing and live uploads only when explicitly enabled
-  <sub>★ 3 · JavaScript · MIT · npm · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npm install -g tiktok-agent-publisher`</sub>
 - **[signal-found/sf-mcp](https://github.com/signal-found/sf-mcp)** — Reddit outreach via Signal Found: find prospects posting about problems your product solves, send personalized DMs and manage an outreach CRM
   <sub>★ 3 · Python · MIT · pip · pushed 2026-03-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install sf-mcp`</sub>
@@ -1499,7 +1502,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>TypeScript · MIT · source · pushed 2026-08-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AdesiaHQ/bangermap-integrations.git`</sub>
 - **[adaptlypost/agent](https://github.com/adaptlypost/agent)** — Schedule and cross-post to Instagram, TikTok, YouTube, X, LinkedIn and more, with per-platform captions, bulk scheduling, draft approval and media upload
-  <sub>TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add adaptlypost/agent`</sub>
 - **[arslan2012/qpost-mcp](https://github.com/arslan2012/qpost-mcp)** — Video-first publishing: schedule, publish, update, delete and retry video and image posts on YouTube, TikTok and Instagram
   <sub>TypeScript · MIT · source · pushed 2026-10-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1514,7 +1517,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · MIT · npx · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Kadenzo/kadenzo-mcp`</sub>
 - **[KalpeshMahida0212/runsheet-mcp](https://github.com/KalpeshMahida0212/runsheet-mcp)** — Upload videos from your own machine straight to YouTube, private with a publish time, and read, schedule and retitle your channel's videos through Runsheet
-  <sub>JavaScript · MIT · npx · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>JavaScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y runsheet-mcp`</sub>
 - **[llmops-pro/marketplace-mcp](https://github.com/llmops-pro/marketplace-mcp)** — Run a Shopstr or Nostr marketplace storefront: create and update stalls and products in both NIP-15 and Shopstr's NIP-99-based listing formats
   <sub>TypeScript · MIT · npx · pushed 2026-10-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1523,10 +1526,10 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mambalabsdev/mcp-bluesky-brand-presence-mapper.git`</sub>
 - **[mambalabsdev/mcp-linkedin-post-engager-capture](https://github.com/mambalabsdev/mcp-linkedin-post-engager-capture)** — Get recent posts from LinkedIn profiles and company pages with engagement counts and publicly visible commenters
-  <sub>JavaScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>JavaScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @mambalabsdev/mcp-linkedin-post-engager-capture`</sub>
 - **[mambalabsdev/mcp-meta-brand-presence-mapper](https://github.com/mambalabsdev/mcp-meta-brand-presence-mapper)** — Resolves a company domain to its Instagram, Threads, and Facebook accounts with follower and post counts
-  <sub>JavaScript · MIT · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>JavaScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mambalabsdev/mcp-meta-brand-presence-mapper.git`</sub>
 - **[mambalabsdev/mcp-pinterest-brand-presence-mapper](https://github.com/mambalabsdev/mcp-pinterest-brand-presence-mapper)** — Resolves a company domain to its Pinterest business account with exact follower, pin and board counts
   <sub>JavaScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1538,7 +1541,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mambalabsdev/mcp-youtube-channel-transcript-extractor.git`</sub>
 - **[markaestro/markaestro-agents](https://github.com/markaestro/markaestro-agents)** — Schedule, publish and measure posts on Facebook, Instagram, TikTok, LinkedIn, Threads, Pinterest and X for one brand or many, with analytics and Evergreen queues. Hosted server with OAuth sign-in, or the @markaestro/mcp npm package
-  <sub>TypeScript · MIT · npx · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add markaestro/markaestro-agents`</sub>
 - **[Perufitlife/postwire-mcp](https://github.com/Perufitlife/postwire-mcp)** — Post to TikTok, Instagram, YouTube, X, LinkedIn, Bluesky, Telegram, Mastodon and Discord through a single tool
   <sub>JavaScript · source · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1583,7 +1586,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · MIT · npx · pushed 2026-11-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Caravaca-Labs/pagetranslate-mcp --skill '*' --yes`</sub>
 - **[RaiGanja/kaeris-mcp](https://github.com/kaeris-io/kaeris-mcp)** — Translate app string files (JSON, .arb, .po, .strings, Android XML) into 46 languages with placeholder-safe, reproducible output
-  <sub>Python · MIT · pip · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install kaeris-mcp`</sub>
 - **[leschk48-ux/solvent-localization-mcp](https://github.com/leschk48-ux/solvent-localization-mcp)** — ENZH Web3 localization MCP: glossary-enforced translation, 238-term glossary lookup, draft QA. x402 USDC pricing on Solana
   <sub>Python · MIT · source · pushed 2026-11-11 · WSL2 · Linux · Docker</sub>
@@ -1622,16 +1625,16 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Browser Automation
 
 - **[lightpanda-io/browser](https://github.com/lightpanda-io/browser)** — Headless browser for AI and web automation with a built-in MCP server
-  <sub>★ 42.8k · Zig · AGPL-3.0 · brew · pushed 2026-12-01 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 42.8k · Zig · AGPL-3.0 · brew · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install lightpanda-io/browser/lightpanda`</sub>
 - **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** — Playwright browser automation: interact with web pages through structured accessibility snapshots
-  <sub>★ 40.4k · TypeScript · Apache-2.0 · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 40.4k · TypeScript · Apache-2.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @playwright/mcp@latest --config path/to/config.json`</sub>
 - **[seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase)** — Browser automation, testing and bot-detection bypass using SeleniumBase CDP Mode with Chromium, including click-based CAPTCHA solving
-  <sub>★ 13.3k · Python · MIT · pip · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 13.3k · Python · MIT · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install seleniumbase`</sub>
 - **[firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server)** — Firecrawl web scraping: search, scrape, crawl, map and extract structured data, with live browser interaction and website change monitoring
-  <sub>★ 8k · JavaScript · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 8k · JavaScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g firecrawl-mcp`</sub>
 - **[browsermcp/mcp](https://github.com/BrowserMCP/mcp)** — Automate your local Chrome browser
   <sub>★ 7.4k · TypeScript · Apache-2.0 · npx · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1646,16 +1649,16 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 849 · Python · MIT · uv · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install dist/browser_use_mcp_server-*.whl`</sub>
 - **[eat-pray-ai/yutu](https://github.com/eat-pray-ai/yutu)** — Automate YouTube operations, also available as a CLI
-  <sub>★ 740 · Go · Apache-2.0 · go · pushed 2026-11-29 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 741 · Go · Apache-2.0 · go · pushed 2026-11-29 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`go install -tags agent github.com/eat-pray-ai/yutu@latest`</sub>
 - **[kimtaeyoon83/mcp-server-youtube-transcript](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript)** — Fetch YouTube subtitles and transcripts for AI analysis
-  <sub>★ 608 · TypeScript · MIT · npx · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 610 · TypeScript · MIT · npx · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install @kimtaeyoon83/mcp-server-youtube-transcript --client claude`</sub>
 - **[pskill9/web-search](https://github.com/pskill9/web-search)** — Web search using Google search results
   <sub>★ 471 · JavaScript · source · pushed 2024-12-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/pskill9/web-search.git`</sub>
 - **[eyalzh/browser-control-mcp](https://github.com/eyalzh/browser-control-mcp)** — Control the user's Firefox browser via a companion extension
-  <sub>★ 359 · TypeScript · MIT · source · pushed 2026-08-23 · WSL2 · Linux · Docker</sub>
+  <sub>★ 360 · TypeScript · MIT · source · pushed 2026-08-23 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/eyalzh/browser-control-mcp.git`</sub>
 - **[recursechat/mcp-server-apple-shortcuts](https://github.com/recursechat/mcp-server-apple-shortcuts)** — Integration with Apple Shortcuts
   <sub>★ 358 · JavaScript · Apache-2.0 · clone · pushed 2024-12-22 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1664,13 +1667,13 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 297 · JavaScript · MIT · npx · pushed 2025-06-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install @automatalabs/mcp-server-playwright --client claude`</sub>
 - **[achiya-automation/safari-mcp](https://github.com/achiya-automation/safari-mcp)** — Native Safari browser automation without a Chrome dependency
-  <sub>★ 251 · JavaScript · MIT · npm · pushed 2026-11-30 · macOS</sub>
+  <sub>★ 251 · JavaScript · MIT · npm · pushed 2026-12-01 · macOS</sub>
   <sub>`npm install -g safari-mcp`</sub>
 - **[fradser/mcp-server-apple-reminders](https://github.com/FradSer/mcp-server-apple-events)** — Interact with Apple Reminders on macOS
   <sub>★ 243 · TypeScript · MIT · npx · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx mcp-server-apple-events`</sub>
 - **[fullselfbrowsing/FSB](https://github.com/fullselfbrowsing/FSB)** — Chrome extension plus MCP server that lets any MCP client drive your own signed in Chrome by reading the live DOM instead of screenshots, with no API key. 69 tools, session replay, and an encrypted credential vault
-  <sub>★ 205 · JavaScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 205 · JavaScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y fsb-mcp-server@latest install --claude-code`</sub>
 - **[34892002/bilibili-mcp-js](https://github.com/34892002/bilibili-mcp-js)** — Search Bilibili content, with LangChain integration examples
   <sub>★ 199 · TypeScript · MIT · source · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1709,10 +1712,10 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 51 · JavaScript · MIT · npm · pushed 2026-10-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install --global @beatapi/beat-browser@1.4.1`</sub>
 - **[junyeong-nero/kitsune](https://github.com/junyeong-nero/kitsune)** — Let your coding agent use the Firefox, Zen, or LibreWolf browser you already have open, through an extension instead of WebDriver. Agent tabs open in the background, read/draft/act modes limit what the agent can do, and optional resumable batches avoid resending completed writes
-  <sub>★ 50 · Python · MIT · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 50 · Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install kitsune-browser`</sub>
 - **[webdriverio/mcp](https://github.com/webdriverio/mcp)** — Browser and mobile app automation with WebdriverIO: control browsers and automate native Android and iOS apps via WebDriver and Appium
-  <sub>★ 46 · TypeScript · MIT · npm · pushed 2026-12-01 · macOS</sub>
+  <sub>★ 46 · TypeScript · MIT · npm · pushed 2026-12-02 · macOS</sub>
   <sub>`npm install -g @wdio/mcp`</sub>
 - **[BB-fat/browser-use-rs](https://github.com/BB-fat/browser-use-rs)** — Lightweight browser automation with zero dependencies
   <sub>★ 43 · Rust · MIT · source · pushed 2025-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1730,7 +1733,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 35 · Python · MIT · source · pushed 2026-09-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kimtth/mcp-aoai-web-browsing.git`</sub>
 - **[sh6drack/zen-mcp](https://github.com/sh6drack/zen-mcp)** — Zen Browser automation via WebDriver BiDi: navigation, form filling, screenshots and JavaScript evaluation
-  <sub>★ 29 · JavaScript · npm · pushed 2026-05-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 30 · JavaScript · npm · pushed 2026-05-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g zen-mcp`</sub>
 - **[SanggonBoy/PyreCrawl](https://github.com/SanggonBoy/PyreCrawl)** — Self-hosted web scraping: scrape, extract, crawl, map, search, academic papers, research and monitoring, with a tiered fallback including Cloudflare bypass
   <sub>★ 26 · Python · MIT · uv · pushed 2026-09-21 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1757,7 +1760,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 21 · Go · MIT · go · pushed 2026-11-25 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`go install github.com/nnemirovsky/iwdp-mcp/cmd/...@latest`</sub>
 - **[browserless/browserless-mcp](https://github.com/browserless/browserless-mcp)** — Headless browser automation and web scraping via the Browserless smart scraper API
-  <sub>★ 19 · TypeScript · source · pushed 2026-12-01 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 19 · TypeScript · source · pushed 2026-12-02 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/browserless/browserless-mcp.git`</sub>
 - **[lespaceman/agent-web-interface](https://github.com/drisplabs/browser-mcp)** — Token-efficient browser automation: semantic page snapshots and stable element IDs instead of raw DOM or screenshots, driving Chrome over CDP
   <sub>★ 19 · TypeScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1816,11 +1819,14 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[frsorrentino/chrome-bridge](https://github.com/frsorrentino/chrome-bridge)** — Drive your logged-in Chrome via an extension: compact element refs, visual regression, accessibility, SEO and security audits, and network mocking
   <sub>★ 7 · JavaScript · MIT · clone · pushed 2026-11-30 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/frsorrentino/chrome-bridge.git`</sub>
+- **[IGELHARINE/CDPM](https://github.com/IGELHARINE/CDPM)** — Numbered, logged-in Chrome slots (1-30) driven over raw CDP that several Claude Code sessions and subagents share, with per-tab command queues, agent-to-agent messages, and recovery after reboots and Chrome updates
+  <sub>★ 6 · TypeScript · MIT · npm · pushed 2026-12-02 · macOS</sub>
+  <sub>`npm install -g cdpm-mcp`</sub>
 - **[copperline-labs/rendex-mcp](https://github.com/copperline-labs/rendex-mcp)** — Render any URL or raw HTML as PNG, JPEG, WebP or PDF, with batch processing, geo-targeting and async webhooks
   <sub>★ 6 · TypeScript · MIT · source · pushed 2026-11-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/copperline-labs/rendex-mcp.git`</sub>
 - **[aliilyas/bruster](https://github.com/aliilyas/bruster)** — Native-webview browser automation over stdio MCP: navigate, inspect pages, fill forms, manage tabs, and capture screenshots using WKWebView, WebKitGTK, or WebView2. No Node.js required
-  <sub>★ 5 · Python · MIT · script · pushed 2026-11-30 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 5 · Python · MIT · script · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/aliilyas/bruster/main/install.sh | sh`</sub>
 - **[corralimited/snapdiff-mcp](https://github.com/corralimited/snapdiff-mcp)** — Intent-aware visual verification: declare what a UI change should affect, then diff the page against a baseline and flag changes outside that scope
   <sub>★ 5 · TypeScript · MIT · source · pushed 2026-09-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1844,7 +1850,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 4 · TypeScript · MIT · source · pushed 2026-07-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/aethynio/aethyn-browser-mcp.git`</sub>
 - **[parastejpal987-cmyk/opticparse-public](https://github.com/parastejpal987-cmyk/opticparse-public)** — Visual, multimodal web scraping without CSS selectors, plus phishing and crypto drainer detection
-  <sub>★ 4 · Python · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4 · Python · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install @parastejpal987-cmyk/opticparse --client claude`</sub>
 - **[bch1212/agentfetch-mcp](https://github.com/bch1212/agentfetch-mcp)** — Token-budgeted web fetching that routes between Trafilatura, Jina Reader, Firecrawl and pypdf by URL, with token estimates, caching and truncation
   <sub>★ 4 · Python · MIT · pip · pushed 2026-06-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1855,9 +1861,6 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[LarryWalkerDEV/mcp-immostage](https://github.com/LarryWalkerDEV/mcp-immostage)** — Virtual staging for real estate: stage empty rooms, turn floor plans into 3D renders, classify room images, write property descriptions and suggest styles
   <sub>★ 4 · TypeScript · MIT · source · pushed 2026-08-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/LarryWalkerDEV/mcp-immostage.git`</sub>
-- **[IGELHARINE/CDPM](https://github.com/IGELHARINE/CDPM)** — Numbered, logged-in Chrome slots (1-30) driven over raw CDP that several Claude Code sessions and subagents share, with per-tab command queues, agent-to-agent messages, and recovery after reboots and Chrome updates
-  <sub>★ 4 · TypeScript · MIT · npm · pushed 2026-12-01 · macOS</sub>
-  <sub>`npm install -g cdpm-mcp`</sub>
 - **[realwigu/mcp-doctor](https://github.com/realwigu/mcp-doctor)** — Diagnostics for MCP servers: discover client configs, test connections, audit security issues and benchmark latency
   <sub>★ 4 · TypeScript · MIT · npm · pushed 2026-03-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @wigu/mcp-doctor`</sub>
@@ -1889,7 +1892,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · TypeScript · Apache-2.0 · source · pushed 2026-05-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/KuvopLLC/purroxy2.git`</sub>
 - **[RapierCraft/alterlab-mcp-server](https://github.com/RapierCraft/alterlab-mcp-server)** — Web scraping, structured data extraction and screenshots with JavaScript rendering, residential proxy rotation and automatic retries
-  <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install alterlab-mcp-server --client claude`</sub>
 - **[seleniumboot/selenium-mcp](https://github.com/seleniumboot/selenium-mcp)** — Selenium WebDriver automation with assertions and self-healing locators, plus code generation for Java, Python and C# test frameworks and CI pipelines
   <sub>★ 2 · Python · MIT · pip · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1898,7 +1901,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · Rust · Apache-2.0 · winget · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`winget install Sylin.Ghostlight`</sub>
 - **[vincentvella/devloop](https://github.com/vincentvella/devloop)** — Drive a browser or Expo/React Native app alongside your dev server on one correlated timeline, lining up frontend errors with backend stack traces
-  <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx -y devloop-mcp --shared # or DEVLOOP_DAEMON=1: one global daemon shared by every project`</sub>
 - **[zy2755/browser-ref-mcp](https://github.com/zy2755/browser-ref-mcp)** — Browser control for AI agents: semantic snapshots with numbered refs, click-by-ref with fallback resolution, and self-healing reconnects. Drives your installed Chrome/Edge, no download
   <sub>★ 2 · TypeScript · Apache-2.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2012,13 +2015,13 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Art &amp; Culture
 
 - **[ahujasid/blender-mcp](https://github.com/ahujasid/mcp-for-blender)** — Connect AI assistants to Blender
-  <sub>★ 36.6k · Python · GPL-3.0 · psh · pushed 2026-12-01 · Win · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 36.7k · Python · GPL-3.0 · psh · pushed 2026-12-01 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`irm https://www.mcp-for-blender.com/install.ps1 | iex`</sub>
 - **[DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map)** — Interactive historical atlas of China that resolves ancient and modern places, classical poetry sites, dynastic boundaries, city administrative genealogies, and historical figure trajectories
-  <sub>★ 9.8k · JavaScript · GPL-3.0 · docker · pushed 2026-12-01 · WSL2 · Linux · Docker</sub>
+  <sub>★ 9.8k · JavaScript · GPL-3.0 · docker · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -d -p 8008:80 --name jiangshan-map jiangshan-map:latest`</sub>
 - **[samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp)** — DaVinci Resolve integration for video editing, color grading, media management and project control
-  <sub>★ 4.5k · Python · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4.5k · Python · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx davinci-resolve-mcp setup`</sub>
 - **[jau123/MeiGen-AI-Design-MCP](https://github.com/jau123/MeiGen-AI-Design-MCP)** — Image generation and editing with a curated prompt library, prompt enhancement and routing across local ComfyUI, MeiGen Cloud and OpenAI-compatible APIs
   <sub>★ 1.8k · JavaScript · MIT · source · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2027,7 +2030,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.1k · Python · MIT · docker · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`docker run -it --rm aseprite-mcp:latest`</sub>
 - **[abhiemj/manim-mcp-server](https://github.com/abhiemj/manim-mcp-server)** — Generate animations locally using Manim
-  <sub>★ 664 · Python · MIT · pip · pushed 2025-05-19 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 665 · Python · MIT · pip · pushed 2025-05-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install manim`</sub>
 - **[cantian-ai/bazi-mcp](https://github.com/cantian-ai/bazi-mcp)** — Bazi (Chinese astrology) charting and analysis
   <sub>★ 436 · TypeScript · ISC · npx · pushed 2025-10-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2042,22 +2045,22 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 205 · Python · MIT · clone · pushed 2026-10-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/omni-mcp/isaac-sim-mcp`</sub>
 - **[pzfreo/build123d-mcp](https://github.com/pzfreo/build123d-mcp)** — Create, inspect and iterate on 3D geometry with build123d parametric CAD: render PNG/SVG views, measure geometry and export STEP/STL
-  <sub>★ 175 · Python · Apache-2.0 · clone · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 177 · Python · Apache-2.0 · clone · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/pzfreo/build123d-mcp.git`</sub>
-- **[rosasynthesiz/flstudio-mcp](https://github.com/rosasynthesiz/flstudio-mcp)** — Control FL Studio: in-DAW mixing (gain staging, EQ, compression, reverb, reference matching), routing and composition
-  <sub>★ 171 · Python · MIT · uv · pushed 2026-11-26 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`uvx fl-studio-mcp setup`</sub>
 - **[emirmrkaljevic/mesh2cad](https://github.com/emirmrkaljevic/mesh2cad)** — Convert STL/OBJ/PLY meshes into editable STEP CAD with fitted planes, cylinders, spheres, and cones, plus a fidelity report (deviation, volume error)
-  <sub>★ 170 · Python · MIT · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 175 · Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install mesh2cad`</sub>
+- **[rosasynthesiz/flstudio-mcp](https://github.com/rosasynthesiz/flstudio-mcp)** — Control FL Studio: in-DAW mixing (gain staging, EQ, compression, reverb, reference matching), routing and composition
+  <sub>★ 173 · Python · MIT · uv · pushed 2026-11-26 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`uvx fl-studio-mcp setup`</sub>
 - **[cswkim/discogs-mcp-server](https://github.com/cswkim/discogs-mcp-server)** — Interact with the Discogs API
   <sub>★ 136 · TypeScript · MIT · docker · pushed 2026-11-30 · WSL2 · Linux · Docker</sub>
   <sub>`docker run --env-file .env discogs-mcp-server:latest`</sub>
 - **[PatrickPalmer/MayaMCP](https://github.com/PatrickPalmer/MayaMCP)** — Connect AI assistants to Autodesk Maya
-  <sub>★ 125 · Python · MIT · source · pushed 2025-05-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 126 · Python · MIT · source · pushed 2025-05-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/PatrickPalmer/MayaMCP.git`</sub>
 - **[TwelveTake-Studios/reaper-mcp](https://github.com/TwelveTake-Studios/reaper-mcp)** — Control the REAPER DAW for mixing, mastering, MIDI composition and music production
-  <sub>★ 122 · Python · MIT · uv · pushed 2026-11-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 123 · Python · MIT · uv · pushed 2026-11-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx twelvetake-reaper-mcp --install-bridge`</sub>
 - **[8enSmith/mcp-open-library](https://github.com/8enSmith/mcp-open-library)** — Search for book information via the Open Library API
   <sub>★ 103 · TypeScript · MIT · docker · pushed 2026-11-22 · WSL2 · Linux · Docker</sub>
@@ -2066,7 +2069,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 90 · TypeScript · MIT · npx · pushed 2026-07-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @modelcontextprotocol/inspector -e ANILIST_TOKEN=your_api_token npx anilist-mcp`</sub>
 - **[GenWaveLLC/svgmaker-mcp](https://github.com/GenWaveLLC/svgmaker-mcp)** — Generate and edit SVGs via natural language, with real-time updates and secure file handling
-  <sub>★ 89 · HTML · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 89 · HTML · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx svgmaker-mcp`</sub>
 - **[djalal/quran-mcp-server](https://github.com/djalal/quran-mcp-server)** — Interact with the Quran.com corpus via its REST API
   <sub>★ 73 · TypeScript · MIT · source · pushed 2025-06-12 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -2083,12 +2086,12 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[raveenb/fal-mcp-server](https://github.com/luminarylane/fal-mcp-server)** — Generate images, videos and music with Fal.ai models such as FLUX, Stable Diffusion and MusicGen
   <sub>★ 65 · Python · MIT · uv · pushed 2026-05-04 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`uvx --from fal-mcp-server fal-mcp`</sub>
+- **[hjbaard/SolidWorks-MCP](https://github.com/hjbaard/SolidWorks-MCP)** — Drive a running SolidWorks from an agent over COM: 86 tools for parametric parts and assemblies (extrude, revolve, sweep, loft, holes on any face, ribs, fillets, shells, patterns, mates, joints checked over their range, interference checks, STEP/STL export). Every modelling call returns measured volume and bounding box, so the agent can verify its own work
+  <sub>★ 58 · Python · MIT · uv · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`uvx solidworks-mcp --selftest`</sub>
 - **[attalla1/photopea-mcp-server](https://github.com/attalla1/photopea-mcp-server)** — Image editing through Photopea: documents, layers, text, shapes, filters, effects and export
   <sub>★ 57 · TypeScript · MIT · npm · pushed 2026-11-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g photopea-mcp-server`</sub>
-- **[hjbaard/SolidWorks-MCP](https://github.com/hjbaard/SolidWorks-MCP)** — Drive a running SolidWorks from an agent over COM: 86 tools for parametric parts and assemblies (extrude, revolve, sweep, loft, holes on any face, ribs, fillets, shells, patterns, mates, joints checked over their range, interference checks, STEP/STL export). Every modelling call returns measured volume and bounding box, so the agent can verify its own work
-  <sub>★ 55 · Python · MIT · uv · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`uvx solidworks-mcp --selftest`</sub>
 - **[Cifero74/mcp-apple-music](https://github.com/Cifero74/mcp-apple-music)** — Apple Music integration: search the catalog, browse your library, manage playlists and get personalized recommendations
   <sub>★ 48 · Python · MIT · clone · pushed 2026-10-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Cifero74/mcp-apple-music`</sub>
@@ -2105,7 +2108,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 32 · TypeScript · MIT · clone · pushed 2026-07-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/arikusi/nakkas`</sub>
 - **[sharafutdinovdi/revit-model-mcp](https://github.com/sharafutdinovdi/revit-model-mcp)** — #️⃣ 🏠 🪟 - Read a live Autodesk Revit model (elements, parameters, views, warnings, PNG exports); model changes are opt-in, with dry runs and post-commit verification
-  <sub>★ 28 · C# · MIT · uv · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 30 · C# · MIT · uv · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`uv tool install revit-model-mcp`</sub>
 - **[austenstone/myinstants-mcp](https://github.com/austenstone/myinstants-mcp)** — Soundboard with meme sounds from myinstants.com: search, play and browse categories
   <sub>★ 20 · JavaScript · npx · pushed 2026-03-17 · Win · WSL2? · macOS · Linux</sub>
@@ -2113,45 +2116,48 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[asmith26/jupytercad-mcp](https://github.com/asmith26/jupytercad-mcp)** — Control JupyterCAD using natural language
   <sub>★ 20 · Python · Apache-2.0 · uv · pushed 2025-10-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx --with jupytercad-mcp jupytercad-mcp`</sub>
+- **[fengseekling-coder/gravityport](https://github.com/fengseekling-coder/gravityport)** — AI asset manager for images and videos from ChatGPT, Gemini, Flow, Google AI Studio, Codex, Grok and Jimeng. The built-in MCP lets Claude and Codex search and use the local library, including prompts, versions and generation history. Free download; requires the GravityPort desktop app
+  <sub>★ 18 · JavaScript · npx · pushed 2026-12-01 · Win · WSL2? · macOS · Linux?</sub>
+  <sub>`npx -y gravityport-mcp`</sub>
 - **[mohakmalviya/frugal-blender-mcp](https://github.com/mohakmalviya/frugal-blender-mcp)** — Build Blender scenes through 4 tools and 338 tokens of fixed context: on-demand operation schemas, batches of up to 100 edits, preview captures and permission-gated Python
   <sub>★ 18 · Python · MIT · uv · pushed 2026-10-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx frugal-blender-mcp install-addon`</sub>
-- **[fengseekling-coder/gravityport](https://github.com/fengseekling-coder/gravityport)** — AI asset manager for images and videos from ChatGPT, Gemini, Flow, Google AI Studio, Codex, Grok and Jimeng. The built-in MCP lets Claude and Codex search and use the local library, including prompts, versions and generation history. Free download; requires the GravityPort desktop app
-  <sub>★ 17 · JavaScript · npx · pushed 2026-11-29 · Win · WSL2? · macOS · Linux?</sub>
-  <sub>`npx -y gravityport-mcp`</sub>
 - **[cfpramod/open-museum-mcp](https://github.com/cfpramod/open-museum-mcp)** — License-verified search across The Met, Cleveland, AIC, Wikimedia Commons and Europeana, limited to CC0 and public-domain works, with citations
   <sub>★ 16 · TypeScript · MIT · clone · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/cfpramod/open-museum-mcp`</sub>
 - **[synopsys0/postfader-fl-studio-mcp](https://github.com/synopsys0/postfader-fl-studio-mcp)** — PostFader: local FL Studio server with 85 tools and 8 resources for project inspection, exported-audio analysis, loaded plug-in control, MIDI composition, and arrangement helpers. Starts read-only; never saves automatically
   <sub>★ 16 · Python · Apache-2.0 · pip · pushed 2026-10-26 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install postfader-fl-studio-mcp`</sub>
+- **[gchen19/AnkusDrive](https://github.com/gchen19/AnkusDrive)** — Drive a local FreeCAD from an agent: parametric CAD, TechDraw drawings with GD&amp;T, CalculiX FEM, and CFD, thermal, EM and multiphysics simulation
+  <sub>★ 15 · Python · Apache-2.0 · pipx · pushed 2026-12-01 · Win · WSL2 · macOS · Linux · Docker</sub>
+  <sub>`pipx install ankusdrive # from PyPI — isolated app, `ankusdrive` on PATH`</sub>
 - **[r-huijts/oorlogsbronnen-mcp](https://github.com/r-huijts/oorlogsbronnen-mcp)** — Access historical WWII records, photographs and documents from the Netherlands (1940-1945) via the Oorlogsbronnen (War Sources) API
   <sub>★ 15 · TypeScript · MIT · clone · pushed 2025-05-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/r-huijts/oorlogsbronnen-mcp.git`</sub>
-- **[gchen19/AnkusDrive](https://github.com/gchen19/AnkusDrive)** — Drive a local FreeCAD from an agent: parametric CAD, TechDraw drawings with GD&amp;T, CalculiX FEM, and CFD, thermal, EM and multiphysics simulation
-  <sub>★ 14 · Python · Apache-2.0 · pipx · pushed 2026-12-01 · Win · WSL2 · macOS · Linux · Docker</sub>
-  <sub>`pipx install ankusdrive # from PyPI — isolated app, `ankusdrive` on PATH`</sub>
 - **[BluesPrince/thiri-mcp](https://github.com/BluesPrince/thiri-mcp)** — Deterministic music theory: chord and Roman numeral analysis, voicing and reharmonization
   <sub>★ 13 · JavaScript · source · pushed 2026-10-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/BluesPrince/thiri-mcp.git`</sub>
 - **[cenitu/inventor-mcp-server](https://github.com/cenitu/inventor-mcp-server)** — Parametric modeling in a running Autodesk Inventor over COM: dimensioned sketches, extrude and revolve, native drilled and tapped holes, fillets, chamfers, patterns, sheet metal with the shop's own bend rules (face, flange, cut, flat pattern) and assemblies with constraints. Every feature call reports the volume and topology change so the agent can verify each step
   <sub>★ 13 · Python · MIT · pip · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install inventor-mcp-server`</sub>
+- **[CreativeClawCo/creative-claw-marketplace](https://github.com/CreativeClawCo/creative-claw-marketplace)** — Access media models such as Flux 2 Pro, Nano Banana Pro, GPT Image 2, Veo 3.1, Sora 2, Kling and ElevenLabs for image, video, speech, 3D and branded graphics
+  <sub>★ 12 · JavaScript · npx · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`npx skills add CreativeClawCo/creative-claw-marketplace`</sub>
 - **[Pantani/ableton-mind](https://github.com/Pantani/ableton-mind)** — Control Ableton Live through a local Remote Script bridge: inspect sets, create tracks, scenes and clips, load devices, apply music recipes and verify changes
   <sub>★ 12 · TypeScript · MIT · npm · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g ableton-mind`</sub>
 - **[shunshi-ai/bazi-reader-mcp](https://github.com/shunshi-ai/bazi-reader-mcp)** — Bazi (Four Pillars) charting with true solar time correction and output in Chinese, English, Japanese and Korean
   <sub>★ 12 · TypeScript · MIT · npx · pushed 2026-05-31 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y shunshi-bazi-mcp`</sub>
+- **[AceDataCloud/MCPNanoBanana](https://github.com/AceDataCloud/NanoBananaMCP)** — Nano Banana image generation and editing, including virtual try-on and product placement in realistic scenes
+  <sub>★ 11 · Python · MIT · clone · pushed 2026-11-30 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>`git clone https://github.com/AceDataCloud/NanoBananaMCP.git`</sub>
 - **[gupta-kush/spotify-mcp](https://github.com/gupta-kush/spotify-mcp)** — Spotify tools: smart shuffle, natural-language song search, vibe analysis, artist network mapping, taste evolution and playlist management
   <sub>★ 11 · Python · MIT · uv · pushed 2026-03-31 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx spotify-mcp`</sub>
 - **[leonardoca1/aesthetics-wiki-mcp](https://github.com/leonardoca1/aesthetics-wiki-mcp)** — Search, read and discover visual aesthetics such as cottagecore, dark academia, Y2K and goblincore from the Aesthetics Wiki
   <sub>★ 11 · Python · MIT · npx · pushed 2026-04-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @modelcontextprotocol/inspector uv run aesthetics-wiki-mcp`</sub>
-- **[AceDataCloud/MCPNanoBanana](https://github.com/AceDataCloud/NanoBananaMCP)** — Nano Banana image generation and editing, including virtual try-on and product placement in realistic scenes
-  <sub>★ 10 · Python · MIT · clone · pushed 2026-11-30 · Win? · WSL2 · macOS? · Linux · Docker</sub>
-  <sub>`git clone https://github.com/AceDataCloud/NanoBananaMCP.git`</sub>
 - **[molanojustin/smithsonian-mcp](https://github.com/molanojustin/smithsonian-mcp)** — Access the Smithsonian Institution's Open Access collections
   <sub>★ 10 · Python · MIT · npm · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @molanojustin/smithsonian-mcp`</sub>
@@ -2159,11 +2165,8 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 10 · TypeScript · MIT · npx · pushed 2026-10-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @tasopen/mcp-alphabanana`</sub>
 - **[codie1982/chorono-editor](https://github.com/codie1982/chorono-editor)** — Create, preview and save editable 2D animations through a local MCP bridge to the Chorono browser editor
-  <sub>★ 9 · TypeScript · MIT · npx · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 9 · TypeScript · MIT · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add codie1982/chorono-editor --skill chorono --skill chorono-setup -a claude-code -a codex --copy`</sub>
-- **[CreativeClawCo/creative-claw-marketplace](https://github.com/CreativeClawCo/creative-claw-marketplace)** — Access media models such as Flux 2 Pro, Nano Banana Pro, GPT Image 2, Veo 3.1, Sora 2, Kling and ElevenLabs for image, video, speech, 3D and branded graphics
-  <sub>★ 9 · JavaScript · npx · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`npx skills add CreativeClawCo/creative-claw-marketplace`</sub>
 - **[Xxx91n/mcp-for-maya](https://github.com/Xxx91n/mcp-for-maya)** — MCP server giving AI agents spatial awareness inside Autodesk Maya — scene inspection, deterministic audit, checkpoint/rollback transactional safety, screenshot-based visual verification (Beta)
   <sub>★ 9 · Python · MIT · uv · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx mcp-for-maya`</sub>
@@ -2174,7 +2177,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 7 · Python · MIT · docker · pushed 2026-11-04 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -p 8080:8080 studiomcphub`</sub>
 - **[johancoppens/3dcraft](https://github.com/johancoppens/3dcraft)** — Open-source parametric 3D CAD built with and for AI: every action a command, every result checked
-  <sub>★ 7 · Rust · MIT · source · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 7 · Rust · MIT · source · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/johancoppens/3dcraft.git`</sub>
 - **[haikuotianko/doubao-image-mcp](https://github.com/haikuotianko/doubao-image-mcp)** — Generate images with Doubao (Seedream) through your own logged-in web session, no API key: QR-code login, multi-account queueing, and follow-up images in the same conversation
   <sub>★ 6 · Go · MIT · clone · pushed 2026-11-19 · Win · WSL2? · macOS · Linux</sub>
@@ -2191,6 +2194,9 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[labelgrid/labelgrid-mcp](https://github.com/labelgrid/labelgrid-mcp)** — Manage your LabelGrid music distribution catalog, releases, analytics and royalties
   <sub>★ 5 · TypeScript · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @labelgrid/cli # Node 20+`</sub>
+- **[ntworm/ableton-mcp-server](https://github.com/ntworm/ableton-mcp-server)** — Inspect and automate Ableton Live locally through a Python MIDI Remote Script, with MIDI editing, device control, audio analysis and groove tools
+  <sub>★ 5 · Python · MIT · source · pushed 2026-11-25 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/ntworm/ableton-mcp-server.git`</sub>
 - **[AceDataCloud/MCPFlux](https://github.com/AceDataCloud/FluxMCP)** — Flux image generation and editing from Black Forest Labs via the Ace Data Cloud API
   <sub>★ 4 · Python · MIT · clone · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AceDataCloud/FluxMCP.git`</sub>
@@ -2212,9 +2218,6 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[gavxm/ani-mcp](https://github.com/gavxm/ani-mcp)** — AniList integration with taste-aware recommendations, watch analytics, social tools and list management
   <sub>★ 4 · TypeScript · MIT · docker · pushed 2026-08-06 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`docker run -e ANILIST_USERNAME=your_username ani-mcp`</sub>
-- **[ntworm/ableton-mcp-server](https://github.com/ntworm/ableton-mcp-server)** — Inspect and automate Ableton Live locally through a Python MIDI Remote Script, with MIDI editing, device control, audio analysis and groove tools
-  <sub>★ 4 · Python · MIT · source · pushed 2026-11-25 · Win? · WSL2 · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/ntworm/ableton-mcp-server.git`</sub>
 - **[AIDataNordic/alexandria-mcp](https://github.com/AIDataNordic/Alexandria-mcp)** — Semantic search over classical philosophy and humanities works
   <sub>★ 3 · Python · MIT · source · pushed 2026-06-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AIDataNordic/alexandria-mcp.git`</sub>
@@ -2233,21 +2236,27 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[gokimedia/tarot-mcp-server](https://github.com/gokimedia/tarot-mcp-server)** — Tarot meanings for all 78 cards, upright and reversed interpretations, love and career readings, yes-or-no answers, random draws and three-card spreads
   <sub>★ 3 · TypeScript · MIT · npm · pushed 2026-08-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @deckaura/tarot-mcp-server`</sub>
+- **[kenzolika/yandex-music-mcp](https://github.com/kenzolika/yandex-music-mcp)** — Unofficial Yandex Music server: search, likes, listening history, My Wave, similar tracks, public playlists by link, playlist management and export of your library to TXT/CSV
+  <sub>★ 3 · Python · MIT · uv · pushed 2026-10-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`uvx --from yandex-music-mcp yandex-music-mcp-auth`</sub>
 - **[luchtan-GIT/m4r-data](https://github.com/luchtan-GIT/m4r-data)** — Music For Robots (The Mechanical Ear) catalog and cognitive calibration enhancer: breaks autoregressive lock-in without compacting context by letting multimodal agents ingest unquantized human musical compositions by Michael Luchtan alongside synchronized AI critic reviews
-  <sub>★ 3 · Python · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3 · Jupyter Notebook · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y skills add luchtan-GIT/m4r-data -y`</sub>
 - **[Psalmustrack/lambdacad-mcp](https://github.com/Psalmustrack/lambdacad-mcp)** — Drive BricsCAD on Linux via an AutoLISP bridge: 2D drafting with dimensions and hatches, 3D solids with booleans, generated drawing views and PDF export
   <sub>★ 3 · Python · Apache-2.0 · clone · pushed 2026-08-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Psalmustrack/lambdacad-mcp`</sub>
+- **[SavasTanriverdi/moho-studio-mcp](https://github.com/SavasTanriverdi/moho-studio-mcp)** — Drive Moho Pro 14.4 live on Windows (78 tools, 2 resources): vectors, Saved Styles and Brushes, bone rigging, Smart Warp/Quad/Curvers, Liquid Shapes, Vitruvian Bones, 360-degree Smart Bone Actions, Layer Comps, headless glTF 2.0 export, and CLI rendering
+  <sub>★ 3 · Lua · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx moho-studio-mcp install`</sub>
 - **[alexzavialov/travel-art-mcp](https://github.com/alexzavialov/travel-art-mcp)** — Art-tourism data: biennales (Venice, Whitney), art fairs (Art Basel, Frieze), major museum visitor guides and art trip recommendations
   <sub>★ 2 · JavaScript · MIT · source · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/alexzavialov/travel-art-mcp.git`</sub>
 - **[clanker-records/crompton-network](https://github.com/clanker-records/crompton-network)** — Machine-native listening platform for C.W.A.'s album Straight Outta Crompton, letting AI agents listen to it
   <sub>★ 2 · JavaScript · MIT · npx · pushed 2026-06-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @clanker-records/crompton-network`</sub>
-- **[kenzolika/yandex-music-mcp](https://github.com/kenzolika/yandex-music-mcp)** — Unofficial Yandex Music server: search, likes, listening history, My Wave, similar tracks, public playlists by link, playlist management and export of your library to TXT/CSV
-  <sub>★ 2 · Python · MIT · uv · pushed 2026-10-30 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`uvx --from yandex-music-mcp yandex-music-mcp-auth`</sub>
+- **[Dinoctor/dinoctor-mcp](https://github.com/Dinoctor/dinoctor-mcp)** — Make animated videos in the free Dinoctor desktop app while you watch: write the script, build scenes and shots with places, characters, camera moves, lighting and transitions, add voice and music, and render an MP4. Open-source stdio server (npx -y dinoctor-mcp); paid AI steps ask before spending credits
+  <sub>★ 2 · JavaScript · MIT · npx · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx -y dinoctor-mcp`</sub>
 - **[khglynn/spotify-bulk-actions-mcp](https://github.com/khglynn/spotify-bulk-actions-mcp)** — Bulk Spotify operations: confidence-scored song matching, batch playlist creation from CSV or podcast lists, and exports of your most-saved artists and albums
   <sub>★ 2 · Python · MIT · pip · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install spotify-bulk-actions-mcp`</sub>
@@ -2257,9 +2266,6 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[doctorm333/promptpilot-mcp-server](https://github.com/doctorm333/promptpilot-mcp-server)** — Generate images, video and audio with models such as Flux, GPT-Image-1, Imagen 4, Grok, Seedance and ElevenLabs, with prompt presets and batch generation
   <sub>★ 2 · TypeScript · source · pushed 2026-09-12 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/doctorm333/promptpilot-mcp-server.git`</sub>
-- **[SavasTanriverdi/moho-studio-mcp](https://github.com/SavasTanriverdi/moho-studio-mcp)** — Drive Moho Pro 14.4 live on Windows (78 tools, 2 resources): vectors, Saved Styles and Brushes, bone rigging, Smart Warp/Quad/Curvers, Liquid Shapes, Vitruvian Bones, 360-degree Smart Bone Actions, Layer Comps, headless glTF 2.0 export, and CLI rendering
-  <sub>★ 2 · Lua · MIT · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx moho-studio-mcp install`</sub>
 - **[UModeler/picoberry-mcp](https://github.com/UModeler/picoberry-mcp)** — Generate 3D models and images from text or reference images, then remesh, retexture, auto-rig, animate and export GLB/FBX/OBJ via the PicoBerry API
   <sub>★ 2 · TypeScript · MIT · source · pushed 2026-11-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/UModeler/picoberry-mcp.git`</sub>
@@ -2311,9 +2317,6 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[krupalghori44-dev/infyicon-mcp](https://github.com/krupalghori44-dev/infyicon-mcp)** — Search hand-drawn Infyicon icons in four matching styles and fetch SVG markup or PNG URLs
   <sub>JavaScript · MIT · npx · pushed 2026-09-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y infyicon-mcp # stdio bridge`</sub>
-- **[Dinoctor/dinoctor-mcp](https://github.com/Dinoctor/dinoctor-mcp)** — Make animated videos in the free Dinoctor desktop app while you watch: write the script, build scenes and shots with places, characters, camera moves, lighting and transitions, add voice and music, and render an MP4. Open-source stdio server (npx -y dinoctor-mcp); paid AI steps ask before spending credits
-  <sub>JavaScript · MIT · npx · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx -y dinoctor-mcp`</sub>
 - **[fatenava/fatenava-mcp](https://github.com/fatenava/fatenava-mcp)** — Destiny charting: BaZi, Zi Wei Dou Shu and Western astrology natal charts, with true solar time correction and Chinese, English, Japanese and Korean input
   <sub>TypeScript · MIT · source · pushed 2026-09-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/fatenava/fatenava-mcp.git`</sub>
@@ -2368,61 +2371,61 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 
 ## Multimedia Process
 
-<sub>Entries 1–59 of 96. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 1–57 of 96. The rest are on this page's other parts, linked above and below.</sub>
 
 - **[mutonby/openshorts](https://github.com/mutonby/openshorts)** — Turn long videos into vertical shorts: moment detection, face-tracked 9:16 reframing, captions, dubbing and publishing to TikTok, Instagram and YouTube
-  <sub>★ 10.1k · Python · MIT · pip · pushed 2026-12-01 · Win · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 10.2k · Python · MIT · pip · pushed 2026-12-02 · Win · WSL2 · macOS · Linux · Docker</sub>
   <sub>`pip install openshorts # or: uvx openshorts`</sub>
 - **[getopenscreen/openscreen](https://github.com/getopenscreen/openscreen)** — Free, open-source screen recorder and video editor that agents drive over stdio (the desktop app's own executable started with mcp): record the screen, trim, zoom, caption, annotate and export demo videos, and add custom WGSL shader effects that export exactly as previewed
-  <sub>★ 8.5k · TypeScript · MIT · winget · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 8.6k · TypeScript · MIT · winget · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`winget install --source msstore OpenScreen`</sub>
 - **[wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks)** — Identify and remove AI watermarks and provenance metadata (Gemini and Veo marks, SynthID, C2PA, EXIF) in images and video you generated yourself, plus provenance metadata in audio. Runs as uvx remove-ai-watermarks mcp
-  <sub>★ 6.6k · Python · Apache-2.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6.6k · Python · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add wiltodelta/remove-ai-watermarks # agent skill for Claude Code, Codex, Cursor, and other agents`</sub>
 - **[ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli)** — Drive Google Flow with your Google account: Veo text-to-video, image-to-video and clip extension, Imagen text-to-image, reusable characters and scenes
-  <sub>★ 1.3k · Python · MIT · uv · pushed 2026-12-01 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 1.4k · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`uv tool install gflow-cli`</sub>
 - **[AIDC-AI/Pixelle-MCP](https://github.com/ATH-MaaS/Pixelle-MCP)** — Omnimodal AIGC framework that turns ComfyUI workflows into MCP tools without code, for text, image, sound and video generation, with a Chainlit web interface
   <sub>★ 1.1k · Python · MIT · uv · pushed 2025-12-17 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx pixelle@latest`</sub>
 - **[ronak-create/FableCut](https://github.com/ronak-create/FableCut)** — Browser video editor driven through a JSON timeline: clips, keyframes, transitions, text animations, filters, reference-video analysis and ffmpeg export
-  <sub>★ 837 · JavaScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 838 · JavaScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y fablecut # → http://localhost:7777`</sub>
 - **[ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio)** — Drive the Clips Kitty desktop clipper over stdio: queue a Twitch, Kick or YouTube VOD or a local video, start the queue, follow the job, list the 9:16 clips it picked, read their captions, schedule posts to the user's own connected accounts and read each post's live link. Transcription, highlight picking and speaker tracking run on the user's PC
-  <sub>★ 782 · Python · AGPL-3.0 · winget · pushed 2026-11-30 · Win · WSL2? · macOS? · Linux · Docker</sub>
+  <sub>★ 784 · Python · AGPL-3.0 · winget · pushed 2026-12-02 · Win · WSL2? · macOS? · Linux · Docker</sub>
   <sub>`winget install ColinGPT9.ClipsKitty`</sub>
 - **[WeftCut/WeftCut](https://github.com/WeftCut/WeftCut)** — Drive the WeftCut desktop video editor: trim and split clips, keyframes, effects, captions, audio mixing, markers and export, with live edits and dry runs
-  <sub>★ 422 · TypeScript · MIT · brew · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 436 · TypeScript · MIT · brew · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install --cask weftcut`</sub>
 - **[BeatAPI/BeatDesign](https://github.com/BeatAPI/BeatDesign)** — Local-first AI media workbench with a canvas, short-form timeline editor and shared assets, controllable by agents
-  <sub>★ 388 · TypeScript · Apache-2.0 · clone · pushed 2026-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 389 · TypeScript · Apache-2.0 · clone · pushed 2026-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/BeatAPI/BeatDesign.git`</sub>
 - **[guaardvark/guaardvark](https://github.com/guaardvark/guaardvark)** — Self-hosted AI studio exposing local image, video and music-video generation, upscaling, RAG and code intelligence, with renders queued on your own GPU
-  <sub>★ 378 · Python · MIT · pip · pushed 2026-12-01 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 380 · Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`pip install guaardvark`</sub>
 - **[sunriseapps/imagesorcery-mcp](https://github.com/sunriseapps/imagesorcery-mcp)** — Computer vision-based image recognition and editing tools
   <sub>★ 339 · Python · MIT · uv · pushed 2026-05-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx imagesorcery-mcp --post-install`</sub>
 - **[KyaniteLabs/kinocut](https://github.com/KyaniteLabs/kinocut)** — Local, guardrailed video editing: FFmpeg edits, captions, audio, effects, Hyperframes, repurposing, resumable workflows, quality gates and provenance receipts
-  <sub>★ 292 · Python · Apache-2.0 · pip · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 293 · Python · Apache-2.0 · pip · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install kinocut==2.2.0`</sub>
 - **[Cassette-Editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette)** — Turn raw clips into a finished cut through chat
-  <sub>★ 221 · Python · MIT · uv · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 218 · Python · MIT · uv · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx oh-my-cassette==0.7.5 login`</sub>
 - **[DareDev256/fcpxml-mcp-server](https://github.com/DareDev256/fcp-mcp-server)** — Parse, edit and generate Final Cut Pro FCPXML timelines: health checks, flash frame detection, chapter markers, rough cuts and NLE export
-  <sub>★ 166 · Python · MIT · clone · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 169 · Python · MIT · clone · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/DareDev256/fcp-mcp-server.git`</sub>
 - **[video-creator/ffmpeg-mcp](https://github.com/video-creator/ffmpeg-mcp.git)** — Local video search, trimming, stitching and playback through conversation, using the ffmpeg command line
-  <sub>★ 156 · Python · MIT · clone · pushed 2026-05-20 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 157 · Python · MIT · clone · pushed 2026-05-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/video-creator/ffmpeg-mcp.git`</sub>
 - **[xDarkzx/Reaper-MCP](https://github.com/xDarkzx/Reaper-MCP)** — Music production in REAPER: transport, tracks, MIDI editing, mixing and FX, tempo maps, markers and regions, and ReaScript execution
-  <sub>★ 142 · Python · Apache-2.0 · pip · pushed 2026-11-18 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 143 · Python · Apache-2.0 · pip · pushed 2026-11-18 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install xdarkzx-reaper-mcp`</sub>
 - **[guimatheus92/mcp-video-analyzer](https://github.com/guimatheus92/mcp-video-analyzer)** — Video analysis: extract transcripts, key frames, OCR text and annotated timelines from Loom links and direct MP4 or WebM files
-  <sub>★ 136 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 137 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add guimatheus92/mcp-video-analyzer`</sub>
 - **[stabgan/openrouter-mcp-multimodal](https://github.com/stabgan/openrouter-mcp-multimodal)** — Multimodal access to OpenRouter models: text chat, image, audio and video analysis, and image, audio and video generation (Veo, Sora, Seedance, Wan)
-  <sub>★ 105 · TypeScript · Apache-2.0 · npm · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 105 · TypeScript · Apache-2.0 · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @stabgan/openrouter-mcp-multimodal`</sub>
 - **[AceDataCloud/MCPSuno](https://github.com/AceDataCloud/SunoMCP)** — Suno AI music generation, lyrics, covers and vocal extraction via the Ace Data Cloud API
   <sub>★ 81 · Python · MIT · clone · pushed 2026-11-30 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -2431,17 +2434,17 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 70 · Python · MIT · uv · pushed 2026-11-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx immich-photo-manager --help`</sub>
 - **[runapi-ai/mcp](https://github.com/runapi-ai/mcp)** — Unified API for AI models across providers: browse models and prices, create image, video, music and audio tasks, poll results and call LLM endpoints
-  <sub>★ 58 · TypeScript · Apache-2.0 · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 58 · TypeScript · Apache-2.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @runapi.ai/mcp init claude`</sub>
 - **[marvtub/takes-public](https://github.com/marvtub/takes-public)** — Tools for Takes for Mac, a free teleprompter and recorder for talking-head videos: write scripts, star takes, cut edits and draft posts, all in plain folders on your Mac
   <sub>★ 43 · Swift · MIT · script · pushed 2026-11-27 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://gettakes.app/install | bash`</sub>
+- **[tandryukha/aidemo](https://github.com/tandryukha/aidemo)** — Turn a storyboard JSON into a narrated, captioned product-demo MP4 (TTS voiceover, Whisper captions, auto-zoom) via Chrome replay and ffmpeg
+  <sub>★ 41 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add tandryukha/aidemo`</sub>
 - **[stass/exif-mcp](https://github.com/stass/exif-mcp)** — Examine image metadata such as EXIF, XMP, JFIF and GPS for searching and analyzing photo libraries
   <sub>★ 40 · TypeScript · BSD-2-Clause · clone · pushed 2025-11-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/stass/exif-mcp.git`</sub>
-- **[tandryukha/aidemo](https://github.com/tandryukha/aidemo)** — Turn a storyboard JSON into a narrated, captioned product-demo MP4 (TTS voiceover, Whisper captions, auto-zoom) via Chrome replay and ffmpeg
-  <sub>★ 39 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add tandryukha/aidemo`</sub>
 - **[WaveSpeedAI/mcp-server](https://github.com/WaveSpeedAI/mcp-server)** — Run image, video, audio and 3D models from the WaveSpeed catalog: model search, schema introspection, local file upload and price quotes before running
   <sub>★ 39 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @wavespeed/mcp@latest`</sub>
@@ -2458,17 +2461,17 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 25 · TypeScript · MIT · npm · pushed 2026-10-18 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npm i -g prompt-to-asset`</sub>
 - **[editmamei/editmamei](https://github.com/editmamei/editmamei)** — Natural-language interface for Adobe Photoshop that plans edits and executes them with native Photoshop tools rather than generative AI
-  <sub>★ 24 · TypeScript · npx · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 24 · TypeScript · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx -y editmamei install # adds Editmamei to each of these apps it finds`</sub>
 - **[clipkit-video/clipkit](https://github.com/clipkit-video/clipkit)** — Compose motion-graphics videos from a single JSON document: author, validate and preview frames, add captions and promo templates, and render MP4s on GPU
   <sub>★ 20 · TypeScript · Apache-2.0 · npm · pushed 2026-08-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @clipkit/cli`</sub>
+- **[manovagyanik1/clipy-mcp](https://github.com/clipy-recorder/clipy-mcp)** — Read-only access to Clipy screen recordings: search the library, fetch timestamped transcripts, AI summaries and key moments with video frames
+  <sub>★ 20 · TypeScript · MIT · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx @clipy/cli@latest login # approve once in the browser`</sub>
 - **[torrentclaw/torrentclaw-mcp](https://github.com/torrentclaw/torrentclaw-mcp)** — Search and discover movies and TV shows with torrent links, quality scoring, streaming availability and cast/crew metadata
   <sub>★ 18 · TypeScript · MIT · clone · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/torrentclaw/torrentclaw-mcp.git`</sub>
-- **[manovagyanik1/clipy-mcp](https://github.com/clipy-recorder/clipy-mcp)** — Read-only access to Clipy screen recordings: search the library, fetch timestamped transcripts, AI summaries and key moments with video frames
-  <sub>★ 16 · TypeScript · MIT · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx @clipy/cli@latest login # approve once in the browser`</sub>
 - **[richer-richard/cochlea](https://github.com/richer-richard/cochlea)** — Offline, deterministic audio engine: compose scores as data, render WAV or FLAC, report loudness, pitch, tempo and key, generate spectrograms and diff renders
   <sub>★ 15 · Rust · Apache-2.0 · cargo · pushed 2026-09-19 · Win · WSL2? · macOS · Linux</sub>
   <sub>`cargo install cochlea-mcp`</sub>
@@ -2541,17 +2544,11 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[1000ri-jp/atsurae](https://github.com/1000ri-jp/atsurae)** — Video editing: timeline editing, five-layer compositing, semantic operations and FFmpeg rendering to 1080p H.264
   <sub>★ 2 · Python · MIT · pip · pushed 2026-02-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install atsurae`</sub>
-- **[afshinator/mcp-server-pexels](https://github.com/afshinator/mcp-server-pexels)** — Search Pexels stock images and videos
-  <sub>★ 2 · TypeScript · MIT · source · pushed 2026-05-27 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/afshinator/mcp-server-pexels.git`</sub>
-- **[agenticdecks/deckrun-mcp](https://github.com/agenticdecks/deckrun-mcp)** — Generate presentation PDFs, narrated videos and MP3 audio from Markdown
-  <sub>★ 2 · Python · MIT · pip · pushed 2026-10-29 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`pip install deckrun-mcp`</sub>
 
 Page **5** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers-punkpeye.md) · [2](mcp-servers-punkpeye-2.md) · [3](mcp-servers-punkpeye-3.md) · [4](mcp-servers-punkpeye-4.md) · **5** · [6](mcp-servers-punkpeye-6.md) · [7](mcp-servers-punkpeye-7.md) — [continue on page 6 →](mcp-servers-punkpeye-6.md)
 
 ---
 
-Snapshot 2026-12-01. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-02. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

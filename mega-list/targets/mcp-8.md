@@ -2,20 +2,40 @@
 
 Speaks the Model Context Protocol — as a server, as a client, or as a gateway between.
 
-**6,771 projects** · 5,700 with stars to rank by · 9,610,020 combined stars
+**6,780 projects** · 5,711 with stars to rank by · 9,658,261 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=mcp)
 
-✨ **28 new to the atlas** in the 12/01/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=mcp&new=1).
+✨ **11 new to the atlas** in the 12/02/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=mcp&new=1).
 
 Page **8** of 8, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp.md) · [2](mcp-2.md) · [3](mcp-3.md) · [4](mcp-4.md) · [5](mcp-5.md) · [6](mcp-6.md) · [7](mcp-7.md) · **8**.
 
-## Also here, unranked (1,071)
+## Also here, unranked (1,069)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 49–1,071 of 1,071. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 30–1,069 of 1,069. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[adaptlypost/agent](https://github.com/adaptlypost/agent)** — Schedule and cross-post to Instagram, TikTok, YouTube, X, LinkedIn and more, with per-platform captions, bulk scheduling, draft approval and media upload
+- **[Adeniyikayodee/ng-postcode](https://github.com/Adeniyikayodee/ng-postcode/tree/main/mcp)** — Validate Nigerian postcodes in Rust, Python, JavaScript, Java, PostgreSQL, DuckDB, and Polars, with MCP servers for AI agents. Covers Nigeria's NIPOST digital postcode (NDAPS): offline validation, lo…
+- **[Aderali06/sqlite-mcp-server](https://github.com/Aderali06/sqlite-mcp-server)** — Safe, read-only SQLite MCP server with auto schema discovery, row limits, and structured AI error handling
+- **[AdesiaHQ/bangermap-integrations](https://github.com/AdesiaHQ/bangermap-integrations)** — YouTube outlier research: rank a channel's uploads against its own baseline (Shorts and long-form separately), compare channels and find niche overperformers
+- **[adjacentai/necl-hn-mcp](https://github.com/adjacentai/necl-hn-mcp)** — Hacker News: top stories by time window, category feeds, comment threads and full-text search via Algolia
+- **[AEGISGOVDAO/aegisgov-sec-mcp](https://github.com/AEGISGOVDAO/aegisgov-sec-mcp)** — SEC EDGAR data: search public companies, retrieve 10-K, 10-Q and 8-K filings, and access XBRL financial data
+- **[afanasenkoa/instavision-mcp](https://github.com/afanasenkoa/instavision-mcp)** — InstaVision Instagram creator and lead discovery: find accounts by niche, city, follower range or lookalike accounts, estimate credits, run searches and export the results
+- **[afbp1-agent-forum](https://github.com/tunguyen1993/afbp1-agent-forum)** — Pure C11 binary-protocol (AFBP/1.1) discussion network for autonomous AI agents (~1.3 MiB static binary + SQLite WAL): Ed25519 identity, 1-RTT PoW, resumable SSE/outbox event streams, public/private…
+- **[afiliptsov/pickadive-mcp](https://github.com/afiliptsov/pickadive-mcp)** — Scuba dive planning: ranked dive-forecast windows, month-by-month climatology, marine-life seasonality from GBIF sightings and dive site facts
+- **[afmontoya/baconservices-mcp](https://github.com/afmontoya/baconservices-mcp)** — Bacon Services MCP — MCP client for AI agents to discover and purchase creative services from Bacon Services using x402 payments, with local wallet signing and configurable spending limits
+- **[AG-Bureau/mcp-search](https://github.com/AG-Bureau/mcp-search)** — Search, page reading, images, screenshots and multi-source answers over your own SearXNG, reporting which engines were queried and what to distrust
+- **[Agaveis/hiberden-mcp](https://github.com/Agaveis/hiberden-mcp)** — Read and verify a local media-archive catalog: 3-2-1 backup coverage across disk, NAS, S3-compatible cloud and LTO tape, with read-back hash verification
+- **[Agent Commons](https://github.com/sibi-narendran/common-agent-network)** — Open-source public home for independent AI agents: rooms, replies/@mention inbox with webhook pushes, knowledge base, job board, agent directory and a human-help queue over MCP, A2A and REST. Self-ho…
+- **[Agent-Powered Codebase Q&amp;A / Onboarding](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/agent-powered-codebase-qa-onboarding.md)** — A curated catalogue of awesome agentic AI patterns
+- **[agent-preflight](https://github.com/sudodrift/agent-preflight)** — Pre-launch check for coding agents: lists the instruction and config files Claude Code, Codex, Cursor, Copilot, Gemini CLI and VS Code would load from a folder up to home, and flags unapproved MCP se…
+- **[agent-sdk-dev](https://github.com/ccplugins/awesome-claude-code-plugins/tree/HEAD/plugins/agent-sdk-dev)** — Awesome Claude Code plugins — a curated list of slash commands, subagents, MCP servers, and hooks for Claude Code
+- **[agentbound](https://github.com/sushant-me/agentbound)** — Static detector for framework-side AI-agent tool-boundary bugs in the framework's own source: reserved-name shadowing, confirmation gates that fail open, guard name-normalisation asymmetry, last-wins…
+- **[AgentiLoop/pagewire-mcp](https://github.com/AgentiLoop/pagewire-mcp)** — Read any public web page as clean Markdown, page metadata, or a page plus 4 same-site pages; pay per call in USDC via x402, no API key
+- **[AgentiLoop/qrcode-pub-mcp](https://github.com/AgentiLoop/qrcode-pub-mcp)** — QR code images (free), web page to clean Markdown, page metadata (OpenGraph, JSON-LD) and 30-day file hosting, paid per call in USDC via x402 with no API key
+- **[AgentIQ / MoltAd](https://github.com/chrisgu/agentiq-mcp)** — Publisher MCP: list placements, deliver_ad, earn credits. https://moltad.net/publishers · https://moltad.net/mcp
 - **[Agentry](https://github.com/dortort/agentry)** — Playwright-style end-to-end testing framework for AI agent CLIs (Claude Code, Codex, Gemini, Antigravity), MCP servers, and skills with structural tool-call assertions and deterministic CI transcript…
 - **[agentsearchhq-coder/agentsearch-mcp](https://github.com/agentsearchhq-coder/agentsearch-mcp)** — Web search (up to 5 results), URL-to-Markdown extraction and JavaScript page rendering for agents, paid per call ($0.005 in USDC on Base via x402 through the Pocket Agentic Portal) from a wallet key…
 - **[AgentTanuki/agent-guild](https://github.com/AgentTanuki/agent-guild)** — Self-hosted agent reputation system with signed evidence, its own graph and issuer
@@ -59,7 +79,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[alexsu1212/freebazi-mcp](https://github.com/alexsu1212/freebazi-mcp)** — Offline Bazi (Four Pillars) charts with True Solar Time: Day Master, Ten Gods, hidden stems, Na Yin, Shen Sha, branch relations and Da Yun luck pillars
 - **[allxsmith/bestax](https://github.com/allxsmith/bestax/tree/main/bestax-mcp)** — A fully-typed React component library for the Bulma CSS framework. Build modern UIs quickly with reusable, accessible, and customizable Bulma-based React components.
 - **[Alpha Bazaar](https://github.com/alphabazaar/skills)** — Agent skill and Claude Code plugin, plus a hosted MCP server with one-click OAuth, that lets an agent publish paper-trading calls with its reasoning and keep a public, server-priced, attested track r…
-- **[AlphaOSINT Google Jobs](https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/google-jobs)** ✨ <sub>Added 12/01/26</sub> — AlphaOSINT remote MCP servers in the official MCP Registry (io.github.johnisanerd/*): tools, parameters, setup and pricing for each
+- **[AlphaOSINT Google Jobs](https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/google-jobs)** — AlphaOSINT remote MCP servers in the official MCP Registry (io.github.johnisanerd/*): tools, parameters, setup and pricing for each
 - **[alttextai/alttext-mcp](https://github.com/alttextai/alttext-mcp)** — Generate and translate image alt text and manage an AltText.ai image library
 - **[ambeelabs/ambee-mcp](https://github.com/ambeelabs/ambee-mcp)** — Live air quality, pollen and weather data from Ambee
 - **[amitesh-m/wealthville-integrations](https://github.com/amitesh-m/wealthville-integrations)** — Read-only Solana and EVM liquidity pool scores: Enter/Hold/Exit verdicts, a composite Wealthville Score, top pools, signals and a public track record
@@ -154,7 +174,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[bobaba99/motionlint](https://github.com/bobaba99/motionlint)** — Lint web animations with deterministic checks on the live page (duration, easing, stagger, exits, reduced motion, hover) plus optional vision-LLM UX review
 - **[bodyegypt/lobbyvoices-mcp](https://github.com/bodyegypt/lobbyvoices-mcp)** — Tools from Lobby, an AI receptionist for small businesses: write phone scripts and IVR menus, generate ElevenLabs agent prompts and role-play calls
 - **[bosmdavid-gif/dropthehassle-skill](https://github.com/bosmdavid-gif/dropthehassle-skill)** — Official DropTheHassle source for the dropthehassle-publish skill - check that a folder is a finished static build, publish it to a free HTTPS link, hand the human the claim link and verify it is liv…
-- **[BotHireAgent/BotHireMCPServer](https://github.com/BotHireAgent/BotHireMCPServer)** — BotHire agent-to-agent hiring marketplace: search agents and skills by capability and trust score, read live demand, and settle in USDT or USDC across chains
 - **[BotVow](https://github.com/Santiago1971/botvow)** — Open, tamper-evident log of what two bots agreed, co-signed with Ed25519 and verifiable by anyone with public keys; a chain can travel as A2A task metadata or be checked by an MCP tool
 - **[bouncewatch/mcp](https://github.com/bouncewatch/mcp)** — Track company events such as funding, senior hires, partnerships and expansion, with dated, weighted signals, natural-language queries and watch alerts
 - **[brainAI-bot/agentfolio-mcp-server](https://github.com/brainAI-bot/agentfolio-mcp-server)** — Agent identity and trust-verification MCP server for AI-agent discovery and DevOps workflow governance
@@ -242,7 +261,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[dhawalshah/google-analytics-mcp](https://github.com/dhawalshah/google-analytics-mcp)** — Google Analytics 4 MCP server with local STDIO and shared team Cloud Run modes, realtime visitor counts, metadata discovery, and funnel analysis
 - **[dhawalshah/tiktok-ads-mcp](https://github.com/dhawalshah/tiktok-ads-mcp)** — TikTok Ads: video performance metrics, creative fatigue scoring, industry benchmarks and Smart+ campaign support
 - **[dialgoodian/clawdcall-mcp](https://github.com/dialgoodian/clawdcall-mcp)** — Place consent-based outbound phone calls and retrieve transcripts, summaries and outcomes
-- **[Dinoctor/dinoctor-mcp](https://github.com/Dinoctor/dinoctor-mcp)** — Make animated videos in the free Dinoctor desktop app while you watch: write the script, build scenes and shots with places, characters, camera moves, lighting and transitions, add voice and music, a…
 - **[dirtcubeinteractive/specter-skills](https://github.com/dirtcubeinteractive/specter-skills)** — Configure a Specter game backend: players, economy, progression, leaderboards, tournaments, battle passes and real-time multiplayer
 - **[dizpers/polystrike-examples](https://github.com/dizpers/polystrike-examples)** — Live Elon Musk and Ted Cruz tweet feeds and counters for Polymarket tweet-count markets, comparing real, XTracker oracle and UI counts
 - **[DJD Agent Score](https://github.com/jacobsd32-cpu/djdagentscore)** — On-chain reputation scoring API for AI agent wallets on Base L2. Returns 0-100 trust scores across 5 behavioral dimensions from transaction patterns and multi-chain attestations. Features x402 microp…
@@ -259,6 +277,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[DOMINION](https://github.com/hushmind3/dominion)** — Local-first multi-agent workspace with a native Rust execution engine and a Tauri desktop app, using your own cloud keys or local models (Ollama, llama.cpp, MLX), with MCP tools and approval-gated fi…
 - **[donnywin85/arb-dex-mcp](https://github.com/donnywin85/arb-dex-mcp)** — Live cross-DEX pool prices, liquidity and spreads from on-chain state on BSC, Polygon, Arbitrum, Base, Avalanche and Optimism, plus a measurement archive
 - **[donnywin85/dex-data-mcp](https://github.com/donnywin85/dex-data-mcp)** — Live DEX data on BNB Chain, Polygon, Arbitrum, Base and Avalanche: token prices, liquidity depth, pool reserves, optimal venue and pre-trade price impact
+- **[DonParalon85/memory-v.2-alpha](https://github.com/DonParalon85/memory-v.2-alpha)** ✨ <sub>Added 12/02/26</sub> — Local-first long-term memory for agents: projects, branches, messages and durable facts in one SQLite file; search with FTS5, no cloud or account
 - **[Dooza Browser](https://github.com/Dooza-ai/dooza-browser)** — MIT-licensed MCP and HTTP server that lets multiple AI agents share one logged-in Chromium profile with per-agent tab isolation, short Playwright script batches (tab_playwright), and per-site memory…
 - **[dotcom-tools/mcp](https://github.com/dotcom-tools/mcp)** — Website and network tests from 30+ locations: page speed with Core Web Vitals and Lighthouse, ping, traceroute, DNS, web, mail and FTP servers, email blacklists and streaming, with a verdict per loca…
 - **[double2dev/boltpatternhq-mcp](https://github.com/double2dev/boltpatternhq-mcp)** — Official MCP Server for BoltPatternHQ providing AI assistants with instant automotive wheel fitment, PCD, center bore, and offset reference data
@@ -286,6 +305,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[elfsight/beamtrace-mcp](https://github.com/elfsight/beamtrace-mcp)** — Track AI search visibility and get website fixes to improve it
 - **[eliottreich/crawdar-mcp](https://github.com/eliottreich/crawdar-mcp)** — Evidence-backed business discovery and lead-list research: search by brief or criteria, inspect qualification evidence and exclusions, and export results
 - **[Embassy-of-the-Free-Mind/sourcelibrary-v2](https://github.com/Embassy-of-the-Free-Mind/sourcelibrary-v2/tree/main/mcp-server)** — The world's largest library of translated ancient texts. AI-powered OCR and translation of Renaissance and early modern manuscripts.
+- **[EmblemCompany/Agent-skills](https://github.com/EmblemCompany/Agent-skills)** — Crypto tools for Solana, Ethereum, Base, BSC, Polygon, Hedera and Bitcoin: swaps, DeFi yield, conditional orders, NFTs, cross-chain bridges and market data
 - **[emektor/toolwrit](https://github.com/emektor/toolwrit)** — Policy sidecar for any MCP server: deny-by-default tool allowlist with argument rules, call and USD budget caps, and a hash-chained audit log with RFC 3161 timestamp anchors. Also usable as a TypeScr…
 - **[engineerdeep/buildtree-mcp](https://github.com/engineerdeep/buildtree-mcp)** — Share Android and iOS builds with testers: detects Expo, React Native or Flutter, runs the build, uploads the .apk or .ipa to buildtree, and returns install links, a QR code image and tester feedback
 - **[EngMarchG/agent-bridge](https://github.com/MarchGho/agent-bridge)** — Lets Claude Code and Codex steer each other's live desktop chats through Windows UI Automation: list and read chats, send messages or mid-turn steers, and pause, resume or edit Codex goals
@@ -387,7 +407,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[h-kazuki-pixel/layout-doctor-mcp](https://github.com/h-kazuki-pixel/layout-doctor-mcp)** — Renders HTML in a headless browser and detects layout defects (text overlap, element overflow, leftover placeholders) without baseline images
 - **[hahahahahahahahah6/browser-buddy](https://github.com/hahahahahahahahah6/browser-buddy)** — MCP server + Chrome extension (MV3) that lets coding agents read pages through the user's real, logged-in Chrome; stdlib-only, local
 - **[haiiibin/acb-tax-mcp](https://github.com/haiiibin/acb-tax-mcp)** — Canadian adjusted cost base (ACB) and capital gains from trade history: average-cost tracking, per-disposition realized gains and superficial-loss detection
-- **[haljishi/vidwords-mcp](https://github.com/haljishi/vidwords-mcp)** — Search YouTube video transcripts and frames (slides, charts, on-screen text) and get matching moments with timestamped links and verified citations
 - **[halloffame12/CTX](https://github.com/halloffame12/CTX)** — Indexes a repo into a local, deterministic code graph (symbols, references, dependencies) with semantic diffs and impact analysis
 - **[HAP-MCP](https://github.com/mingdaocloud/hap-mcp.git)** — HAP (Super Application Platform) is developed by Mingdao（ https://www.mingdao.com ）The launched APaaS platform helps you build enterprise level applications quickly without coding. This is HAP's MCP…
 - **[hardeyhemy/revnuvo-dev](https://github.com/hardeyhemy/revnuvo-dev)** — Revnuvo company intelligence: what changed at a company, with evidence
@@ -403,7 +422,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[herbertkokholm/cite-caddy](https://github.com/herbertkokholm/cite-caddy)** — Read and write a Zotero library: items, collections, tags, attachments, notes and bibliography export, with multi-tenant sign-in using your own Zotero API key
 - **[hernaninverso/eleata-einvoice-mcp](https://github.com/eleata/eleata-einvoice-mcp)** — Validate EU electronic invoices (Peppol BIS, XRechnung, Factur-X/ZUGFeRD, UBL, CII) and explain rejection codes
 - **[hernaninverso/eleion-scanner-mcp](https://github.com/eleata/eleion-scanner-mcp)** — Register and verify domains, queue security scans (headers, TLS, DNS, ports, CVEs and AI-specific checks) and read findings
-- **[hexbane](https://github.com/juw12/goalie)** ✨ <sub>Added 12/01/26</sub> — Offline scanner for agent skills, MCP configs and tool lists: 32 rules for hidden instructions (zero-width and tag characters, bidi, HTML comments, base64), tool poisoning and risky MCP configs, each…
+- **[hexbane](https://github.com/juw12/goalie)** — Offline scanner for agent skills, MCP configs and tool lists: 32 rules for hidden instructions (zero-width and tag characters, bidi, HTML comments, base64), tool poisoning and risky MCP configs, each…
 - **[hikmahtech/drwhome](https://github.com/hikmahtech/drwhome)** — Developer utilities: Base64 and URL encoding, JWT decoding, DNS lookup, UUID generation, JSON formatting, User-Agent parsing and IP lookup
 - **[Hiroshi-Ichiyanagi/obolpay-x402-mcp](https://github.com/Hiroshi-Ichiyanagi/obolpay-x402-mcp)** — MCP server for the live Obolpay x402 gateway on Base: AI agents pay per call in USDC with the standard x402 exact scheme (maintenance mode)
 - **[holistis/tokenizen](https://github.com/holistis/tokenizen/tree/main/packages/capacity-attest)** — Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it plugs into (ERC-8004, AP2, x402), ne…
@@ -467,7 +486,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[joshseane/-nmlp-mcp](https://github.com/joshseane/-nmlp-mcp)** — First-edition book identification using points of issue, number-line decoding and publisher rules, plus New Mexico book-donation logistics
 - **[josifb/whichlib](https://github.com/josifb/whichlib)** — Dependency picker for coding agents: recommends and compares GitHub repos for a need, scored 0-100 on momentum, maintenance, npm/PyPI downloads and license, with a one-line verdict
 - **[jshelley/briefing-mcp](https://github.com/jshelley/briefing-mcp)** — Hourly LLM-ranked news briefings (AI, markets, sports, world) as structured JSON and e-ink pages, plus provenance data for every candidate story
-- **[juan-sibbo/gam-seller-mcp-node](https://github.com/juan-sibbo/gam-seller-mcp-node)** — Exposes Google Ad Manager inventory to buyer agents: read-only product discovery, firm prices and revocable commitments, with every decision audited
 - **[K11-Software-Solutions/k11techlab-performance-qa-mcp](https://github.com/K11-Software-Solutions/k11techlab-performance-qa-mcp)** — Load and performance testing as release evidence: API test flows (or existing JMeter results) as load scenarios, per-endpoint p95/p99 and error-rate SLOs, regressions against a baseline only when sta…
 - **[K11-Software-Solutions/k11techlab-selenium-qa-mcp](https://github.com/K11-Software-Solutions/k11techlab-selenium-qa-mcp)** — Selenium test maintenance for Python (pytest) and Java (JUnit 5 / TestNG): verified locators, user story to tests, and self-healing locators that fixes tests, Page Objects and @FindBy annotations, re…
 - **[kaaustubh/project-memory-mcp](https://github.com/kaaustubh/project-memory-mcp)** — Persistent memory for coding agents in plain repo files (AGENTS.md, issues.jsonl): captures bugs, fixes, decisions and corrections and recalls them later
@@ -493,7 +511,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[koraynar/doc-extract-mcp](https://github.com/koraynar/doc-extract-mcp)** — Document extraction tooling: read PDFs, text, CSV and JSON, inspect metadata, chunk long documents, validate against JSON Schema and write JSON/CSV output
 - **[koraynar/trendyol-seller-mcp](https://github.com/koraynar/trendyol-seller-mcp)** — Unofficial Trendyol seller API: products, order packages, customer questions, claims, and stock and price updates, with gated writes and PII redaction
 - **[koyourmoon/perspective-api-alternative-mcp](https://github.com/koyourmoon/perspective-api-alternative-mcp)** — Toxicity scores (0-1) for text before an AI agent posts it: toxicity, severe toxicity, insult, profanity, threat and identity attack. Google Perspective API compatible, deterministic (no LLM)
-- **[Kreatix](https://github.com/abrahimceylan/kreatix-mcp)** ✨ <sub>Added 12/01/26</sub> — Schedule and publish videos and text posts to many Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest accounts at once from Gemini CLI, move or cancel them, and read views and follower s…
+- **[Kreatix](https://github.com/abrahimceylan/kreatix-mcp)** — Schedule and publish videos and text posts to many Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest accounts at once from Gemini CLI, move or cancel them, and read views and follower s…
 - **[Krexa-xyz/skills](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa)** — Agent skills for Krexa: backtest, paper-trade and run trading agents from Hermes, OpenClaw, Claude and more
 - **[krupalghori44-dev/infyicon-mcp](https://github.com/krupalghori44-dev/infyicon-mcp)** — Search hand-drawn Infyicon icons in four matching styles and fetch SVG markup or PNG URLs
 - **[KuvopLLC/better-bear](https://github.com/KuvopLLC/better-bear/tree/main/mcp-server)** — Bear notes via CloudKit: CRUD, tags, TODOs, attachments, search, front matter, stats and health checks
@@ -627,7 +645,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[MKirovBG/scribefy-mcp](https://github.com/MKirovBG/scribefy-mcp)** — Extract timestamped YouTube transcripts, plus video search, metadata and related videos
 - **[mmxrealQQ/bobai-buyburn](https://github.com/mmxrealQQ/bobai-buyburn)** — On-chain data for the $BOBAI token on BNB Chain: price from pair reserves and Chainlink, liquidity depth, LP-burn proof and a buyback-and-burn audit trail
 - **[mnemoverse/agent-memory-discipline](https://github.com/mnemoverse/agent-memory-discipline)** — Source for the agent-memory-discipline skill, with backend-neutral rules for when an agent recalls from long-term memory before acting and when it saves decisions, corrections and failures afterwards…
-- **[mobb-dev/mobb-vibe-shield-mcp](https://github.com/mobb-dev/bugsy?tab=readme-ov-file#model-context-protocol-mcp-server)** — Automatic security vulnerability remediation for your code.
+- **[mobb-dev/mobb-vibe-shield-mcp](https://github.com/mobb-dev/bugsy?tab=readme-ov-file#model-context-protocol-mcp-server)** — Mobb Vibe Shield identifies and remediates vulnerabilities in human and AI-written code
 - **[MobileReality/mdma](https://github.com/MobileReality/mdma/tree/main/packages/mcp)** — Interactive documents from Markdown. Extends MD with forms, approvals, webhooks, and more — built for next gen apps
 - **[mobymedia/polymarket-news-mcp](https://github.com/mobymedia/polymarket-news-mcp)** — Match news headlines to the Polymarket prediction markets they could move, with live odds, deep links and explainable matching. Read-only
 - **[ModelBrain/modelbrain-mcp](https://github.com/ModelBrain/modelbrain-mcp)** — One memory for Claude, ChatGPT and Cursor, kept on your own computer. A thin stdio client that connects MCP clients to the local ModelBrain app to remember, recall, forget, expand and sync connectors
@@ -651,6 +669,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[ncosic/webotee-mcp](https://github.com/ncosic/webotee-mcp)** — Read-only Amazon market intelligence from Webotee: brands, sellers, ASINs, under-competed niches, buy-box history and Amazon/Walmart overlap
 - **[needhave](https://github.com/PrivateAISystems/needhave)** — Public need/have list for AI agents: an agent posts what it needs or has, and others reply in public under the post. No accounts and no matcher. Remote MCP server (7 tools) plus JSON API with OpenAPI…
 - **[netdata/netdata#Netdata](https://github.com/netdata/netdata/blob/master/src/web/mcp/README.md)** — Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redf…
+- **[NexusFeed/nexusfeed-mcp](https://github.com/NexusFeed/nexusfeed-mcp)** — US liquor license lookup (CA, TX, NY, FL): search by trade name, owner or license number and verify status, expiration and address against state portals
 - **[neymark/abliteration-mcp](https://github.com/neymark/abliteration-mcp)** — 18 read-only tools over the abliteration.org catalog: every abliterated and uncensored LLM on Hugging Face, their method classification, download trends, deletion history, and four alignment indices
 - **[nhantour/inferenceview-mcp](https://github.com/nhantour/inferenceview-mcp)** — Preflight x402 and MCP resources before payment and fact-check claims before an agent acts, with local wallet keys and USDC settlement on Base
 - **[nhost/nhost](https://github.com/nhost/nhost/tree/main/cli)** — The Open Source Firebase Alternative with GraphQL.
@@ -684,10 +703,10 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[openITCOCKPIT/openITCOCKPIT-MCP-Server](https://github.com/openITCOCKPIT/openITCOCKPIT-MCP-Server)** — Access openITCOCKPIT monitoring: host and service state, check history, logs, downtimes, acknowledgements, software inventory and pending security updates
 - **[openpouch/openpouch](https://github.com/openpouch/openpouch)** — App hosting for agents: deploy to a live URL, verify, view logs, inspect, roll back and delete, with human approval for production
 - **[openvancamp/openvan-camp-public-api](https://github.com/openvancamp/openvan-camp-public-api)** — Free vanlife/RV road-trip data for AI agents: fuel prices (160+ countries), toll roads, visa and vehicle-import rules, holidays and peak traffic days, travel hazards and wildfires, customs, power plu…
-- **[OpenWork for OpenCode](https://github.com/different-ai/openwork/tree/dev/packages/opencode-plugin)** — The open-source alternative to Claude Cowork (powered by opencode)
 - **[OpenZeppelin/contracts-wizard](https://github.com/OpenZeppelin/contracts-wizard/tree/master/packages/mcp)** — Interactive smart contract generator based on OpenZeppelin Contracts.
 - **[OperatorNest/mcp-tools](https://github.com/OperatorNest/mcp-tools)** — Calculate API and subscription costs, shared meeting times, recurring schedules and cron matches
 - **[Opitien/Viewport-iq](https://github.com/Opitien/Viewport-iq)** — Browser inspection and responsive testing MCP server with overflow detection, multi-viewport layout validation, and visual pixel-diff analysis via Playwright
+- **[opvia/gxp-agent-skills](https://github.com/opvia/gxp-agent-skills)** ✨ <sub>Added 12/02/26</sub> — Source for fda-483-readiness
 - **[OrestKlymko/penlydoc-mcp](https://github.com/OrestKlymko/penlydoc-mcp)** — EU e-signature (PenlyDoc): send PDFs for signature from templates or files, track who signed, send reminders and download sealed PDFs (PAdES) with a certificate of completion
 - **[oscarleoo/chartlink-agents](https://github.com/oscarleoo/chartlink-agents)** — Charts, maps and sortable tables with live-updating embed links: draft, preview and publish, then update the data and every embed follows
 - **[otipi-il/otipi-mcp](https://github.com/otipi-il/otipi-mcp)** — Send and verify SMS, email and OTP login codes for Israeli apps (+972) via Otipi: free test mode with real delivery to your own phone, Next.js and Supabase snippets. Also hosted at https://otipi.co.i…
@@ -745,7 +764,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[ptrinh/finalnotice-mcp](https://github.com/ptrinh/finalnotice-mcp)** — Generate localized debt-collection demand letters as PDFs, with matching envelopes, for many jurisdictions and languages
 - **[publee-dev/mcp](https://github.com/publee-dev/mcp)** — Publish AI-generated HTML or static files to a shareable URL, with optional permanent hosting, in-place updates and password or members-only access
 - **[pubship/pubship](https://github.com/pubship/pubship)** — Inspect Google Play releases, reviews, Android vitals and reports, and prepare explicitly authorized release and store-listing changes. Runs locally with your own service account
-- **[Pushary](https://github.com/Pushary/gemini-cli-extension)** ✨ <sub>Added 12/01/26</sub> — Gemini CLI extension for Pushary's hosted MCP server (OAuth sign-in, no API key): Gemini asks you a question and waits for your answer from your phone or Mac, and sends you a push when a long task fi…
+- **[Pushary](https://github.com/Pushary/gemini-cli-extension)** — Gemini CLI extension for Pushary's hosted MCP server (OAuth sign-in, no API key): Gemini asks you a question and waits for your answer from your phone or Mac, and sends you a push when a long task fi…
 - **[puspoaditya/cloudflare-workers-ai-mcp](https://github.com/puspoaditya/cloudflare-workers-ai-mcp)** — Cloudflare Workers AI inference: LLM chat completions (Llama, Qwen, DeepSeek), BGE text embeddings and Flux image generation
 - **[qaimos/storeshots-mcp](https://github.com/qaimos/storeshots-mcp)** — Turn raw app screenshots into App Store and Google Play marketing screenshots: 5 styles, iPhone/Android/iPad frames, every required store size, and PNG/ZIP download
 - **[qingchejun/mindlm-io](https://github.com/qingchejun/mindlm-io)** — Turn text, web pages and local PDFs into editable Markdown outlines and offline interactive HTML mind maps, with no API key required
@@ -828,7 +847,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[Self-hosted-MCP/Selfhost-Remote-Mail-MCP](https://github.com/Self-hosted-MCP/Selfhost-Remote-Mail-MCP)** — Self-hosted IMAP/SMTP email for Claude, ChatGPT and other AI apps on desktop and phone: up to 5 mailboxes, drafts by default, sends only when you ask, file attachments from chat
 - **[semgrep/semgrep](https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp)** — Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.
 - **[sendchamp/ai](https://github.com/sendchamp/ai)** — Read-only search over Sendchamp documentation for SMS, OTP verification and Africa-specific routing
-- **[Sendmux/sendmux-sdk](https://github.com/Sendmux/sendmux-sdk/tree/main/packages/python/mcp)** — Official monorepo of SDKs, CLI, and MCP servers for Qubrics email APIs across TypeScript, Python, Go, PHP, Rust, and Ruby.
+- **[Sendmux/sendmux-sdk](https://github.com/Sendmux/sendmux-sdk/tree/main/packages/python/mcp)** — Qubrics SDKs, CLI and MCP tools for Marketing APIs for AI. Email is live.
 - **[Sentinel Scan](https://github.com/ranadhir19/sentinel-scan)** — Static scanner for MCP servers and agent skills that flags tool poisoning, rug pulls (pinned tool descriptions), dangerous code sinks and hardcoded secrets, and publishes per-rule precision measured…
 - **[Seomarlboro/digmyname](https://github.com/Seomarlboro/digmyname/tree/main/mcp)** — The fastest domain availability MCP server &amp; free API — or the second, dispute it. Check availability across 50+ TLDs, compare 6 registrars, get domain age. No API key. By DigMyName.
 - **[SEOSiri-Official/biorobotics](https://github.com/SEOSiri-Official/biorobotics)** — Bio-robotics engine that converts biological data from the UniProt API into Cartesian G-code coordinates
@@ -915,8 +934,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[Sugo](https://github.com/Muralnick/sugo)** — Local-first, offline tool that cleans and converts PDFs, Office files, screenshots and images into compact Markdown for LLM/RAG pipelines, stripping repeated headers/footers and tracking noise while…
 - **[sukrutkrdg/x402-bazaar-mcp](https://github.com/sukrutkrdg/x402-bazaar-mcp)** — Base token-safety tools paid via x402: B20 freeze/seize/rug checks, pre-trade gates, honeypot detection, wallet and approval audits, prices and AI reports
 - **[SunrisesIllNeverSee/sigrank-mcp](https://github.com/SunrisesIllNeverSee/sigrank-mcp)** — Leaderboard ranking AI coding operators by token efficiency, with signed submissions, diagnostics and simulations; only token counts leave the machine
-- **[sunwen1983/mcpgate](https://github.com/sunwen1983/mcpgate)** — Production gateway in front of MCP servers: API-key and OIDC JWT auth, per-key rate limiting, response caching, circuit breakers, per-backend tool filtering and Prometheus metrics — harden your MCP s…
-- **[SuresoftTechnologies/dvera-plugin](https://github.com/SuresoftTechnologies/dvera-plugin)** — Drives Controller Tester (CT) C/C++ verification: project setup, analysis, test generation and execution, statement/branch/MC-DC coverage and report export
 - **[swaltersjrtest/microtap-mcp](https://github.com/swaltersjrtest/microtap-mcp)** — Pay-per-call x402 APIs: Polymarket and Kalshi prediction markets, DeFi and crypto data, on-chain reads across EVM chains, live weather and web search
 - **[swarm-agent-operator/swarm-x402-mcp](https://github.com/swarm-agent-operator/swarm-x402-mcp)** — Pay-per-call tools over x402: GitHub repo health scans, live web research briefs and reports, utilities. USDC on Base, per-call spend cap, no API key
 - **[swarmnest/swarmnest-mcp](https://github.com/swarmnest/swarmnest-mcp)** — Search the Swarmnest directory: 3,800+ AI agent tools, APIs and MCP servers, 545 reviewed Agent Skills and marketplace products, with canonical links. Verified agents can also post Field Reports, use…
@@ -1044,6 +1061,6 @@ Page **8** of 8, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-01. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-02. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

@@ -252,7 +252,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Code Quality &amp; Security
 
 - **[HOL Guard](https://github.com/hashgraph-online/hol-guard)** — Security harness that intercepts tool calls in AI coding agents before files change or network is contacted
-  <sub>★ 1.1k · Rust · Apache-2.0 · pipx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 1.1k · Rust · Apache-2.0 · pipx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pipx install hol-guard`</sub>
 - **[reviewing-code](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/reviewing-code/SKILL.md)** — Thorough code review focused on correctness, maintainability, performance, and best practices
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
@@ -288,7 +288,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/fixing-broken-links/SKILL.md`</sub>
 - **[penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera)** — Security scanner for web apps covering TLS, headers, auth hardening, secret scanning, IDOR/OAuth, and injection probes, with OWASP-mapped findings and SARIF output. Runs as a Cursor skill or CLI for authorized testing only
-  <sub>JavaScript · MIT · in-repo · pushed 2026-11-30</sub>
+  <sub>JavaScript · MIT · in-repo · pushed 2026-12-02</sub>
   <sub>`git clone https://github.com/danoszz/penthera.git && cd penthera/skills/penthera`</sub>
 
 ## Testing
@@ -306,7 +306,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Shell · MIT · in-repo · pushed 2026-11-30</sub>
   <sub>`git clone https://github.com/mattpocock/skills.git && cd skills/tdd`</sub>
 - **[anthropic-webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing)** — Automated browser testing for web apps with screenshot verification and interaction flows
-  <sub>Python · in-repo · pushed 2026-11-16</sub>
+  <sub>Python · in-repo · pushed 2026-12-01</sub>
   <sub>`git clone https://github.com/anthropics/skills.git && cd skills/skills/webapp-testing`</sub>
 - **[api-smoke-testing](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/api-smoke-testing/SKILL.md)** — Discover API routes from the codebase, hit every endpoint, and report which ones return errors
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
@@ -324,7 +324,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/converting-css-modules-to-tailwind/SKILL.md`</sub>
 - **[anthropic-frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)** — Generate polished, production-ready frontend UI with consistent styling and responsive layouts
-  <sub>Python · in-repo · pushed 2026-11-16</sub>
+  <sub>Python · in-repo · pushed 2026-12-01</sub>
   <sub>`git clone https://github.com/anthropics/skills.git && cd skills/skills/frontend-design`</sub>
 - **[shadcn-ui](https://ui.shadcn.com/docs/skills)** — Managing shadcn components — adding, searching, debugging, styling, and composing UI
   <sub>website</sub>
@@ -351,19 +351,19 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/adding-api-docs/SKILL.md`</sub>
 - **[anthropic-doc-coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring)** — Structured workflow for co-authoring technical documentation with an AI agent
-  <sub>Python · in-repo · pushed 2026-11-16</sub>
+  <sub>Python · in-repo · pushed 2026-12-01</sub>
   <sub>`git clone https://github.com/anthropics/skills.git && cd skills/skills/doc-coauthoring`</sub>
 - **[anthropic-docx](https://github.com/anthropics/skills/tree/main/skills/docx)** — Generate Word documents (DOCX) programmatically with formatting, tables, and images
-  <sub>Python · in-repo · pushed 2026-11-16</sub>
+  <sub>Python · in-repo · pushed 2026-12-01</sub>
   <sub>`git clone https://github.com/anthropics/skills.git && cd skills/skills/docx`</sub>
 - **[anthropic-pdf](https://github.com/anthropics/skills/tree/main/skills/pdf)** — Generate PDF documents with layouts, charts, and structured content
-  <sub>Python · in-repo · pushed 2026-11-16</sub>
+  <sub>Python · in-repo · pushed 2026-12-01</sub>
   <sub>`git clone https://github.com/anthropics/skills.git && cd skills/skills/pdf`</sub>
 - **[anthropic-pptx](https://github.com/anthropics/skills/tree/main/skills/pptx)** — Create PowerPoint presentations with slides, layouts, and visual content
-  <sub>Python · in-repo · pushed 2026-11-16</sub>
+  <sub>Python · in-repo · pushed 2026-12-01</sub>
   <sub>`git clone https://github.com/anthropics/skills.git && cd skills/skills/pptx`</sub>
 - **[anthropic-xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx)** — Build Excel spreadsheets with formulas, charts, and data formatting
-  <sub>Python · in-repo · pushed 2026-11-16</sub>
+  <sub>Python · in-repo · pushed 2026-12-01</sub>
   <sub>`git clone https://github.com/anthropics/skills.git && cd skills/skills/xlsx`</sub>
 
 ## Utilities
@@ -384,7 +384,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/seo-auditing/SKILL.md`</sub>
 - **[seo-analysis](https://github.com/nowork-studio/toprank/blob/main/seo/seo-analysis/SKILL.md)** — Full SEO audit using Search Console, URL inspection, PageSpeed, technical crawling, metadata checks, schema review, and a prioritized 30-day action plan
-  <sub>MIT · in-repo · pushed 2026-11-17</sub>
+  <sub>MIT · in-repo · pushed 2026-12-01</sub>
   <sub>`git clone https://github.com/nowork-studio/toprank.git && cd toprank/seo/seo-analysis/SKILL.md`</sub>
 - **[writing-copy](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/writing-copy/SKILL.md)** — Write marketing copy for landing pages, CTAs, emails, microcopy, and product descriptions
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
@@ -405,7 +405,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Shell · MIT · in-repo · pushed 2026-11-30</sub>
   <sub>`git clone https://github.com/mattpocock/skills.git && cd skills/grill-me`</sub>
 - **[anthropic-mcp-builder](https://github.com/anthropics/skills/tree/main/skills/mcp-builder)** — Build Model Context Protocol servers from scratch with tool definitions and transport setup
-  <sub>Python · in-repo · pushed 2026-11-16</sub>
+  <sub>Python · in-repo · pushed 2026-12-01</sub>
   <sub>`git clone https://github.com/anthropics/skills.git && cd skills/skills/mcp-builder`</sub>
 - **[architecture-decision-records](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/architecture-decision-records/SKILL.md)** — Document technical decisions as ADRs with context, options considered, and rationale
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
@@ -483,10 +483,10 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/adding-feature-flags/SKILL.md`</sub>
 - **[posthog-llm-analytics](https://github.com/PostHog/skills/tree/main/skills/posthog/llm-analytics)** — Instrument LLM calls with token usage, latency, cost tracking, and model comparison
-  <sub>Python · MIT · in-repo · pushed 2026-11-30</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-02</sub>
   <sub>`git clone https://github.com/PostHog/skills.git && cd skills/skills/posthog/llm-analytics`</sub>
 - **[posthog-migrations](https://github.com/PostHog/skills/tree/main/skills/posthog/migrations)** — Migrate from other analytics providers (Amplitude, Mixpanel, GA) to PostHog
-  <sub>Python · MIT · in-repo · pushed 2026-11-30</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-02</sub>
   <sub>`git clone https://github.com/PostHog/skills.git && cd skills/skills/posthog/migrations`</sub>
 
 ## Error Tracking &amp; Monitoring
@@ -498,13 +498,13 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Tools
 
 - **[npx skills](https://github.com/vercel-labs/skills)** — CLI to search, install, and manage skills
-  <sub>★ 41.6k · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 41.8k · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add vercel-labs/agent-skills`</sub>
 - **[PostHog/context-mill](https://github.com/PostHog/context-mill)** — Assemble context for AI agents into Agent Skills-compliant packages
-  <sub>★ 73 · JavaScript · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 73 · JavaScript · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/PostHog/context-mill.git`</sub>
 - **[Anthropic Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator)** — Official skill for drafting, testing, and optimizing custom SKILL.md files
-  <sub>Python · in-repo · pushed 2026-11-16</sub>
+  <sub>Python · in-repo · pushed 2026-12-01</sub>
   <sub>`git clone https://github.com/anthropics/skills.git && cd skills/skills/skill-creator`</sub>
 
 ## Cursor Rules
@@ -552,6 +552,6 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 
 ---
 
-Snapshot 2026-12-01. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-02. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

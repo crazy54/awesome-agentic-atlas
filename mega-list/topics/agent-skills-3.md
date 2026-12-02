@@ -2,20 +2,34 @@
 
 Capability bundles an agent loads on demand — SKILL.md packages, subagents, slash commands, and the directories that collect them.
 
-**1,666 projects** · 1,498 with stars to rank by · 8,193,994 combined stars
+**1,676 projects** · 1,505 with stars to rank by · 8,229,162 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills)
 
-✨ **9 new to the atlas** in the 12/01/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills&new=1).
+✨ **12 new to the atlas** in the 12/02/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills&new=1).
 
 Page **3** of 3, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](agent-skills.md) · [2](agent-skills-2.md) · **3**.
 
-## Also here, unranked (168)
+## Also here, unranked (171)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 48–168 of 168. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 34–171 of 171. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[clagoss/claude-code-para-disenadores](https://github.com/Clagoss/claude-code-para-disenadores)** — Source for design-token-contrast
+- **[claude-tabletop](https://github.com/cjcsecurity/claude-tabletop)** — Two paired skills for project-aware technical tabletop exercises. /tabletop-exercise surveys the project (README, manifests, IaC, CI/CD), proposes 3 scenarios that match the stack, and generates a fa…
+- **[clickhouse/clickhouse-best-practices](https://github.com/ClickHouse/agent-skills/tree/main/skills/clickhouse-best-practices)** — The official Agent Skills for ClickHouse and ClickHouse Cloud
+- **[code-review](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/code-review)** — 🤖 精选的 AI Agent Skills 列表，适用于 Cursor、Claude Code、GitHub Copilot 等 AI 编程工具
+- **[codegiveness/kernel-prompt](https://github.com/codegiveness/kernel-prompt)** — MIT source for the kernel-prompt skill - harness-neutral prompt design that asks one round of user-only decisions, then returns an improved prompt for another agent without performing the task
+- **[cohesivity-org/cohesivity-skill](https://github.com/cohesivity-org/cohesivity-skill)** — Official Cohesivity skill - agent provisioned backend infrastructure covering Postgres, hosting, auth, realtime, storage, cron, email, and AI model APIs over one HTTP API (MIT)
+- **[coinpaprika/coinpaprika-api](https://github.com/coinpaprika/skills/tree/main/coinpaprika-api)** — Claude Code skills for querying Coinpaprika and DexPaprika crypto market data (CEX prices, DEX pools, tokens, OHLCV).
+- **[composiohq/composio](https://github.com/composio-community/skills/tree/main/skills/composio)** — Connect AI agents to 1000+ external apps with managed authentication
+- **[cooper-email/cooper-email](https://github.com/cooper-email/cooper-email)** — Source for cooper-email
+- **[CrakSEO/skills](https://github.com/CrakSEO/skills)** — External MIT collection for CrakSEO hosted MCP integrations covering SEO research, Search Console and URL indexing. Listed as an upstream resource; not bundled or connected by this repository
+- **[CSS-Electronics/cansub-reverse-engineering](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering)** — Claude Code skills for reverse-engineering CAN bus signals into DBC files using the CANsub CAN bus interface
+- **[csthink/dashmotion](https://github.com/csthink/dashmotion/tree/main/skills/dashmotion)** — Animated technical diagrams from plain English or Mermaid — a Claude skill, self-contained HTML/SVG.
+- **[cyphercodes/location-picker](https://github.com/cyphercodes/location-picker/tree/master/skills/location-picker)** — Form-ready map location picker: pan a map under a fixed pin to pick one latitude/longitude. Web component + class, keyless OpenStreetMap by default, Google Maps and MapLibre optional.
+- **[cyucelen/isola](https://github.com/cyucelen/isola/tree/main/skills/isola)** — Separate services, ports, and Postgres databases for every git worktree. Run parallel coding agents on one machine.
 - **[d1vai/d1v](https://github.com/d1vai/d1v-cli/blob/main/skills/d1v/SKILL.md)** — Experimental CLI for d1v.ai
 - **[dealport-hq/dealport](https://github.com/Dealport-HQ/dealport)** — Source for dealport-us-company-filings
 - **[dependabot-triage](https://github.com/akshayrao14/git-practices/tree/main/skills/dependabot-triage)** — Claude Code / Codex / Cursor Agent Skill: defensive Dependabot triage with lockfile parity &amp; exposure mapping. Plus team git workflow scripts (releases, PR helpers, branch resets).
@@ -79,12 +93,14 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[moooai/obtain-coupons-all-in-one](https://github.com/moooai/obtain-coupons-all-in-one)** — MIT source for the obtain-coupons-all-in-one skill - one aggregated coupon feed across the four categories above
 - **[moooai/parcel-coupon](https://github.com/moooai/parcel-coupon)** — MIT source for the parcel-coupon skill - courier and parcel-delivery coupon feeds with verbatim codes and claim pages
 - **[moooai/trip-coupon](https://github.com/moooai/trip-coupon)** — MIT source for the trip-coupon skill - Didi ride-hailing and hotel coupon feeds with verbatim codes and claim pages
+- **[Nano Banana Video Visuals](https://github.com/287523023qq-hue/nano-banana-visuals)** ✨ <sub>Added 12/02/26</sub> — Visual prompt-pack compiler for Gemini and Nano Banana Pro short-video workflows, generating style-locked video covers, storyboard keyframes, image-to-video first and last frames, character turnaroun…
 - **[netlify/netlify-functions](https://github.com/netlify/context-and-tools/tree/main/skills/netlify-functions)** — Build serverless API endpoints and background tasks
 - **[noamshorts22-prog/usage-engineer](https://github.com/noamshorts22-prog/usage-engineer)** — Source for usage-engineer
 - **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** — All-in-one local tool for tracking, searching, and analyzing video (Apache-2.0): one-command ONNX/CUDA/TensorRT tracking, Parquet exports, line counting, text search, visual inspector, floorplan &amp; We…
 - **[omkamal/pypict-skill](https://github.com/omkamal/pypict-claude-skill/blob/main/SKILL.md)** — A claude skill that generate test cases using N-wise test cases using the pypict library
 - **[open-salesblink/cold-email-salesblink](https://github.com/open-salesblink/skill/tree/main/skills/cold-email-salesblink)** — Agent Skill so that your AI Assistant can help you setup cold email sequences &amp; more.
 - **[opencanviz/opencanviz-skills-repo](https://github.com/opencanviz/opencanviz-skills-repo)** — Official openCanviz source for the opencanviz-json skill - write an openCanviz video project as JSON with a standard-library Python builder and validator (text entrances, 22 scene transitions, motion…
+- **[opvia/gxp-agent-skills](https://github.com/opvia/gxp-agent-skills)** ✨ <sub>Added 12/02/26</sub> — Source for fda-483-readiness
 - **[orziz/odai](https://github.com/orziz/odai/tree/main/skills/odai)** — AI agent 通用任务治理框架：对齐目标与事实，规划和调度能力，守住授权与风险边界，治理任务执行到真实验收与交付。Governance framework for evidence-driven planning, orchestration, and verified delivery.
 - **[Outreachgenie/outreachgenie-linkedin-mcp](https://github.com/Outreachgenie/outreachgenie-linkedin-mcp)** — MIT source for outreachgenie-list-audit, a read-only saved-list and template audit with local Python reports. Connected use requires an OutreachGenie workspace and compatible MCP host
 - **[OyadotAI/oya-browser](https://github.com/OyadotAI/oya-browser/tree/main/skills/oya-browser)** — HIPAA-compliant browser for AI agents: an AI browser on desktop, agentic browsers in the cloud, every action audited.
@@ -129,6 +145,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[vargHQ/how-to-make-ai-video](https://github.com/vargHQ/skills/tree/main/how-to-make-ai-video)** — Video skills for Claude Code, Codex, Grok, Cursor and Gemini CLI: 83 AI video skills for UGC ads, product videos, music videos, consistent characters, captions, motion graphics and FFmpeg edits. Seed…
 - **[verdikta/verdikta-bounties-onboarding](https://github.com/verdikta/verdikta-applications/tree/main/skills/verdikta-bounties-onboarding)** — Example applications using the Verdikta blockchain.
 - **[voltagent/create-voltagent](https://github.com/VoltAgent/skills/tree/main/skills/create-voltagent)** — Project setup guide with CLI and manual steps
+- **[watchingyourback1/ai-video-pricing-index](https://github.com/watchingyourback1/ai-video-pricing-index)** ✨ <sub>Added 12/02/26</sub> — Source for ai-video-pricing
 - **[work0r-ai/agent-kit](https://github.com/work0r-ai/agent-kit)** — Source for the workorai skill — agent kit workflows (MIT)
 - **[worktable/worktable-plugin](https://github.com/worktable/worktable-plugin)** — Source for worktable-mcp
 - **[wyattau/memory-handoff-skill](https://github.com/WyattAu/memory-handoff-skill)** — Source for memory-handoff
@@ -142,6 +159,6 @@ Page **3** of 3, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-01. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-02. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

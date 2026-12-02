@@ -2,7 +2,7 @@
 
 Agents pointed at literature, the web and datasets: deep research, analysis, business intelligence and science.
 
-**41 projects** · 40 with stars to rank by · 217,563 combined stars
+**41 projects** · 40 with stars to rank by · 217,684 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=research-data-agents)
 
@@ -35,9 +35,9 @@ Agents pointed at literature, the web and datasets: deep research, analysis, bus
 | 16 | **[OpenLAIR/dr-claw](https://github.com/OpenLAIR/dr-claw)**<br><sub>OpenLAIR/dr-claw</sub> | 1.2k | 1 | <sub>Claude Code, Claude / Anthropic</sub> | <sub>macOS</sub> | `npm install -g dr-claw` | Open-source research workspace with sequential idea-to-paper pipelines and integrated autoresearch tool packs |
 | 17 | **[Human-Agent-Society/CORAL](https://github.com/Human-Agent-Society/CORAL)**<br><sub>Human-Agent-Society/CORAL</sub> | 1.2k | 1 | <sub>Claude Code, Claude / Anthropic, opencode, Codex / OpenAI</sub> | <sub>WSL2 · macOS · Linux</sub> | `curl -fsSL https://raw.githubusercontent.com/Human-Agent-Society/CORAL/main/install.sh \| sh` | CORAL: Autonomous multi-agent evolution for open-ended discovery (arXiv:2604.01658). Long-running agents with shared persistent memory, asynchronous execution, and heartbeat-based… |
 | 18 | **[ChemCrow](https://github.com/ur-whitelab/chemcrow-public)**<br><sub>ur-whitelab/chemcrow-public</sub> | 971 | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `pip install chemcrow` | Chemcrow |
-| 19 | **[BambooAI](https://github.com/pgalko/BambooAI)**<br><sub>pgalko/BambooAI</sub> | 855 | 1 | <sub>Local / Ollama</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `pip install bambooai` | AI-powered data analysis workbench built for transparency, reproducibility and user control. Inspect the code and evidence behind results, verify calculations through replay, and… |
+| 19 | **[BambooAI](https://github.com/pgalko/BambooAI)**<br><sub>pgalko/BambooAI</sub> | 856 | 1 | <sub>Local / Ollama</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `pip install bambooai` | AI-powered data analysis workbench built for transparency, reproducibility and user control. Inspect the code and evidence behind results, verify calculations through replay, and… |
 | 20 | **[data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper)**<br><sub>Technion-Kishony-lab/data-to-paper</sub> | 836 | 3 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install data-to-paper` | data-to-paper: AI-driven research from data to human-verifiable research papers. github |
-| 21 | **[AI Research Skills](https://github.com/WenyuChiou/ai-research-skills)**<br><sub>WenyuChiou/ai-research-skills</sub> | 710 | 1 | <sub>Claude Code, Claude / Anthropic, Codex / OpenAI, Gemini / Google, Cursor</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install research-hub-pipeline # >=1.3.0 for `open` (upgrade with -U if already installed)` | by Wenyu Chiou - A catalog of 15 Claude Code skills mapped to 8 research-workflow stages (literature → gap analysis → design → drafting → reviewer response), where each stage emit… |
+| 21 | **[AI Research Skills](https://github.com/WenyuChiou/ai-research-skills)**<br><sub>WenyuChiou/ai-research-skills</sub> | 712 | 1 | <sub>Claude Code, Claude / Anthropic, Codex / OpenAI, Gemini / Google, Cursor</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install research-hub-pipeline # >=1.3.0 for `open` (upgrade with -U if already installed)` | by Wenyu Chiou - A catalog of 15 Claude Code skills mapped to 8 research-workflow stages (literature → gap analysis → design → drafting → reviewer response), where each stage emit… |
 | 22 | **[eimenhmdt/autoresearcher](https://github.com/eimenhmdt/autoresearcher)**<br><sub>eimenhmdt/autoresearcher</sub> | 446 | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install autoresearcher` | Early open-source package for automating scientific workflows, currently centered on literature-review generation with an ambition toward broader autonomous research |
 | 23 | **[GPT Runner](https://github.com/nicepkg/gpt-runner)**<br><sub>nicepkg/gpt-runner</sub> | 384 | 1 | <sub>Claude / Anthropic, Codex / OpenAI, LangChain / LangGraph</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/nicepkg/gpt-runner.git` | Conversations with your files! Manage and run your AI presets! |
 | 24 | **[BlockAGI](https://github.com/orgexyz/BlockAGI)**<br><sub>orgexyz/BlockAGI</sub> | 324 | 2 | <sub>Codex / OpenAI</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/orgexyz/BlockAGI.git` | BlockAGI conducts iterative, domain-specific research, and outputs detailed narrative reports to showcase its findings. github |
@@ -67,6 +67,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 
 ---
 
-Snapshot 2026-12-01. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-02. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
