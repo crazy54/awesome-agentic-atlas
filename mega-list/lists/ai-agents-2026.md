@@ -170,7 +170,7 @@ Curated by **[caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschi
   <sub>★ 39.3k · Python · MIT · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install dspy`</sub>
 - **[AgentScope](https://github.com/agentscope-ai/agentscope)** — Alibaba multi-agent framework
-  <sub>★ 37k · Python · Apache-2.0 · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 37.1k · Python · Apache-2.0 · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/modelscope/agentscope.git`</sub>
 - **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)** — Official. Multi-step agents with handoffs
   <sub>★ 31k · Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -287,7 +287,7 @@ Curated by **[caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschi
 ## Browser and Desktop Agents
 
 - **[Browser Use](https://github.com/browser-use/browser-use)** — OSS browser agent library. Used by Manus
-  <sub>★ 122.5k · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 122.6k · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install browser-use==1.0.11`</sub>
 - **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** — MCP server for Playwright + AI agents
   <sub>★ 40.4k · TypeScript · Apache-2.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -479,7 +479,7 @@ Curated by **[caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschi
 ## Data and Research Agents
 
 - **[RAGFlow](https://github.com/infiniflow/ragflow)** — OSS RAG engine with agent capabilities
-  <sub>★ 95k · Go · Apache-2.0 · clone · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 95.1k · Go · Apache-2.0 · clone · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/infiniflow/ragflow.git`</sub>
 - **[Mem0](https://github.com/mem0ai/mem0)** — Memory layer for agents. Long-term across sessions
   <sub>★ 69.9k · Python · Apache-2.0 · npm · pushed 2026-11-27 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -710,7 +710,7 @@ Curated by **[caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschi
   <sub>★ 26.8k · C++ · source · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Mozilla-Ocho/llamafile.git`</sub>
 - **[DB-GPT](https://github.com/eosphoros-ai/DB-GPT)** — Data interaction with local LLM. 100% private
-  <sub>★ 20.4k · Python · MIT · pip · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 20.4k · Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install dbgpt-app`</sub>
 - **[KinBot](https://github.com/MarlBurroW/kinbot)** — Self-hosted AI agent platform. Persistent memory (hybrid search + LLM re-ranking), 23+ providers (including Ollama), plugin store, mini-apps SDK, cron scheduling, 6 messaging channels. SQLite, runs on a Pi
   <sub>★ 42 · TypeScript · AGPL-3.0 · source · pushed 2026-06-09 · Win? · WSL2? · macOS? · Linux?</sub>

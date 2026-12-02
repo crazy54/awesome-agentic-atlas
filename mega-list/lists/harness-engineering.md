@@ -531,10 +531,10 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
 ## Skills &amp; MCP
 
 - **[superpowers](https://github.com/obra/superpowers)** — Agentic skills framework and software-development methodology whose session-start hook loads a meta-skill that makes skill use mandatory and intent-triggered, then chains brainstorming → written plan → subagent-driven TDD execution in isolated git worktrees → review → verification-before-completion. Ships one skill set across 15+ harnesses (Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI, Open
-  <sub>★ 331k · Shell · MIT · clone · pushed 2026-11-28</sub>
+  <sub>★ 331.1k · Shell · MIT · clone · pushed 2026-11-28</sub>
   <sub>`git clone https://github.com/obra/superpowers.git`</sub>
 - **[Ponytail](https://github.com/DietrichGebert/ponytail)** — Skill that makes coding agents behave like a "lazy senior dev": prefer built-in solutions, avoid new dependencies, and write the minimum code that works. Benchmarked on real Claude Code sessions with ~54% fewer lines, ~20% lower cost, and preserved safety guards — a rare harness-level incentive that fights over-engineering rather than just adding capability
-  <sub>★ 203.3k · JavaScript · MIT · source · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 203.4k · JavaScript · MIT · source · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/DietrichGebert/ponytail.git`</sub>
 - **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** — Production-grade engineering skills for AI coding agents, packaged as 24 reusable skills covering the full development lifecycle from /spec to /ship. The slash-command interface and context-aware auto-activation make it a concrete reference for turning senior-engineering judgment into agent-executable harness artifacts
   <sub>★ 122k · JavaScript · MIT · npx · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -603,7 +603,7 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
   <sub>★ 3.3k · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add microsoft/skills`</sub>
 - **[agy-fast](https://github.com/INK-Q/agy-fast)** — Zero-dependency local MCP plugin and harness latency optimizer for Google Antigravity (CLI, Desktop 2.0, IDE), grounded in an empirical trace analysis of 55 real coding sessions (8,446 LLM turns). Consolidates concurrent search (batch_search), 15-language symbol outlining with fair water-filling character budgets (read_slices / quick_outline), atomic multi-file edits with inline verify (apply_edit
-  <sub>★ 3.2k · TypeScript · MIT · psh · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 3.3k · TypeScript · MIT · psh · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/INK-Q/agy-fast/main/install.ps1 | iex`</sub>
 - **[Qwen-MM-Plugins](https://github.com/QwenLM/Qwen-MM-Plugins)** — Qwen's official multimodal plugin suite packages vision, video, document, 3D, and CAD capabilities as portable skills and MCP servers across Claude Code, Codex, OpenCode, and other harnesses. It shows how to make a text-first coding harness multimodal-native without rebuilding the agent loop
   <sub>★ 3.2k · Python · Apache-2.0 · script · pushed 2026-11-10 · Win? · WSL2 · macOS · Linux</sub>
@@ -759,7 +759,7 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
   <sub>★ 12.7k · Rust · Apache-2.0 · psh · pushed 2026-11-09 · Win · WSL2 · macOS · Linux</sub>
   <sub>`irm "https://github.com/nearai/ironclaw/releases/download/$IronClawReleaseTag/ironclaw-installer.ps1" | iex`</sub>
 - **[cloudflare/computer](https://github.com/cloudflare/computer)** — Cloudflare's preview open-source agent runtime: a Durable Object hosts authoritative workspace state in SQLite, while pluggable backends (container FUSE mount, isolate shell, isolate JavaScript) execute code against that single source of truth. The key harness idea is that durable state and sandboxed execution can share one primitive instead of requiring separate storage, sync, and isolation layer
-  <sub>★ 10k · TypeScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 10k · TypeScript · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/cloudflare/computer.git`</sub>
 - **[Microsandbox](https://github.com/superradcompany/microsandbox)** — Rust/Apache-2.0 local-first microVM runtime for untrusted agent workloads: &lt;100ms boots, OCI-image compatible, fork-and-snapshot of live sandboxes, and an embeddable library API that spawns VMs in-process with no daemon. The distinguishing designs are secret handling — keys never enter the VM, so code running inside cannot read them directly — and an official MCP server plus Agent Skills that let
   <sub>★ 9.3k · Rust · Apache-2.0 · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
@@ -942,10 +942,10 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
 ## Task Runners &amp; Orchestration
 
 - **[Orca](https://github.com/stablyai/orca)** — The AI orchestrator for running Codex, Claude Code, OpenCode, and Pi side-by-side in isolated git worktrees. It turns fleet-of-agents execution into a polished desktop IDE with a mobile companion, making parallel agent harness design accessible beyond shell-scripting teams
-  <sub>★ 150.6k · TypeScript · MIT · brew · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 150.8k · TypeScript · MIT · brew · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install --cask stablyai/orca/orca`</sub>
 - **[OmniRoute: Multi-Provider LLM Gateway](https://github.com/cheaper-inference/OmniRoute)** — Intelligent routing across multiple LLM providers with load balancing, intelligent fallbacks, rate limiting, and response caching. Achieves 40–60% token cost reduction through smart model routing (cheap models for simple tasks, capable models for complex reasoning). Essential infrastructure for harnesses operating under strict cost budgets where model selection is a per-turn decision
-  <sub>★ 91.7k · TypeScript · MIT · npm · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 91.8k · TypeScript · MIT · npm · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`pnpm add -g omniroute@latest --allow-build=better-sqlite3 --allow-build=@swc/core`</sub>
 - **[LiteLLM](https://github.com/BerriAI/litellm)** — Unified proxy and SDK that routes to 100+ LLM providers behind a single OpenAI-compatible interface, with a Router handling retry/fallback across deployments, per-project cost and rate-limit tracking, and OTEL callback integrations. The right infrastructure layer when your harness needs provider resilience (automatic failover on 429/500 errors), budget guardrails, or the ability to swap models wit
   <sub>★ 64.3k · Python · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -999,7 +999,7 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
   <sub>★ 7.1k · TypeScript · MIT · source · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/JackChen-me/open-multi-agent.git`</sub>
 - **[LoopX](https://github.com/loopx-project/loopx)** — Provider-neutral control plane that sits above existing harnesses (Codex, Claude Code, Cursor) and keeps long-horizon objectives, gates, todos, evidence, and quota stable across bounded agent turns. The local-first state kernel makes multi-day work reviewable, restartable, and handoff-safe without replacing the runtime underneath
-  <sub>★ 6.8k · Python · Apache-2.0 · clone · pushed 2026-12-02 · Win · WSL2? · macOS · Linux?</sub>
+  <sub>★ 6.8k · Python · Apache-2.0 · clone · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/loopx-project/loopx`</sub>
 - **[AgentScope Java](https://github.com/agentscope-ai/agentscope-java)** — Production-ready Java framework for distributed, enterprise-grade agents with workspace sandboxing, permission-gated tool calls, AOP-style middleware, and cross-replica session recovery. The Java complement to AgentScope Runtime for teams that need a typed, JVM-native harness stack
   <sub>★ 6.6k · Java · Apache-2.0 · source · pushed 2026-12-02</sub>
@@ -1044,10 +1044,10 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
   <sub>★ 214 · TypeScript · MIT · psh · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://github.com/earayu/Mingle/releases/latest/download/install.ps1 | iex # Windows (PowerShell)`</sub>
 - **[Friday](https://github.com/splashxmoon/friday-code)** — MIT desktop app (macOS, Windows, Linux) that runs Claude Code, Codex, Cursor, Gemini CLI, Aider, Goose, OpenCode and about 15 more coding CLIs side by side on a shared task board, each agent in its own git worktree with claims on the files it is editing. Worth including for how it treats usage limits as a harness problem: when one CLI runs out, its task moves to another agent along with the progre
-  <sub>★ 138 · TypeScript · MIT · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 139 · TypeScript · MIT · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx github:splashxmoon/friday-code`</sub>
 - **[agy-hq](https://github.com/zjshen14/agy-hq)** — Pure-Go (zero external dependencies, Apache-2.0) personal agent harness built around Google Antigravity on macOS and Linux. Separates the open-source engine from a git-ignored private vault (local/), uses PreToolUse hooks to keep a pinned coordinator thread non-blocking while fanning coding work out to isolated git worktrees, and pairs 0-token daemon pre-checks with SHA-256 human approval gates fo
-  <sub>★ 58 · Go · Apache-2.0 · clone · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 59 · Go · Apache-2.0 · clone · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/zjshen14/agy-hq.git`</sub>
 - **[Volt](https://github.com/LeulAria/volt)** — MIT-licensed editor on the VS Code core that hosts Claude Code, Codex, OpenCode and other ACP agents behind one permission broker (four access presets plus a hard-deny list). Agent edits stay pending for hunk-level keep/undo, every turn is Git-checkpointed under a hidden ref, and per-chat worktrees keep parallel agents apart
   <sub>★ 37 · TypeScript · MIT · script · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
@@ -1206,7 +1206,7 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
   <sub>★ 3.3k · Rust · MIT · brew · pushed 2026-03-19 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install sentrux/tap/sentrux`</sub>
 - **[kwant](https://github.com/alexsergivan/kwant)** — Self-hosted multi-bot harness (Rust, AGPL-3.0) where a task turns *Verified* only when the harness reruns the check itself, never on the agent's word: on review, a teammate on a different model reruns the checks in a clean copy of the files, and for high-risk work it mutates the code to see whether the tests notice. A compact reference for cross-model re-verification and mutation-style checks as a
-  <sub>★ 699 · Rust · AGPL-3.0 · script · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 700 · Rust · AGPL-3.0 · script · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://kwant.si/install.sh | sh`</sub>
 - **[SLCR (Sliceable, Linked, Checkable Requirements)](https://github.com/wack/slcr)** — An open requirements format and CLI that maps each requirement’s acceptance criteria to validators (tests, linters, ast-grep rules), so slcr check can report in CI which requirements are satisfied rather than relying on the agent’s own claim of done. Agents get per-requirement slices containing only the dependencies and glossary terms a task needs, instead of the whole spec
   <sub>★ 38 · Rust · MIT · brew · pushed 2026-11-21 · WSL2? · macOS · Linux</sub>
@@ -1422,7 +1422,7 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
   <sub>★ 351 · Python · MIT · clone · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/sethkarten/continual-harness`</sub>
 - **[metaharness](https://github.com/SuperagenticAI/metaharness)** — Open-source Python library (April 2026) that implements an outer optimization loop around executable harnesses for coding agents. Inspired by the Meta-Harness paper, it treats AGENTS.md, setup scripts, validation logic, and test flows as optimizable artifacts rather than static configs — with filesystem-backed run stores, environment snapshots, and scoped write enforcement. The most practical refe
-  <sub>★ 179 · Python · uv · pushed 2026-09-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 178 · Python · uv · pushed 2026-09-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install superagentic-metaharness`</sub>
 - **[Beagle](https://github.com/SalesforceAIResearch/Beagle)** — Salesforce AI Research's platform for evaluating and evolving agent harnesses at scale (September 2026), shipping the official implementation of DarwinX: natural-selection search over harness changes where each trial is driven faithfully by the benchmark's own framework (Harbor, PIER) and verifier-backed tasks guard against regressions. The evolved harness matches or beats prior SOTA on terminal-b
   <sub>★ 106 · Python · Apache-2.0 · clone · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1485,7 +1485,7 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
   <sub>★ 125.2k · TypeScript · MIT · npm · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g --ignore-scripts @earendil-works/pi-coding-agent`</sub>
 - **[browser-use](https://github.com/browser-use/browser-use)** — Open-source browser agent (Python and TypeScript) whose loop injects serialized DOM state each step, exposes browser actions as registered tools, and runs the same code against a local Chrome or a cloud browser. It has grown from a minimal reference into a full framework (~70k lines of Python across agent, DOM, tools, MCP, and sandbox modules) — study it for production DOM-to-context serialization
-  <sub>★ 122.5k · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 122.6k · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install browser-use==1.0.11`</sub>
 - **[OpenHands](https://github.com/OpenHands/OpenHands)** — The most architecturally complete open-source coding agent: Runtime/Sandbox isolation, EventStream message bus, and Agent Controller are a three-layer harness design worth studying for production deployments
   <sub>★ 94.7k · TypeScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
@@ -1512,10 +1512,10 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
   <sub>★ 36k · Go · MIT · npm · pushed 2026-11-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm i -g reasonix # any OS`</sub>
 - **[cua](https://github.com/trycua/cua)** — Open-source infrastructure for Computer-Use Agents: sandboxed full-desktop control across macOS, Linux, and Windows, a background-native macOS driver that operates without stealing cursor focus, plus SDKs and benchmarks. The most complete reference for building harnesses around screen-based agent loops that need real OS interaction rather than browser-only surfaces
-  <sub>★ 33.7k · Rust · MIT · psh · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 33.8k · Rust · MIT · psh · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`irm https://cua.ai/driver/install.ps1 | iex`</sub>
 - **[langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)** — LangChain's batteries-included agent harness (released April 2026) with built-in planning, filesystem tools, shell access, sub-agents, and auto-summarization. The clearest open-source demonstration of how a general-purpose coding agent harness can be made ready-to-run out of the box while remaining fully extensible
-  <sub>★ 31.7k · Python · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 31.8k · Python · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/langchain-ai/deepagents.git`</sub>
 - **[grok-build](https://github.com/xai-org/grok-build)** — SpaceXAI's open-source terminal coding agent harness: a Rust-based fullscreen TUI with an extensible tool runtime, MCP/skills/hooks support, and headless/embedded modes via ACP. A useful first-party counterpoint to Claude Code and Codex CLI for studying how a new model provider structures the loop, checkpoints workspace state, and exposes the same harness through interactive and scripted surfaces
   <sub>★ 28.1k · Rust · Apache-2.0 · source · pushed 2026-09-29 · Win · WSL2? · macOS · Linux</sub>
@@ -1572,7 +1572,7 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
   <sub>★ 1.4k · Python · Apache-2.0 · clone · pushed 2026-06-03 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/ZJU-REAL/ClawGUI.git`</sub>
 - **[dao-code](https://github.com/tigicion/dao-code)** — DeepSeek-V4 terminal coding agent harness that treats prefix-cache economics as a first-class design constraint: byte-stable system prompts, cache-reusing forks for reflection and memory, and a self-verifying cross-session memory layer keep real SWE-bench-style tasks at ~95.8% cache hit and ~30× cheaper than Claude Opus. A concrete demonstration that harness-level cache engineering can substitute
-  <sub>★ 788 · TypeScript · MIT · npm · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 788 · TypeScript · MIT · npm · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm i -g dao-code # global install, command name dao`</sub>
 - **[mu](https://github.com/qybaihe/mu)** — Open-source coding agent harness built on pi that moves routine loop decisions into a "judgment kernel": a small, fast judge model answers bounded questions at 40 decision points, covering which tool output enters the context, command risk and permission approvals, prompt injection in web pages and MCP output, and whether "done" was verified. Worth studying as a concrete design for delegating loop
   <sub>★ 627 · TypeScript · MIT · npm · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>

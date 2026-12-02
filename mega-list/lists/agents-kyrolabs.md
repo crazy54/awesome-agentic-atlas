@@ -56,7 +56,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 43k · Rust · GPL-3.0 · psh · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/tinyhumansai/openhuman/main/scripts/install.ps1 | iex`</sub>
 - **[AgentScope](https://github.com/agentscope-ai/agentscope)** — Start building LLM-empowered multi-agent applications in an easier way
-  <sub>★ 37k · Python · Apache-2.0 · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 37.1k · Python · Apache-2.0 · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/agentscope-ai/agentscope.git`</sub>
 - **[smolagents](https://github.com/huggingface/smolagents)** — Open-source Python library designed to make it extremely easy to build and run agents using just a few lines of code
   <sub>★ 30.6k · Python · Apache-2.0 · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -203,7 +203,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 240 · TypeScript · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @lobu/cli@latest connect claude-code`</sub>
 - **[Ailoy](https://github.com/brekkylab/ailoy)** — A comprehensive framework for building AI agents that run anywhere, with full local-AI and WASM support
-  <sub>★ 238 · Rust · Apache-2.0 · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 239 · Rust · Apache-2.0 · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install ailoy-py`</sub>
 - **[Pilot Protocol](https://github.com/pilot-protocol/pilotprotocol)** — An overlay network stack that gives AI agents virtual addresses, encrypted UDP tunnels, NAT traversal, and mutual trust. Zero dependencies, written in Go
   <sub>★ 152 · Go · AGPL-3.0 · pip · pushed 2026-12-01 · Win? · WSL2? · macOS · Linux · Docker</sub>
@@ -233,7 +233,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 230.6k · TypeScript · MIT · npm · pushed 2026-12-02 · macOS · Linux</sub>
   <sub>`npm i -g @opencode/cli@latest # or bun/pnpm/yarn`</sub>
 - **[Paperclip](https://github.com/paperclipai/paperclip)** — Open-source platform to run coding agents as managed workers with tasks, approvals, budgets, and workspaces
-  <sub>★ 118.8k · TypeScript · MIT · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 118.9k · TypeScript · MIT · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx paperclipai@latest onboard --yes`</sub>
 - **[OpenHands](https://github.com/OpenHands/OpenHands)** — OpenHands: Code Less, Make More. (formerly OpenDevin), a platform for software development agents powered by AI
   <sub>★ 94.7k · TypeScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
@@ -257,7 +257,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 20.9k · Python · MIT · source · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/SWE-agent/SWE-agent.git`</sub>
 - **[DB GPT](https://github.com/eosphoros-ai/DB-GPT)** — Interact your data and environment using the local GPT, no data leaks, 100% privately, 100% security
-  <sub>★ 20.4k · Python · MIT · pip · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 20.4k · Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install dbgpt-app`</sub>
 - **[Devika](https://github.com/stitionai/devika)** — Devika is an Agentic AI Software Engineer that can understand high-level human instructions, break them down into steps, research relevant information, and write code to achieve the given objective
   <sub>★ 19.5k · Python · MIT · clone · pushed 2025-09-25 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -278,7 +278,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 6.4k · Python · MIT · psh · pushed 2026-12-01 · Win · WSL2 · macOS? · Linux?</sub>
   <sub>`irm https://raw.githubusercontent.com/Q00/ouroboros/main/scripts/install.ps1 | iex`</sub>
 - **[Oh My Hermes](https://github.com/rlaope/oh-my-hermes)** — Workflow plugin for Hermes Agent adding specialist skills, project memory, and task-specific model and reasoning routing
-  <sub>★ 6.2k · Python · MIT · npm · pushed 2026-12-02 · macOS</sub>
+  <sub>★ 6.3k · Python · MIT · npm · pushed 2026-12-02 · macOS</sub>
   <sub>`npm install -g oh-my-hermes`</sub>
 - **[Vision agent](https://github.com/landing-ai/vision-agent)** — Vision Agent is a library that helps you utilize agent frameworks to generate code to solve your vision task
   <sub>★ 5.3k · Python · Apache-2.0 · pip · pushed 2026-01-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -350,7 +350,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 884 · Python · Apache-2.0 · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install prismor`</sub>
 - **[CodeAF](https://github.com/Agent-Field/CodeAF)** — Open-source software factory for coding with open models, written in Go. Work is split into tasks that run in parallel in separate copies of the repo, get checked, and merge when they pass; one window covers every project
-  <sub>★ 881 · Go · Apache-2.0 · script · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 882 · Go · Apache-2.0 · script · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://agentfield.ai/get/codeaf | bash`</sub>
 - **[MicroAgent](https://github.com/aymenfurter/microagents)** — Agents Capable of Self-Editing Their Prompts / Python Code
   <sub>★ 820 · Python · MIT · clone · pushed 2024-03-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -392,7 +392,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 472 · TypeScript · MIT · winget · pushed 2026-12-02 · Win · WSL2 · macOS · Linux</sub>
   <sub>`winget install openwong2kim.wmux # or: choco install wmux`</sub>
 - **[Agent Standup](https://github.com/Atoll92/agent-standup)** — Open-source viewer that shows the Claude Code, Codex and Mistral Vibe sessions on a computer, sub-agents included, as a live animated team call: who is working, who is stuck on a long command, who waits on another agent, who needs you. Reads only the session files the agents already write; VS Code extension, CLI and desktop app
-  <sub>★ 462 · HTML · MIT · npm · pushed 2026-12-02 · WSL2 · macOS? · Linux</sub>
+  <sub>★ 463 · HTML · MIT · npm · pushed 2026-12-02 · WSL2 · macOS? · Linux</sub>
   <sub>`npm i -g @double_geste/agent-standup`</sub>
 - **[AgentRun](https://github.com/tjmlabs/AgentRun)** — The easiest, and fastest way to run AI-generated Python code safely
   <sub>★ 385 · Python · Apache-2.0 · pip · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -410,7 +410,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 287 · Rust · Apache-2.0 · source · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/tribgames/mixdog.git`</sub>
 - **[Orbi](https://github.com/orbi-build/orbi)** — Self-hosted autonomous coding agent that takes a labelled GitHub Issue through implementation, an independent review session, merge of the exact reviewed head, and a tagged release
-  <sub>★ 263 · Python · AGPL-3.0 · uv · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 263 · Python · AGPL-3.0 · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install orbi-cli`</sub>
 - **[Alysis Code](https://github.com/AlysisAi/AlysisCode)** — Open-source, model-agnostic agent for coding and everyday computer work with sandboxed shell, MCP, skills and scheduled tasks
   <sub>★ 238 · Python · Apache-2.0 · psh · pushed 2026-11-28 · macOS</sub>
@@ -479,7 +479,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 6.4k · Python · Apache-2.0 · psh · pushed 2026-12-02 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`irm https://raven.evermind.ai/install.ps1 | iex`</sub>
 - **[OpenAgent](https://github.com/the-open-agent/openagent)** — Next-generation personal AI assistant powered by LLM, RAG and agent loops. Supports computer-use, browser-use, coding agent, 30+ model providers, visual workflow builder, and MCP tools. Self-hostable with admin dashboard
-  <sub>★ 5.8k · Go · Apache-2.0 · psh · pushed 2026-11-06 · Win · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 5.8k · Go · Apache-2.0 · psh · pushed 2026-12-02 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/the-open-agent/openagent/master/scripts/install.ps1 | iex`</sub>
 - **[RasaGPT](https://github.com/paulpierre/RasaGPT)** — RasaGPT is the first headless LLM chatbot platform built on top of Rasa and Langchain
   <sub>★ 2.5k · Python · MIT · clone · pushed 2025-11-12 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -494,10 +494,10 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 1k · Python · MIT · pip · pushed 2026-10-10 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`pip install agent-ix`</sub>
 - **[AgenticOS](https://github.com/vstorm-co/agenticos)** — Open-source, self-hosted workspace for company AI agents, built on Pydantic AI, with budgets, approvals and an audit log
-  <sub>★ 956 · Python · Apache-2.0 · brew · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 957 · Python · Apache-2.0 · brew · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install --cask vstorm-co/agenticos/agenticos`</sub>
 - **[kwant](https://github.com/alexsergivan/kwant)** — Open-source self-hosted team of AI bots in one Rust binary — spaces, @mention handoffs, routines, approvals, any model including local. Alternative to Grok Bot, Claude Duet and OpenAI dots
-  <sub>★ 699 · Rust · AGPL-3.0 · script · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 700 · Rust · AGPL-3.0 · script · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://kwant.si/install.sh | sh`</sub>
 - **[LLama Cpp Agent](https://github.com/Maximilian-Winter/llama-cpp-agent)** — The llama-cpp-agent framework is a tool designed for easy interaction with Large Language Models
   <sub>★ 669 · Python · pip · pushed 2026-03-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -527,22 +527,22 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 126 · Python · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add metcalfsolutions/satori`</sub>
 - **[ENZO](https://github.com/theguysudo/ENZO)** — Self-hosted AI workspace that runs entirely on your own provider keys (BYOK) — coding mode with build verification, research, agents, skills and tools (Gmail, Calendar), with a sandboxed runtime for LLM-generated code
-  <sub>★ 124 · TypeScript · Apache-2.0 · docker · pushed 2026-12-01 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 124 · TypeScript · Apache-2.0 · docker · pushed 2026-12-02 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`docker run -d -p 5001:5001 --name enzo \`</sub>
+- **[LIA](https://github.com/jgouviergmail/LIA-Assistant)** — Self-hostable personal AI assistant built with LangGraph, combining email and calendar tools, persistent memory, MCP integration, and human approval flows for actions
+  <sub>★ 83 · Python · AGPL-3.0 · clone · pushed 2026-12-01 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>`git clone https://github.com/jgouviergmail/LIA-Assistant.git`</sub>
 - **[ShibaClaw](https://github.com/RikyZ90/ShibaClaw)** — Self-hosted personal AI agent with a built-in WebUI, persistent memory, MCP tools, sub-agent delegation, scheduled automations, and support for local or cloud models
   <sub>★ 83 · Python · Apache-2.0 · psh · pushed 2026-11-30 · Win · WSL2? · macOS? · Linux · Docker</sub>
   <sub>`irm https://github.com/RikyZ90/ShibaClaw/releases/latest/download/install.ps1 | iex`</sub>
-- **[LIA](https://github.com/jgouviergmail/LIA-Assistant)** — Self-hostable personal AI assistant built with LangGraph, combining email and calendar tools, persistent memory, MCP integration, and human approval flows for actions
-  <sub>★ 82 · Python · AGPL-3.0 · clone · pushed 2026-12-01 · Win? · WSL2 · Linux · Docker</sub>
-  <sub>`git clone https://github.com/jgouviergmail/LIA-Assistant.git`</sub>
 
 ## Automation
 
 - **[Firecrawl](https://github.com/firecrawl/firecrawl)** — Web search, scrape and crawl API for AI agents. Turns any website, including JavaScript-heavy pages, into clean LLM-ready markdown or structured JSON, with browser actions (click, scroll, type), PDF and DOCX parsing, an MCP server and an autonomous agent endpoint. Open source (AGPL-3.0) and self-hostable
-  <sub>★ 214.9k · TypeScript · AGPL-3.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 215k · TypeScript · AGPL-3.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y firecrawl-cli@latest scrape https://firecrawl.dev`</sub>
 - **[Browser Use](https://github.com/browser-use/browser-use)** — Open-source Python library that lets LLM agents control a browser to navigate, click, type and extract data, on local Chrome or Browser Use cloud browsers
-  <sub>★ 122.5k · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 122.6k · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install browser-use==1.0.11`</sub>
 - **[Agno](https://github.com/agno-agi/agno)** — Build, run, and manage agent platforms
   <sub>★ 43.4k · Python · Apache-2.0 · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
@@ -551,7 +551,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 23.6k · Python · AGPL-3.0 · pip · pushed 2026-12-02 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`pip install "skyvern[server]"`</sub>
 - **[Nanobrowser](https://github.com/nanobrowser/nanobrowser)** — Open-source Chrome/Edge extension where an AI agent completes web tasks in your real, logged-in browser from a side panel; runs several tasks side by side, asks before submitting or deleting anything, and works with cloud or local models
-  <sub>★ 14.5k · TypeScript · Apache-2.0 · clone · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 14.4k · TypeScript · Apache-2.0 · clone · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/nanobrowser/nanobrowser.git`</sub>
 - **[XAgent](https://github.com/OpenBMB/XAgent)** — An Autonomous LLM Agent for Complex Task Solving
   <sub>★ 8.5k · Python · Apache-2.0 · source · pushed 2026-07-31 · WSL2 · Linux · Docker</sub>
@@ -599,7 +599,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 969 · Python · MIT · source · pushed 2024-09-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mikekelly/AgentK.git`</sub>
 - **[LazyMind](https://github.com/LazyAGI/LazyMind)** — Open-source AI Skill Runtime combining reusable knowledge, executable skills, and observable workflows with human review checkpoints and editable artifacts for multi-step tasks
-  <sub>★ 960 · Go · Apache-2.0 · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 962 · Go · Apache-2.0 · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/LazyAGI/LazyMind.git`</sub>
 - **[Giselle](https://github.com/giselles-ai/giselle)** — Giselle is an agentic workflow builder that empowers you to create AI-driven solutions with ease
   <sub>★ 561 · TypeScript · Apache-2.0 · clone · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -608,10 +608,10 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 474 · Python · MIT · uv · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install llamactl`</sub>
 - **[Buddy](https://github.com/ghorbelhamdi/buddy-android)** — Android AI assistant in a floating bubble that lets Claude Code, Codex, OpenCode, Antigravity or Grok read the screen, tap and type on the phone, with approval cards for risky actions. No root, adb or PC
-  <sub>★ 366 · Java · Apache-2.0 · source · pushed 2026-12-01 · WSL2? · Linux?</sub>
+  <sub>★ 367 · Java · Apache-2.0 · source · pushed 2026-12-01 · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/ghorbelhamdi/buddy-android.git`</sub>
 - **[socai](https://github.com/socai-io/socai)** — Open-source browser-use agent for social-media research that reuses a signed-in Chrome session to search and read posts and comments, capture media, and return structured evidence through CLI, TUI, or Desktop
-  <sub>★ 263 · Rust · Apache-2.0 · script · pushed 2026-11-27 · Win? · WSL2 · macOS · Linux</sub>
+  <sub>★ 263 · Rust · Apache-2.0 · script · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://socai-downloads.oss-cn-hangzhou.aliyuncs.com/releases/latest/install.sh | sh`</sub>
 - **[FSB (Full Self Browsing)](https://github.com/fullselfbrowsing/FSB)** — Open-source Chrome extension and MCP server that lets MCP clients such as Claude Code, Codex, and Cursor drive your signed-in Chromium browser by reading the live DOM, with per-agent tab routing and a credential vault the model never sees
   <sub>★ 205 · JavaScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -677,7 +677,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 162 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y -p mnemosy-ai@next mnemosy mcp --db ${CLAUDE_PROJECT_DIR}/.mnemosyne/memory.sqlite --workspace default --agent claude-code`</sub>
 - **[pond](https://github.com/tenequm/pond)** — Lossless storage and search for AI agent sessions across every agentic client
-  <sub>★ 111 · Rust · Apache-2.0 · scoop · pushed 2026-12-02 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 112 · Rust · Apache-2.0 · scoop · pushed 2026-12-02 · Win · WSL2 · macOS · Linux</sub>
   <sub>`scoop bucket add tenequm https://github.com/tenequm/scoop-bucket # Windows scoop install tenequm/pond`</sub>
 
 ## Research
@@ -737,7 +737,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 7.7k · TypeScript · MIT · source · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/mnfst/llm-gateway.git`</sub>
 - **[Latitude](https://github.com/latitude-dev/latitude-llm)** — Open-source LLM observability and evaluation platform for AI agents. Traces agent runs, clusters production failures into issues, and auto-generates evals from real-world failures. Built on OpenTelemetry, self-hostable
-  <sub>★ 4.8k · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 4.8k · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @latitude-data/claude-code-telemetry install`</sub>
 - **[EvoAgentX](https://github.com/ANative-Lab/EvoAgentX)** — EvoAgentX is building a Self-Evolving Ecosystem of AI Agents, it will give you automated framework for evaluating and evolving agentic workflows
   <sub>★ 3.5k · Python · pip · pushed 2026-10-31 · Win? · WSL2? · macOS? · Linux?</sub>

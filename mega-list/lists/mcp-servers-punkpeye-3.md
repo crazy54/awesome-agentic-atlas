@@ -240,7 +240,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y agentdocs-mcp@latest # or: npm cache clean --force`</sub>
 - **[JAAvila-Of/vivac](https://github.com/JAAvila-Of/vivac)** — A provenance tree for coding agents: every node records the node it was born from, so the agent can ask why the work is where it is. A session brief with the standing decisions and what not to touch, a close that refuses over open work, and decisions kept with the alternatives they rejected. Local JSON-lines file, no telemetry
-  <sub>★ 1 · Rust · Apache-2.0 · cargo · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · Rust · Apache-2.0 · cargo · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`cargo install vivac`</sub>
 - **[jackjin1997/markindex](https://github.com/jackjin1997/markindex)** — Vectorless, structure-first retrieval over large Markdown libraries: walk library, folder, document and section trees, read original text with line numbers for citations, and fall back to mixed Chinese/English BM25 search. Five read-only tools, no embeddings, no API key
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -626,7 +626,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>TypeScript · MIT · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Guitarmaniac24/getabrain-mcp-server.git`</sub>
 - **[herbertkokholm/cite-caddy](https://github.com/herbertkokholm/cite-caddy)** — Read and write a Zotero library: items, collections, tags, attachments, notes and bibliography export, with multi-tenant sign-in using your own Zotero API key
-  <sub>Python · MIT · source · pushed 2026-12-01 · WSL2 · Linux · Docker</sub>
+  <sub>Python · MIT · source · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/herbertkokholm/cite-caddy.git`</sub>
 - **[joelgombin/andre-mcp](https://github.com/joelgombin/andre-mcp)** — French election results since 1999 at polling-station level, with INSEE data, elected officials and boundaries: maps, vote-reserve analysis and read-only SQL
   <sub>Python · MIT · docker · pushed 2026-11-09 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -899,7 +899,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 405 · Python · MIT · source · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/polygon-io/mcp_polygon.git`</sub>
 - **[XeroAPI/xero-mcp-server](https://github.com/XeroAPI/xero-mcp-server)** — Access Xero's accounting and business features via its API
-  <sub>★ 398 · TypeScript · MIT · source · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 399 · TypeScript · MIT · source · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/XeroAPI/xero-mcp-server.git`</sub>
 - **[mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server)** — Blockchain services for many EVM networks: native tokens, ERC-20, NFTs, smart contracts, transactions and ENS resolution
   <sub>★ 381 · TypeScript · MIT · npx · pushed 2026-10-03 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -944,7 +944,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 131 · JavaScript · MIT · clone · pushed 2025-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kukapay/crypto-indicators-mcp.git`</sub>
 - **[coinpaprika/dexpaprika-mcp](https://github.com/coinpaprika/dexpaprika-mcp)** — DexPaprika API access: real-time DEX token prices, liquidity pool data and historical OHLCV across many chains
-  <sub>★ 120 · JavaScript · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 120 · JavaScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g dexpaprika-mcp`</sub>
 - **[HuggingAGI/mcp-baostock-server](https://github.com/HuggingAGI/mcp-baostock-server)** — Access and analyze Chinese stock market data via baostock
   <sub>★ 118 · Python · source · pushed 2026-03-22 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1325,7 +1325,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6 · TypeScript · MIT · clone · pushed 2026-09-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Liquidiction/liquidiction-mcp.git`</sub>
 - **[mathbeal/avenir-mcp](https://github.com/mathbeal/avenir-mcp)** — Unofficial MCP server for YNAB: budgets, spending trends, category suggestions, reconciliation and cash-flow forecasts. Read-only by default; every write is previewed, confirmed and undoable
-  <sub>★ 6 · Python · MIT · clone · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6 · Python · MIT · clone · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mathbeal/avenir-mcp`</sub>
 - **[partymola/monzo-mcp](https://github.com/partymola/monzo-mcp)** — Read-only access to the UK Monzo banking API with a local SQLite transaction cache, full-text search and spending analysis by category
   <sub>★ 6 · Python · GPL-3.0 · docker · pushed 2026-11-23 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -1574,7 +1574,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3 · TypeScript · MIT · source · pushed 2026-10-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/seaworthy-io/seaworthy-mcp.git`</sub>
 - **[subsquid-labs/portal-mcp-server](https://github.com/subsquid-labs/portal-mcp-server)** — Query onchain data across EVM, Solana, Bitcoin, Substrate and Hyperliquid via the SQD Portal API
-  <sub>★ 3 · TypeScript · MIT · source · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3 · TypeScript · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/subsquid-labs/portal-mcp-server.git`</sub>
 - **[TradeRouter/trade-router-mcp](https://github.com/TradeRouter/trade-router-mcp)** — Non-custodial Solana trading engine: swaps, limit, trailing, TWAP and DCA orders across Raydium, PumpSwap, Orca and Meteora with Jito MEV protection
   <sub>★ 3 · JavaScript · MIT · npx · pushed 2026-04-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1892,7 +1892,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · HTML · MIT · pip · pushed 2026-04-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install solana-mcp-server`</sub>
 - **[hey-research-lab/hey-research-open](https://github.com/hey-research-lab/hey-research-open)** — Builder research for Robinhood Chain (chain 4663): which projects are still being built, what they shipped with the public source for every ship, who deployed a contract, and what changed. Read-only; hosted at https://heyresearch.xyz/mcp or npx -y @hey-research-lab/mcp
-  <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @hey-research-lab/mcp@0.4.0`</sub>
 - **[everstake/mcp](https://github.com/everstake/mcp)** — Everstake non-custodial staking data across many networks: live APY, uptime metrics, rewards calculator, integrations, security and compliance info
   <sub>★ 1 · Go · BSD-3-Clause · docker · pushed 2026-11-20 · WSL2 · Linux · Docker</sub>

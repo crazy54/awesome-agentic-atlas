@@ -54,7 +54,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 21.5k · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install pydantic-ai-pax`</sub>
 - **[Tambo](https://github.com/tambo-ai/tambo)** — React components rendered by AI at runtime
-  <sub>★ 11.2k · TypeScript · MIT · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 11.2k · TypeScript · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tambo-ai/tambo.git`</sub>
 - **[Hive](https://github.com/aden-hive/hive)** — Multi-agent harness aimed at production
   <sub>★ 11.2k · Python · Apache-2.0 · clone · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -66,10 +66,10 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 8k · Python · MIT · source · pushed 2026-06-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/upsonic/upsonic.git`</sub>
 - **[Oh My Hermes](https://github.com/rlaope/oh-my-hermes)** — Harness with optimized tools and memory
-  <sub>★ 6.2k · Python · MIT · npm · pushed 2026-12-02 · macOS</sub>
+  <sub>★ 6.3k · Python · MIT · npm · pushed 2026-12-02 · macOS</sub>
   <sub>`npm install -g oh-my-hermes`</sub>
 - **[OpenAgent](https://github.com/the-open-agent/openagent)** — Personal assistant built on LLM, RAG and agent loops
-  <sub>★ 5.8k · Go · Apache-2.0 · psh · pushed 2026-11-06 · Win · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 5.8k · Go · Apache-2.0 · psh · pushed 2026-12-02 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/the-open-agent/openagent/master/scripts/install.ps1 | iex`</sub>
 - **[AG2](https://github.com/ag2ai/ag2)** — Community fork of AutoGen, now an AgentOS
   <sub>★ 5.1k · Python · Apache-2.0 · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -261,7 +261,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 2.7k · Go · Apache-2.0 · script · pushed 2026-11-27 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://agentfield.ai/install.sh | bash`</sub>
 - **[openma](https://github.com/openma-ai/open-managed-agents)** — Self-hosted Managed Agents API implementation
-  <sub>★ 378 · TypeScript · Apache-2.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 378 · TypeScript · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add openma-ai/open-managed-agents --skill deploy-openma`</sub>
 
 ## Memory &amp; Context
@@ -321,7 +321,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 1.3k · Python · AGPL-3.0 · script · pushed 2026-11-22 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://portal.dark-moon.org/deploy | bash -s -- aws --license <KEY> --api-key <LLM_KEY>`</sub>
 - **[RAI](https://github.com/RobotecAI/rai)** — Agent framework for robotics, built on ROS 2
-  <sub>★ 625 · Python · Apache-2.0 · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 626 · Python · Apache-2.0 · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/RobotecAI/rai.git`</sub>
 - **[CleverBee](https://github.com/SureScaleAI/cleverbee)** — Deep research agent that browses with Playwright
   <sub>★ 301 · Python · AGPL-3.0 · clone · pushed 2026-01-31 · Win? · WSL2 · macOS? · Linux?</sub>
@@ -387,7 +387,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 73 · Python · Apache-2.0 · pip · pushed 2026-06-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install agent-opt`</sub>
 - **[AVP](https://github.com/VectorArc/avp-python)** — Transfers KV-cache between agents, not text
-  <sub>★ 29 · Python · Apache-2.0 · pip · pushed 2026-04-26 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 30 · Python · Apache-2.0 · pip · pushed 2026-04-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install avp[hf]`</sub>
 
 

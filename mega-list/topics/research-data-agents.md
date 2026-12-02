@@ -2,7 +2,7 @@
 
 Agents pointed at literature, the web and datasets: deep research, analysis, business intelligence and science.
 
-**41 projects** · 40 with stars to rank by · 217,684 combined stars
+**41 projects** · 40 with stars to rank by · 217,694 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=research-data-agents)
 
@@ -34,7 +34,7 @@ Agents pointed at literature, the web and datasets: deep research, analysis, bus
 | 15 | **[OpenRaiser/NanoResearch](https://github.com/OpenRaiser/NanoResearch)**<br><sub>OpenRaiser/NanoResearch</sub> | 1.3k | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/OpenRaiser/NanoResearch.git` | End-to-end autonomous research engine that plans experiments, generates code, runs jobs locally or on SLURM, analyzes real results, and writes papers grounded in those outputs |
 | 16 | **[OpenLAIR/dr-claw](https://github.com/OpenLAIR/dr-claw)**<br><sub>OpenLAIR/dr-claw</sub> | 1.2k | 1 | <sub>Claude Code, Claude / Anthropic</sub> | <sub>macOS</sub> | `npm install -g dr-claw` | Open-source research workspace with sequential idea-to-paper pipelines and integrated autoresearch tool packs |
 | 17 | **[Human-Agent-Society/CORAL](https://github.com/Human-Agent-Society/CORAL)**<br><sub>Human-Agent-Society/CORAL</sub> | 1.2k | 1 | <sub>Claude Code, Claude / Anthropic, opencode, Codex / OpenAI</sub> | <sub>WSL2 · macOS · Linux</sub> | `curl -fsSL https://raw.githubusercontent.com/Human-Agent-Society/CORAL/main/install.sh \| sh` | CORAL: Autonomous multi-agent evolution for open-ended discovery (arXiv:2604.01658). Long-running agents with shared persistent memory, asynchronous execution, and heartbeat-based… |
-| 18 | **[ChemCrow](https://github.com/ur-whitelab/chemcrow-public)**<br><sub>ur-whitelab/chemcrow-public</sub> | 971 | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `pip install chemcrow` | Chemcrow |
+| 18 | **[ChemCrow](https://github.com/ur-whitelab/chemcrow-public)**<br><sub>ur-whitelab/chemcrow-public</sub> | 972 | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `pip install chemcrow` | Chemcrow |
 | 19 | **[BambooAI](https://github.com/pgalko/BambooAI)**<br><sub>pgalko/BambooAI</sub> | 856 | 1 | <sub>Local / Ollama</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `pip install bambooai` | AI-powered data analysis workbench built for transparency, reproducibility and user control. Inspect the code and evidence behind results, verify calculations through replay, and… |
 | 20 | **[data-to-paper](https://github.com/Technion-Kishony-lab/data-to-paper)**<br><sub>Technion-Kishony-lab/data-to-paper</sub> | 836 | 3 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install data-to-paper` | data-to-paper: AI-driven research from data to human-verifiable research papers. github |
 | 21 | **[AI Research Skills](https://github.com/WenyuChiou/ai-research-skills)**<br><sub>WenyuChiou/ai-research-skills</sub> | 712 | 1 | <sub>Claude Code, Claude / Anthropic, Codex / OpenAI, Gemini / Google, Cursor</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install research-hub-pipeline # >=1.3.0 for `open` (upgrade with -U if already installed)` | by Wenyu Chiou - A catalog of 15 Claude Code skills mapped to 8 research-workflow stages (literature → gap analysis → design → drafting → reviewer response), where each stage emit… |

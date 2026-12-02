@@ -147,7 +147,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 21.8k · Jupyter Notebook · MIT · pip · pushed 2026-05-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install guidance`</sub>
 - **[DB-GPT](https://github.com/eosphoros-ai/DB-GPT)** — DB-GPT revolutionizes database interactions using private LLM technology, enabling streamlined AI-native data app development with multi-model management, Text2SQL optimization, and fine-tuning, facilitating enterprises and developers to create bespoke applications in the Data 3.0 era github | github profile
-  <sub>★ 20.4k · Python · MIT · pip · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 20.4k · Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install dbgpt-app`</sub>
 - **[Devika](https://github.com/stitionai/devika)** — Devika is an open-source AI software engineer designed to understand and execute high-level coding tasks by researching, planning, and writing code, aiming to be a competitive alternative to Cognition AI's Devin github | demo | discord
   <sub>★ 19.5k · Python · MIT · clone · pushed 2025-09-25 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -930,7 +930,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 38.3k · Python · AGPL-3.0 · source · pushed 2026-08-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/khoj-ai/khoj.git`</sub>
 - **[AgentScope](https://github.com/agentscope-ai/agentscope)** — Start building LLM-empowered multi-agent applications in an easier way. github
-  <sub>★ 37k · Python · Apache-2.0 · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 37.1k · Python · Apache-2.0 · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/modelscope/agentscope.git`</sub>
 - **[OpenAI Swarm](https://github.com/openai/swarm)** — Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team
   <sub>★ 22.2k · Python · MIT · pip · pushed 2026-04-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1395,7 +1395,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 12.5k · Python · Apache-2.0 · clone · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/dataelement/bisheng.git`</sub>
 - **[Mlx-Vlm](https://github.com/Neywa-Labs/mlx-vlm)** — MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX
-  <sub>★ 6k · Python · MIT · pip · pushed 2026-12-01 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 6k · Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`pip install -U mlx-vlm`</sub>
 - **[Codegen](https://github.com/salesforce/CodeGen)** — CodeGen is a family of open-source model for program synthesis. Trained on TPU-v4. Competitive with OpenAI Codex
   <sub>★ 5.2k · Python · Apache-2.0 · source · pushed 2026-06-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1836,8 +1836,8 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 18 · Python · Apache-2.0 · source · pushed 2023-05-22 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/montvieux/plark_ai_public.git`</sub>
 - **[Adtestpro](https://github.com/AnanyaP-WDW/AdTestPro)** — Open Source Tool To Preemptively Test Ad Creatives Against Synthetic Target Audiences
-  <sub>★ 17 · Python · source · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
-  <sub>`git clone https://github.com/AnanyaP-WDW/AdTestPro.git`</sub>
+  <sub>★ 17 · Python · docker · pushed 2026-12-02 · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>`docker run -d --name adtestpro \`</sub>
 - **[Backtesteragent](https://github.com/The-Swarm-Corporation/BackTesterAgent)** — An enterprise-grade AI-powered backtesting framework built on the Swarms framework for automated trading strategy validation and optimiza…
   <sub>★ 16 · Python · MIT · pip · pushed 2025-10-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip3 install -U backtester-agent`</sub>

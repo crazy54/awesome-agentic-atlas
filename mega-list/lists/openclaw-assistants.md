@@ -85,7 +85,7 @@ Curated by **[machinae/awesome-claws](https://github.com/machinae/awesome-claws)
   <sub>★ 286 · Python · MIT · pipx · pushed 2026-09-22 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`pipx install "git+https://github.com/princezuda/safestclaw.git#egg=safestclaw[ml]"`</sub>
 - **[subzeroclaw](https://github.com/genlayerlabs/subzeroclaw)** — C - A skill-driven agentic daemon for edge hardware
-  <sub>★ 140 · C · MIT · clone · pushed 2026-11-29 · WSL2? · Linux?</sub>
+  <sub>★ 140 · C · MIT · clone · pushed 2026-12-02 · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/genlayerlabs/subzeroclaw`</sub>
 - **[SupaClaw](https://github.com/vincenzodomina/supaclaw)** — Typescript - Built entirely on Supabase built-in features. Use within your Supabase account or fully self-host
   <sub>★ 61 · TypeScript · MIT · source · pushed 2026-03-15 · Win? · WSL2? · macOS? · Linux?</sub>

@@ -2,7 +2,7 @@
 
 Capability bundles an agent loads on demand — SKILL.md packages, subagents, slash commands, and the directories that collect them.
 
-**1,676 projects** · 1,505 with stars to rank by · 8,229,162 combined stars
+**1,676 projects** · 1,505 with stars to rank by · 8,231,817 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills)
 

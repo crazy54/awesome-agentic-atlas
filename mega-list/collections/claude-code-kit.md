@@ -4,7 +4,7 @@
 
 Claude Code is the harness the largest single share of this atlas is built for. Installing it is ten seconds; the next hour is the part nobody writes down. These seven cover the format skills come in, three bundles worth reading before writing your own, the two things that make long sessions cheaper, and where to look when you want more. Every project here targets Claude Code, and the build checks that too.
 
-7 picks · 1,092,060 combined stars · snapshot 2026-11-29
+7 picks · 1,097,793 combined stars · snapshot 2026-12-02
 
 [Open all 7 in the atlas](https://aaa.jeremyfhall.com/#list=anthropics/skills,obra/superpowers,multica-ai/andrej-karpathy-skills,addyosmani/agent-skills,JuliusBrussee/caveman,ccusage/ccusage,hesreallyhim/awesome-claude-code) — from there you can save them to your own projects or export the set as Markdown, HTML or a PDF.
 
@@ -24,7 +24,7 @@ Anthropic's own repository for Agent Skills: the SKILL.md format, a template and
 git clone https://github.com/anthropics/skills.git
 ```
 
-**202,125** stars · 7 of 39 lists · Python · no licence stated · pushed 2026-11-16
+**203,493** stars · 7 of 39 lists · Python · no licence stated · pushed 2026-12-01
 
 Platforms: Win L WSL L mac L Lin L Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -44,7 +44,7 @@ Core software-engineering competencies covering most of the SDLC, well organised
 git clone https://github.com/obra/superpowers.git
 ```
 
-**329,478** stars · 8 of 39 lists · Shell · MIT · pushed 2026-11-28
+**331,052** stars · 8 of 39 lists · Shell · MIT · pushed 2026-11-28
 
 Platforms: Win N WSL N mac N Lin N Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -64,7 +64,7 @@ A drop-in CLAUDE.md distilling four behavioural guidelines, derived from Andrej 
 git clone https://github.com/multica-ai/andrej-karpathy-skills.git
 ```
 
-**236,980** stars · 3 of 39 lists · language not detected · no licence stated · pushed 2026-04-20
+**237,971** stars · 3 of 39 lists · language not detected · no licence stated · pushed 2026-04-20
 
 Platforms: Win N WSL N mac N Lin N Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -84,7 +84,7 @@ Production-grade engineering skills, and portable: it also targets MCP, Codex an
 npx skills add addyosmani/agent-skills # install all 26 skills
 ```
 
-**121,168** stars · 4 of 39 lists · JavaScript · MIT · pushed 2026-11-24
+**121,978** stars · 4 of 39 lists · JavaScript · MIT · pushed 2026-11-24
 
 Platforms: Win L WSL L mac L Lin L Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -101,10 +101,10 @@ Conserves tokens by shortening what the agent says back to you. It reads like a 
 > by Julius Brussee - A plugin that conserves message tokens by communicating in fragmented "caveman speak" - sort of a clever form of compression. Now accompanied by a whole caveman ecosystem including a memory system, caveman spec kit, and a caveman agent
 
 ```sh
-irm https://raw.githubusercontent.com/JuliusBrussee/caveman/v5.0.0/install.ps1 | iex
+irm https://raw.githubusercontent.com/JuliusBrussee/caveman/v5.1.0/install.ps1 | iex
 ```
 
-**123,618** stars · 2 of 39 lists · Go · Apache-2.0 · pushed 2026-11-29
+**124,368** stars · 2 of 39 lists · Go · Apache-2.0 · pushed 2026-12-01
 
 Platforms: Win Y WSL L mac N Lin L Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -124,7 +124,7 @@ One npx command reports what your Claude Code sessions have actually cost. Zero 
 git clone https://github.com/ccusage/ccusage.git
 ```
 
-**19,654** stars · 4 of 39 lists · Rust · MIT · pushed 2026-11-29
+**19,699** stars · 4 of 39 lists · Rust · MIT · pushed 2026-12-02
 
 Platforms: Win L WSL L mac L Lin L Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -144,7 +144,7 @@ The specialist list for this harness. When the kit above stops being enough, thi
 git clone https://github.com/hesreallyhim/awesome-claude-code.git
 ```
 
-**59,037** stars · 3 of 39 lists · Python · no licence stated · pushed 2026-11-29
+**59,232** stars · 3 of 39 lists · Python · no licence stated · pushed 2026-12-02
 
 Platforms: Win N WSL N mac Y Lin N Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 

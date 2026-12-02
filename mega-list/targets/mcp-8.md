@@ -2,7 +2,7 @@
 
 Speaks the Model Context Protocol — as a server, as a client, or as a gateway between.
 
-**6,780 projects** · 5,711 with stars to rank by · 9,658,261 combined stars
+**6,781 projects** · 5,712 with stars to rank by · 9,670,771 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=mcp)
 

@@ -412,7 +412,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 24.9k · Swift · MIT · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g happy`</sub>
 - **[xintaofei/codeg](https://github.com/spacering-net/codeg)** — Electron-based GUI with project templates and one-click sandboxing
-  <sub>★ 4.8k · Rust · Apache-2.0 · psh · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 4.8k · Rust · Apache-2.0 · psh · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/spacering-net/codeg/main/install.ps1 | iex`</sub>
 - **[Dimillian/CodexMonitor](https://github.com/Dimillian/CodexMonitor)** — Tauri/React/Rust desktop app for orchestrating multiple Codex agents across workspaces. Multi-workspace, Git integration, prompt library
   <sub>★ 4.4k · TypeScript · MIT · source · pushed 2026-03-26 · macOS</sub>
@@ -462,9 +462,9 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 - **[Emanuele-web04/remodex](https://github.com/Emanuele-web04/remodex)** — Local-first iOS app + Mac bridge for remote Codex control. Encrypted sessions, Git integration, App Store available
   <sub>★ 3.4k · Swift · Apache-2.0 · npm · pushed 2026-11-03 · macOS</sub>
   <sub>`npm install -g remodex@latest`</sub>
-- **[K9i-0/ccpocket](https://github.com/K9i-0/ccpocket)** — Access Codex from mobile devices via web UI
-  <sub>★ 1.1k · Dart · MIT · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`npx @ccpocket/bridge@latest`</sub>
+- **[K9i-0/ccpocket](https://github.com/K9i-0/sozoro)** — Access Codex from mobile devices via web UI
+  <sub>★ 1.1k · Dart · MIT · brew · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`brew install --cask cc-pocket`</sub>
 - **[PleasePrompto/ductor](https://github.com/PleasePrompto/ductor)** — Control Claude Code, Codex CLI, and Gemini CLI from Telegram. Live streaming, persistent memory, cron jobs, webhooks, Docker sandboxing
   <sub>★ 467 · Python · MIT · pipx · pushed 2026-07-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install ductor # or: uv tool install ductor`</sub>

@@ -183,7 +183,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 240 · Python · MIT · uv · pushed 2025-05-20 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx mindmap-mcp-server`</sub>
 - **[ozgurcd/gograph](https://github.com/ozgurcd/gograph)** — AST-aware repository graph for Go codebases: struct embeds, public API surfaces, SQL queries and error mapping, giving agents context without grepping
-  <sub>★ 234 · Go · MIT · brew · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 234 · Go · MIT · brew · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install --cask ozgurcd/tap/gograph`</sub>
 - **[Comet-ML/Opik-MCP](https://github.com/comet-ml/opik-mcp)** — Use natural language to explore LLM observability, traces, and monitoring data captured by Opik
   <sub>★ 227 · Python · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -363,7 +363,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 69 · Python · MIT · source · pushed 2026-10-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/paulburgess1357/nvim-mcp.git`</sub>
 - **[jsdelivr/globalping-mcp-server](https://github.com/jsdelivr/globalping-mcp-server)** — Run ping, traceroute, mtr, HTTP and DNS measurements from locations around the world via Globalping
-  <sub>★ 67 · TypeScript · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 67 · TypeScript · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx mcp-remote https://mcp.globalping.dev/sse`</sub>
 - **[PSU3D0/spreadsheet-mcp](https://github.com/PSU3D0/agent-spreadsheet)** — Token-efficient spreadsheet analysis and editing (xlsx/xlsm) with region detection, structured reads, formula and style inspection, forking and recalculation
   <sub>★ 66 · Rust · Apache-2.0 · npm · pushed 2026-11-29 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -450,7 +450,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 44 · Rust · MIT · npm · pushed 2026-04-17 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @ontomics/ontomics`</sub>
 - **[bitrise-io/bitrise-mcp](https://github.com/bitrise-io/bitrise-mcp)** — Bitrise API: app management, build operations, artifact management and more
-  <sub>★ 44 · Go · MIT · source · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 44 · Go · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/bitrise-io/bitrise-mcp.git`</sub>
 - **[hungthai1401/bruno-mcp](https://github.com/hungthai1401/bruno-mcp)** — Interact with the Bruno API client
   <sub>★ 44 · JavaScript · npx · pushed 2026-10-26 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -504,7 +504,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 38 · Go · MIT · go · pushed 2026-03-19 · Win · WSL2? · macOS · Linux</sub>
   <sub>`go install github.com/yikakia/godoc-mcp-server/cmd/godoc-mcp-server@latest`</sub>
 - **[paramount-engineering/roku-dev-studio](https://github.com/paramount-engineering/roku-dev-studio)** — Roku development: ECP device control, automated channel sideloading, BrightScript debugging and real-time log monitoring
-  <sub>★ 37 · TypeScript · MIT · npm · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 37 · TypeScript · MIT · npm · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g roku-dev-studio-remote-server`</sub>
 - **[CodeLogicIncEngineering/codelogic-mcp-server](https://github.com/lineai-intelligence/lineai-mcp-server)** — CodeLogic code dependency analytics, architectural risk analysis and impact assessment
   <sub>★ 37 · Python · MPL-2.0 · source · pushed 2026-10-26 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -660,7 +660,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 22 · TypeScript · MIT · npx · pushed 2025-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @sequa-ai/sequa-mcp@latest https://mcp.sequa.ai/v1/setup-code-assistant`</sub>
 - **[AI-by-design/primitiv](https://github.com/AI-by-design/primitiv)** — Local-first design contract layer: scans Figma, code, Storybook and token files, reconciles conflicts and serves a single source of truth for design rules
-  <sub>★ 21 · TypeScript · npx · pushed 2026-10-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 21 · TypeScript · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @ai-by-design/primitiv init`</sub>
 - **[patchloom/patchloom](https://github.com/patchloom/patchloom)** — Structured file edits for agents: JSON, YAML and TOML by selector, Markdown and AST edits, dry runs and multi-file transactional batches
   <sub>★ 21 · Rust · MIT · scoop · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
@@ -1035,7 +1035,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 5 · JavaScript · MIT · npm · pushed 2026-10-11 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @tomd4vs/prumo # available everywhere on your machine`</sub>
 - **[dcadolph/slop-chop](https://github.com/dcadolph/slop-chop)** — Deterministic linter for AI writing tells. Offline by default, with an optional model pass if you want one
-  <sub>★ 5 · Go · MIT · go · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5 · Go · MIT · go · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`go install github.com/dcadolph/slop-chop@latest`</sub>
 - **[trakshan-mishra/Diffcontext](https://github.com/trakshan-mishra/Diffcontext)** — Static-analysis context compiler for Python repos: selects callers, callees and related functions for a change and packs them into a token budget
   <sub>★ 5 · Python · MIT · pip · pushed 2026-09-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2506,7 +2506,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 358 · Rust · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux</sub>
   <sub>`npx sysknife-setup`</sub>
 - **[AppachiTech/suvadu](https://github.com/AppachiTech/suvadu)** — Read-only access to your local shell history and AI coding agent sessions: search commands, recent failures and risky commands, and see what each agent session changed in git
-  <sub>★ 135 · Rust · MIT · cargo · pushed 2026-11-11 · Win? · WSL2? · macOS · Linux</sub>
+  <sub>★ 136 · Rust · MIT · cargo · pushed 2026-11-11 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`cargo install suvadu`</sub>
 - **[danmartuszewski/hop](https://github.com/danmartuszewski/hop)** — SSH connection manager with a TUI dashboard for discovering, searching and running commands on remote hosts
   <sub>★ 64 · Go · MIT · go · pushed 2026-11-22 · Win? · WSL2? · macOS · Linux · Docker</sub>

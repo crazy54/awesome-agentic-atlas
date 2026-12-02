@@ -2,7 +2,7 @@
 
 Targets Cline or Roo Code.
 
-**124 projects** · 114 with stars to rank by · 302,913 combined stars
+**124 projects** · 114 with stars to rank by · 302,937 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=cline-roo)
 
@@ -35,7 +35,7 @@ Targets Cline or Roo Code.
 | 16 | **[rsc-harness](https://github.com/ericrisco/rsc-harness)**<br><sub>ericrisco/rsc-harness</sub> | 698 | 0 | <sub>Agent Skills</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `npm install -g @ericrisco/rsc` | Your agent invents things because it has no memory, and can't touch your database because it has no arms. rsc is the meta-harness that gives it both, plus the trade to know the jo… |
 | 17 | **[mhfed/vn-law-check](https://github.com/mhfed/vn-law-check)**<br><sub>mhfed/vn-law-check</sub> | 518 | 1 | <sub>Agent Skills</sub> | <sub>WSL2 · macOS · Linux</sub> | `curl -fsSL https://raw.githubusercontent.com/mhfed/vn-law-check/main/install.sh \| bash` | Audit websites and apps against Vietnamese law |
 | 18 | **[token-diet](https://github.com/Kulaxyz/token-diet)**<br><sub>Kulaxyz/token-diet</sub> | 430 | 1 | <sub>Agent Skills</sub> | <sub>WSL2 · macOS · Linux</sub> | `curl -fsSL https://raw.githubusercontent.com/Kulaxyz/token-diet/main/install.sh \| bash` | (480 ⭐) - Always-on token-efficiency skill for Claude Code, Codex, Cursor, Windsurf, and Cline |
-| 19 | **[deepseek-stack](https://github.com/aicodeking/deepseek-stack)**<br><sub>aicodeking/deepseek-stack</sub> | 374 | 0 | <sub>Agent Skills</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add aicodeking/deepseek-stack` | Agent skills that make DeepSeek models plan, verify and ship like frontier models. npx skills add aicodeking/deepseek-stack |
+| 19 | **[deepseek-stack](https://github.com/aicodeking/deepseek-stack)**<br><sub>aicodeking/deepseek-stack</sub> | 375 | 0 | <sub>Agent Skills</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add aicodeking/deepseek-stack` | Agent skills that make DeepSeek models plan, verify and ship like frontier models. npx skills add aicodeking/deepseek-stack |
 | 20 | **[honey-for-devs](https://github.com/Green-PT/honey-for-devs)**<br><sub>Green-PT/honey-for-devs</sub> | 367 | 0 | <sub>Assistants &amp; Domain Agents</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/Green-PT/honey-for-devs.git` | Honey (I Shrunk the AI) by GreenPT: a cross-tool coding skill that cuts AI coding-agent token usage and LLM API costs — write less code, less prose, and denser agent-to-agent hand… |
 | 21 | **[InditexTech/mcp-server-simulator-ios-idb](https://github.com/InditexTech/mcp-server-simulator-ios-idb)**<br><sub>InditexTech/mcp-server-simulator-ios-idb</sub> | 347 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/InditexTech/mcp-server-simulator-ios-idb.git` | Interact with iOS simulators (iPhone, iPad and more) through natural language commands |
 | 22 | **[bloks](https://github.com/hamedgitty/bloks)**<br><sub>hamedgitty/bloks</sub> | 346 | 0 | <sub>Orchestrators &amp; Multi-Agent</sub> | <sub>Win · WSL2? · macOS · Linux · Docker</sub> | `git clone https://github.com/hamedgitty/bloks.git` | A local-first desktop app for running a team of AI agents on Claude Code, Codex, Cursor, Cline and more, on your own computer. |

@@ -2,11 +2,11 @@
 
 Targets Claude or the Anthropic API, whether or not it goes through Claude Code.
 
-**6,062 projects** · 5,461 with stars to rank by · 16,697,591 combined stars
+**6,063 projects** · 5,462 with stars to rank by · 16,701,735 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic)
 
-✨ **24 new to the atlas** in the 12/02/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic&new=1).
+✨ **26 new to the atlas** in the 12/02/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic&new=1).
 
 Page **8** of 8, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](claude-anthropic.md) · [2](claude-anthropic-2.md) · [3](claude-anthropic-3.md) · [4](claude-anthropic-4.md) · [5](claude-anthropic-5.md) · [6](claude-anthropic-6.md) · [7](claude-anthropic-7.md) · **8**.
 
@@ -14,8 +14,9 @@ Page **8** of 8, because this list is longer than the 512 KB GitHub will render 
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 247–601 of 601. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 246–601 of 601. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[harshmaur/apify-youtube-transcript-scraper](https://github.com/harshmaur/apify-youtube-transcript-scraper)** — Source for apify-youtube-transcript-scraper
 - **[hashicorp/new-terraform-provider](https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/new-terraform-provider)** — A collection of Agent skills and Claude Code plugins for HashiCorp products.
 - **[heeded](https://github.com/mmelqadi/heeded)** — Measures AI coding agent rule adherence from Claude Code and Codex CLI session logs: per-rule opportunities, follow rate and 95% interval; a CI threshold flag; offline, no LLM
 - **[helius-labs/helius-skills](https://github.com/helius-labs/core-ai/tree/main/helius-skills)** — Official Helius AI tooling repository

@@ -6527,7 +6527,7 @@
   },
   "elie222/rakazo": {
    "id": 1332781509,
-   "section": "Assistants & Domain Agents",
+   "section": "MCP Servers",
    "since": "2026-10-11"
   },
   "elvisun/newsjack": {
@@ -7369,6 +7369,11 @@
    "id": 1345718310,
    "section": "Agent Skills",
    "since": "2026-11-26"
+  },
+  "heymrun/heym": {
+   "id": 1194340608,
+   "section": "MCP Servers",
+   "since": "2026-12-02"
   },
   "hhyqhh/inno-agent": {
    "id": 1252294823,

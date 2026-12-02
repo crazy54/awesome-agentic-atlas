@@ -1,10 +1,10 @@
 # Windows
 
-Every project across all 39 lists that runs natively on Windows, or is reachable through WSL2 — **11,148** of 12,261 distinct repos, deduplicated to one row per repo.
+Every project across all 39 lists that runs natively on Windows, or is reachable through WSL2 — **11,151** of 12,263 distinct repos, deduplicated to one row per repo.
 
 Native first, then WSL2-only, each block by stars. A Homebrew-only project that ships a Windows build shows its releases page instead of a command that cannot run here.
 
-[← back to the mega list](../README.md) · [7,715 inferred →](windows-inferred.md)
+[← back to the mega list](../README.md) · [7,718 inferred →](windows-inferred.md)
 
 Page **6** of 6, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](windows.md) · [2](windows-2.md) · [3](windows-3.md) · [4](windows-4.md) · [5](windows-5.md) · **6**.
 
@@ -12,10 +12,11 @@ Page **6** of 6, because this list is longer than the 512 KB GitHub will render 
 
 A release asset for this platform, or the README saying so outright.
 
-<sub>Projects 3,359–3,433 of 3,433. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 3,358–3,433 of 3,433. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Support | Language | Install / Run | What it does | Why |
 |--:|---|--:|--:|---|---|---|---|---|
+| 3358 | **[DevDizzle/gammarips-mcp](https://github.com/DevDizzle/gammarips-mcp)**<br><sub>DevDizzle/gammarips-mcp</sub> | — | 1 | WSL2 · Linux · Docker | Python | `docker run --rm -p 8080:8080 --env-file .env gammarips-mcp` | Options-flow data: a curated overnight pool selected on liquidity, per-contract liquidity checks, realized outcome history and exit-rule replay | <sub>install via docker; Docker supported</sub> |
 | 3359 | **[djrobson5/agentmd-mcp](https://github.com/djrobson5/agentmd-mcp)**<br><sub>djrobson5/agentmd-mcp</sub> | — | 1 | WSL2 · Linux · Docker | JavaScript | `docker run -i --rm -e AGENTMD_API_KEY=<your-key> agentmd-mcp` | Convert PDF, DOCX, HTML and URLs to clean, LLM-ready Markdown with tables preserved and boilerplate stripped | <sub>install via docker; Docker supported</sub> |
 | 3360 | **[DmytroRybka/jobctl](https://github.com/DmytroRybka/jobctl-claude)**<br><sub>DmytroRybka/jobctl-claude</sub> | — | 1 | WSL2 · Linux · Docker | JavaScript | `git clone https://github.com/DmytroRybka/jobctl-claude` | Job application tracker: agents record applications, interviews, statuses, salaries and next actions, and humans review them in a dashboard | <sub>install via clone; Docker supported</sub> |
 | 3361 | **[echoloc-ai/echoloc-mcp](https://github.com/echoloc-ai/echoloc-mcp)**<br><sub>echoloc-ai/echoloc-mcp</sub> | — | 1 | WSL2 · Linux · Docker | Python | `docker run -i --rm -e ECHOLOC_API_KEY=YOUR_API_KEY echoloc-mcp` | Company technographics from hiring data: find companies adopting, replacing or evaluating technologies and enrich domains with firmographics and hiring signals | <sub>install via docker; Docker supported</sub> |
@@ -92,9 +93,9 @@ A release asset for this platform, or the README saying so outright.
 | 3432 | **[wp-agent-harness](https://github.com/marcop135/wp-agent-harness)**<br><sub>marcop135/wp-agent-harness</sub> | — | 1 | WSL2 · Linux · Docker | Shell | `git clone https://github.com/marcop135/wp-agent-harness.git` | Disposable local WordPress for Claude Code, Cursor, and Codex via the official MCP Adapter and Abilities API, with one-command reset | <sub>install via clone; Docker supported</sub> |
 | 3433 | **[Zenidp/solinkify-mcp](https://github.com/Zenidp/solinkify-mcp)**<br><sub>Zenidp/solinkify-mcp</sub> | — | 1 | WSL2 · Linux · Docker | TypeScript | `docker run -i --rm solinkify-mcp # starts, tools listed` | Agentic payments on Solana: discover x402-priced endpoints, pay HTTP 402 paywalls in USDC, manage balances and subscriptions, with spending caps and escrow | <sub>install via docker; Docker supported</sub> |
 
-## Inferred (7,715)
+## Inferred (7,718)
 
-No direct statement, but the install route or the language runtime implies it. On its own page so this one stays scannable: **[all 7,715 inferred Windows projects →](windows-inferred.md)**
+No direct statement, but the install route or the language runtime implies it. On its own page so this one stays scannable: **[all 7,718 inferred Windows projects →](windows-inferred.md)**
 
 Page **6** of 6, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](windows.md) · [2](windows-2.md) · [3](windows-3.md) · [4](windows-4.md) · [5](windows-5.md) · **6**.
 

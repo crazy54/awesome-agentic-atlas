@@ -11,7 +11,7 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/anthropics/claude-code"><img src="https://raw.githubusercontent.com/anthropics/claude-code/main/demo.gif" width="260"></a> | <a href="https://github.com/openai/codex"><img src="https://raw.githubusercontent.com/openai/codex/main/.github/codex-cli-splash.png" width="260"></a> | <a href="https://github.com/google-gemini/gemini-cli"><img src="https://raw.githubusercontent.com/google-gemini/gemini-cli/main/docs/assets/gemini-screenshot.png" width="260"></a> |
-| **[anthropics/claude-code](https://github.com/anthropics/claude-code)**<br>★ 157.8k | **[OpenAI Codex CLI](https://github.com/openai/codex)**<br>★ 137.1k | **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>★ 109.5k |
+| **[anthropics/claude-code](https://github.com/anthropics/claude-code)**<br>★ 157.9k | **[OpenAI Codex CLI](https://github.com/openai/codex)**<br>★ 137.1k | **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>★ 109.5k |
 | <a href="https://github.com/OpenHands/OpenHands"><img src="https://assets.openhands.dev/screenshot/automation-preview.png" width="260"></a> | <a href="https://github.com/upstash/context7"><img src="https://raw.githubusercontent.com/upstash/context7/master/public/cover.png?raw=true" width="260"></a> | <a href="https://github.com/PatrickJS/awesome-cursorrules"><img src="https://raw.githubusercontent.com/PatrickJS/awesome-cursorrules/main/LOCKUP_VERTICAL_25D_LIGHT.png" width="260"></a> |
 | **[OpenHands](https://github.com/OpenHands/OpenHands)**<br>★ 94.7k | **[Context7](https://github.com/upstash/context7)**<br>★ 65.8k | **[awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules)**<br>★ 41.2k |
 
@@ -29,7 +29,7 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
 ## Command Line Tools
 
 - **[anthropics/claude-code](https://github.com/anthropics/claude-code)** — Coding agent that understands your codebase, automates tasks, explains code, and manages Git, all via natural language
-  <sub>★ 157.8k · TypeScript · winget · pushed 2026-12-02 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 157.9k · TypeScript · winget · pushed 2026-12-02 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`winget install Anthropic.ClaudeCode`</sub>
 - **[OpenAI Codex CLI](https://github.com/openai/codex)** — OpenAI's coding agent in the terminal with Codex Cloud, IDE extension, and multi-model support
   <sub>★ 137.1k · Rust · Apache-2.0 · npm · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>

@@ -4,14 +4,14 @@ Awesome Agentic Atlas is your guide to all the top Awesome repos for AI.
 
 Curated by **[crazy54/awesome-agentic-atlas](https://github.com/crazy54/awesome-agentic-atlas)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-2,538 entries · 2,538 distinct repos · 10 sections
+2,539 entries · 2,539 distinct repos · 10 sections
 
 [← back to the mega list](../README.md)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/paperclipai/paperclip"><img src="https://opengraph.githubassets.com/1/paperclipai/paperclip" width="260"></a> | <a href="https://github.com/pingdotgg/t3code"><img src="https://opengraph.githubassets.com/1/pingdotgg/t3code" width="260"></a> | <a href="https://github.com/bytedance/deer-flow"><img src="https://github.com/user-attachments/assets/077edef4-d560-41af-bb0d-d0a5f14fcc20" width="260"></a> |
-| **[paperclip](https://github.com/paperclipai/paperclip)**<br>★ 118.8k | **[t3code](https://github.com/pingdotgg/t3code)**<br>★ 86.8k | **[deer-flow](https://github.com/bytedance/deer-flow)**<br>★ 86.1k |
+| **[paperclip](https://github.com/paperclipai/paperclip)**<br>★ 118.9k | **[t3code](https://github.com/pingdotgg/t3code)**<br>★ 86.9k | **[deer-flow](https://github.com/bytedance/deer-flow)**<br>★ 86.1k |
 | <a href="https://github.com/ruvnet/ruflo"><img src="https://opengraph.githubassets.com/1/ruvnet/ruflo" width="260"></a> | <a href="https://github.com/microsoft/ai-agents-for-beginners"><img src="https://raw.githubusercontent.com/microsoft/ai-agents-for-beginners/main/images/repo-thumbnailv3.png" width="260"></a> | <a href="https://github.com/FoundationAgents/MetaGPT"><img src="https://raw.githubusercontent.com/FoundationAgents/MetaGPT/main/docs/resources/software_company_cd.jpeg" width="260"></a> |
 | **[ruflo](https://github.com/ruvnet/ruflo)**<br>★ 82.8k | **[ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners)**<br>★ 81.5k | **[MetaGPT](https://github.com/FoundationAgents/MetaGPT)**<br>★ 71.6k |
 
@@ -27,10 +27,10 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 ## Orchestrators &amp; Multi-Agent
 
 - **[paperclip](https://github.com/paperclipai/paperclip)** — The open-source app everyone uses to manage agents at work
-  <sub>★ 118.8k · TypeScript · MIT · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 118.9k · TypeScript · MIT · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx paperclipai@latest onboard --yes`</sub>
 - **[t3code](https://github.com/pingdotgg/t3code)** — The best way to control Claude Code, Codex and more from any computer or phone
-  <sub>★ 86.8k · TypeScript · MIT · winget · pushed 2026-12-02 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 86.9k · TypeScript · MIT · winget · pushed 2026-12-02 · Win · WSL2 · macOS · Linux</sub>
   <sub>`winget install T3Tools.T3Code`</sub>
 - **[ruflo](https://github.com/ruvnet/ruflo)** — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
   <sub>★ 82.8k · TypeScript · MIT · npm · pushed 2026-12-02 · Win · WSL2 · macOS · Linux</sub>
@@ -57,7 +57,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 39.5k · Python · MIT · pip · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`pip install vibe-trading-ai`</sub>
 - **[agentscope](https://github.com/agentscope-ai/agentscope)** — Build and run agents you can see, understand and trust.
-  <sub>★ 37k · Python · Apache-2.0 · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 37.1k · Python · Apache-2.0 · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/agentscope-ai/agentscope.git`</sub>
 - **[GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents)** — 50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.
   <sub>★ 25.2k · Jupyter Notebook · clone · pushed 2026-11-24</sub>
@@ -144,7 +144,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6.8k · TypeScript · AGPL-3.0 · source · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/stagewise-io/stagewise.git`</sub>
 - **[loopx](https://github.com/loopx-project/loopx)** — The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.
-  <sub>★ 6.8k · Python · Apache-2.0 · clone · pushed 2026-12-02 · Win · WSL2? · macOS · Linux?</sub>
+  <sub>★ 6.8k · Python · Apache-2.0 · clone · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/loopx-project/loopx`</sub>
 - **[mission-control](https://github.com/builderz-labs/mission-control)** — Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes.
   <sub>★ 6.5k · TypeScript · MIT · docker · pushed 2026-12-02 · Win? · WSL2 · Linux · Docker</sub>
@@ -168,7 +168,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 5.9k · Python · Apache-2.0 · clone · pushed 2026-12-02 · Win · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/ForeactLabs/OpenExecutive.git`</sub>
 - **[chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids)** — Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact &amp; Resume, and durable multi-agent workflows.
-  <sub>★ 5.8k · TypeScript · MIT · source · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 5.9k · TypeScript · MIT · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/totec448-spec/chat-on-steroids.git`</sub>
 - **[devspace](https://github.com/Waishnav/devspace)** — Minimal Coding Agent Harness on MCP for ChatGPT, Claude, Hermes, Grok Bot, OpenClaw
   <sub>★ 5.6k · TypeScript · MIT · npm · pushed 2026-11-01 · Win? · WSL2 · macOS? · Linux?</sub>
@@ -192,7 +192,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 4.9k · Go · psh · pushed 2026-11-26 · Win · WSL2? · macOS? · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/SolaceProducts/solace-agent-mesh/main/install/install.ps1 | iex`</sub>
 - **[codeg](https://github.com/spacering-net/codeg)** — Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok Build, etc. Desktop app, self-hosted server, or Docker.
-  <sub>★ 4.8k · Rust · Apache-2.0 · psh · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 4.8k · Rust · Apache-2.0 · psh · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/spacering-net/codeg/main/install.ps1 | iex`</sub>
 - **[koog](https://github.com/JetBrains/koog)** — Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems
   <sub>★ 4.7k · Kotlin · Apache-2.0 · source · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
@@ -351,7 +351,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 955 · Python · BSD-3-Clause · pip · pushed 2026-09-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install "openrath[server,postgres]"`</sub>
 - **[agy-staff](https://github.com/keli-wen/agy-staff)** — Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex, and DeepSeek Harness.
-  <sub>★ 949 · JavaScript · MIT · source · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 948 · JavaScript · MIT · source · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/keli-wen/agy-staff.git`</sub>
 - **[squadra](https://github.com/dagoSte/squadra)** — Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track progress, decisions and evidence in a bilingual local dashboard, with MCP plugins. Browse skills and verified security audits.
   <sub>★ 945 · Python · MIT · clone · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -369,7 +369,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 815 · Python · MIT · clone · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/shuxiachai/academic-commercialization-agent.git`</sub>
 - **[PiBot](https://github.com/w01fb0ss/PiBot)** — Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.
-  <sub>★ 795 · TypeScript · Apache-2.0 · clone · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 796 · TypeScript · Apache-2.0 · clone · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/w01fb0ss/PiBot.git`</sub>
 - **[hermes-agent-control-room](https://github.com/shannhk/hermes-agent-control-room)** — Control Room-first template for managing Hermes agents from one VPS agent to specialist teams and orchestrated workflows
   <sub>★ 742 · Shell · MIT · clone · pushed 2026-05-16 · WSL2 · Linux · Docker</sub>
@@ -387,16 +387,16 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 712 · Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install research-hub-pipeline # >=1.3.0 for `open` (upgrade with -U if already installed)`</sub>
 - **[kwant](https://github.com/alexsergivan/kwant)** — Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. Rust + React.
-  <sub>★ 699 · Rust · AGPL-3.0 · script · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 700 · Rust · AGPL-3.0 · script · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://kwant.si/install.sh | sh`</sub>
 - **[SourceWeft](https://github.com/SourceWeft/SourceWeft)** — Open-source, self-hostable alternative to ChatGPT and NotebookLM — agents, skills, MCP, and cited knowledge in one AI workstation. Your models, your infrastructure. Includes public MCP server and agent skills directories.
-  <sub>★ 654 · TypeScript · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 655 · TypeScript · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/SourceWeft/SourceWeft.git`</sub>
 - **[agent-me](https://github.com/jzjzzzzzzz/agent-me)** — Distill your knowledge, memories, and decisions into an open-source, inspectable AI Agent Twin.
   <sub>★ 632 · Python · MIT · clone · pushed 2026-12-01 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/jzjzzzzzzz/agent-me.git`</sub>
 - **[facadecode](https://github.com/y5ez3g/facadecode)** — The multi-agent orchestrator for VS Code. Run Claude Code, Codex, and other agent CLIs that start, message, and operate each other across windows and machines.
-  <sub>★ 631 · TypeScript · MIT · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 632 · TypeScript · MIT · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/y5ez3g/facadecode.git`</sub>
 - **[hunter-community](https://github.com/agentpit-io/hunter-community)** — HunterCode · Community Edition · 腾讯 WorkBuddy 金融版的开源本地替代方案 · open-source, local alternative to Tencent WorkBuddy Finance Edition · 多智能体投研终端 A股/港股/美股 · 推理在你机器上跑 · 仓位不出你硬盘 · BYOK · Apache 2.0 · docker compose 自托管
   <sub>★ 625 · Python · Apache-2.0 · clone · pushed 2026-11-29 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -414,10 +414,10 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 606 · Go · MIT · clone · pushed 2026-09-13 · WSL2? · macOS · Linux</sub>
   <sub>`git clone git@github.com:solo-agent/solo.git`</sub>
 - **[infinitary-apps](https://github.com/infinitary-labs/infinitary-apps)** — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.
-  <sub>★ 585 · TypeScript · MIT · brew · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 587 · TypeScript · MIT · brew · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install --cask infinitary-labs/tap/infinitary`</sub>
 - **[hyperfide-oss](https://github.com/Sidiora-Labs/hyperfide-oss)** — The ai agent workflow tool that scales from small, simple projects to large, complex codebases. Community Maintained Version (OSS)
-  <sub>★ 584 · TypeScript · Apache-2.0 · source · pushed 2026-11-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 583 · TypeScript · Apache-2.0 · source · pushed 2026-11-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Sidiora-Labs/hyperfide-oss.git`</sub>
 - **[Gamma-World](https://github.com/nv-tlabs/Gamma-World)** — Implementation of Gamma-World: Generative Multi-Agent World Modeling Beyond Two Players
   <sub>★ 580 · Python · Apache-2.0 · source · pushed 2026-06-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -432,7 +432,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 515 · Python · Apache-2.0 · source · pushed 2026-08-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/frenzymath/Danus.git`</sub>
 - **[tucano](https://github.com/eduwxyz/tucano)** — Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on the Claude Code, Codex, OpenCode or Pi you already have. Anything that touches the real world waits for your yes.
-  <sub>★ 506 · TypeScript · Apache-2.0 · psh · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 508 · TypeScript · Apache-2.0 · psh · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`irm https://github.com/eduwxyz/tucano/releases/latest/download/install.ps1 | iex`</sub>
 - **[Deuz-SDK](https://github.com/Deuz-AI/Deuz-SDK)** — TypeScript AI SDK and agent framework with zero dependencies. Build production AI agents and multi-agent swarms: durable execution, long-term memory, hybrid RAG, MCP client/server, A2A, human-in-the-loop approvals, CodeAct sandboxes, realtime voice. One streaming API, 29 providers: Claude, GPT, Gemini, Grok, DeepSeek, Ollama. Node, Bun, Deno, edge.
   <sub>★ 504 · TypeScript · MIT · npx · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -447,7 +447,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 484 · Go · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mattabate/life-distributable.git`</sub>
 - **[court-skill](https://github.com/alexyc9381/court-skill)** — Put your idea on trial in front of a jury of 12 Claudes. A free Claude Code skill.
-  <sub>★ 481 · Python · MIT · npx · pushed 2026-10-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 482 · Python · MIT · npx · pushed 2026-10-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add alexyc9381/court-skill`</sub>
 - **[agentbox](https://github.com/savannahfeder/agentbox)** — A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them like email, or use the board view. Free, open source, on the plan you already pay for.
   <sub>★ 481 · TypeScript · GPL-3.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -459,7 +459,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 452 · Python · MIT · source · pushed 2026-05-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/gaotiexinqu/OneResearchClaw.git`</sub>
 - **[xiryn](https://github.com/SouravBeraAkaSpeed/xiryn)** — Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Docker, any model with your keys, an encrypted vault, and control from Telegram.
-  <sub>★ 444 · TypeScript · MIT · psh · pushed 2026-11-02 · Win · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 445 · TypeScript · MIT · psh · pushed 2026-11-02 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/SouravBeraAkaSpeed/xiryn/main/setup.ps1 | iex`</sub>
 - **[metis](https://github.com/Wholiver/metis)** — Metis is a coding agent that boosts AI/LLM coding performance by 50% QQ群: 801193315
   <sub>★ 443 · TypeScript · MIT · npm · pushed 2026-10-30 · Win · WSL2? · macOS · Linux?</sub>
@@ -468,7 +468,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 430 · Python · clone · pushed 2026-12-02 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/0xethanq/astra-quant-agent.git`</sub>
 - **[Cotal](https://github.com/Cotal-AI/Cotal)** — The open standard for agent coordination
-  <sub>★ 415 · TypeScript · Apache-2.0 · npm · pushed 2026-12-02 · WSL2 · macOS? · Linux</sub>
+  <sub>★ 416 · TypeScript · Apache-2.0 · npm · pushed 2026-12-02 · WSL2 · macOS? · Linux</sub>
   <sub>`npm install -g cotal-ai`</sub>
 - **[flowcraft](https://github.com/GizClaw/flowcraft)** — Production-grade Go SDK for building AI agents with long-term memory, knowledge retrieval, and voice — runnable as a library, a daemon, or a real-time pipeline.
   <sub>★ 410 · Go · MIT · npx · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -482,6 +482,9 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[codexloom](https://github.com/yan5xu/codexloom)** — Turn Codex threads into an organization of long-lived domain agents.
   <sub>★ 393 · Go · source · pushed 2026-08-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/yan5xu/codexloom.git`</sub>
+- **[antumi](https://github.com/flyhero/antumi)** — 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
+  <sub>★ 390 · TypeScript · Apache-2.0 · clone · pushed 2026-12-02 · Win · WSL2 · macOS · Linux?</sub>
+  <sub>`git clone https://github.com/flyhero/antumi.git`</sub>
 - **[mobileClaw](https://github.com/eggbrid2/mobileClaw)** — Open Android AI agent runtime for phone control, app automation, VLM screen reading, skill routing, mini apps, and Mihomo VPN workflows.
   <sub>★ 380 · Kotlin · clone · pushed 2026-07-11</sub>
   <sub>`git clone https://github.com/eggbrid2/mobileClaw.git`</sub>
@@ -489,10 +492,10 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 371 · HTML · source · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/gameworkerkim/vibe-investing.git`</sub>
 - **[tarobird](https://github.com/cloveric/tarobird)** — Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your computer at any time. Free on macOS, Windows, iOS, Android.
-  <sub>★ 368 · TypeScript · AGPL-3.0 · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux?</sub>
+  <sub>★ 369 · TypeScript · AGPL-3.0 · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/cloveric/tarobird.git`</sub>
 - **[pi-harness](https://github.com/wangmiaozero/pi-harness)** — The operational superset of Pi Coding Agent — everything Pi, plus observability, governance, recovery, evaluation and multi-agent orchestration. Pi Coding Agent 的运维超集——完整继承 Pi 的核心能力，并进一步扩展可观测性、治理、故障恢复、评估和多 Agent 编排。
-  <sub>★ 368 · TypeScript · AGPL-3.0 · clone · pushed 2026-11-30 · Win · WSL2? · macOS · Linux?</sub>
+  <sub>★ 368 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-02 · Win · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/wangmiaozero/pi-harness.git`</sub>
 - **[claude-flightdeck](https://github.com/scasella/claude-flightdeck)** — A Claude Code mod that puts a live agent dashboard in your terminal: context and cost, advisor timeline, every permission check, subagent cards and swimlanes.
   <sub>★ 367 · TypeScript · MIT · clone · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -513,7 +516,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 350 · TypeScript · MIT · clone · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/SirAllap/agentglass`</sub>
 - **[opencompany](https://github.com/tinyhumansai/opencompany)** — Run a hive mind of agents to focus on a specific goal
-  <sub>★ 349 · Rust · GPL-3.0 · source · pushed 2026-10-09 · Win? · WSL2 · macOS</sub>
+  <sub>★ 350 · Rust · GPL-3.0 · source · pushed 2026-10-09 · Win? · WSL2 · macOS</sub>
   <sub>`git clone https://github.com/tinyhumansai/opencompany.git`</sub>
 - **[ChaosIntelligence](https://github.com/Cattmonkey/ChaosIntelligence)** — 把智能体当函数，把想法写成程序。Agent-native functional language with a CLI, Web IDE, goal-driven bots and live UI. Source-available; no AI training.
   <sub>★ 348 · Python · source · pushed 2026-10-24 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -534,11 +537,8 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 332 · JavaScript · MIT · npx · pushed 2026-07-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx github:scasella/claude-dynamic-workflows-codex doctor # → state: ready`</sub>
 - **[ApexCluster](https://github.com/Johnson-Durui/ApexCluster)** — 旗舰级 6 大厂商多 Agent 集群：自动场景路由（Claude Design / Astra 6.2 Max + Claude Science）、Fabel 快速编排、GrokBot/Muse 一键部署直聊、小模型去重直答与 14 项内置开源 Skills | 6-lab multi-agent workbench: auto design/academic routing, Fabel orchestration, GrokBot/Muse 1-click deploy, small-model guard &amp; 14 open-source skills.
-  <sub>★ 325 · TypeScript · MIT · clone · pushed 2026-11-30 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 325 · TypeScript · MIT · clone · pushed 2026-12-02 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/Johnson-Durui/ApexCluster.git`</sub>
-- **[antumi](https://github.com/flyhero/antumi)** — 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
-  <sub>★ 323 · TypeScript · Apache-2.0 · clone · pushed 2026-12-02 · Win · WSL2 · macOS · Linux?</sub>
-  <sub>`git clone https://github.com/flyhero/antumi.git`</sub>
 - **[myPKA](https://github.com/myICOR/myPKA)** — AI-powered Personal Knowledge Assistance in a folder. Built on the ICOR methodology. Plain markdown. Any LLM. Yours forever.
   <sub>★ 323 · Python · MIT · source · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/myICOR/myPKA.git`</sub>
@@ -546,7 +546,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 309 · TypeScript · MIT · clone · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/yangheng95/opencorvus.git`</sub>
 - **[ai-dive-deep](https://github.com/Belkins/ai-dive-deep)** — Vlad's Playbook — a 58-chapter operator field manual where every artifact is live, clickable, and forwardable. 32 interactive widgets, a self-updating AI radar, hand-verified model leaderboards, embedded case studies — and the repo runs the agent workflow the book teaches.
-  <sub>★ 306 · Astro · MIT · source · pushed 2026-12-02 · Win?</sub>
+  <sub>★ 307 · Astro · MIT · source · pushed 2026-12-02 · Win?</sub>
   <sub>`git clone https://github.com/Belkins/ai-dive-deep.git`</sub>
 - **[DeepSeekBot](https://github.com/BotHarness/DeepSeekBot)** — 
   <sub>unavailable</sub>
@@ -587,7 +587,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6.5k · Python · MIT · source · pushed 2026-09-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/crestalnetwork/intentkit.git`</sub>
 - **[ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero)** — 🚀 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径 + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0到企业级落地 + 从学习到上线项目 + 面试准备一体化
-  <sub>★ 6.2k · Python · MIT · clone · pushed 2026-11-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6.3k · Python · MIT · clone · pushed 2026-11-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/didilili/ai-agents-from-zero.git`</sub>
 - **[hermes-agent-orange-book](https://github.com/alchaincyf/hermes-agent-orange-book)** — Hermes Agent 从入门到精通 · 橙皮书系列 · Nous Research 开源 AI Agent 框架实战指南
   <sub>★ 5.1k · Python · source · pushed 2026-10-20 · Win · WSL2? · macOS · Linux</sub>
@@ -665,10 +665,10 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 579 · Python · MIT · clone · pushed 2026-11-06 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/didilili/shopkeeper-agent.git`</sub>
 - **[redcell](https://github.com/martian56/redcell)** — AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the report. LangGraph plan/act engine, provider-agnostic models via LiteLLM, PDF/JSON/SARIF output. FastAPI + React.
-  <sub>★ 503 · Python · MIT · clone · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
+  <sub>★ 504 · Python · MIT · clone · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/martian56/redcell.git`</sub>
 - **[dots-agent](https://github.com/duyongan/dots-agent)** — 一个会主动发现任务的智能体
-  <sub>★ 431 · Python · MIT · pip · pushed 2026-11-08 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 433 · Python · MIT · pip · pushed 2026-11-08 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install dots-agent`</sub>
 - **[swytchcode-examples](https://github.com/swytchcodehq/swytchcode-examples)** — Swytchcode demo projects with different agents
   <sub>★ 405 · TypeScript · MIT · npm · pushed 2026-10-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -719,7 +719,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 36k · Go · MIT · npm · pushed 2026-11-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm i -g reasonix # any OS`</sub>
 - **[frontend-slides](https://github.com/zarazhangrui/frontend-slides)** — Create beautiful slides on the web using a coding agent's frontend skills
-  <sub>★ 33.4k · JavaScript · MIT · clone · pushed 2026-06-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 33.5k · JavaScript · MIT · clone · pushed 2026-06-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/zarazhangrui/frontend-slides.git`</sub>
 - **[code-review-graph](https://github.com/tirth8205/code-review-graph)** — Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.
   <sub>★ 33k · Python · MIT · uv · pushed 2026-11-16 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
@@ -904,12 +904,12 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[Fuxi](https://github.com/fuxicodex/Fuxi)** — FuXi is a fast, self-contained AI coding agent that lives in your terminal — edit code, run commands, and drive tools, with cost-aware routing across LLM providers.
   <sub>★ 3.2k · Python · psh · pushed 2026-11-24 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://downloads.fuxicode.com/bootstrap.ps1 | iex`</sub>
-- **[crystal](https://github.com/stravu/crystal)** — (Crystal is now Nimbalyst) Run multiple Codex and Claude Code AI sessions in parallel git worktrees. Test, compare approaches &amp; manage AI-assisted development workflows in one desktop app.
-  <sub>★ 3.1k · TypeScript · MIT · source · pushed 2026-02-26 · macOS</sub>
-  <sub>`git clone https://github.com/stravu/crystal.git`</sub>
 - **[gentle-shell](https://github.com/Gentleman-Programming/gentle-shell)** — Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory, and permission controls into one terminal interface. Powered by Gentle AI and Organic Driven Development (ODD).
   <sub>★ 3.1k · TypeScript · MIT · npm · pushed 2026-12-02 · macOS</sub>
   <sub>`npm i -g gentle-pi`</sub>
+- **[crystal](https://github.com/stravu/crystal)** — (Crystal is now Nimbalyst) Run multiple Codex and Claude Code AI sessions in parallel git worktrees. Test, compare approaches &amp; manage AI-assisted development workflows in one desktop app.
+  <sub>★ 3.1k · TypeScript · MIT · source · pushed 2026-02-26 · macOS</sub>
+  <sub>`git clone https://github.com/stravu/crystal.git`</sub>
 - **[pinvou-agent](https://github.com/Pinvou/pinvou-agent)** — Open-source desktop AI agent for tools, files, knowledge, workflows, and real deliverables.
   <sub>★ 3k · Rust · MIT · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Pinvou/pinvou-agent.git`</sub>
@@ -973,12 +973,12 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[fable-method](https://github.com/Sahir619/fable-method)** — The Fable Workflow: how Claude Fable 5 worked, distilled into skills any model can run, with the eval that keeps it honest. Think / act / prove.
   <sub>★ 2.3k · Python · MIT · clone · pushed 2026-10-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Sahir619/fable-method`</sub>
-- **[minimax-code](https://github.com/MiniMax-AI/minimax-code)** — An open-source coding agent for your terminal, powered by MiniMax.
-  <sub>★ 2.3k · TypeScript · MIT · psh · pushed 2026-11-28 · Win · WSL2 · macOS? · Linux?</sub>
-  <sub>`irm https://filecdn.minimax.chat/public/install.ps1 | iex`</sub>
 - **[agent-purge](https://github.com/ZiChuanLan/agent-purge)** — One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.
   <sub>★ 2.3k · JavaScript · MIT · npm · pushed 2026-11-23 · Win · WSL2 · macOS? · Linux?</sub>
   <sub>`npm install -g agent-purge`</sub>
+- **[minimax-code](https://github.com/MiniMax-AI/minimax-code)** — An open-source coding agent for your terminal, powered by MiniMax.
+  <sub>★ 2.3k · TypeScript · MIT · psh · pushed 2026-11-28 · Win · WSL2 · macOS? · Linux?</sub>
+  <sub>`irm https://filecdn.minimax.chat/public/install.ps1 | iex`</sub>
 - **[open-cowork](https://github.com/OpenCoworkAI/open-cowork)** — Open-source AI agent desktop app for Windows &amp; macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration.
   <sub>★ 2.3k · TypeScript · MIT · brew · pushed 2026-10-20 · Win · WSL2 · macOS · Linux</sub>
   <sub>`brew tap OpenCoworkAI/tap`</sub>
@@ -1073,14 +1073,14 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.1k · JavaScript · MIT · npx · pushed 2026-11-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx agenttrail`</sub>
 - **[gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste)** — Open-source prompts &amp; turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.
-  <sub>★ 1k · JavaScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.1k · JavaScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add NB-Corp/gpt-with-taste`</sub>
-- **[herdr-reviewr](https://github.com/persiyanov/herdr-reviewr)** — Review your agent's diff in a terminal pane and send comments back to Claude Code, Codex, OpenCode or Pi. A herdr plugin.
-  <sub>★ 1k · Rust · MIT · clone · pushed 2026-11-28 · Win? · WSL2? · macOS · Linux</sub>
-  <sub>`git clone https://github.com/persiyanov/herdr-reviewr`</sub>
 - **[dsh-mobile](https://github.com/saya-ch/dsh-mobile)** — DeepSeek Harness 的安全远程访问插件与 Android App，支持局域网和多种远程通道、iPhone/iPad 主屏幕 Web App 与网页推送，并提供移动界面适配、设备管理和自定义扩展。
   <sub>★ 1k · TypeScript · Apache-2.0 · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/saya-ch/dsh-mobile.git`</sub>
+- **[herdr-reviewr](https://github.com/persiyanov/herdr-reviewr)** — Review your agent's diff in a terminal pane and send comments back to Claude Code, Codex, OpenCode or Pi. A herdr plugin.
+  <sub>★ 1k · Rust · MIT · clone · pushed 2026-11-28 · Win? · WSL2? · macOS · Linux</sub>
+  <sub>`git clone https://github.com/persiyanov/herdr-reviewr`</sub>
 - **[hax](https://github.com/OleksandrChekhovskyi/hax)** — A minimalist, terminal-native coding agent written in C.
   <sub>★ 1k · C · MIT · brew · pushed 2026-12-02 · macOS · Linux</sub>
   <sub>`brew install oleksandrchekhovskyi/hax/hax`</sub>
@@ -1093,17 +1093,17 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[codeAgent](https://github.com/Harvil1/codeAgent)** — CodeAgent is an open-source coding agent that lives in your terminal. It understands your repository, plans multi-step changes, writes and edits files, runs commands and tests, and iterates until the task is done — all with a transparent, extensible tool loop.
   <sub>★ 1k · Python · MIT · clone · pushed 2026-10-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Harvil1/codeAgent.git`</sub>
-- **[sandboxd](https://github.com/tastyeffectco/sandboxd)** — Open-source, self-hosted AI app builder — an agent builds real apps in isolated sandboxes on your own server, each live at a preview URL. Self-host in one command. MIT.
-  <sub>★ 1k · Go · MIT · script · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
-  <sub>`curl -fsSL https://raw.githubusercontent.com/tastyeffectco/sandboxd/main/install.sh | bash`</sub>
 - **[codex-slides](https://github.com/nexu-io/codex-slides)** — 🎨 Open-source AI slide studio inside Codex: image-native decks, every slide a full visual canvas. ⚡ 10+ high-quality slides in ~4–5 minutes — Fast mode renders every page in parallel. 🔍 Watch the whole chain live: research → outline → style → render → edit → present → export PDF/PPTX. 🖥️ Browser-first · zero API keys · durable projects.
   <sub>★ 1k · TypeScript · MIT · clone · pushed 2026-07-21 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/nexu-io/codex-slides.git`</sub>
+- **[sandboxd](https://github.com/tastyeffectco/sandboxd)** — Open-source, self-hosted AI app builder — an agent builds real apps in isolated sandboxes on your own server, each live at a preview URL. Self-host in one command. MIT.
+  <sub>★ 1k · Go · MIT · script · pushed 2026-12-02 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>`curl -fsSL https://raw.githubusercontent.com/tastyeffectco/sandboxd/main/install.sh | bash`</sub>
 - **[dscode](https://github.com/qiz029/dscode)** — A DeepSeek coding agent harness: persistent shell, Ultra subagents, auto approval, Chrome MCP and session telemetry
   <sub>★ 1k · JavaScript · MIT · script · pushed 2026-11-25 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/qiz029/dscode/main/install.sh | sh`</sub>
 - **[gooey-pi](https://github.com/am-will/gooey-pi)** — Desktop workspace for Pi, OMP, and Prime Agent
-  <sub>★ 985 · TypeScript · MIT · source · pushed 2026-10-25 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 984 · TypeScript · MIT · source · pushed 2026-10-25 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/am-will/gooey-pi.git`</sub>
 - **[scrawl](https://github.com/kitlangton/scrawl)** — Show an agent a problem: mark up, record, send
   <sub>★ 981 · Rust · MIT · npx · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
@@ -1112,10 +1112,10 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 979 · TypeScript · MIT · clone · pushed 2026-11-08 · Win · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/freestylefly/wesight.git`</sub>
 - **[deepseek-harness-desktop](https://github.com/ningbainb/deepseek-harness-desktop)** — Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, SSH, mobile remote access, and 11 skins.
-  <sub>★ 974 · JavaScript · BSD-3-Clause · source · pushed 2026-11-29 · Win · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 975 · JavaScript · BSD-3-Clause · source · pushed 2026-11-29 · Win · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ningbainb/deepseek-harness-desktop.git`</sub>
 - **[pi-web](https://github.com/jmfederico/pi-web)** — Web UI for Pi Coding Agent - A remote‑first workspace for AI agents.
-  <sub>★ 973 · TypeScript · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 973 · TypeScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @jmfederico/pi-web --allow-scripts=node-pty`</sub>
 - **[Heeler](https://github.com/ZingerLittleBee/Heeler)** — iPhone &amp; iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.
   <sub>★ 961 · Swift · Apache-2.0 · npx · pushed 2026-12-02 · WSL2 · macOS? · Linux</sub>
@@ -1132,20 +1132,20 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[HERO-Anti-OverDefense](https://github.com/wanshuiyin/HERO-Anti-OverDefense)** — HERO = Hashing · Edge cases · Rubrics · Overbuild — the four shapes coding agents over-defend in. A paste-in contract that stops them. Works with Claude Code, Codex, Antigravity, Cursor, Copilot, Windsurf, Gemini CLI.
   <sub>★ 940 · Python · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/wanshuiyin/HERO-Anti-OverDefense.git`</sub>
+- **[kapitsa](https://github.com/nace-ai/kapitsa)** — Blazing fast Apple Silicon inference engine optimized for Qwen &amp; Nemotron. OpenAI + Anthropic API compatible. Built by folks from nace.ai
+  <sub>★ 934 · C++ · Apache-2.0 · brew · pushed 2026-12-02 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>`brew install nace-ai/tap/kapitsa`</sub>
 - **[Whale](https://github.com/usewhale/Whale)** — Whale — blazingly fast, terminal-first AI coding agent for DeepSeek. ~98% prompt cache hit rate, 1M context, MCP tools, dynamic workflows.
   <sub>★ 934 · Go · MIT · psh · pushed 2026-10-14 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/usewhale/Whale/main/scripts/install.ps1 | iex`</sub>
 - **[git-ai](https://github.com/feder-cr/git-ai)** — Git designed for AI agents. Open-source, in the spirit of Anthropic's Scion and OpenAI's Pando. Not affiliated with either.
   <sub>★ 933 · Go · clone · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/feder-cr/git-ai.git`</sub>
-- **[kapitsa](https://github.com/nace-ai/kapitsa)** — Blazing fast Apple Silicon inference engine optimized for Qwen &amp; Nemotron. OpenAI + Anthropic API compatible. Built by folks from nace.ai
-  <sub>★ 933 · C++ · Apache-2.0 · brew · pushed 2026-12-02 · Win? · WSL2? · macOS · Linux?</sub>
-  <sub>`brew install nace-ai/tap/kapitsa`</sub>
 - **[clawcodex](https://github.com/agentforce314/clawcodex)** — Token efficient Claude Code full Python rebuild. AI Coding Agent in 310K LoC Python.
   <sub>★ 928 · TypeScript · MIT · psh · pushed 2026-12-02 · Win · WSL2 · macOS? · Linux?</sub>
   <sub>`irm https://clawcodex.app/install.ps1 | iex`</sub>
 - **[pi-pocket](https://github.com/TannerMidd/pi-pocket)** — A durable, multiplayer, mobile-first web app for Pi agents, built on Pi Durable
-  <sub>★ 928 · TypeScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 927 · TypeScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g pi-pocket`</sub>
 - **[PiG](https://github.com/MichaelKinsy/PiG)** — PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.
   <sub>★ 925 · Go · MIT · npm · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
@@ -1154,7 +1154,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 918 · JavaScript · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g spec-superflow`</sub>
 - **[open-artifact](https://github.com/JimLiu/open-artifact)** — Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
-  <sub>★ 889 · TypeScript · Apache-2.0 · source · pushed 2026-12-02 · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 892 · TypeScript · Apache-2.0 · source · pushed 2026-12-02 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/JimLiu/open-artifact.git`</sub>
 - **[Pi-Bolt](https://github.com/opensec-git/Pi-Bolt)** — ⚡ Pi, the coding agent, compiled ahead of time to one native executable. 10× faster to start, 7× less CPU and 4.5× less memory than Pi on Node. Linux, macOS, Windows, ARM64 and Android (Termux).
   <sub>★ 886 · TypeScript · MIT · scoop · pushed 2026-11-29 · Win · WSL2? · macOS? · Linux</sub>
@@ -1172,7 +1172,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 853 · JavaScript · MIT · npm · pushed 2026-11-23 · macOS</sub>
   <sub>`npm i -g pullboard`</sub>
 - **[devvm](https://github.com/devvmhq/devvm)** — One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding
-  <sub>★ 845 · Go · MIT · brew · pushed 2026-12-01 · WSL2? · macOS · Linux</sub>
+  <sub>★ 846 · Go · MIT · brew · pushed 2026-12-01 · WSL2? · macOS · Linux</sub>
   <sub>`brew install devvmhq/tap/devvm`</sub>
 - **[context-attachment-manager](https://github.com/chipfighter/context-attachment-manager)** — Keep long, image-heavy Codex and Claude Code chats fast: earlier images become ID placeholders the model fetches back on demand, even after compaction. Local, cache-friendly, MIT.
   <sub>★ 841 · TypeScript · MIT · source · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
@@ -1184,7 +1184,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 824 · Python · MIT · clone · pushed 2026-10-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ARahim3/kaggle-tpu-lab`</sub>
 - **[pi-extensions](https://github.com/narumiruna/pi-extensions)** — A monorepo of Pi Coding Agent extensions (AI Slops)
-  <sub>★ 821 · TypeScript · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 822 · TypeScript · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/narumiruna/pi-extensions.git`</sub>
 - **[Repo2RLEnv](https://github.com/huggingface/Repo2RLEnv)** — Turn any repository into verifiable RL environments for coding agents - Harbor tasks you can train on, evaluate and share on the Hugging Face Hub
   <sub>★ 819 · Python · Apache-2.0 · pip · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1196,7 +1196,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 813 · Python · clone · pushed 2026-11-27 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/himovo/movo.git`</sub>
 - **[dao-code](https://github.com/tigicion/dao-code)** — Open-source TypeScript terminal coding agent for DeepSeek-V4 — builds on DeepSeek's strong price-performance and ultra-cheap cache pricing, engineering byte-stable prefixes and cache-reusing forks so cross-session memory and a continuous self-correction layer add almost no token cost; 1M context, Skills/MCP/Hooks, Claude Code config compatible.
-  <sub>★ 788 · TypeScript · MIT · npm · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 788 · TypeScript · MIT · npm · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm i -g dao-code # global install, command name dao`</sub>
 - **[mcode-stack](https://github.com/MiniMax-AI/mcode-stack)** — The workflows and skills the MiniMax Code team uses to build MiniMax Code. Open source, install and use.
   <sub>★ 753 · JavaScript · MIT · clone · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1234,12 +1234,12 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[tura](https://github.com/Tura-AI/tura)** — Build agent that uses 80% less token and delivers better results.
   <sub>★ 667 · Rust · AGPL-3.0 · npm · pushed 2026-10-07 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g tura-ai`</sub>
+- **[OrcaPromptVault](https://github.com/Continuum-AI-Corp/OrcaPromptVault)** — The open archive of how AI agents actually work. A versioned, verifiable archive of system prompts, developer instructions, tool schemas and agent harnesses powering today's AI products. Captured with OrcaReplay.
+  <sub>★ 666 · AGPL-3.0 · clone · pushed 2026-10-01</sub>
+  <sub>`git clone https://github.com/Continuum-AI-Corp/OrcaReplay`</sub>
 - **[tastecode](https://github.com/Leonxlnx/tastecode)** — One desktop app for your coding agents, made for creative work. Early beta, Windows and macOS.
   <sub>★ 665 · TypeScript · Apache-2.0 · source · pushed 2026-11-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Leonxlnx/tastecode.git`</sub>
-- **[OrcaPromptVault](https://github.com/Continuum-AI-Corp/OrcaPromptVault)** — The open archive of how AI agents actually work. A versioned, verifiable archive of system prompts, developer instructions, tool schemas and agent harnesses powering today's AI products. Captured with OrcaReplay.
-  <sub>★ 660 · AGPL-3.0 · clone · pushed 2026-10-01</sub>
-  <sub>`git clone https://github.com/Continuum-AI-Corp/OrcaReplay`</sub>
 - **[kooky](https://github.com/iAmCorey/kooky)** — A minimal modern terminal for AI coding experience — Sidebar workspaces; horizontal / vertical split panes; one-click agent launch; per-agent activity readout; live workspace state with one-click Node and branch switching.
   <sub>★ 657 · Swift · MIT · source · pushed 2026-11-28 · macOS</sub>
   <sub>`git clone https://github.com/iAmCorey/kooky.git`</sub>
@@ -1250,7 +1250,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 649 · HTML · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add TexasBedouin/vibe-check`</sub>
 - **[abacusai-bot](https://github.com/abacusai/abacusai-bot)** — 100% free, open-source personal agents for your messaging apps, tools, and services
-  <sub>★ 641 · TypeScript · MIT · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 642 · TypeScript · MIT · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/abacusai/abacusai-bot.git`</sub>
 - **[mu](https://github.com/qybaihe/mu)** — mu (μ): most of what a coding agent decides isn't code. mu hands 40 kinds of yes/no calls to a small model: fewer wasted tokens, fewer approvals on autopilot, fewer runs that stop halfway. Built on pi.
   <sub>★ 627 · TypeScript · MIT · npm · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
@@ -1298,13 +1298,13 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 556 · PowerShell · MIT · script · pushed 2026-11-25 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/Nanako0129/coralline/main/install.sh | bash`</sub>
 - **[open-vetta](https://github.com/openvetta/open-vetta)** — Open-source, local-first AI agent for real work.
-  <sub>★ 544 · TypeScript · Apache-2.0 · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 547 · TypeScript · Apache-2.0 · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx @vetta-org/plugin-cli init --id my-plugin --name "My Plugin"`</sub>
 - **[happyhands](https://github.com/ShuaiMXu/happyhands)** — Open-source, AI-assisted UI design review for coding agents. Inspect screenshots, scope code changes and compare results in a local workbench. Alpha.
   <sub>★ 543 · JavaScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx --yes --package=https://github.com/ShuaiMXu/happyhands/releases/download/v1.1.1/happyhands-lite-1.1.1.tgz happyhands install`</sub>
 - **[adrafinil](https://github.com/kageroumado/adrafinil)** — Keep your Mac awake only while AI coding agents are working
-  <sub>★ 535 · Swift · MIT · brew · pushed 2026-12-01 · macOS</sub>
+  <sub>★ 536 · Swift · MIT · brew · pushed 2026-12-01 · macOS</sub>
   <sub>`brew install --cask adrafinil`</sub>
 - **[lody-ios](https://github.com/LodyAI/lody-ios)** — Independent iOS client for Lody — native chat, sessions, and coding-agent collaboration on iPhone
   <sub>★ 535 · Swift · source · pushed 2026-12-02 · Win? · macOS</sub>
@@ -1316,10 +1316,10 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 531 · TypeScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`npm install -g claudexor`</sub>
 - **[Nexus](https://github.com/ysunyang4/Nexus)** — A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.
-  <sub>★ 527 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-02 · Win? · WSL2? · macOS · Linux</sub>
+  <sub>★ 526 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-02 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/ysunyang4/Nexus.git`</sub>
 - **[groma.md](https://github.com/MrLesk/groma.md)** — groma.md - Your architecture as OKF Markdown in Git, and one C4 map you can walk. Scanned from source, curated by you and your agents.
-  <sub>★ 521 · TypeScript · MIT · npm · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 522 · TypeScript · MIT · npm · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm i -g groma.md backlog.md`</sub>
 - **[orca-agent](https://github.com/echoVic/orca-agent)** — Orca Agent — a DeepSeek-native terminal coding agent
   <sub>★ 520 · Rust · MIT · psh · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
@@ -1331,7 +1331,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 514 · TypeScript · clone · pushed 2026-12-01 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/GoDiao/dreamcoder.git`</sub>
 - **[claude-code-filetree](https://github.com/data-goblin/claude-code-filetree)** — IDE-style file tree for Claude Code: a live pane that shows which files Claude reads and edits, with git status, diffs, content search, file previews and guarded paths, in the terminal and the Claude Desktop app.
-  <sub>★ 511 · TypeScript · MIT · source · pushed 2026-12-01 · WSL2 · macOS? · Linux</sub>
+  <sub>★ 512 · TypeScript · MIT · source · pushed 2026-12-02 · WSL2 · macOS? · Linux</sub>
   <sub>`git clone https://github.com/data-goblin/claude-code-filetree.git`</sub>
 - **[diri](https://github.com/cristicretu/diri)** — The best way to work with coding agents. Run fifty in parallel, let them spawn each other, review everything in one place.
   <sub>★ 507 · Rust · AGPL-3.0 · brew · pushed 2026-11-30 · WSL2 · macOS · Linux</sub>
@@ -1346,55 +1346,55 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 499 · Swift · clone · pushed 2026-12-01 · macOS</sub>
   <sub>`git clone https://github.com/imsai-sh/fish-pocket.git`</sub>
 - **[dsh-ios](https://github.com/ZSeven-W/dsh-ios)** — DeepSeek Harness (DSH) plugin: a live iOS Simulator — and a USB-connected iPhone — inside the conversation. 22 agent tools for booting, building, driving the UI by accessibility identity, OCR text or list rows, plus a streaming sidebar panel you can tap and drag on.
-  <sub>★ 489 · TypeScript · MIT · source · pushed 2026-11-10 · macOS</sub>
+  <sub>★ 490 · TypeScript · MIT · source · pushed 2026-11-10 · macOS</sub>
   <sub>`git clone https://github.com/ZSeven-W/dsh-ios.git`</sub>
 - **[useagent](https://github.com/useagenthq/useagent)** — The open-source Devin alternative. Run Claude Code, Codex or OpenCode in isolated cloud workspaces you can self-host.
   <sub>★ 482 · TypeScript · AGPL-3.0 · docker · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -d --name useagent-pg -p 127.0.0.1:5432:5432 \`</sub>
+- **[Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** — AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app.
+  <sub>★ 478 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add orkas-ai/orkas-videostudio`</sub>
 - **[Dodaios](https://github.com/Dodaios/Dodaios)** — One workspace for everything you do with AI: Claude Code, Codex and seven more coding agents side by side, one assistant that runs them, voice, and docs. Open source, on your computer, on your own plans and keys. Formerly Personal Jarvis.
   <sub>★ 475 · Python · Apache-2.0 · psh · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/Dodaios/Dodaios/main/install/install.ps1 | iex`</sub>
-- **[Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** — AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app.
-  <sub>★ 474 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add orkas-ai/orkas-videostudio`</sub>
 - **[helixharness](https://github.com/didi/helixharness)** — HelixHarness 提供完整的 AI Coding 工程化基础能力，还支持不同企业和团队结合自身的业务知识、工程规范和研发流程，持续构建和演进属于自己的专属 Harness
   <sub>★ 470 · Python · Apache-2.0 · source · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/didi/helixharness.git`</sub>
 - **[xiaobai-kanban](https://github.com/supercli-site/xiaobai-kanban)** — 中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 / Chinese beginner guide to coding agents, CLI setup, and Git workflows.
-  <sub>★ 465 · HTML · MIT · source · pushed 2026-11-29 · Win? · macOS?</sub>
+  <sub>★ 466 · HTML · MIT · source · pushed 2026-11-29 · Win? · macOS?</sub>
   <sub>`git clone https://github.com/supercli-site/xiaobai-kanban.git`</sub>
 - **[session-kit](https://github.com/dob323/session-kit)** — Close the terminal windows, not the AI coding sessions. One number takes you back in. Every Claude Code and Codex session in one menu: named, numbered, colour-coded. Open, close, and jump to whichever needs you.
   <sub>★ 459 · Python · MIT · source · pushed 2026-08-20 · WSL2 · macOS? · Linux</sub>
   <sub>`git clone https://github.com/dob323/session-kit.git`</sub>
 - **[humanize](https://github.com/humanfia/humanize)** — The agent flow system for token maxxing.
-  <sub>★ 458 · Python · Apache-2.0 · source · pushed 2026-12-02 · Win? · WSL2 · macOS</sub>
+  <sub>★ 459 · Python · Apache-2.0 · source · pushed 2026-12-02 · Win? · WSL2 · macOS</sub>
   <sub>`git clone https://github.com/humanfia/humanize.git`</sub>
 - **[pi-desktop](https://github.com/FaqFirebase/pi-desktop)** — Pi Desktop: a free, open source desktop GUI for the Pi coding agent and oh-my-pi. Chat, edit files, run a terminal, and review diffs in one window. Linux, macOS, and Windows.
   <sub>★ 457 · TypeScript · Apache-2.0 · clone · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/FaqFirebase/pi-desktop.git`</sub>
 - **[lucian-uxui-prompt](https://github.com/Seokwoooo/lucian-uxui-prompt)** — 480 interactive UI elements you can try live, then copy as an AI prompt or working code: 80 essentials, 200 website sections and animations, 200 interface parts. Light/dark, MIT.
-  <sub>★ 452 · HTML · MIT · npx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 455 · HTML · MIT · npx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Seokwoooo/lucian-uxui`</sub>
 - **[Bello](https://github.com/Makson179/Bello)** — 3x more usage on your coding agent, same quality. Have an multi-agent setup in mind? Bello already supports it. Mix models, run agents in parallel, have them check each other’s work, and reduce unnecessary model calls and noisy tool output. Turn on only what you need.
   <sub>★ 451 · Python · MIT · pipx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install bello`</sub>
+- **[memdoor](https://github.com/guregodevo/memdoor)** — Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results.
+  <sub>★ 448 · Go · Apache-2.0 · script · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`curl -fsSL https://memdoor.ai/install.sh | bash`</sub>
 - **[Linghun](https://github.com/linghungegeg/Linghun)** — AGI-oriented, hallucination-resistant AI coding runtime grounded in evidence, tools, memory, agents, and verification.
   <sub>★ 448 · TypeScript · Apache-2.0 · npm · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @linghun/cli`</sub>
-- **[memdoor](https://github.com/guregodevo/memdoor)** — Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results.
-  <sub>★ 447 · Go · Apache-2.0 · script · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`curl -fsSL https://memdoor.ai/install.sh | bash`</sub>
 - **[Operant](https://github.com/PinelliaChill/Operant)** — Operant Beta：以多模型分工、按需通信、分层审批和经验复用为核心设计，在本机组织可追溯的 Agent 协作，并通过模块化架构扩展能力。
   <sub>★ 442 · Python · source · pushed 2026-12-01 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/PinelliaChill/Operant.git`</sub>
 - **[Autoloom](https://github.com/GanyuanRan/Autoloom)** — AI coding with Aegis governance built into execution: baseline-aware changes, evidence-backed delivery. Free desktop client, your choice of model. 将哲科思维融入 AI 开发执行，让变更有依据、交付有证据。用创意编织现实。
-  <sub>★ 436 · JavaScript · source · pushed 2026-11-27 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 439 · JavaScript · source · pushed 2026-11-27 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/GanyuanRan/Autoloom.git`</sub>
 - **[deepagent-code](https://github.com/deepagent-ltd/deepagent-code)** — DeepAgent Code: AI coding agent with persistent memory and control plane
   <sub>★ 429 · TypeScript · source · pushed 2026-11-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/deepagent-ltd/deepagent-code.git`</sub>
 - **[openlive](https://github.com/katipally/openlive)** — Opensource, on-device voice + vision layer for AI agents. Bring any model or coding agent; the whole speech loop (VAD, STT, TTS, barge-in) runs locally. An open alternative to ElevenLabs Agents, Gemini Live, and OpenAI Realtime.
-  <sub>★ 425 · TypeScript · Apache-2.0 · source · pushed 2026-11-22 · Win · WSL2? · macOS · Linux?</sub>
+  <sub>★ 426 · TypeScript · Apache-2.0 · source · pushed 2026-11-22 · Win · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/katipally/openlive.git`</sub>
 - **[pi-app](https://github.com/justhil/pi-app)** — Desktop app for the pi coding agent: streaming timeline, Git review with hunk staging, session tree, native UI for pi extensions. Windows · macOS · Linux. pi 编程 Agent 桌面客户端
   <sub>★ 422 · TypeScript · MIT · clone · pushed 2026-12-01 · Win · WSL2 · macOS · Linux</sub>
@@ -1414,12 +1414,12 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[deepx-code](https://github.com/itmisx/deepx-code)** — deepseek标配coding agent、原生支持模型路由、CodeGraph代码图谱、OCR截图识别、自动上下文压缩、最佳工作模式选择，workflow等功能，从根本上节省Token
   <sub>★ 394 · Go · MIT · psh · pushed 2026-11-17 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/itmisx/deepx-code/main/scripts/install.ps1 | iex`</sub>
+- **[HarborRL](https://github.com/datamllab/HarborRL)** — An end-to-end framework for Agentic Reinforcement Learning.
+  <sub>★ 390 · Python · MIT · source · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/datamllab/HarborRL.git`</sub>
 - **[pi-atelier](https://github.com/michaelmjhhhh/pi-atelier)** — An elegant, information-rich status, menu, and side bar for Pi Agent.
   <sub>★ 389 · TypeScript · MIT · clone · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/michaelmjhhhh/pi-atelier.git`</sub>
-- **[HarborRL](https://github.com/datamllab/HarborRL)** — An end-to-end framework for Agentic Reinforcement Learning.
-  <sub>★ 388 · Python · MIT · source · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/datamllab/HarborRL.git`</sub>
 - **[project-butler](https://github.com/JamesShi96/project-butler)** — Project memory system for AI coding assistants (Claude Code, Cursor, Codex): session logs, project wiki, rules, TODOs, and handoff.
   <sub>★ 379 · Shell · MIT · clone · pushed 2026-07-29</sub>
   <sub>`git clone https://github.com/JamesShi96/project-butler.git`</sub>
@@ -1429,12 +1429,12 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[zot](https://github.com/patriceckhart/zot)** — Yet another coding agent harness, lightweight and written in go.
   <sub>★ 374 · Go · MIT · go · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`go install github.com/patriceckhart/zot/cmd/zot@latest`</sub>
+- **[dsh-android](https://github.com/ZSeven-W/dsh-android)** — DeepSeek Harness plugin for Android — build, run, and interact with a live emulator or USB device stream inside a conversation, driven entirely through adb.
+  <sub>★ 374 · TypeScript · MIT · brew · pushed 2026-11-10 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>`brew install --cask android-platform-tools`</sub>
 - **[spring-boot-skills](https://github.com/rrezartprebreza/spring-boot-skills)** — Production-grade Claude Code and Codex skills for Spring Boot developers
   <sub>★ 373 · Java · MIT · source · pushed 2026-11-17</sub>
   <sub>`git clone https://github.com/rrezartprebreza/spring-boot-skills.git`</sub>
-- **[dsh-android](https://github.com/ZSeven-W/dsh-android)** — DeepSeek Harness plugin for Android — build, run, and interact with a live emulator or USB device stream inside a conversation, driven entirely through adb.
-  <sub>★ 373 · TypeScript · MIT · brew · pushed 2026-11-10 · Win? · WSL2? · macOS · Linux?</sub>
-  <sub>`brew install --cask android-platform-tools`</sub>
 - **[real-company-interview-ai-coding-projects](https://github.com/CHENG-LIANG1/real-company-interview-ai-coding-projects)** — 三个匿名化真实 AI Coding 面试项目题与一套通用解题方法
   <sub>★ 371 · source · pushed 2026-08-26</sub>
   <sub>`git clone https://github.com/CHENG-LIANG1/real-company-interview-ai-coding-projects.git`</sub>
@@ -1453,12 +1453,12 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[vibepanel](https://github.com/jiangmuran/vibepanel)** — A web console for running many parallel coding-agent sessions. tmux keeps the processes alive; the browser owns organisation, naming, state and ordering.
   <sub>★ 365 · Go · script · pushed 2026-11-29 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/jiangmuran/vibepanel/main/install.sh | sh`</sub>
+- **[nexpath](https://github.com/hi0001234d/nexpath)** — Local-first AI coding workflow for vibe coders, indie hackers, technical founders and product managers — catch missing tests and safety checks across Claude Code, Cursor, Windsurf, Replit, Lovable and Bolt.new.
+  <sub>★ 362 · TypeScript · Apache-2.0 · npm · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`npm install -g nexpath-cli`</sub>
 - **[pai-code](https://github.com/Utopai-Research/pai-code)** — Local AI filmmaking studio — skills, canvas, timeline — driven from your coding agent.
   <sub>★ 362 · JavaScript · source · pushed 2026-09-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Utopai-Research/pai-code.git`</sub>
-- **[nexpath](https://github.com/hi0001234d/nexpath)** — Local-first AI coding workflow for vibe coders, indie hackers, technical founders and product managers — catch missing tests and safety checks across Claude Code, Cursor, Windsurf, Replit, Lovable and Bolt.new.
-  <sub>★ 361 · TypeScript · Apache-2.0 · npm · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`npm install -g nexpath-cli`</sub>
 - **[greeg](https://github.com/thiagodmont/greeg)** — Code search for coding agents: speaks ripgrep's flags, answers from an index, definitions first, fits a token budget.
   <sub>★ 361 · Rust · MIT · cargo · pushed 2026-11-30 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`cargo install --git https://github.com/thiagodmont/greeg greeg`</sub>
@@ -1474,18 +1474,21 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[vbsec](https://github.com/tanviet12/vbsec)** — Security scanning skill for Claude Code, Codex and Antigravity. Finds the 21 most common vulnerabilities in AI-written code and shows how to fix each one.
   <sub>★ 354 · Python · MIT · clone · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tanviet12/vbsec`</sub>
+- **[pi-bluebook](https://github.com/xiaomoBoy/pi-bluebook)** — Pi Coding Agent 中文学习蓝皮书：从安装与第一个可验收任务开始，逐步掌握 Session、Context、Skill、Extension、Subagent 与长期 Agent 工作流。
+  <sub>★ 353 · Markdown · MIT · clone · pushed 2026-10-28 · Win? · macOS?</sub>
+  <sub>`git clone https://github.com/xiaomoBoy/pi-bluebook.git`</sub>
 - **[mathodology](https://github.com/sweetcornna/mathodology)** — 专为数学建模竞赛设计的数模 Agent Skills：MCM/ICM 美赛、CUMCM 国赛、华数杯、M3、HiMCM 等，面向 Claude Code 与 Codex 的获奖级建模工作流。Math modeling contest skills for Claude Code &amp; Codex.
   <sub>★ 352 · TypeScript · MIT · npx · pushed 2026-11-23 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx -y skills@latest add sweetcornna/mathodology --copy --yes --skill '*' --agent codex`</sub>
-- **[pi-bluebook](https://github.com/xiaomoBoy/pi-bluebook)** — Pi Coding Agent 中文学习蓝皮书：从安装与第一个可验收任务开始，逐步掌握 Session、Context、Skill、Extension、Subagent 与长期 Agent 工作流。
-  <sub>★ 352 · Markdown · MIT · clone · pushed 2026-10-28 · Win? · macOS?</sub>
-  <sub>`git clone https://github.com/xiaomoBoy/pi-bluebook.git`</sub>
 - **[UltraGameStudio](https://github.com/wellingfeng/UltraGameStudio)** — UltraGameStudio - AI coding agent for game development: engine workflows, gameplay code, and asset generation.
   <sub>★ 348 · TypeScript · MIT · source · pushed 2026-11-29 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/wellingfeng/UltraGameStudio.git`</sub>
 - **[embodied-first-exam](https://github.com/mll-lab-nu/embodied-first-exam)** — An agentic robotics benchmark for coding agents: 1,156 robot tasks in 35 suites on 47 robots, each answered with a program and verified in a separate sandbox. Runs on Harbor.
   <sub>★ 345 · Python · MIT · uv · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install embodied-first-exam --with-executables-from harbor`</sub>
+- **[vibex](https://github.com/vibex-ai/vibex)** — Your agents. Your workspace. Your control—from prompt to commit, desktop to mobile. Works with Codex, Claude Code, OpenCode, Pi, Grok, DeepSeek Harness, Antigravity, and many more through ACP.
+  <sub>★ 345 · Rust · AGPL-3.0 · clone · pushed 2026-12-02 · Win · WSL2 · macOS · Linux · Docker</sub>
+  <sub>`git clone https://github.com/vibex-ai/vibex.git`</sub>
 - **[devbox](https://github.com/rudderlabs/devbox)** — Open source autonomous engineering harness in your cloud. One sandbox per task, no real secrets inside.
   <sub>★ 344 · TypeScript · MIT · clone · pushed 2026-12-02 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/rudderlabs/devbox.git`</sub>
@@ -1493,11 +1496,8 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 343 · TypeScript · npm · pushed 2026-09-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g klaatcode`</sub>
 - **[codexqa](https://github.com/openqa-cn/codexqa)** — codexqa: 11 local-first Agent Skills for Cursor, Claude Code, Codex &amp; OpenClaw — change impact analysis, AI code review, defect scan, testcase generation, browser replay &amp; RCA.
-  <sub>★ 343 · Python · Apache-2.0 · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 343 · Python · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add openqa-cn/codexqa --skill codexqa-skill-router`</sub>
-- **[vibex](https://github.com/vibex-ai/vibex)** — Your agents. Your workspace. Your control—from prompt to commit, desktop to mobile. Works with Codex, Claude Code, OpenCode, Pi, Grok, DeepSeek Harness, Antigravity, and many more through ACP.
-  <sub>★ 343 · Rust · AGPL-3.0 · clone · pushed 2026-12-02 · Win · WSL2 · macOS · Linux · Docker</sub>
-  <sub>`git clone https://github.com/vibex-ai/vibex.git`</sub>
 - **[agent-crop](https://github.com/oriliz/agent-crop)** — 给 AI 编程助手一根马鞭：本地记录时间去向，把复盘写回 agent 指令/技能/工具；改没改好，用数据说话。 | A whip for coding agents: local timing, red-line nudges, and an evidence-backed, auditable self-improvement loop. DSH / Claude Code / Codex.
   <sub>★ 341 · Python · MIT · npm · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g agent-crop-dsh # 可选：让 crop 进 PATH`</sub>
@@ -1514,7 +1514,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 325 · TypeScript · AGPL-3.0 · npm · pushed 2026-11-27 · Win · WSL2 · macOS · Linux · Docker</sub>
   <sub>`npm install -g @horang-labs/tessera`</sub>
 - **[Kettu](https://github.com/KettuAI/Kettu)** — Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.
-  <sub>★ 323 · TypeScript · AGPL-3.0 · script · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 324 · TypeScript · AGPL-3.0 · script · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://kettu.sh/install | sh`</sub>
 - **[3d-vibe-coding-handbook](https://github.com/alchaincyf/3d-vibe-coding-handbook)** — 《3D Vibe Coding 手册》配套仓库：书的 HTML 版、demo 源码、工具脚本与资源包索引
   <sub>★ 320 · HTML · source · pushed 2026-09-15</sub>
@@ -1547,7 +1547,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 289 · Python · MIT · source · pushed 2026-11-11 · Win · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/IvenKooLab/desktop-pet.git`</sub>
 - **[acryl](https://github.com/acryldev/acryl)** — ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them with any coding agent inside, run them as desktop, web, cli-tui or deploy to cloud, share them as Blends. Every feature is a swappable plugin. Each app is a Blend of swappable plugins with coding agents built in.
-  <sub>★ 285 · TypeScript · MIT · psh · pushed 2026-11-26 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 286 · TypeScript · MIT · psh · pushed 2026-11-26 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://acryl.dev/install.ps1 | iex`</sub>
 - **[brain0](https://github.com/Brain0-ai/brain0)** — The black box for AI-written code. Passive decision graph linking every commit to the agent prompts behind it: drift detection, DLP audit of what agents read, evidence-driven risk, MCP memory for coding agents, signed provenance attestations. One command, offline by default.
   <sub>★ 278 · Rust · Apache-2.0 · npx · pushed 2026-11-10 · Win? · WSL2? · macOS · Linux</sub>
@@ -1562,13 +1562,13 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 <sub>Entries 1–285 of 570. The rest are on this page's other parts, linked above and below.</sub>
 
 - **[rea](https://github.com/morluto/rea)** — Reverse engineer anything with agents, from app behavior down to native binaries.
-  <sub>★ 486.7k · TypeScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 486.8k · TypeScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install --global rea-agents`</sub>
 - **[skills](https://github.com/anthropics/skills)** — Public repository for Agent Skills
   <sub>★ 203.5k · Python · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/anthropics/skills.git`</sub>
 - **[ponytail](https://github.com/DietrichGebert/ponytail)** — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-  <sub>★ 203.3k · JavaScript · MIT · source · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 203.4k · JavaScript · MIT · source · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/DietrichGebert/ponytail.git`</sub>
 - **[dify](https://github.com/langgenius/dify)** — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
   <sub>★ 162.3k · Python · source · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
@@ -1577,7 +1577,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 158.7k · Rust · MIT · brew · pushed 2026-12-02 · Win · WSL2 · macOS · Linux</sub>
   <sub>`brew install --cask cc-switch`</sub>
 - **[graphify](https://github.com/Graphify-Labs/graphify)** — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
-  <sub>★ 156.1k · Python · Apache-2.0 · uv · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 156.1k · Python · Apache-2.0 · uv · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`uv tool install graphifyy # install the CLI (or: pipx install graphifyy)`</sub>
 - **[gstack](https://github.com/garrytan/gstack)** — Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
   <sub>★ 143.2k · TypeScript · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1595,10 +1595,10 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 120.7k · Rust · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx impeccable install`</sub>
 - **[archify](https://github.com/tt-a1i/archify)** — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
-  <sub>★ 102.3k · JavaScript · Apache-2.0 · npx · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 102.4k · JavaScript · Apache-2.0 · npx · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes`</sub>
 - **[hyperframes](https://github.com/heygen-com/hyperframes)** — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-  <sub>★ 94.4k · TypeScript · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 94.5k · TypeScript · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add heygen-com/hyperframes # pick "Core Skills" in the picker`</sub>
 - **[career-ops](https://github.com/career-ops-hq/career-ops)** — Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.
   <sub>★ 86.1k · JavaScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1607,10 +1607,10 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 79.3k · Python · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add mvanhorn/last30days-skill -g`</sub>
 - **[diagram-design](https://github.com/cathrynlavery/diagram-design)** — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-  <sub>★ 77.5k · HTML · MIT · npx · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 77.6k · HTML · MIT · npx · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add cathrynlavery/diagram-design`</sub>
 - **[humanizer](https://github.com/blader/humanizer)** — Agent skill that removes signs of AI-generated writing from text
-  <sub>★ 76.1k · Python · MIT · npx · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 76.2k · Python · MIT · npx · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add blader/humanizer --global --agent codex`</sub>
 - **[oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)** — OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
   <sub>★ 71.3k · TypeScript · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1622,7 +1622,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 63.5k · Python · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ayghri/i-have-adhd.git`</sub>
 - **[skills](https://github.com/emilkowalski/skills)** — Skills for Designers and Engineers.
-  <sub>★ 62k · Markdown · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 62.1k · Markdown · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills@latest add emilkowalski/skills`</sub>
 - **[scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
   <sub>★ 59.3k · Python · MIT · npx · pushed 2026-11-30 · Win? · WSL2 · macOS? · Linux?</sub>
@@ -1643,7 +1643,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 43.1k · Python · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add wshobson/agents --skill python-testing-patterns`</sub>
 - **[ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template)** — Clone any website with one command using AI coding agents
-  <sub>★ 40.2k · TypeScript · MIT · source · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
+  <sub>★ 40.3k · TypeScript · MIT · source · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/JCodesMore/ai-website-cloner-template.git`</sub>
 - **[nuwa-skill](https://github.com/alchaincyf/nuwa-skill)** — 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
   <sub>★ 39.6k · Python · MIT · npx · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1658,7 +1658,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 33.7k · C# · Apache-2.0 · scoop · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`scoop install officecli`</sub>
 - **[Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-  <sub>★ 32.4k · Python · MIT · pipx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 32.5k · Python · MIT · pipx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install claude-bughunter`</sub>
 - **[huashu-design](https://github.com/alchaincyf/huashu-design)** — Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &amp; any agent
   <sub>★ 31.5k · HTML · MIT · npx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1765,12 +1765,12 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill)** — 11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.
   <sub>★ 10.6k · Python · MIT · clone · pushed 2026-10-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Jakeschincariol/day-trader-skill.git`</sub>
-- **[autoharness](https://github.com/tigerless-labs/autoharness)** — Building the self-learning layer next-gen agents will ship with, learning skills from real work.
-  <sub>★ 10.5k · Python · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/tigerless-labs/autoharness.git`</sub>
 - **[pixelfx](https://github.com/patch-gg/pixelfx)** — 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
   <sub>★ 10.5k · JavaScript · MIT · npm · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g @patchgg/cli # or: curl -fsSL https://patch.gg/install.sh`</sub>
+- **[autoharness](https://github.com/tigerless-labs/autoharness)** — Building the self-learning layer next-gen agents will ship with, learning skills from real work.
+  <sub>★ 10.5k · Python · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/tigerless-labs/autoharness.git`</sub>
 - **[openshorts](https://github.com/mutonby/openshorts)** — Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.
   <sub>★ 10.2k · Python · MIT · pip · pushed 2026-12-02 · Win · WSL2 · macOS · Linux · Docker</sub>
   <sub>`pip install openshorts # or: uvx openshorts`</sub>
@@ -1798,15 +1798,15 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[google-maps-scraper](https://github.com/gosom/google-maps-scraper)** — Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.
   <sub>★ 8.6k · Go · MIT · npx · pushed 2026-11-28 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add gosom/google-maps-scraper`</sub>
+- **[logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)** — A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
+  <sub>★ 8.3k · HTML · MIT · clone · pushed 2026-11-13 · macOS?</sub>
+  <sub>`git clone https://github.com/kaankiziltug/logo-design-skill.git`</sub>
 - **[guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill)** — 🪧 Claude Code / Codex skill — generate Xiaohongshu carousels &amp; WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对
   <sub>★ 8.3k · HTML · AGPL-3.0 · npx · pushed 2026-10-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/op7418/guizang-social-card-skill --skill guizang-social-card-skill`</sub>
 - **[codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill)** — GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents
   <sub>★ 8.3k · Python · MIT · npx · pushed 2026-11-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y skills@latest add ningzimu/codex-ppt-skill \`</sub>
-- **[logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)** — A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
-  <sub>★ 8.3k · HTML · MIT · clone · pushed 2026-11-13 · macOS?</sub>
-  <sub>`git clone https://github.com/kaankiziltug/logo-design-skill.git`</sub>
 - **[Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills)** — Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
   <sub>★ 8.2k · Python · source · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/deanpeters/Product-Manager-Skills.git`</sub>
@@ -1823,7 +1823,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 7.6k · TypeScript · npm · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @powerformer/refly-cli`</sub>
 - **[iPolloWork](https://github.com/Devin-AXIS/iPolloWork)** — An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and editable code, documents, presentations, design, websites and video.
-  <sub>★ 7.6k · TypeScript · source · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 7.6k · TypeScript · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Devin-AXIS/iPolloWork.git`</sub>
 - **[godogen](https://github.com/htdt/godogen)** — Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well
   <sub>★ 7.5k · Python · MIT · npx · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1865,17 +1865,17 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6.4k · C# · AGPL-3.0 · script · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://aka.sylinko.com/get-everywhere.sh | sh`</sub>
 - **[linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
-  <sub>★ 6.3k · Python · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6.4k · Python · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add sergebulaev/linkedin-skills`</sub>
 - **[agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** — Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.
   <sub>★ 6.3k · Python · MIT · clone · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/0x0funky/agent-sprite-forge.git`</sub>
-- **[oh-my-hermes](https://github.com/rlaope/oh-my-hermes)** — ⚚ The ultrawork agent with AI coworkers wired into you
-  <sub>★ 6.2k · Python · MIT · npm · pushed 2026-12-02 · macOS</sub>
-  <sub>`npm install -g oh-my-hermes`</sub>
 - **[GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill)** — GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing
-  <sub>★ 6.2k · Python · MIT · npx · pushed 2026-11-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6.3k · Python · MIT · npx · pushed 2026-11-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx --yes skills@latest add wuyoscar/gpt_image_2_skill --skill gpt-image get-prompt-from-image --agent codex --copy`</sub>
+- **[oh-my-hermes](https://github.com/rlaope/oh-my-hermes)** — ⚚ The ultrawork agent with AI coworkers wired into you
+  <sub>★ 6.3k · Python · MIT · npm · pushed 2026-12-02 · macOS</sub>
+  <sub>`npm install -g oh-my-hermes`</sub>
 - **[SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills)** — Modular SenseNova skills for building AI-powered office assistants and productivity workflows
   <sub>★ 6.1k · JavaScript · MIT · clone · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/OpenSenseNova/SenseNova-Skills.git`</sub>
@@ -1886,7 +1886,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6k · TypeScript · MIT · source · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/microsoft/skill-recorder.git`</sub>
 - **[appllama-skills](https://github.com/Appllama/appllama-skills)** — A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.
-  <sub>★ 5.7k · MIT · npx · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5.8k · MIT · npx · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills@latest add appllama/appllama-skills`</sub>
 - **[pstack](https://github.com/backnotprop/pstack)** — Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering
   <sub>★ 5.7k · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1949,7 +1949,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 4.7k · JavaScript · MIT · npx · pushed 2026-12-01 · macOS</sub>
   <sub>`npx @agent-native/skills@latest add`</sub>
 - **[onetake](https://github.com/feitangyuan/onetake)** — Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.
-  <sub>★ 4.6k · Python · clone · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4.7k · Python · clone · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/feitangyuan/onetake.git`</sub>
 - **[gzh-design-skill](https://github.com/isjiamu/gzh-design-skill)** — 把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML —— 6 套精选主题 + 主题生成器 + 双关卡校验。An AI-agent skill that turns Markdown into paste-ready WeChat article HTML.
   <sub>★ 4.5k · HTML · npx · pushed 2026-10-21 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1970,25 +1970,25 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 4.4k · Python · Apache-2.0 · pip · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install google-antigravity`</sub>
 - **[blender-skills](https://github.com/EL4CTEO/blender-skills)** — Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
-  <sub>★ 4.2k · Python · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4.3k · Python · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @el4cteo/blender-skills # Claude Code + ~/.agents/skills`</sub>
 - **[knowhere](https://github.com/Ontos-AI/knowhere)** — Knowhere extracts, parses, and outputs structured chunks ready for AI Agents and RAG.
   <sub>★ 4.2k · Python · Apache-2.0 · source · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/Ontos-AI/knowhere.git`</sub>
-- **[oil-ui](https://github.com/oil-oil/oil-ui)** — UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。
-  <sub>★ 4.2k · Python · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add oil-oil/oil-ui`</sub>
 - **[serenity-skill](https://github.com/muxuuu/serenity-skill)** — Serenity-inspired Agent Skill for supply-chain bottleneck stock research
   <sub>★ 4.2k · Python · MIT · clone · pushed 2026-10-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/muxuuu/serenity-skill.git`</sub>
-- **[AgenticResourceRegistry](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry)** — Share and discover coding agent resources across your team. Self-hosted, Apache 2.0, works with Claude Code, Kiro, Cursor, Codex, Pi and more.
-  <sub>★ 4.2k · Python · Apache-2.0 · psh · pushed 2026-11-15 · Win · WSL2? · macOS · Linux · Docker</sub>
-  <sub>`irm https://raw.githubusercontent.com/AgenticResourceRegistry/AgenticResourceRegistry/main/install.ps1 | iex`</sub>
+- **[oil-ui](https://github.com/oil-oil/oil-ui)** — UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。
+  <sub>★ 4.2k · Python · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add oil-oil/oil-ui`</sub>
 - **[linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill)** — Eleven free Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, and a humanizer that strips the AI fingerprint and scores the draft before it goes out.
   <sub>★ 4.2k · Python · MIT · clone · pushed 2026-09-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Jakeschincariol/linkedin-agent-skill.git`</sub>
+- **[AgenticResourceRegistry](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry)** — Share and discover coding agent resources across your team. Self-hosted, Apache 2.0, works with Claude Code, Kiro, Cursor, Codex, Pi and more.
+  <sub>★ 4.2k · Python · Apache-2.0 · psh · pushed 2026-11-15 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>`irm https://raw.githubusercontent.com/AgenticResourceRegistry/AgenticResourceRegistry/main/install.ps1 | iex`</sub>
 - **[one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all)** — The meta-skill that improves your skills, including itself. Turns the corrections, judgement calls and repeated workflows of your sessions (autonomous or human-led) into small skill updates and new skill candidates, each with its evidence and reason. Nothing touches a skill until you approve it. Augmented Expertise in practice. CC BY 4.0.
-  <sub>★ 4.1k · Markdown · CC-BY-4.0 · npx · pushed 2026-11-27 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 4.1k · Markdown · CC-BY-4.0 · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills@1.8.1 add rebelytics/one-skill-to-rule-them-all --skill task-observer`</sub>
 - **[motion-design-skill](https://github.com/LottieFiles/motion-design-skill)** — Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI
   <sub>★ 4k · MIT · npx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2053,17 +2053,17 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[skillshare](https://github.com/runkids/skillshare)** — 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.
   <sub>★ 3.5k · Go · MIT · psh · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/runkids/skillshare/main/install.ps1 | iex`</sub>
+- **[100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
+  <sub>★ 3.5k · JavaScript · MIT · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`npx skills add DeadInternetStudios/100x-engineer-skill --skill '*' -g`</sub>
 - **[HelloAgents](https://github.com/jjyaoao/HelloAgents)** — A agent framework based on the tutorial hello-agents
   <sub>★ 3.5k · Python · source · pushed 2026-10-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/jjyaoao/HelloAgents.git`</sub>
 - **[claude-code](https://github.com/codeaashu/claude-code)** — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
   <sub>★ 3.5k · TypeScript · clone · pushed 2026-10-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/codeaashu/claude-code.git`</sub>
-- **[100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
-  <sub>★ 3.5k · JavaScript · MIT · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`npx skills add DeadInternetStudios/100x-engineer-skill --skill '*' -g`</sub>
 - **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** — Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.
-  <sub>★ 3.5k · TypeScript · AGPL-3.0 · npx · pushed 2026-12-01 · Win · WSL2? · macOS · Linux? · Docker</sub>
+  <sub>★ 3.5k · TypeScript · AGPL-3.0 · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux? · Docker</sub>
   <sub>`npx skills add 0xsline/OpenChatCut`</sub>
 - **[natively-cluely-ai-assistant](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant)** — Natively — Free open-source AI meeting assistant, interview copilot, and note taker. The best alternative to Cluely, Otter, Granola, Final Round AI, Fireflies, and Interview Coder. Real-time transcription, AI meeting notes, lecture recording, local RAG, BYOK, and stealth mode. Runs locally. No subscriptions. No data breaches.
   <sub>★ 3.4k · TypeScript · brew · pushed 2026-12-02 · Win · WSL2? · macOS · Linux?</sub>
@@ -2113,12 +2113,12 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[agent-skills](https://github.com/supabase/agent-skills)** — Agent Skills to help developers using AI agents with Supabase
   <sub>★ 3.2k · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add supabase/agent-skills`</sub>
-- **[web-quality-skills](https://github.com/addyosmani/web-quality-skills)** — Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
-  <sub>★ 3.2k · Shell · MIT · npx · pushed 2026-08-24 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add addyosmani/web-quality-skills`</sub>
 - **[oil-motion](https://github.com/oil-oil/oil-motion)** — Web animation skill for Claude Code &amp; Codex. 帮你做跟着滚动和鼠标动的网页动画。
   <sub>★ 3.2k · Python · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add oil-oil/oil-motion`</sub>
+- **[web-quality-skills](https://github.com/addyosmani/web-quality-skills)** — Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
+  <sub>★ 3.2k · Shell · MIT · npx · pushed 2026-08-24 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add addyosmani/web-quality-skills`</sub>
 - **[OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills)** — The largest open-source medical AI skills library for OpenClaw🦞.
   <sub>★ 3.1k · Python · clone · pushed 2026-07-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills.git`</sub>
@@ -2183,7 +2183,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2.7k · TypeScript · npx · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add video-db/skills`</sub>
 - **[video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft)** — Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.
-  <sub>★ 2.6k · HTML · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.7k · HTML · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Vincentwei1021/video-talkcraft`</sub>
 - **[paperasse](https://github.com/romainsimon/paperasse)** — 🇫🇷 Skills pour agents IA spécialisés dans la bureaucratie française : Comptable, Notaire, ...
   <sub>★ 2.6k · JavaScript · MIT · source · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2195,7 +2195,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2.6k · Python · MIT · pip · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install scientific-writer`</sub>
 - **[Beav](https://github.com/Jamailar/Beav)** — 小红书 AI 运营工作台｜小红书采集、评论区下载、素材库、选题、AI写作、小红书全域解决方案，开箱即用，一键安装，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作工具、自媒体版WorkBuddy、抖音、小红书爬虫数据采集
-  <sub>★ 2.6k · Rust · source · pushed 2026-12-01 · Win · WSL2? · macOS · Linux?</sub>
+  <sub>★ 2.6k · Rust · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/Jamailar/Beav.git`</sub>
 - **[lcu](https://github.com/amontlabs/lcu)** — Codex computer use, decoupled from the app, for usage inside any harness.
   <sub>★ 2.6k · JavaScript · MIT · source · pushed 2026-12-01 · macOS · Linux</sub>
@@ -2236,24 +2236,27 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[huashu-skills](https://github.com/alchaincyf/huashu-skills)** — 花叔全部开源 Agent Skills 总目录：16 旗舰 + 14 人物视角 + 22 内置共 52 个 skill，分层分类 + AI Agent 安装协议 + 机器可读 skills.json + 更新检查机制
   <sub>★ 2.4k · Python · MIT · clone · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/alchaincyf/huashu-design.git`</sub>
-- **[nihaisha-nishi-tcm](https://github.com/JuneYaooo/nihaisha-nishi-tcm)** — 倪海厦中医课程资料的 Agent Skill：支持课程检索、方证穴位辨析、学习笔记整理与板书截图证据索引。 | An Agent Skill for Ni Haisha TCM course study, formula-pattern lookup, acupoint reference, and screenshot evidence indexing.
-  <sub>★ 2.3k · Python · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/JuneYaooo/nihaisha-nishi-tcm.git`</sub>
 - **[last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn)** — 给 AI Agent 的中文互联网研究 Skill：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、Codex、OpenClaw。
   <sub>★ 2.3k · Python · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Jesseovo/last30days-skill-cn.git`</sub>
-- **[LiveAgent](https://github.com/Stack-Cairn/LiveAgent)** — A fully functional AI Agent desktop client that supports Webui access and can be creatively customized and expanded!
-  <sub>★ 2.3k · TypeScript · MIT · source · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
-  <sub>`git clone https://github.com/Stack-Cairn/LiveAgent.git`</sub>
+- **[nihaisha-nishi-tcm](https://github.com/JuneYaooo/nihaisha-nishi-tcm)** — 倪海厦中医课程资料的 Agent Skill：支持课程检索、方证穴位辨析、学习笔记整理与板书截图证据索引。 | An Agent Skill for Ni Haisha TCM course study, formula-pattern lookup, acupoint reference, and screenshot evidence indexing.
+  <sub>★ 2.3k · Python · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/JuneYaooo/nihaisha-nishi-tcm.git`</sub>
 - **[seo-skills](https://github.com/Illyism/seo-skills)** — 30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex &amp; AI agents: technical SEO roasts, Ahrefs &amp; DataForSEO SERP workflows, first-hand proof KBs, backlinks &amp; GEO.
   <sub>★ 2.3k · JavaScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Illyism/seo-skills`</sub>
+- **[LiveAgent](https://github.com/Stack-Cairn/LiveAgent)** — A fully functional AI Agent desktop client that supports Webui access and can be creatively customized and expanded!
+  <sub>★ 2.3k · TypeScript · MIT · source · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>`git clone https://github.com/Stack-Cairn/LiveAgent.git`</sub>
 - **[Numerologist_skills](https://github.com/FANzR-arch/Numerologist_skills)** — 🔮 An engineering framework to stop LLM hallucinations in Chinese astrology. / 给“赛博半仙”戴上紧箍咒：减少幻觉、固定排盘步骤的奇门遁甲与紫微斗数 AI skills。
   <sub>★ 2.3k · Python · MIT · source · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/FANzR-arch/Numerologist_skills.git`</sub>
 - **[trader-skill](https://github.com/Jakeschincariol/trader-skill)** — 11 Claude skills that copy the investors you trust, watch the news and Congress, size every trade to your budget, and never place an order without your yes.
   <sub>★ 2.3k · Python · MIT · clone · pushed 2026-10-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Jakeschincariol/trader-skill.git`</sub>
+- **[unslop-anything](https://github.com/erkamyaman/unslop-anything)** — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+  <sub>★ 2.2k · JavaScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx unslop-anything`</sub>
 - **[screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills)** — Professional agent skills for screenwriting, television writing and dramaturgy
   <sub>★ 2.2k · Python · MIT · clone · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/jtydhr88/screenwriting-skills.git`</sub>
@@ -2263,9 +2266,6 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[vork](https://github.com/voyager-so/vork)** — 3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.
   <sub>★ 2.2k · Rust · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/voyager-so/vork.git`</sub>
-- **[unslop-anything](https://github.com/erkamyaman/unslop-anything)** — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
-  <sub>★ 2.2k · JavaScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx unslop-anything`</sub>
 - **[BeautifulRust](https://github.com/morganlinton/BeautifulRust)** — Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.
   <sub>★ 2.2k · Python · MIT · npx · pushed 2026-11-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add morganlinton/BeautifulRust`</sub>
@@ -2285,7 +2285,7 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2k · TypeScript · CC-BY-4.0 · npm · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @microsoft/learn-cli`</sub>
 - **[math-modeling-skill](https://github.com/XiaoMaColtAI/math-modeling-skill)** — 数学建模技能 - 面向 CUMCM、MCM/ICM 等数学建模竞赛的三阶段工作流：建模分析、Python/MATLAB 编程与 DOCX 论文生成。包含丰富的算法资源库(优化/预测/评价/图论/机器学习等)、角色指导文档、论文模板和实用工具脚本
-  <sub>★ 2k · Python · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2k · Python · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/xiaomacoltai/math-modeling-skill --skill math-modeling`</sub>
 - **[video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization)** — NVIDIA AI Blueprint for video search and summarization (VSS) is a GPU-accelerated reference architecture for building video analytics agents with real-time verified alerts, visual Q&amp;A, and automated reporting. The VSS Blueprint uses vision language models (VLMs) such as NVIDIA Cosmos, LLMs such as NVIDIA Nemotron, RAG, and NVIDIA NIMs.
   <sub>★ 2k · Python · Apache-2.0 · source · pushed 2026-12-02 · WSL2 · Linux · Docker</sub>
@@ -2326,33 +2326,33 @@ Page **1** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[zhengxi-views](https://github.com/lyra81604/zhengxi-views)** — 可溯源的郑希(易方达基金经理)投研 Agent Skill——基于他全部公开观点原文 + 有原话佐证的投资方法 + 全市场基金真实数据，能溯源问答、按他框架给基金打分，绝不杜撰。⚠️仅研究学习辅助，不构成投资建议‼️website是郑希主页！
   <sub>★ 1.8k · Python · source · pushed 2026-10-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/lyra81604/zhengxi-views.git`</sub>
-- **[newsjack](https://github.com/elvisun/newsjack)** — The open-source skills that turn your agent into a full PR team.
-  <sub>★ 1.7k · Go · MIT · npm · pushed 2026-11-25 · Win? · WSL2? · macOS · Linux</sub>
-  <sub>`npm i -g newsjack@latest`</sub>
 - **[vibe-knowledge-film](https://github.com/HeyChengC/vibe-knowledge-film)** — 抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片
   <sub>★ 1.7k · JavaScript · source · pushed 2026-10-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/HeyChengC/vibe-knowledge-film.git`</sub>
+- **[newsjack](https://github.com/elvisun/newsjack)** — The open-source skills that turn your agent into a full PR team.
+  <sub>★ 1.7k · Go · MIT · npm · pushed 2026-11-25 · Win? · WSL2? · macOS · Linux</sub>
+  <sub>`npm i -g newsjack@latest`</sub>
 - **[code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts)** — 341 种代码动画风格提示词、196 张参考静帧与离线挑选器，封装为 Claude Code / Codex Skill，支持一键导入与 HTML 视频渲染。
   <sub>★ 1.7k · HTML · clone · pushed 2026-11-05</sub>
   <sub>`git clone https://github.com/XiaoyeCodes/code-animation-prompts.git`</sub>
-- **[skills](https://github.com/juliobsz/skills)** — An agent skill that builds award-caliber websites from one line
-  <sub>★ 1.7k · JavaScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add wheresryan22/anatomy -g # optional: interactive isometric explainer figures`</sub>
 - **[kubai-icons](https://github.com/kubai087/kubai-icons)** — An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse them.
   <sub>★ 1.7k · JavaScript · clone · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kubai087/kubai-icons.git`</sub>
+- **[skills](https://github.com/juliobsz/skills)** — An agent skill that builds award-caliber websites from one line
+  <sub>★ 1.7k · JavaScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add wheresryan22/anatomy -g # optional: interactive isometric explainer figures`</sub>
 - **[claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)** — Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figure, minimal line art, 3D map route, exploded view, line graph.
   <sub>★ 1.7k · JavaScript · clone · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/artemnovitckii/claude-animation-skills.git`</sub>
 - **[second-brain-os](https://github.com/undefined-ui/second-brain-os)** — Guides and resources for AI engineers: an agents course, five handbooks, a hands-on second-brain project and a vetted reading list.
   <sub>★ 1.6k · HTML · MIT · clone · pushed 2026-11-03 · Win? · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/undefined-ui/second-brain-os.git`</sub>
-- **[ktx](https://github.com/Kaelio/ktx)** — ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Codex, or other AI agents to query analytical databases accurately and with full context of your company
-  <sub>★ 1.6k · TypeScript · Apache-2.0 · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npm install -g @kaelio/ktx`</sub>
 - **[cinetic](https://github.com/Leonxlnx/cinetic)** — Cinematic launch films and motion design from code, directed by your coding agent.
   <sub>★ 1.6k · TypeScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Leonxlnx/cinetic`</sub>
+- **[ktx](https://github.com/Kaelio/ktx)** — ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Codex, or other AI agents to query analytical databases accurately and with full context of your company
+  <sub>★ 1.6k · TypeScript · Apache-2.0 · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npm install -g @kaelio/ktx`</sub>
 - **[golive-skill](https://github.com/mikehasa/golive-skill)** — Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry.
   <sub>★ 1.6k · TypeScript · MIT · npx · pushed 2026-10-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/mikehasa/golive-skill --skill golive --global`</sub>
