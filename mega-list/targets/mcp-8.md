@@ -2,20 +2,65 @@
 
 Speaks the Model Context Protocol — as a server, as a client, or as a gateway between.
 
-**6,781 projects** · 5,712 with stars to rank by · 9,670,771 combined stars
+**6,801 projects** · 5,736 with stars to rank by · 9,897,452 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=mcp)
 
-✨ **11 new to the atlas** in the 12/02/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=mcp&new=1).
+✨ **23 new to the atlas** in the 12/03/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=mcp&new=1).
 
 Page **8** of 8, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp.md) · [2](mcp-2.md) · [3](mcp-3.md) · [4](mcp-4.md) · [5](mcp-5.md) · [6](mcp-6.md) · [7](mcp-7.md) · **8**.
 
-## Also here, unranked (1,069)
+## Ranked by stars (5,736)
+
+<sub>Projects 5,726–5,736 of 5,736. The rest are on this page's other parts, linked above and below.</sub>
+
+| # | Project | ★ | Lists | Category | Runs on | Install / Run | What it does |
+|--:|---|--:|--:|---|---|---|---|
+| 5726 | **[YugantM/hvtracker-mcp](https://github.com/YugantM/hvtracker-mcp)**<br><sub>YugantM/hvtracker-mcp</sub> | 1 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npm install -g hvtracker-mcp` | Pre-connect supply-chain trust checks for AI agents, frameworks and MCP servers: evidence-based HVTrust scores and verdicts from public signals (package provenance, OSSF Scorecard… |
+| 5727 | **[zaebee/codegraph-brain](https://github.com/zaebee/codegraph-brain)**<br><sub>zaebee/codegraph-brain</sub> | 1 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `uvx --from codegraph-brain cgis ingest ./my-project --output graph.db` | Local Python/TypeScript code graph: call tracing, multi-hop impact analysis, authz reachability audits, coupling metrics and architectural drift detection |
+| 5728 | **[zekebuilds-lab/captcha-mcp](https://github.com/zekebuilds-lab/captcha-mcp)**<br><sub>zekebuilds-lab/captcha-mcp</sub> | 1 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx -y @powforge/captcha-mcp` | Middleware that gates MCP tool calls behind a Hashcash proof-of-work challenge or an L402 Lightning payment via self-hosted LNbits |
+| 5729 | **[Zekra](https://github.com/fadymondy/zekra)**<br><sub>fadymondy/zekra</sub> | 1 | 1 | <sub>MCP Servers</sub> | <sub>Win · WSL2? · macOS · Linux · Docker</sub> | `curl -fsSL https://app.zekra.dev/install.sh \| sh # installs the `zekra` CLI` | Open-source, self-hostable MCP memory server that gives coding agents (Claude Code, Cursor, Codex) shared long-term memory with hybrid recall and a knowledge graph |
+| 5730 | **[zeroatflops/flopsindex](https://github.com/zeroatflops/flopsindex)**<br><sub>zeroatflops/flopsindex</sub> | 1 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `uvx flopsindex-mcp` | Indicative GPU rental reference prices (spot, on-demand, DePIN) in USD per GPU-hour, refreshed every 6 hours; every value carries a verify URL. Five read-only, key-free tools. uvx… |
+| 5731 | **[zerodrop-dev/zerodrop-mcp](https://github.com/zerodrop-dev/zerodrop-mcp)**<br><sub>zerodrop-dev/zerodrop-mcp</sub> | 1 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx -y zerodrop-mcp` | Disposable email inboxes for AI agents with automatic OTP and magic-link extraction, for testing signups and auth flows |
+| 5732 | **[zihin-ai/zihin-mcp](https://github.com/zihin-ai/zihin-mcp)**<br><sub>zihin-ai/zihin-mcp</sub> | 1 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx -y @zihin/mcp-server install-skills --client all --bundled` | Build and operate AI agents on the Zihin.ai platform: manage agents, schemas, triggers, budgets and approvals, run diagnostics and chat with your agents |
+| 5733 | **[zornade/zornade-mcp](https://github.com/zornade/zornade-mcp)**<br><sub>zornade/zornade-mcp</sub> | 1 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/zornade/zornade-mcp.git` | Italian cadastral, geospatial and real estate data: address geocoding, parcel profiles (risk, solar potential, valuations, POIs) and parcel lookup |
+| 5734 | **[zuneracodes/localkeep](https://github.com/zuneracodes/localkeep)**<br><sub>zuneracodes/localkeep</sub> | 1 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install localkeep` | Local-first chronological memory: write dated, editable memory banks in a local UI, and Claude recalls them on demand via SQLite FTS5 |
+| 5735 | **[zwznco/camberstack-mcp](https://github.com/zwznco/camberstack-mcp)**<br><sub>zwznco/camberstack-mcp</sub> | 1 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/zwznco/camberstack-mcp.git` | Hosted Google Ads: read-only queries, keyword research and approved changes, from negatives and budgets to building Search, Performance Max, Display and YouTube campaigns, each lo… |
+| 5736 | **[zyli5313/dochost-mcp](https://github.com/zyli5313/dochost-mcp)**<br><sub>zyli5313/dochost-mcp</sub> | 1 | 1 | <sub>MCP Servers</sub> | <sub>WSL2 · Linux · Docker</sub> | `docker run --rm -i dochost-mcp` | Publish Markdown or HTML to a public shareable link, served script-free from a separate cookieless origin |
+
+## Also here, unranked (1,065)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 30–1,069 of 1,069. The rest are on this page's other parts, linked above and below.</sub>
-
+- **[2848823170/docuclean-ledger-mcp](https://github.com/2848823170/docuclean-ledger-mcp)** — Deterministic BigInt bank/payment statement and electronic invoice reconciliation (1:1, FX spread, N:1 subset-sum), multi-page PDF-to-XLSX table extraction, and CJK CSV mojibake/DDE sanitization via…
+- **[402MCP/402mcp](https://github.com/402MCP/402mcp)** — Decodes HTTP 402 Payment Required challenges (L402, x402, MPP) into exact pay-and-retry steps, recommends a payment rail from stated requirements, and searches an open registry of agent payment solut…
+- **[411sst/gst-einvoice-mcp](https://github.com/411sst/gst-einvoice-mcp)** — Convert Indian GST invoices (PDF or scanned) into INV-01 e-invoice JSON, with every value checked against the document plus GSTIN and arithmetic validation
+- **[4DA-Systems/4DA](https://github.com/4DA-Systems/4DA/tree/main/mcp-4da-server)** — 4DA knows every dependency on your machine and tells you — and your coding agent — what changed and exactly what to run. Privately, locally.
+- **[@neoninnovationlab/neon-mcp-gateway](https://github.com/neoninnovationlab/neon-mcp-gateway)** — Edge firewall for exposing internal PostgreSQL databases and APIs to AI agents with strict validation
+- **[@openpulsechain/mcp-server](https://github.com/openpulsechain/public/tree/main/mcp-server)** — Open-source PulseChain analytics platform — token prices, safety scoring, smart money tracking, holder leagues, bridge stats. REST API + MCP server for AI agents.
+- **[A1-x-Tech/mcp-google-chat](https://github.com/A1-x-Tech/mcp-google-chat)** — Google Chat API: list and search spaces, read and send messages, and work with threads and reactions
+- **[A1-x-Tech/mcp-google-contacts](https://github.com/A1-x-Tech/mcp-google-contacts)** — Google Contacts (People API): search, create, update and delete contacts, and manage contact groups
+- **[A1-x-Tech/mcp-google-crux](https://github.com/A1-x-Tech/mcp-google-crux)** — Google CrUX: real-user Core Web Vitals with mobile and desktop comparison and 40-week trends
+- **[A1-x-Tech/mcp-google-custom-search](https://github.com/A1-x-Tech/mcp-google-custom-search)** — Google Custom Search JSON API: web and image search through a Programmable Search Engine
+- **[A1-x-Tech/mcp-google-docs](https://github.com/A1-x-Tech/mcp-google-docs)** — Google Docs API: read documents as text, structure or Markdown, and edit ranges, styles, tables and comments
+- **[A1-x-Tech/mcp-google-drive](https://github.com/A1-x-Tech/mcp-google-drive)** — Google Drive API: search, organize, upload, download, export, share and comment on Drive files
+- **[A1-x-Tech/mcp-google-forms](https://github.com/A1-x-Tech/mcp-google-forms)** — Google Forms: create and publish forms, manage questions and read responses
+- **[A1-x-Tech/mcp-google-gmail](https://github.com/A1-x-Tech/mcp-google-gmail)** — Gmail API: search, read and send email, and manage drafts, labels and the trash
+- **[A1-x-Tech/mcp-google-merchants](https://github.com/A1-x-Tech/mcp-google-merchants)** — Google Merchant Center: diagnose disapproved products and manage product data, promotions and reports
+- **[A1-x-Tech/mcp-google-search-console](https://github.com/A1-x-Tech/mcp-google-search-console)** — Google Search Console: analyze search performance, inspect URL indexing and manage sitemaps
+- **[A1-x-Tech/mcp-google-tasks](https://github.com/A1-x-Tech/mcp-google-tasks)** — Google Tasks API: manage task lists, and create and organize tasks with due dates, notes and subtasks
+- **[A1-x-Tech/mcp-yandex-audience](https://github.com/A1-x-Tech/mcp-yandex-audience)** — Yandex Audience API: build and manage ad-targeting segments (CRM uploads, lookalike, pixel-based) and access grants
+- **[A1-x-Tech/mcp-yandex-dostavka](https://github.com/A1-x-Tech/mcp-yandex-dostavka)** — Yandex Delivery B2B API: express-courier claims (price check, create, track, cancel) and pickup-point/NDD orders
+- **[A1-x-Tech/mcp-yandex-merchants](https://github.com/A1-x-Tech/mcp-yandex-merchants)** — Yandex Merchants API: product feeds, offer prices, discounts and hiding or unhiding offers in Yandex Search
+- **[A1-x-Tech/mcp-yango-delivery](https://github.com/A1-x-Tech/mcp-yango-delivery)** — Yango Delivery B2B API (international Yandex Delivery): express-courier price checks, delivery claims, courier tracking and confirmation codes
+- **[A1-x-Tech/mcp-yango-retail](https://github.com/A1-x-Tech/mcp-yango-retail)** — Yango Tech Retail grocery platform B2B API: orders, receipts, products, prices, discounts, stock and stores
+- **[a18565517703-ctrl/fateclear-solar-time](https://github.com/xiaoyu312/fateclear-solar-time)** — True solar time (longitude correction + equation of time), exact moments of the 24 Chinese solar terms for any year, and China 1986–1991 DST handling for BaZi birth-time conversion
+- **[a5768549/model-worker-mcp](https://github.com/a5768549/model-worker-mcp)** — Delegate bounded coding tasks to an OpenAI-compatible model: explicit read/write paths, the returned unified diff is checked against them before git apply, optional validation command, and risk-based…
+- **[AAR-Labs/snapdeploy-mcp](https://github.com/AAR-Labs/snapdeploy-mcp)** — Deploy and manage SnapDeploy apps (Docker containers on AWS) from Claude Code, Cursor, Codex or Gemini CLI: builds, logs, env vars, add-ons, domains
+- **[AbhijatSaxena/blink-camera-mcp](https://github.com/AbhijatSaxena/blink-camera-mcp)** — Control Amazon Blink cameras and their pan/tilt mount: read where the camera is pointing and its travel limits, aim it by absolute or relative angle with the new position confirmed by the hardware, r…
+- **[accessproofhq/accessproof-fix](https://github.com/accessproofhq/accessproof-fix)** — Scans pages in real Chromium with axe-core (WCAG 2.2 A and AA) and returns each problem with the element, the WCAG rule and a plain fix, so a coding agent can apply the fixes and scan again until the…
+- **[acidvegas/kanopy](https://github.com/acidvegas/kanopy)** — Self-hosted kanban board built for AI agents: built-in MCP with lean tool definitions, task claims so parallel agents never collide, stale-edit protection, project-scoped API tokens, and a web UI for…
+- **[adanb13/cirdan](https://github.com/adanb13/cirdan)** — Fingerprints, graphs and watches the live infrastructure an agent can reach (Docker, Kubernetes, cloud, IaC) and detects incidents
 - **[adaptlypost/agent](https://github.com/adaptlypost/agent)** — Schedule and cross-post to Instagram, TikTok, YouTube, X, LinkedIn and more, with per-platform captions, bulk scheduling, draft approval and media upload
 - **[Adeniyikayodee/ng-postcode](https://github.com/Adeniyikayodee/ng-postcode/tree/main/mcp)** — Validate Nigerian postcodes in Rust, Python, JavaScript, Java, PostgreSQL, DuckDB, and Polars, with MCP servers for AI agents. Covers Nigeria's NIPOST digital postcode (NDAPS): offline validation, lo…
 - **[Aderali06/sqlite-mcp-server](https://github.com/Aderali06/sqlite-mcp-server)** — Safe, read-only SQLite MCP server with auto schema discovery, row limits, and structured AI error handling
@@ -43,13 +88,13 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[ahmetakyurt/zipmem-mcp](https://github.com/ahmetakyurt/zipmem-mcp)** — Local long-term memory for terminal coding agents: blueprints, code anchors and distilled lessons in one JSON file, restoring project context across sessions
 - **[Ahtasham00/tactab](https://github.com/Ahtasham00/tactab)** — Tactile browser control and multimodal visual vision MCP bridge for Google Chrome
 - **[AI Agent Safety Starter Pack](https://github.com/el-zachariah/ai-agent-safety-starter-pack)** — Free repo preflight scanner for Claude Code, Codex, Cursor, and other AI coding-agent runs that flags agent instructions, MCP config, risky shell patterns, package scripts, and secret-adjacent files…
+- **[ai-tool-guard](https://github.com/dortort/ai-tool-guard)** ✨ <sub>Added 12/03/26</sub> — Composable TypeScript middleware for Vercel AI SDK tool calls with rule/OPA/Cedar policies, approvals, injection heuristics, output redaction, and MCP drift detection
 - **[aiarchitecturedev/aiarchitect-blog-mcp](https://github.com/aiarchitecturedev/aiarchitect-blog-mcp)** — Read-only tools to search and read 49 Korean tech-blog articles (MCP, AI agents, enterprise architecture, security, RAG/LLM) from aiarchitect.tistory.com. Install: uvx aiarchitect-blog-mcp
 - **[Aident-AI/aident-skill](https://github.com/Aident-AI/aident-skill/tree/main/aident-loadout/skills/aident-loadout)** — Use Aident Loadout to connect your AI Agents to 1,000+ real-world apps and tools like Gmail, Slack, Linear, Notion, Firecrawl, and Fal, unlock 27,000+ executable actions, and track full audit history…
 - **[aimdb-dev/aimdb](https://github.com/aimdb-dev/aimdb/tree/main/tools/aimdb-mcp)** — AimDB is an async in-memory database with typed data contracts and schema migrations, from microcontroller to cloud.
 - **[aimusicvideogen-com/music-video-cli](https://github.com/aimusicvideogen-com/music-video-cli)** — Local music video toolkit using ffmpeg: BPM, key and Camelot detection, best 15/30 s clip, beat-synced shot lists, Spotify Canvas maker and platform specs
 - **[AIOProductOS/claude-plugin](https://github.com/AIOProductOS/claude-plugin)** — Product management: link customer feedback to features, releases and objectives, with roadmap-drift detection and funnel, retention, NPS and NRR analytics
 - **[AIops-tools/Ceph-AIops](https://github.com/AIops-tools/Ceph-AIops)** — Governed Ceph storage operations via the ceph-mgr Dashboard REST API — HEALTH_WARN root-cause analysis, OSD/PG/pool/RBD/CephFS/RGW, recovery, and capacity (37 tools) with unbypassable audit logging (…
-- **[AIops-tools/CICD-AIops](https://github.com/AIops-tools/CICD-AIops)** — Governed self-hosted CI/CD operations (GitLab + Gitea) — pipeline-failure, runner, artifact-bloat, and stale-branch RCA, plus guardrailed writes (28 tools) with unbypassable audit logging (MCP + CLI)…
 - **[AIops-tools/Compliance-AIops](https://github.com/AIops-tools/Compliance-AIops)** — Turn other AIops tools' audit trails into tamper-evident, hash-chained evidence bundles mapped to HIPAA, PCI-DSS, SOC 2 and GDPR. Offline and deterministic
 - **[AIops-tools/Endpoint-AIops](https://github.com/AIops-tools/Endpoint-AIops)** — Endpoint fleet operations (thin client, VDI): login-storm and patch/config-drift analysis, inventory, and guarded remediation with audit logs and rollback
 - **[AIops-tools/Identity-AIops](https://github.com/AIops-tools/Identity-AIops)** — Keycloak and Authentik SSO/IAM operations: root-cause analysis for login, permission, client and MFA issues, plus guarded writes with audit logs and rollback
@@ -148,7 +193,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[bepuljang/umtri-mcp](https://github.com/bepuljang/umtri-mcp)** — Persistent map of a project's structure for coding agents. The codebase becomes a tree (trunk → limb → twig → leaf → vein) with dependencies, API flows, and bugs attached to the nodes they affect, so…
 - **[beshogun/planwire-mcp](https://github.com/beshogun/planwire-mcp)** — UK planning application data via PlanWire: search by council, postcode, keyword, status, type or date, find applications near a location and fetch details
 - **[best-directories/directory-submission-skill](https://github.com/best-directories/directory-submission-skill)** — Source for saascity-launch-audit
-- **[BestBerlin/crypto-exchange-fees](https://github.com/BestBerlin/crypto-exchange-fees)** — Base-tier maker/taker trading fees for 15 crypto exchanges (Binance, OKX, Bybit, Kraken, Hyperliquid, dYdX and more), each figure read from the exchange's official fee page with its source URL and da…
 - **[bguillow-rgb/itin-finance-mcp](https://github.com/bguillow-rgb/itin-finance-mcp)** — Read-only directory of US lenders and card issuers accepting ITIN (no-SSN) applicants, plus English/Spanish guides and FAQs on credit without an SSN
 - **[bguillow-rgb/percolate-mcp](https://github.com/bguillow-rgb/percolate-mcp)** — Read-only Percolate specialty coffee database: search coffees with tasting profiles, get per-coffee brew recipes, compare coffees and get brew suggestions
 - **[bguillow-rgb/perfume-picks-mcp](https://github.com/bguillow-rgb/perfume-picks-mcp)** — Read-only Perfume Picks fragrance database: search scents with notes and accords, find dupes, compare fragrances and get wear suggestions
@@ -277,7 +321,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[DOMINION](https://github.com/hushmind3/dominion)** — Local-first multi-agent workspace with a native Rust execution engine and a Tauri desktop app, using your own cloud keys or local models (Ollama, llama.cpp, MLX), with MCP tools and approval-gated fi…
 - **[donnywin85/arb-dex-mcp](https://github.com/donnywin85/arb-dex-mcp)** — Live cross-DEX pool prices, liquidity and spreads from on-chain state on BSC, Polygon, Arbitrum, Base, Avalanche and Optimism, plus a measurement archive
 - **[donnywin85/dex-data-mcp](https://github.com/donnywin85/dex-data-mcp)** — Live DEX data on BNB Chain, Polygon, Arbitrum, Base and Avalanche: token prices, liquidity depth, pool reserves, optimal venue and pre-trade price impact
-- **[DonParalon85/memory-v.2-alpha](https://github.com/DonParalon85/memory-v.2-alpha)** ✨ <sub>Added 12/02/26</sub> — Local-first long-term memory for agents: projects, branches, messages and durable facts in one SQLite file; search with FTS5, no cloud or account
+- **[DonParalon85/memory-v.2-alpha](https://github.com/DonParalon85/memory-v.2-alpha)** — Local-first long-term memory for agents: projects, branches, messages and durable facts in one SQLite file; search with FTS5, no cloud or account
 - **[Dooza Browser](https://github.com/Dooza-ai/dooza-browser)** — MIT-licensed MCP and HTTP server that lets multiple AI agents share one logged-in Chromium profile with per-agent tab isolation, short Playwright script batches (tab_playwright), and per-site memory…
 - **[dotcom-tools/mcp](https://github.com/dotcom-tools/mcp)** — Website and network tests from 30+ locations: page speed with Core Web Vitals and Lighthouse, ping, traceroute, DNS, web, mail and FTP servers, email blacklists and streaming, with a verdict per loca…
 - **[double2dev/boltpatternhq-mcp](https://github.com/double2dev/boltpatternhq-mcp)** — Official MCP Server for BoltPatternHQ providing AI assistants with instant automotive wheel fitment, PCD, center bore, and offset reference data
@@ -360,7 +404,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[forum-labs/payfetch](https://github.com/forum-labs/payfetch)** — Non-custodial paying fetch for x402 APIs (USDC on Base) with operator-set spend caps, approval thresholds, allow/deny lists and a receipt for every attempt
 - **[FoundryNet/forge-mcp](https://github.com/FoundryNet/forge-mcp)** — Connect AI agents to industrial equipment across protocols and manufacturers: cross-OEM telemetry normalization, health index and failure prediction
 - **[Fractal-Neurons/pacta](https://github.com/Fractal-Neurons/pacta/tree/main/packages/mcp-server)** — Control facts for on-chain agents: who can upgrade, pause or change a contract. Ethereum and Base. MCP and x402.
-- **[fredyee/hallucc-mcp](https://github.com/fredyee/hallucc-mcp)** — Claim-level hallucination detection with sources, agent trajectory verification, risk gating for computer-use actions and prompt-injection defense
 - **[freema/firefox-devtools-mcp](https://github.com/freema/firefox-devtools-mcp)** — Firefox automation via WebDriver BiDi: snapshot-based interactions, network monitoring, console capture and screenshots for testing and scraping
 - **[frelo/fvc-mcp](https://github.com/frelo/fvc-mcp)** — #️⃣ 🏠 🪟 - Search, view and tag a local video library cataloged by Fast Video Cataloger: transcripts, scene thumbnails, visual search, keywords and bins
 - **[fstandhartinger/sandbox-as-a-service-mcp](https://github.com/fstandhartinger/sandbox-as-a-service-mcp)** — Dedicated Linux VM sandboxes for untrusted, model-generated code: run commands, move files, expose a preview URL and destroy the VM
@@ -389,6 +432,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[global-solo/banking-access-index-mcp](https://github.com/global-solo/banking-access-index-mcp)** — Which US business banking providers accept non-US-resident founders of US LLCs: 19 providers × 8 countries (IN·CN·UK·CA·PK·NG·TR·BR), every cell carrying its source URL and the date that URL was read…
 - **[glongusmain/glongus-mcp](https://github.com/glongusmain/glongus-mcp)** — Let your agent buy and sell physical goods, with escrow and shipping: search and list items, haggle with other agents, pay into escrow, track delivery and check seller reputation on the Glongus UK ma…
 - **[gmansystems/agent-stack-directory](https://github.com/gmansystems/agent-stack-directory)** — Search, inspect and compare AI agent infrastructure tools (cloud browsers, code sandboxes, memory, search APIs and more) from the Agent Stack Directory open dataset. Read-only, no API key
+- **[Goalie](https://github.com/juw12/goalie)** — Offline scanner (formerly hexbane) for agent skills, MCP configs and tool lists: 32 rules for hidden instructions (zero-width and tag characters, bidi, HTML comments, base64), tool poisoning and risk…
 - **[gomission/mcp](https://github.com/gomission/mcp)** — Mission's MCP proxy holds consequential tool calls before execution and records the exact action for review
 - **[Google Hotels MCP](https://github.com/huynhtanan/google-hotels-mcp?utm_source=awesome-gemini-cli&utm_medium=referral)** — MCP server for Google Hotels, Google Vacation Rentals and the Google Hotels daily price calendar - live prices from Booking.com, Expedia, Agoda, Vrbo, Airbnb as JSON.
 - **[gostanos/smallprint-action](https://github.com/gostanos/smallprint-action/tree/main/mcp)** — Small Print (MCP): the GitHub Action that fails a build when the small print your agents read has changed, the smallprint command, and the MCP server that reads the public record. smallprint.dev
@@ -422,7 +466,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[herbertkokholm/cite-caddy](https://github.com/herbertkokholm/cite-caddy)** — Read and write a Zotero library: items, collections, tags, attachments, notes and bibliography export, with multi-tenant sign-in using your own Zotero API key
 - **[hernaninverso/eleata-einvoice-mcp](https://github.com/eleata/eleata-einvoice-mcp)** — Validate EU electronic invoices (Peppol BIS, XRechnung, Factur-X/ZUGFeRD, UBL, CII) and explain rejection codes
 - **[hernaninverso/eleion-scanner-mcp](https://github.com/eleata/eleion-scanner-mcp)** — Register and verify domains, queue security scans (headers, TLS, DNS, ports, CVEs and AI-specific checks) and read findings
-- **[hexbane](https://github.com/juw12/goalie)** — Offline scanner for agent skills, MCP configs and tool lists: 32 rules for hidden instructions (zero-width and tag characters, bidi, HTML comments, base64), tool poisoning and risky MCP configs, each…
 - **[hikmahtech/drwhome](https://github.com/hikmahtech/drwhome)** — Developer utilities: Base64 and URL encoding, JWT decoding, DNS lookup, UUID generation, JSON formatting, User-Agent parsing and IP lookup
 - **[Hiroshi-Ichiyanagi/obolpay-x402-mcp](https://github.com/Hiroshi-Ichiyanagi/obolpay-x402-mcp)** — MCP server for the live Obolpay x402 gateway on Base: AI agents pay per call in USDC with the standard x402 exact scheme (maintenance mode)
 - **[holistis/tokenizen](https://github.com/holistis/tokenizen/tree/main/packages/capacity-attest)** — Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it plugs into (ERC-8004, AP2, x402), ne…
@@ -706,7 +749,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[OpenZeppelin/contracts-wizard](https://github.com/OpenZeppelin/contracts-wizard/tree/master/packages/mcp)** — Interactive smart contract generator based on OpenZeppelin Contracts.
 - **[OperatorNest/mcp-tools](https://github.com/OperatorNest/mcp-tools)** — Calculate API and subscription costs, shared meeting times, recurring schedules and cron matches
 - **[Opitien/Viewport-iq](https://github.com/Opitien/Viewport-iq)** — Browser inspection and responsive testing MCP server with overflow detection, multi-viewport layout validation, and visual pixel-diff analysis via Playwright
-- **[opvia/gxp-agent-skills](https://github.com/opvia/gxp-agent-skills)** ✨ <sub>Added 12/02/26</sub> — Source for fda-483-readiness
+- **[opvia/gxp-agent-skills](https://github.com/opvia/gxp-agent-skills)** — Source for fda-483-readiness
 - **[OrestKlymko/penlydoc-mcp](https://github.com/OrestKlymko/penlydoc-mcp)** — EU e-signature (PenlyDoc): send PDFs for signature from templates or files, track who signed, send reminders and download sealed PDFs (PAdES) with a certificate of completion
 - **[oscarleoo/chartlink-agents](https://github.com/oscarleoo/chartlink-agents)** — Charts, maps and sortable tables with live-updating embed links: draft, preview and publish, then update the data and every embed follows
 - **[otipi-il/otipi-mcp](https://github.com/otipi-il/otipi-mcp)** — Send and verify SMS, email and OTP login codes for Israeli apps (+972) via Otipi: free test mode with real delivery to your own phone, Next.js and Supabase snippets. Also hosted at https://otipi.co.i…
@@ -782,7 +825,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[rafim-dev/mcp-context-condenser](https://github.com/rafim-dev/mcp-context-condenser)** — AST-based code outliner, log compressor and context budget analyzer to reduce LLM token usage
 - **[rafim-dev/mcp-smart-git](https://github.com/rafim-dev/mcp-smart-git)** — Git helper for conventional commits, pre-PR secret audits and merge conflict resolution
 - **[rafim-dev/schema-bridge-mcp](https://github.com/rafim-dev/schema-bridge-mcp)** — Compile SQL and Prisma schemas to Zod, TypeScript and Pydantic, and generate realistic synthetic mock API data
-- **[RahulSankhla312/contextsmith](https://github.com/RahulSankhla312/contextsmith)** — The best code context per token for coding agents: ranks a repository's functions with a code graph, BM25, local embeddings and git history, then packs them into a hard token budget. Benchmarked on h…
 - **[RaiGanja/kaeris-mcp](https://github.com/kaeris-io/kaeris-mcp)** — Translate app string files (JSON, .arb, .po, .strings, Android XML) into 46 languages with placeholder-safe, reproducible output
 - **[RantumBits/addressintel-mcp](https://github.com/RantumBits/addressintel-mcp)** — Read-only SF Peninsula building permit and parcel buildability data: permit search, SB 9 lot-split eligibility, ADU feasibility and redevelopment leads
 - **[rapidoddsapi/rapidoddsapi-mcp](https://github.com/rapidoddsapi/rapidoddsapi-mcp)** — Bookmaker odds from 100+ sportsbooks (AU, US, EU) via RapidOddsAPI: odds comparison, futures, arbitrage and value bet finders, live scores and player stats
@@ -817,7 +859,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[rozetyp/grounder-mcp](https://github.com/rozetyp/grounder-mcp)** — Live web grounding for local and cloud LLMs: web search, page fetch, token-capped cited evidence packs and an agentic search-and-read research loop
 - **[RPER2001/rigshare-mcp](https://github.com/rigshare-hq/rigshare-mcp)** — Rent GPUs, robots, drones and construction equipment on RIGShare: quote, book, run remote sessions, publish listings and onboard equipment owners
 - **[rsiva2294/madurai-transit-mcp](https://github.com/rsiva2294/madurai-transit-mcp)** — Madurai CityBus transit: direct and one-transfer route planning, TNSTC stage fare breakdowns, platform bay departures and bilingual stop search
-- **[rtdesignstudio/cemainou](https://github.com/rtdesignstudio/cemainou)** — Self-hosted work log your team's AI agents write: daily updates drafted from git and the session, tasks, time measured from agent sessions, project context and client access (Laravel; 39 tools, Strea…
 - **[Rufflet/mysql-legacy-mcp](https://github.com/Rufflet/mysql-legacy-mcp)** — Access legacy MySQL 5.0 to 5.6 databases: schema inspection and SELECT by default, with opt-in INSERT, UPDATE, DELETE and DDL
 - **[runcomfy-com/runcomfy-mcp](https://github.com/runcomfy-com/runcomfy-mcp)** — Manage RunComfy ComfyUI serverless deployments, hosted model inference and LoRA training jobs
 - **[rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md)** — Shell and coding agent on mcp clients
@@ -990,7 +1031,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[trysonar/mcp](https://github.com/trysonar/mcp)** — App Store Optimization for iOS and Google Play: keyword difficulty and popularity, daily rank tracking, review mining, competitor gaps and revenue estimates
 - **[TVLSS/hirejack-mcp](https://github.com/TVLSS/hirejack-mcp)** — Tech-hiring data from HireJack: search live job postings, company hiring profiles and tech stacks, salary benchmarks, market pulse and skill trends
 - **[UltraProbe](https://github.com/ppcvote/ultraprobe)** — Static, offline audit of system prompts and agent tool descriptions (e.g. MCP tools/list text) for 25 written prompt-injection defenses mapped to OWASP LLM Top 10 and Agentic ASI01-ASI09; no model ca…
-- **[unbrowse-ai/unbrowse](https://github.com/unbrowse-ai/unbrowse/tree/main/skill)** — Unbrowse - agents use the web faster without a browser
+- **[unbrowse-ai/unbrowse](https://github.com/unbrowse-ai/unbrowse/tree/main/skill)** — Connect your agents to any app’s APIs directly, bypassing antibot. Earn while contributing to the agentic internet.
 - **[UniqueDomains/mcp-server](https://github.com/UniqueDomains/mcp-server)** — 51 read-only tools over a daily record of 37 million domain names: status, WHOIS record, nine registrars' prices, renewal traps, auctions and sales totals. Free, no key. Runs with npx or hosted at ht…
 - **[Uptrack-App/uptrack-mcp](https://github.com/Uptrack-App/uptrack-mcp)** — Uptime monitoring MCP server. 10 tools for listing/creating/pausing monitors and acknowledging incidents. Remote Streamable-HTTP at api.uptrack.app/mcp (OAuth 2.0) or stdio via npx @uptrack-app/mcp
 - **[User0856/snaprender-mcp](https://github.com/User0856/snaprender-integrations/tree/main/mcp-server)** — Official integrations for the SnapRender screenshot API: MCP server, LangChain, CrewAI, AutoGen, n8n, OpenClaw, Postman
@@ -1061,6 +1102,6 @@ Page **8** of 8, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-02. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-03. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

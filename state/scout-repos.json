@@ -915,6 +915,11 @@
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
   },
+  "Crokily/pi-durable-bot": {
+   "id": 1436606183,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-03"
+  },
   "CrossPaste/crosspaste-desktop": {
    "id": 719646468,
    "section": "MCP Servers",
@@ -1410,6 +1415,11 @@
    "section": "Observability & Evals",
    "since": "2026-11-26"
   },
+  "FutureMLS-Lab/FlashStates": {
+   "id": 1451341946,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-03"
+  },
   "GH05TCREW/pentestagent": {
    "id": 984413599,
    "section": "Assistants & Domain Agents",
@@ -1885,6 +1895,11 @@
    "section": "Agent Skills",
    "since": "2026-10-21"
   },
+  "JamesDimachkie/make-the-film": {
+   "id": 1476346416,
+   "section": "Agent Skills",
+   "since": "2026-12-03"
+  },
   "JamesShi96/project-butler": {
    "id": 1216780611,
    "section": "Coding Agents",
@@ -2294,6 +2309,11 @@
    "id": 1421389432,
    "section": "MCP Servers",
    "since": "2026-10-21"
+  },
+  "LibreChat-AI/LibreChat": {
+   "id": 600596928,
+   "section": "Orchestrators & Multi-Agent",
+   "since": "2026-12-03"
   },
   "Licoy/Quosparr": {
    "id": 1283466765,
@@ -3275,7 +3295,12 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
   },
-  "Ryze-AI-Adgent/open-seo-mcp-skills": {
+  "Ryze-AI-Adgent/marketing-engineering-skills": {
+   "id": 1138946494,
+   "section": "MCP Servers",
+   "since": "2026-10-11"
+  },
+  "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
    "id": 1350978527,
    "section": "MCP Servers",
    "since": "2026-10-11"
@@ -3402,7 +3427,7 @@
   },
   "Significant-Gravitas/AutoGPT": {
    "id": 614765452,
-   "section": "Assistants & Domain Agents",
+   "section": "MCP Servers",
    "since": "2026-10-11"
   },
   "Simreal-AI/Simreal-MLBench": {
@@ -3479,6 +3504,11 @@
    "id": 1337733621,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
+  },
+  "Spytrend/spytrend-mcp": {
+   "id": 1354080850,
+   "section": "MCP Servers",
+   "since": "2026-12-03"
   },
   "Stack-Cairn/LiveAgent": {
    "id": 1248011103,
@@ -3599,6 +3629,11 @@
    "id": 1314510108,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-11-20"
+  },
+  "Tencent/wave-mcp": {
+   "id": 1313770200,
+   "section": "MCP Servers",
+   "since": "2026-12-03"
   },
   "TencentCloud/Octop": {
    "id": 1293600453,
@@ -3844,6 +3879,11 @@
    "id": 1048320382,
    "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "VanGong1999/FDE": {
+   "id": 1381043155,
+   "section": "Context, Memory & RAG",
+   "since": "2026-12-03"
   },
   "VasiHemanth/tokentelemetry": {
    "id": 1219697533,
@@ -4340,6 +4380,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "aattaran/deepclaude": {
+   "id": 1228306162,
+   "section": "MCP Servers",
+   "since": "2026-12-03"
+  },
   "aayushch/laya": {
    "id": 1234452803,
    "section": "Assistants & Domain Agents",
@@ -4567,7 +4612,7 @@
   },
   "agentvivekkumar/dontbemichael": {
    "id": 1370839144,
-   "section": "Assistants & Domain Agents",
+   "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-12"
   },
   "agiwhitelist/auteur": {
@@ -5024,6 +5069,11 @@
    "id": 937952934,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
+  },
+  "arferferferfer/asfaf": {
+   "id": 1203185600,
+   "section": "Agent Skills",
+   "since": "2026-11-26"
   },
   "arjun988/blender-skills": {
    "id": 1289817225,
@@ -6457,7 +6507,7 @@
   },
   "edison7009/EchoBird": {
    "id": 1158472225,
-   "section": "Plugins, Themes & Clients",
+   "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
   "edisonmbli/refactoring-ui-skill": {
@@ -6895,11 +6945,6 @@
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
   },
-  "ftyguybiuiunhiuhniuu/fase": {
-   "id": 1203185600,
-   "section": "Agent Skills",
-   "since": "2026-11-26"
-  },
   "fufankeji/deepseek-harness-studio": {
    "id": 1334747723,
    "section": "Assistants & Domain Agents",
@@ -7089,6 +7134,11 @@
    "id": 1158449837,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
+  },
+  "goodnight000/api-anything": {
+   "id": 1390721556,
+   "section": "MCP Servers",
+   "since": "2026-12-03"
   },
   "google-antigravity/antigravity-sdk-python": {
    "id": 1225005463,
@@ -7707,11 +7757,6 @@
   },
   "irinabuht12-oss/google-ads-meta-ads-mcp": {
    "id": 1202492868,
-   "section": "MCP Servers",
-   "since": "2026-10-11"
-  },
-  "irinabuht12-oss/marketing-skills": {
-   "id": 1138946494,
    "section": "MCP Servers",
    "since": "2026-10-11"
   },
@@ -8640,6 +8685,11 @@
    "section": "MCP Servers",
    "since": "2026-11-26"
   },
+  "liyupi/yu-ai-code-mother": {
+   "id": 1025306483,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-03"
+  },
   "lj1270998580-crypto/Agnes-help-skill": {
    "id": 1261060989,
    "section": "Assistants & Domain Agents",
@@ -8689,6 +8739,11 @@
    "id": 1135791677,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
+  },
+  "lumtekvn/lumreels": {
+   "id": 1474728969,
+   "section": "MCP Servers",
+   "since": "2026-12-03"
   },
   "luongnv89/claude-howto": {
    "id": 1092047360,
@@ -8929,6 +8984,11 @@
    "id": 1222931289,
    "section": "Context, Memory & RAG",
    "since": "2026-10-11"
+  },
+  "microsoft/FreeHand": {
+   "id": 1461163610,
+   "section": "Coding Agents",
+   "since": "2026-12-03"
   },
   "microsoft/SkillOpt": {
    "id": 1232669890,
@@ -9577,7 +9637,7 @@
   },
   "notinferred/keypaste": {
    "id": 1358644975,
-   "section": "MCP Servers",
+   "section": "Sandbox, Security & Governance",
    "since": "2026-10-22"
   },
   "nowork-studio/notfair-plugin": {
@@ -9624,6 +9684,11 @@
    "id": 1126947080,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "oceanbase/powercontext": {
+   "id": 1093180734,
+   "section": "Context, Memory & RAG",
+   "since": "2026-12-03"
   },
   "oceanbase/seekdb": {
    "id": 1080442728,
@@ -10210,6 +10275,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-21"
   },
+  "pqthangv/AutoInternshipClaude": {
+   "id": 1439471802,
+   "section": "Agent Skills",
+   "since": "2026-12-03"
+  },
   "precygtrucqui1981/blender-ai-copilot-lab": {
    "id": 1455744896,
    "section": "MCP Servers",
@@ -10520,7 +10590,7 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
-  "rokbenko/quackd": {
+  "rokbenko/roboglot": {
    "id": 1349410105,
    "section": "MCP Servers",
    "since": "2026-11-27"
@@ -10979,6 +11049,11 @@
    "id": 1288131984,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-31"
+  },
+  "simplexai-labs/linger": {
+   "id": 1452175380,
+   "section": "MCP Servers",
+   "since": "2026-12-03"
   },
   "simpsoka/zigzag": {
    "id": 1439161577,
@@ -12280,6 +12355,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-13"
   },
+  "wrong-nebula/forma": {
+   "id": 1481116531,
+   "section": "MCP Servers",
+   "since": "2026-12-03"
+  },
   "wshobson/agents": {
    "id": 1025856648,
    "section": "Agent Skills",
@@ -12779,6 +12859,11 @@
    "id": 962125208,
    "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "zj-unicom-ai/UniEmployee": {
+   "id": 1334663580,
+   "section": "Orchestrators & Multi-Agent",
+   "since": "2026-12-03"
   },
   "zorost/AI-Engineering-Lab": {
    "id": 1337390717,
