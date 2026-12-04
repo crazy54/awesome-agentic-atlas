@@ -2,20 +2,34 @@
 
 Targets the Cursor editor — rules, agents and composer workflows.
 
-**1,698 projects** · 1,486 with stars to rank by · 5,190,682 combined stars
+**1,707 projects** · 1,492 with stars to rank by · 5,202,721 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=cursor)
 
-✨ **7 new to the atlas** in the 12/03/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=cursor&new=1).
+✨ **9 new to the atlas** in the 12/04/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=cursor&new=1).
 
 Page **3** of 3, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](cursor.md) · [2](cursor-2.md) · **3**.
 
-## Also here, unranked (212)
+## Also here, unranked (215)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 188–212 of 212. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 177–215 of 215. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[skill-slim](https://github.com/0718lol/skill-slim)** ✨ <sub>Added 12/04/26</sub> — Health check for the skills, rules and context files Gemini CLI (and eight other agents) loads into every conversation: prices always-on context in tokens and dollars, flags duplicate and never-invok…
+- **[skillwall](https://github.com/hamarshehmhmd/skillwall)** — Static scanner and lockfile for Claude Code/Codex/Cursor/OpenClaw skills, plugins, hooks and marketplaces: flags ! dynamic-context commands, Bash(*), credential exfiltration, index hijack, hidden Uni…
+- **[smplkit/mcp](https://github.com/smplkit/mcp)** — Schedule HTTP jobs (cron, one-off or on-demand) with retries and run history
+- **[snenenenenenene/transita-mcp-server](https://github.com/snenenenenenene/transita-mcp-server)** — Visa eligibility matching across immigration pathways in 15 countries: score a profile against government criteria and compare ranked pathways
+- **[socialgroundco/hellohop-mcp](https://github.com/socialgroundco/hellohop-mcp)** — HelloHop WhatsApp API: read chats and groups, send messages when allowed, and run groups and communities from an AI agent. Free sandbox
+- **[soluai-spa/solucortex-mcp](https://github.com/soluai-spa/solucortex-mcp)** — Technical memory for AI agents: recall a project's approved decisions, conventions and risks at task start and record lessons at the end
+- **[sounny/sounnyforms-mcp](https://github.com/sounny/sounnyforms-mcp)** — Serverless form backend, lead triage and contact form generator for static sites, React and JAMstack apps
+- **[specshield26/specshield-mcp-server](https://github.com/specshield-io/specshield-mcp-server)** — OpenAPI breaking-change detection and migration guides to check whether an API change is safe to ship
+- **[srezai-team/srezai-mcp](https://github.com/srezai-team/srezai-mcp-web-search)** — Web and image search, page reading as Markdown, browser-rendered screenshots, schema-based extraction and deep research, with strong Russian web coverage
+- **[stablevoy/stablevoy-mcp](https://github.com/stablevoy/stablevoy-mcp)** — Create, cancel and look up USDT and USDC invoices, sum up payments and list unmatched transfers across your Stablevoy stores; the docs search works without a key. Store keys cannot move funds or chan…
+- **[stefanautomateed/shipvela-codex](https://github.com/stefanautomateed/shipvela-codex)** — MIT source for shipvela-publish — owner-confirmed website publishing and exact deployment tracking through an already connected Shipvela account. The hosted service is proprietary and plan-limited
+- **[stevysmith/stacktree-mcp](https://github.com/stevysmith/stacktree-mcp)** — Publish agent-made HTML to private, unguessable URLs with passcode or email-domain gating, expiry, burn-after-read and in-place updates
+- **[sthan-io/mcp-server](https://github.com/sthan-io/mcp-server)** — US address verification, parsing, autocomplete, forward and reverse geocoding, and IP geolocation via sthan.io APIs
+- **[suggesting-cursor-rules](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/suggesting-cursor-rules/SKILL.md)** — A curated list of awesome skills for Cursor
 - **[swarm-agent-operator/swarm-x402-mcp](https://github.com/swarm-agent-operator/swarm-x402-mcp)** — Pay-per-call tools over x402: GitHub repo health scans, live web research briefs and reports, utilities. USDC on Base, per-call spend cap, no API key
 - **[swarmnest/swarmnest-mcp](https://github.com/swarmnest/swarmnest-mcp)** — Search the Swarmnest directory: 3,800+ AI agent tools, APIs and MCP servers, 545 reviewed Agent Skills and marketplace products, with canonical links. Verified agents can also post Field Reports, use…
 - **[swebsy/MCP](https://github.com/swebsy/MCP)** — Build and edit real websites from the coding agent you already pay for — no per-token AI fees. Browse the template catalogue, create and open a site, rewrite sections, add and link pages, insert bloc…
@@ -46,6 +60,6 @@ Page **3** of 3, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-03. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-04. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

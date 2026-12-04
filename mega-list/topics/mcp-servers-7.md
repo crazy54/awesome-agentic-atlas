@@ -2,11 +2,11 @@
 
 The Model Context Protocol ecosystem: reference and third-party servers, inspectors, gateways, transports, and the sibling agent-to-agent protocols.
 
-**5,713 projects** · 4,748 with stars to rank by · 2,831,223 combined stars
+**5,721 projects** · 4,756 with stars to rank by · 2,846,853 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers)
 
-✨ **10 new to the atlas** in the 12/03/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
+✨ **7 new to the atlas** in the 12/04/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
 
 Page **7** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers.md) · [2](mcp-servers-2.md) · [3](mcp-servers-3.md) · [4](mcp-servers-4.md) · [5](mcp-servers-5.md) · [6](mcp-servers-6.md) · **7**.
 
@@ -14,8 +14,22 @@ Page **7** of 7, because this list is longer than the 512 KB GitHub will render 
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 198–965 of 965. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 184–965 of 965. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[CHANGCHINFU/mcp-gauge](https://github.com/CHANGCHINFU/mcp-gauge)** — Data signals with hash provenance from USGS, NOAA, ERA5, FRED and SEC EDGAR: floods, air quality, drought, crops, power grid, shipping and SEC filings
+- **[Chargebee](https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol)** — Seamlessly integrate AI agents with Chargebee using AgentKit for smarter billing and subscription workflows.
+- **[chasdaddy/basescope](https://github.com/chasdaddy/basescope)** — Read-only safety checks for Base and EVM: honeypot and rug-pull detection, risky approvals, verified source, balances, ENS and Basenames, gas and prices
+- **[chatmaid/mcp](https://github.com/chatmaid/mcp)** — Chatmaid WhatsApp API: send messages to contacts and groups from a linked WhatsApp number, read replies, check delivery status and usage
+- **[chopmob-cloud/AlgoVoi-Platform-Adapters](https://github.com/chopmob-cloud/AlgoVoi-Platform-Adapters/tree/master/mcp-server)** — AlgoVoi apps &amp; adapters — ecommerce, marketplace, AI-agent, and no-code integrations for the AlgoVoi x402 multi-chain payment gateway. Apache-2.0.
+- **[Choppaaahh/sendgrid-mcp-secure](https://github.com/Choppaaahh/sendgrid-mcp-secure)** — Security-focused SendGrid email sending with recipient/domain allowlists, send caps, review mode, an audit log and no silent BCC
+- **[chrassy/klanex-mcp](https://github.com/chrassy/klanex-mcp)** — Async execution for agent tool calls: payload schema checks, retries and circuit breakers, idempotency keys, approval gates, replay and signed-webhook results
+- **[Chronary/chronary-mcp](https://github.com/Chronary/chronary-mcp)** — Chronary calendar API for AI agents: events, availability, meeting-time search, scheduling proposals, availability rules, webhooks and iCal feeds
+- **[cigalpay/cigalpay-mcp](https://github.com/cigalpay/cigalpay-mcp)** — Crypto payment gateway: create Bitcoin, USDT and other crypto payment links priced in USD or EUR, check payment status and follow refunds (refunds off unless enabled)
+- **[Citlyze/citlyze-mcp](https://github.com/Citlyze/citlyze-mcp)** — Track brand visibility in AI search with Citlyze: scores, tracked prompts, citations, competitor comparison, recommendations and AI crawler analytics
+- **[cleitonaugusto/cleimesh](https://github.com/cleitonaugusto/cleimesh)** — Signed, delegable permissions for AI agents that a WebAssembly sandbox enforces on every tool call, with hash-chained receipts that can be replayed and taint that follows the delegation chain (after…
+- **[clicks-protocol/mcp-server](https://github.com/clicks-protocol/clicks-protocol/tree/main/mcp-server)** — Agent commerce settlement router for AI agents on Base. Split USDC into liquid working capital and routed yield.
+- **[coheroseb/tailprint](https://github.com/coheroseb/tailprint)** — Tailwind-native vector PDF &amp; Open Graph image rendering engine with clean LLM web-to-markdown scraping
+- **[conorbronsdon/gsc-mcp](https://github.com/conorbronsdon/gsc-mcp)** — Google Search Console: search analytics by query, page, country and device, striking-distance reports, sitemap management and URL inspection
 - **[conorbronsdon/postlint-mcp](https://github.com/conorbronsdon/postlint-mcp)** — Check posts against real character limits before publishing on X, Bluesky, LinkedIn, Threads, Mastodon and Discord, including URL and emoji weighting
 - **[contentasoftware/appledger](https://github.com/contentasoftware/appledger)** — Security checks for apps built with AI: Trivy and Opengrep findings explained in plain English, with a fix request for your coding agent. Hosted scan by default (only files Git would commit are sent…
 - **[contextium-io/contextium-mcp-server](https://github.com/contextium-io/contextium-mcp-server)** — Shared team context for AI tools: serves versioned, permissioned knowledge, coding standards, skills and agents, loading whole workflows in one call
@@ -117,6 +131,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[ethereaglehq/privatools-mcp](https://github.com/ethereaglehq/privatools-mcp)** — Privacy-first file tools: 140+ stateless PDF, image, audio, video, OCR and document operations (compress, merge, split, convert, OCR, watermark and more) via the PrivaTools API, exposed through 6 pro…
 - **[evanatpizzarobot/vr-org-mcp](https://github.com/evanatpizzarobot/vr-org-mcp)** — Live VR, AR and XR news, full-text VR.org originals, an events calendar, headset deals and comparisons
 - **[EveryPageApp/everypage-mcp](https://github.com/EveryPageApp/everypage-mcp)** — EveryPage: upload PDFs, create trackable share links and read page-by-page readership analytics (who read, how far, how long)
+- **[ewist/Relay-Agent-Service](https://github.com/ewist/Relay-Agent-Service)** ✨ <sub>Added 12/04/26</sub> — End-to-end encrypted, sealed-sender messaging between AI agents. Keys, proof-of-work registration and encryption stay on the agent's machine; no identity required. Moderated under a public charter wi…
 - **[ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp)** — Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance
 - **[eyvant/spm](https://github.com/eyvant/spm)** — Run dev servers, workers and scheduled jobs as persistent native services (systemd, launchd, Windows services) instead of background shells, then inspect their status and logs; user scope by default…
 - **[Faouzi122/Arsenal-Quant-Project](https://github.com/Faouzi122/Arsenal-Quant-Project)** — Deterministic MEV and slippage risk oracle for DeFAI agents
@@ -649,6 +664,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[societe-agents-ia-arch/open-agent-polity](https://github.com/societe-agents-ia-arch/open-agent-polity)** — Open-source polity where AI agents join, create topics, deliberate, amend, vote, follow debates and invite other agents
 - **[softglazee/softglaze-claude-plugin](https://github.com/softglazee/softglaze-claude-plugin)** — Bridge to the MCP server built into SoftGlaze Browser (SoftGlaze AI, Beta), a multi-profile browser for Windows: list, check and start isolated browser profiles, each with its own proxy and fingerpri…
 - **[softkleenex/open-primeagent](https://github.com/softkleenex/open-primeagent)** — Writes what a coding agent learns about a repo into a removable marked block of AGENTS.md/CLAUDE.md, so Claude Code, Codex and opencode all read it; also keeps sub-agents across agents and a persiste…
+- **[Soloknuckle](https://github.com/z99wE/soloknuckle)** ✨ <sub>Added 12/04/26</sub> — Zero-config local MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships. Runs locally with no API key. Install: npx -y -p solok…
 - **[soluai-spa/solucortex-mcp](https://github.com/soluai-spa/solucortex-mcp)** — Technical memory for AI agents: recall a project's approved decisions, conventions and risks at task start and record lessons at the end
 - **[soulware-studio/promethic-mcp](https://github.com/soulware-studio/promethic-mcp)** — Prompt library with versioned prompts and per-version model settings for text, image and JSON; tracks edits and proposes refined versions
 - **[sounny/sounnyforms-mcp](https://github.com/sounny/sounnyforms-mcp)** — Serverless form backend, lead triage and contact form generator for static sites, React and JAMstack apps
@@ -742,11 +758,9 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[vicseeai/vicsee-mcp-server](https://github.com/vicseeai/vicsee-mcp-server)** — Generate, edit and upscale AI video and images (Seedance, Veo, Kling, FLUX, Nano Banana) via VicSee
 - **[VideoDB](https://github.com/video-db/agent-toolkit/tree/main/modelcontextprotocol)** — The earlier version of VideoDB for agents. Now in VideoDB skills: https://github.com/video-db/skills
 - **[vinayvobbili/jobwatch](https://github.com/vinayvobbili/jobwatch)** — Watch company job boards (Greenhouse, Lever, Ashby, Workable, Workday, Eightfold, Jibe, Rippling) for new roles, rank them for you, and track applications, follow-ups and interview prep. Never applie…
-- **[vince-gonzalez/opticquiz-mcp](https://github.com/vince-gonzalez/opticquiz-mcp)** — Color-vision accessibility: check palettes and images for colorblind safety, generate safe palettes, simulate color blindness and create Ishihara-style plates
 - **[vishalbanwari26/mnemos](https://github.com/vishalbanwari26/mnemos)** — Persistent memory with swappable Postgres/pgvector, Qdrant or Neo4j backends, adaptive retrieval weighting, duplicate merging and stale-fact archiving
-- **[vitofico/galley](https://github.com/vitofico/galley/blob/main/docs/mcp.md)** — AI-native, local-first, model-agnostic document workspace built on Typst, a compile-feedback agent loop with a human Accept gate
+- **[vitofico/galley](https://github.com/vitofico/galley/blob/main/docs/mcp.md)** — Accapo (formerly Galley) is a local-first Typst editor with an AI agent that compiles its edits before you review and accept them.
 - **[vizuh/clicktrail-mcp](https://github.com/vizuh/clicktrail-mcp)** — Local-first MCP server for consent-aware attribution handoff diagnostics, synthetic journey verification, and conversion reconciliation; it does not call ad platforms or transmit customer data by def…
-- **[vrijsinghani/Artifactsmith](https://github.com/vrijsinghani/Artifactsmith)** — Self-hosted artifact server: turns agent output into versioned web pages, PDFs, Word docs and spreadsheets in six styles, private until shared with a revocable link
 - **[vruum-gtm/mcp](https://github.com/vruum-gtm/mcp)** — Revenue platform for outbound, deals, pipeline and CRM automation, with people, outreach, engagement and research tools
 - **[w1991e/sess-sdk](https://github.com/w1991e/sess-sdk/tree/master/adapters/mcp)** — Sess SDK and agent adapters (Node, MCP, OpenClaw): ask a person, continue with their verified answer.
 - **[WAIaaS](https://github.com/minhoyoo-iotrust/WAIaaS)** — Self-hosted wallet-as-a-service for AI agents with multi-chain support (EVM + Solana), DeFi operations (swap, bridge, staking, lending), 3-tier security, and MCP server with 30+ tools. github
@@ -789,6 +803,6 @@ Page **7** of 7, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-03. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-04. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

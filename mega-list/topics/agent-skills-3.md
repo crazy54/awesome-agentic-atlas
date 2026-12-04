@@ -2,25 +2,36 @@
 
 Capability bundles an agent loads on demand — SKILL.md packages, subagents, slash commands, and the directories that collect them.
 
-**1,678 projects** · 1,508 with stars to rank by · 8,261,863 combined stars
+**1,689 projects** · 1,513 with stars to rank by · 8,290,799 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills)
 
-✨ **5 new to the atlas** in the 12/03/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills&new=1).
+✨ **13 new to the atlas** in the 12/04/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills&new=1).
 
 Page **3** of 3, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](agent-skills.md) · [2](agent-skills-2.md) · **3**.
 
-## Also here, unranked (170)
+## Also here, unranked (176)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 31–170 of 170. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 23–176 of 176. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[BingoWon/apple-dev-docs](https://github.com/BingoWon/apple-rag-mcp/tree/main/skills/apple-dev-docs)** — Apple developer knowledge for AI agents via MCP or CLI. Search docs and WWDC transcripts with Jev-ranked hybrid retrieval, browse SwiftUI and UIKit by topic, and read source pages.
+- **[blockvectra/agent-quickstart](https://github.com/blockvectra/agent-quickstart)** — Source for blockvectra-docs
+- **[BlogBurst](https://github.com/shensi8312/blogburst-claude-skill)** — Autonomous social media manager for Twitter/Bluesky/Telegram/Discord — writes posts, replies, learns what works. Replaces a $500-1,500/mo freelance SMM for $29-99/mo. Public endpoints demo content be…
+- **[bloom-directory/bloom](https://github.com/bloom-directory/bloom/tree/master/plugins/bloom/skills/bloom)** — Agent-native finance starts with your filesystem.
+- **[bosmdavid-gif/dropthehassle-skill](https://github.com/bosmdavid-gif/dropthehassle-skill)** — Official DropTheHassle source for the dropthehassle-publish skill - check that a folder is a finished static build, publish it to a free HTTPS link, hand the human the claim link and verify it is liv…
+- **[Bria-AI/bria-ai](https://github.com/Bria-AI/bria-skill/tree/main/skills/bria-ai)** — Claude Code skills for Bria AI - generate, edit, and transform images with Fibo, RMBG-2.0, and VGL structured prompts
+- **[buddy/buddy](https://github.com/buddy/buddy-plugin/tree/main/skills/buddy)** — Deploy apps to Buddy sandboxes, expose local ports and run pipelines with the bdy CLI
+- **[Camera Prompt Quickcheck](https://github.com/287523023qq-hue/camera-prompt-quickcheck)** — MIT-licensed local linter for camera motion in AI video prompts, with an optional browser playground. Submitted by the upstream maintainer
+- **[celo-org/celopedia](https://github.com/celo-org/celopedia-skills/tree/main/skills/celopedia-skill)** — Verified Celo contracts, protocols, MiniPay, grants, and agent tooling
+- **[ces107/agent-forge](https://github.com/Ces107/agent-forge)** — Source for launch-check
 - **[chrono-meta/context-doctor](https://github.com/chrono-meta/forge-harness/tree/main/plugins/fh-meta/skills/context-doctor)** — FH is a meta-harness for AI coding agents, built around Claude Code and reviewed across model families (Codex, Gemini): it helps you build the rules, gates and memory a project needs, and checks them…
 - **[Cinematic Shot Prompting](https://github.com/287523023qq-hue/cinematic-shot-prompting)** — Compiles narrative intent, storyboards, or reference frames into 7-slot camera-motion contracts and audits AI video camera prompts across 6 physical dimensions (start state, mechanism, path and tempo…
 - **[Citlyze/citlyze-skills](https://github.com/Citlyze/citlyze-skills)** — AI search visibility skills from the Citlyze team: window-over-window visibility reports, citation gap analysis, prompt audits, and action plans via the Citlyze MCP server, plus a standalone AEO page…
 - **[clagoss/claude-code-para-disenadores](https://github.com/Clagoss/claude-code-para-disenadores)** — Source for design-token-contrast
 - **[claude-tabletop](https://github.com/cjcsecurity/claude-tabletop)** — Two paired skills for project-aware technical tabletop exercises. /tabletop-exercise surveys the project (README, manifests, IaC, CI/CD), proposes 3 scenarios that match the stack, and generates a fa…
+- **[claude-watermark-rewrite](https://github.com/aidevelopers2/claude-watermark-rewrite-skill)** ✨ <sub>Added 12/04/26</sub> — MIT skill that sends Claude-written text to a non-Claude model for a rewrite, strips hidden characters, and reports how much of the wording changed. The rewrite step needs the user's own OpenRouter A…
 - **[clickhouse/clickhouse-best-practices](https://github.com/ClickHouse/agent-skills/tree/main/skills/clickhouse-best-practices)** — The official Agent Skills for ClickHouse and ClickHouse Cloud
 - **[code-review](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/code-review)** — 🤖 精选的 AI Agent Skills 列表，适用于 Cursor、Claude Code、GitHub Copilot 等 AI 编程工具
 - **[codegiveness/kernel-prompt](https://github.com/codegiveness/kernel-prompt)** — MIT source for the kernel-prompt skill - harness-neutral prompt design that asks one round of user-only decisions, then returns an improved prompt for another agent without performing the task
@@ -40,6 +51,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[Drix10/ai-news](https://github.com/Drix10/ai-resources/tree/main/skills/ai-news)** — 100,000+ AI briefings in 41 categories: models, dev tools, agents, research, funding. New briefings are fact-checked against their source post and link to it. Plain Markdown, CC BY 4.0. MCP server +…
 - **[duckdb/attach-db](https://github.com/duckdb/duckdb-skills/tree/main/skills/attach-db)** — Attach a DuckDB database file for interactive querying
 - **[efremidze/swift-patterns-skill](https://github.com/efremidze/swift-patterns-skill/tree/main/swift-patterns)** — Modern Swift/SwiftUI Best Practices (Agent Skills)
+- **[epistemedeus/x402-data-gateway-skills](https://github.com/epistemedeus/x402-data-gateway-skills)** ✨ <sub>Added 12/04/26</sub> — Source for a2a-card-lint, acp-feed-lint, agent-storefront-lint, mcp-registry-lint, mcp-wire-check, webmcp-lint, x402-bazaar-check, x402-cors-and-tags-check, x402-wire-watch
 - **[estevecastells/awesome-copilot](https://github.com/estevecastells/awesome-copilot)** — MIT source for the invokely-statistics skill - find official statistical figures, series, comparisons and place rankings through the Invokely MCP server, and report each value with its period, unit a…
 - **[evergreentree97/k-humanizer](https://github.com/evergreentree97/K-Humanizer/tree/main/skills/k-humanizer)** — An Agent Skill that translates English into natural Korean for Korean customers, keeping prices, dates, policies, and placeholders exact.
 - **[exadel-inc/agentic-readiness-assessment](https://github.com/exadel-inc/agentic-readiness-assessment/tree/main/skills/agentic-readiness-assessment)** — Audits a repository for how ready it is for AI coding agents, and returns a prioritized fix backlog with evidence for every finding.
@@ -84,6 +96,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[lumifyai/sports-intelligence-skills](https://github.com/lumifyai/sports-intelligence-skills)** — Source for lumify-odds
 - **[lydiatools/show-the-change](https://github.com/LydiaTools/show-the-change)** — Source for show-the-change
 - **[makenotion/knowledge-capture](https://github.com/makenotion/cursor-notion-plugin/tree/main/skills/knowledge-capture)** — Notion Skills + Notion MCP server packaged as a Cursor plugin
+- **[mariostosic0806/billing-watchdog](https://github.com/mariostosic0806/billing-watchdog)** ✨ <sub>Added 12/04/26</sub> — Source for stripe-supabase-billing-guard
 - **[mcollina/skills](https://github.com/mcollina/skills/tree/main/skills)** — My own collection of skills for modern Node.js development
 - **[MCP Write Safety](https://github.com/isokron-ai/mcp-writecheck-action/tree/main/skills)** — Test your MCP server's write tools against the MCP Write-Safety Requirements (MWS 0.9) in CI. By IsoKron.
 - **[mdagnolops/1human-reels](https://github.com/mdagnolops/1human-reels)** — MIT source for the agent-reels skill - find credited animation and video references on 1human and consult a private library shared by a human and their creative agent; registration, saves, likes, com…
@@ -140,6 +153,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[tinybirdco/tinybird-best-practices](https://github.com/tinybirdco/tinybird-agent-skills/tree/main/skills/tinybird-best-practices)** — Tinybird project guidelines for datasources, pipes, endpoints, and SQL
 - **[tomelias10/mcp-drift-check](https://github.com/tomelias10/mcp-drift-check)** — MIT source for the mcp-dependency-drift-audit skill — zero-execution review of mutable npm/npx package references in MCP configuration, with a manual static fallback and CI/SARIF guidance
 - **[tomoyaf/tiktok-slideshow-skill](https://github.com/tomoyaf/tiktok-slideshow-skill)** — Source for tiktok-slideshows
+- **[tuantqse90/chordsi](https://github.com/tuantqse90/chordsi)** ✨ <sub>Added 12/04/26</sub> — Source for chord-market-calendar, chord-token-holders, chord-token-safety-check
 - **[tw93/mole](https://github.com/tw93/Mole/tree/main/skills/mole)** — 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
 - **[twoicewoo/awesome-copilot](https://github.com/twoicewoo/awesome-copilot/tree/886bf799bb05501bfd1afa7aae9cc5a77dedb03e/skills/break-ai-fix-loops)** — Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 - **[typefully/typefully](https://github.com/typefully/agent-skills/tree/main/skills/typefully)** — AI agent skills for drafting and scheduling social media posts via Typefully
@@ -161,6 +175,6 @@ Page **3** of 3, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-03. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-04. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

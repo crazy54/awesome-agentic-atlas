@@ -11,9 +11,9 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/anthropics/claude-code"><img src="https://raw.githubusercontent.com/anthropics/claude-code/main/demo.gif" width="260"></a> | <a href="https://github.com/openai/codex"><img src="https://raw.githubusercontent.com/openai/codex/main/.github/codex-cli-splash.png" width="260"></a> | <a href="https://github.com/google-gemini/gemini-cli"><img src="https://raw.githubusercontent.com/google-gemini/gemini-cli/main/docs/assets/gemini-screenshot.png" width="260"></a> |
-| **[anthropics/claude-code](https://github.com/anthropics/claude-code)**<br>★ 158k | **[OpenAI Codex CLI](https://github.com/openai/codex)**<br>★ 137.2k | **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>★ 109.5k |
+| **[anthropics/claude-code](https://github.com/anthropics/claude-code)**<br>★ 158.1k | **[OpenAI Codex CLI](https://github.com/openai/codex)**<br>★ 137.3k | **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>★ 109.6k |
 | <a href="https://github.com/OpenHands/OpenHands"><img src="https://assets.openhands.dev/screenshot/automation-preview.png" width="260"></a> | <a href="https://github.com/upstash/context7"><img src="https://raw.githubusercontent.com/upstash/context7/master/public/cover.png?raw=true" width="260"></a> | <a href="https://github.com/PatrickJS/awesome-cursorrules"><img src="https://raw.githubusercontent.com/PatrickJS/awesome-cursorrules/main/LOCKUP_VERTICAL_25D_LIGHT.png" width="260"></a> |
-| **[OpenHands](https://github.com/OpenHands/OpenHands)**<br>★ 94.8k | **[Context7](https://github.com/upstash/context7)**<br>★ 65.8k | **[awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules)**<br>★ 41.2k |
+| **[OpenHands](https://github.com/OpenHands/OpenHands)**<br>★ 94.9k | **[Context7](https://github.com/upstash/context7)**<br>★ 65.9k | **[awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules)**<br>★ 41.2k |
 
 ## Contents
 
@@ -29,31 +29,31 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
 ## Command Line Tools
 
 - **[anthropics/claude-code](https://github.com/anthropics/claude-code)** — Coding agent that understands your codebase, automates tasks, explains code, and manages Git, all via natural language
-  <sub>★ 158k · TypeScript · winget · pushed 2026-12-03 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 158.1k · TypeScript · winget · pushed 2026-12-04 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`winget install Anthropic.ClaudeCode`</sub>
 - **[OpenAI Codex CLI](https://github.com/openai/codex)** — OpenAI's coding agent in the terminal with Codex Cloud, IDE extension, and multi-model support
-  <sub>★ 137.2k · Rust · Apache-2.0 · npm · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 137.3k · Rust · Apache-2.0 · npm · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @openai/codex`</sub>
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** — An open-source AI agent from Google that brings the power of Gemini directly into your terminal. Generous free tier (60 req/min, 1000/day)
-  <sub>★ 109.5k · TypeScript · Apache-2.0 · npm · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 109.6k · TypeScript · Apache-2.0 · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @google/gemini-cli`</sub>
 - **[OpenHands](https://github.com/OpenHands/OpenHands)** — Open-source AI-driven development agent with CLI, GUI, and cloud modes, supporting Claude, GPT, and other models
-  <sub>★ 94.8k · TypeScript · MIT · npm · pushed 2026-12-03 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
+  <sub>★ 94.9k · TypeScript · MIT · npm · pushed 2026-12-04 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @openhands/agent-canvas`</sub>
 - **[QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)** — "qwen-code is a coding agent that lives in digital world"
-  <sub>★ 31.1k · TypeScript · Apache-2.0 · psh · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 31.1k · TypeScript · Apache-2.0 · psh · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.ps1 | iex`</sub>
 - **[charmbracelet/crush](https://github.com/charmbracelet/crush)** — "The glamorous AI coding agent for your favourite terminal", multi-model with beautiful TUI
-  <sub>★ 29.3k · Go · winget · pushed 2026-12-03 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 29.3k · Go · winget · pushed 2026-12-04 · Win · WSL2 · macOS · Linux</sub>
   <sub>`winget install charmbracelet.crush`</sub>
 - **[HKUDS/DeepCode](https://github.com/HKUDS/DeepCode)** — Deep learning for code analysis and generation. Achieves SOTA on PaperBench
-  <sub>★ 16.9k · Python · MIT · uv · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 16.9k · Python · MIT · uv · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
   <sub>`uv tool install --python 3.12 deepcode-hku`</sub>
 - **[Plandex](https://github.com/plandex-ai/plandex)** — Terminal-based AI coding agent with REPL mode for planning and executing complex tasks across multiple files, 2M token context
   <sub>★ 15.9k · Go · MIT · script · pushed 2025-10-03 · Win · WSL2 · macOS · Linux</sub>
   <sub>`curl -sL https://plandex.ai/install.sh | bash`</sub>
 - **[GitHub Copilot CLI](https://github.com/github/copilot-cli)** — Full agentic development environment in the terminal with Autopilot mode, multi-model support, and GitHub integration. GA since Feb 2026
-  <sub>★ 11.5k · Python · winget · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 11.5k · Python · winget · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`winget install GitHub.Copilot`</sub>
 - **[kimi-cli](https://github.com/MoonshotAI/kimi-cli)** — Official command-line interface for Kimi, an AI assistant that helps with coding tasks and development workflows
   <sub>★ 11.4k · Python · Apache-2.0 · npm · pushed 2026-09-22 · Win? · WSL2? · macOS · Linux</sub>
@@ -65,13 +65,13 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
   <sub>★ 10.6k · Rust · Apache-2.0 · scoop · pushed 2026-02-23 · Win · WSL2? · macOS · Linux</sub>
   <sub>`scoop install aichat`</sub>
 - **[mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe)** — Mistral AI's vibe coding tool
-  <sub>★ 5.6k · Python · Apache-2.0 · uv · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 5.6k · Python · Apache-2.0 · uv · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
   <sub>`uv tool install --python 3.14 mistral-vibe`</sub>
 - **[Cloudflare/vibesdk](https://github.com/cloudflare/vibesdk)** — Cloudflare's SDK for vibe coding
   <sub>★ 5.5k · TypeScript · MIT · clone · pushed 2026-10-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/cloudflare/vibesdk.git`</sub>
 - **[gptme](https://github.com/gptme/gptme)** — A personal AI agent in your terminal, equipped with local tools for coding, shell commands, file editing, and web browsing
-  <sub>★ 4.5k · Python · MIT · uv · pushed 2026-12-03 · WSL2 · macOS? · Linux</sub>
+  <sub>★ 4.5k · Python · MIT · uv · pushed 2026-12-04 · WSL2 · macOS? · Linux</sub>
   <sub>`uv tool install gptme`</sub>
 - **[superagent-ai/grok-cli](https://github.com/superagent-ai/grok-cli)** — Command-line interface for AI-powered coding assistance
   <sub>★ 3.5k · TypeScript · MIT · script · pushed 2026-07-06 · macOS</sub>
@@ -89,7 +89,7 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
   <sub>★ 1.1k · Go · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`uvx add-skills ludo-technologies/pyscn`</sub>
 - **[onWatch](https://github.com/onllm-dev/onWatch)** — Open-source Go CLI that tracks AI API quota usage across 7 providers (Anthropic, OpenAI, GitHub Copilot, MiniMax, and more). Works with Claude Code, Codex CLI, Cursor, Cline, and other vibe coding tools. Background daemon, &lt;50MB RAM, zero telemetry
-  <sub>★ 779 · Go · GPL-3.0 · psh · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 781 · Go · GPL-3.0 · psh · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/onllm-dev/onwatch/main/install.ps1 | iex`</sub>
 - **[MyCoder.ai](https://github.com/bhouston/mycoder)** — Open source AI-powered coding assistant with Git and GitHub integration, featuring parallel execution and self-modification capabilities
   <sub>★ 568 · TypeScript · MIT · npm · pushed 2026-01-07 · Win · WSL2? · macOS · Linux</sub>
@@ -119,7 +119,7 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
 ## Documentation for AI Coding
 
 - **[Context7](https://github.com/upstash/context7)** — Delivers up-to-date, version-specific documentation directly into LLM prompts. MCP server + CLI
-  <sub>★ 65.8k · TypeScript · MIT · source · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 65.9k · TypeScript · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/upstash/context7.git`</sub>
 - **[awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules)** — Curated collection of .cursorrules configuration files for the Cursor AI editor
   <sub>★ 41.2k · JavaScript · CC0-1.0 · source · pushed 2026-05-30 · Win · WSL2? · macOS · Linux</sub>
@@ -131,7 +131,7 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
   <sub>★ 3.3k · TypeScript · MIT · npx · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx vibeworkflow`</sub>
 - **[llms.txt](https://github.com/AnswerDotAI/llms-txt)** — Standardized markdown file specification for making website documentation LLM-friendly
-  <sub>★ 2.7k · Jupyter Notebook · Apache-2.0 · source · pushed 2026-12-02</sub>
+  <sub>★ 2.7k · Jupyter Notebook · Apache-2.0 · source · pushed 2026-12-03</sub>
   <sub>`git clone https://github.com/AnswerDotAI/llms-txt.git`</sub>
 - **[claude-reflect](https://github.com/BayramAnnakov/claude-reflect)** — Self-learning system for Claude Code that captures corrections and syncs approved learnings to CLAUDE.md files
   <sub>★ 2k · Python · MIT · source · pushed 2026-10-03 · Win? · WSL2 · macOS? · Linux?</sub>
@@ -161,19 +161,19 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
   <sub>★ 33.9k · Rust · source · pushed 2026-06-30 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/TabbyML/tabby.git`</sub>
 - **[avante.nvim](https://github.com/avante-corp/avante.nvim)** — Neovim plugin designed to emulate the behavior of the Cursor AI IDE with AI-driven code suggestions
-  <sub>★ 18.2k · Lua · Apache-2.0 · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 18.2k · Lua · Apache-2.0 · source · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/yetone/avante.nvim.git`</sub>
 - **[copilot.vim](https://github.com/github/copilot.vim)** — Official GitHub Copilot plugin for Vim/Neovim
   <sub>★ 11.7k · Vim Script · source · pushed 2026-08-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/github/copilot.vim.git`</sub>
 - **[CodeCompanion.nvim](https://github.com/olimorris/codecompanion.nvim)** — Neovim plugin for AI-assisted coding with agents, slash commands, and multiple LLM support
-  <sub>★ 7k · Lua · Apache-2.0 · source · pushed 2026-12-02</sub>
+  <sub>★ 7k · Lua · Apache-2.0 · source · pushed 2026-12-04</sub>
   <sub>`git clone https://github.com/olimorris/codecompanion.nvim.git`</sub>
 - **[Junie](https://github.com/JetBrains/junie)** — LLM-agnostic coding agent by JetBrains for terminal, IDE, and CI/CD
-  <sub>★ 584 · Shell · npm · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 586 · Shell · npm · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @jetbrains/junie`</sub>
 - **[backnotprop/prompt-tower](https://github.com/backnotprop/prompt-tower)** — A tool that helps you build prompts with many code blocks
-  <sub>★ 395 · TypeScript · AGPL-3.0 · clone · pushed 2025-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 396 · TypeScript · AGPL-3.0 · clone · pushed 2025-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/backnotprop/prompt-tower.git`</sub>
 - **[Cline](https://cline.bot/)** — Autonomous AI coding agent for VS Code that plans, creates files, runs builds, and fixes errors using MCP
   <sub>website</sub>
@@ -218,13 +218,13 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
   <sub>★ 28.6k · JavaScript · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g task-master-ai`</sub>
 - **[Archon](https://github.com/coleam00/Archon)** — Knowledge and task management backbone for AI coding assistants via MCP
-  <sub>★ 24.1k · TypeScript · MIT · psh · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 24.1k · TypeScript · MIT · psh · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://archon.diy/install.ps1 | iex # Windows (PowerShell)`</sub>
 - **[CCPM (Claude Code PM)](https://github.com/automazeio/ccpm)** — Project management for Claude Code using GitHub Issues and Git worktrees for parallel agent execution
   <sub>★ 8.5k · Shell · MIT · clone · pushed 2026-11-04</sub>
   <sub>`git clone https://github.com/automazeio/ccpm.git`</sub>
 - **[AI-DLC Workflows (AWS Labs)](https://github.com/awslabs/aidlc-workflows)** — AI-Driven Development Life Cycle workflow rules for coding agents. Supports Kiro, Q Developer, Cursor, Cline, Claude Code
-  <sub>★ 6.4k · TypeScript · MIT-0 · psh · pushed 2026-12-03 · Win · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 6.4k · TypeScript · MIT-0 · psh · pushed 2026-12-04 · Win · WSL2 · macOS? · Linux?</sub>
   <sub>`irm https://github.com/awslabs/aidlc-workflows/releases/latest/download/install.ps1 | iex`</sub>
 - **[Boomerang Tasks](https://docs.roocode.com/features/boomerang-tasks)** — Automatically break down complex projects into smaller, manageable pieces
   <sub>website</sub>
@@ -233,13 +233,13 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
 ## Local Apps
 
 - **[bolt.diy](https://github.com/stackblitz-labs/bolt.diy)** — Open-source version of Bolt.new with Electron desktop apps, 19+ AI providers, and local model support via Ollama
-  <sub>★ 20.2k · TypeScript · MIT · clone · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 20.2k · TypeScript · MIT · clone · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/stackblitz-labs/bolt.diy.git`</sub>
 - **[Superset](https://github.com/ParadevAI/Paradev)** — Desktop app to orchestrate multiple AI coding agents in parallel (Claude Code, Codex, etc.) with Git worktree isolation
-  <sub>★ 17.1k · TypeScript · MIT · brew · pushed 2026-12-03 · WSL2 · macOS · Linux</sub>
+  <sub>★ 17.1k · TypeScript · MIT · brew · pushed 2026-12-04 · WSL2 · macOS · Linux</sub>
   <sub>`brew install paradevai/tap/superset`</sub>
 - **[Parallel Code](https://github.com/johannesjo/parallel-code)** — Desktop app for running multiple AI coding agents (Claude Code, Codex CLI, Gemini CLI) simultaneously in isolated git worktrees
-  <sub>★ 1.1k · TypeScript · MIT · clone · pushed 2026-12-03 · WSL2 · macOS · Linux</sub>
+  <sub>★ 1.1k · TypeScript · MIT · clone · pushed 2026-12-04 · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/johannesjo/parallel-code.git`</sub>
 - **[Dyad](https://www.dyad.sh/)** — Free, local, open-source AI app builder. Model-agnostic, supports cloud models and local via Ollama
   <sub>website</sub>
@@ -350,6 +350,6 @@ Curated by **[filipecalegario/awesome-vibe-coding](https://github.com/filipecale
 
 ---
 
-Snapshot 2026-12-03. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-04. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

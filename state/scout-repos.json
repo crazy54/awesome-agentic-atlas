@@ -475,7 +475,7 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
-  "AnotiaWang/deep-research-web-ui": {
+  "AnotiaWang/deepfolio": {
    "id": 930132430,
    "section": "Context, Memory & RAG",
    "since": "2026-10-11"
@@ -1637,7 +1637,7 @@
   },
   "HUANGCHIHHUNGLeo/claude-real-video": {
    "id": 1284959612,
-   "section": "Plugins, Themes & Clients",
+   "section": "Agent Skills",
    "since": "2026-10-11"
   },
   "Hainrixz/open-carrusel": {
@@ -3385,6 +3385,11 @@
    "section": "Coding Agents",
    "since": "2026-10-11"
   },
+  "SenmuuuuW/universal-diagnostic-tutor-skill": {
+   "id": 1281330782,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-04"
+  },
   "Sentient-OS-Labs/sentient-os": {
    "id": 1265617033,
    "section": "MCP Servers",
@@ -4360,6 +4365,11 @@
    "section": "MCP Servers",
    "since": "2026-11-20"
   },
+  "aa1143/NamiDSH": {
+   "id": 1446608580,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-04"
+  },
   "aaif-goose/goose": {
    "id": 846698999,
    "section": "MCP Servers",
@@ -4820,6 +4830,11 @@
    "section": "Frameworks & SDKs",
    "since": "2026-10-11"
   },
+  "aliasmode/aliasmode": {
+   "id": 1329096050,
+   "section": "MCP Servers",
+   "since": "2026-12-04"
+  },
   "alibaba/UnifiedModel": {
    "id": 1230664565,
    "section": "MCP Servers",
@@ -5055,6 +5070,11 @@
    "section": "MCP Servers",
    "since": "2026-10-11"
   },
+  "arcships/dim": {
+   "id": 1416356902,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-04"
+  },
   "ardeyouxipianyi/workbuddy2api-hub": {
    "id": 1367131646,
    "section": "Coding Agents",
@@ -5069,11 +5089,6 @@
    "id": 937952934,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
-  },
-  "arferferferfer/asfaf": {
-   "id": 1203185600,
-   "section": "Agent Skills",
-   "since": "2026-11-26"
   },
   "arjun988/blender-skills": {
    "id": 1289817225,
@@ -5682,7 +5697,7 @@
   },
   "chipfighter/context-attachment-manager": {
    "id": 1384702527,
-   "section": "Coding Agents",
+   "section": "MCP Servers",
    "since": "2026-10-21"
   },
   "chongdashu/unreal-mcp": {
@@ -5944,6 +5959,11 @@
    "id": 1192646696,
    "section": "Context, Memory & RAG",
    "since": "2026-10-11"
+  },
+  "corvo-technology/corvo-nfse": {
+   "id": 1415765602,
+   "section": "MCP Servers",
+   "since": "2026-12-04"
   },
   "cosmicstack-labs/mercury-agent": {
    "id": 1215974868,
@@ -7590,6 +7610,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
+  "hydra-db/selfgraph": {
+   "id": 1445185933,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-04"
+  },
   "hyperspaceai/agi": {
    "id": 1176335208,
    "section": "Assistants & Domain Agents",
@@ -8850,6 +8875,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-12-01"
   },
+  "matheusmongarde/zapflow": {
+   "id": 1480095863,
+   "section": "MCP Servers",
+   "since": "2026-12-04"
+  },
   "mathomhaus/guild": {
    "id": 1215642753,
    "section": "MCP Servers",
@@ -9135,6 +9165,11 @@
    "section": "Frameworks & SDKs",
    "since": "2026-10-11"
   },
+  "minorun365/claude-code-japanese-guard": {
+   "id": 1387665804,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-04"
+  },
   "minorun365/minorun-marp-skill": {
    "id": 1378383745,
    "section": "Agent Skills",
@@ -9334,6 +9369,11 @@
    "id": 785334631,
    "section": "Sandbox, Security & Governance",
    "since": "2026-10-11"
+  },
+  "mttydev/miao": {
+   "id": 1388414031,
+   "section": "Coding Agents",
+   "since": "2026-12-04"
   },
   "muaaz9329/cheap-ag": {
    "id": 1437694471,
@@ -10120,6 +10160,11 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
   },
+  "penecho/penecho": {
+   "id": 1300612704,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-04"
+  },
   "pengchujin/jzsub": {
    "id": 1296627757,
    "section": "Plugins, Themes & Clients",
@@ -10839,6 +10884,11 @@
    "id": 1468939449,
    "section": "Agent Skills",
    "since": "2026-12-01"
+  },
+  "sdtgrthndndnndnfjfetjst/dfhy": {
+   "id": 1203185600,
+   "section": "Agent Skills",
+   "since": "2026-11-26"
   },
   "seacen/meetcap": {
    "id": 1403864447,
@@ -12555,6 +12605,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "yanstd888/9routerx": {
+   "id": 1449311955,
+   "section": "MCP Servers",
+   "since": "2026-12-04"
+  },
   "yaojingang/yao-meta-skill": {
    "id": 1197197392,
    "section": "Agent Skills",
@@ -12635,6 +12690,11 @@
    "section": "Agent Skills",
    "since": "2026-11-20"
   },
+  "yuan278501381/Tools3000": {
+   "id": 1274193533,
+   "section": "MCP Servers",
+   "since": "2026-12-04"
+  },
   "yucezerey/turkish-anti-ai-skill": {
    "id": 1447463948,
    "section": "Agent Skills",
@@ -12649,6 +12709,11 @@
    "id": 1305351688,
    "section": "Coding Agents",
    "since": "2026-11-26"
+  },
+  "yushang657/DSH-YS-pojia": {
+   "id": 1465571811,
+   "section": "Sandbox, Security & Governance",
+   "since": "2026-12-04"
   },
   "yushua0808-cpu/dragon-codex-boot": {
    "id": 1407421803,
@@ -12704,6 +12769,11 @@
    "id": 1235928536,
    "section": "Coding Agents",
    "since": "2026-10-11"
+  },
+  "zararogers338-hash/Chengmeng-A-Life-Support-Assistant-Designed-for-Transgender-Individuals-with-a-History-of-Incarcerat": {
+   "id": 1452214676,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-04"
   },
   "zarazhangrui/frontend-slides": {
    "id": 1143767804,
