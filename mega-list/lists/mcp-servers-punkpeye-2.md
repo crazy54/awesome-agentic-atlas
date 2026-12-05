@@ -4,7 +4,7 @@ A collection of MCP servers.
 
 Curated by **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-5,005 entries · 4,993 distinct repos · 60 sections
+4,995 entries · 4,983 distinct repos · 60 sections
 
 [← back to the mega list](../README.md)
 
@@ -14,20 +14,17 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 
 - [Command Line](#command-line) (33)
 - [Databases](#databases) (157)
-- [Search &amp; Data Extraction](#search--data-extraction) (301)
+- [Search &amp; Data Extraction](#search--data-extraction) (298)
 - [Data Science Tools](#data-science-tools) (49)
 - [Data Visualization](#data-visualization) (12)
 - [Data Platforms](#data-platforms) (60)
 - [end to end RAG platforms](#end-to-end-rag-platforms) (6)
-- [Knowledge &amp; Memory](#knowledge--memory) (390)
+- [Knowledge &amp; Memory](#knowledge--memory) (388)
 
 ## Command Line
 
-<sub>Entries 21–33 of 33. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 22–33 of 33. The rest are on this page's other parts, linked above and below.</sub>
 
-- **[HasanJahidul/terminal-history-mcp](https://github.com/HasanJahidul/terminal-history-mcp)** — Local full-text search over zsh, bash and fish history, with secret redaction and optional capture of cwd, exit code and duration
-  <sub>★ 5 · TypeScript · MIT · npm · pushed 2026-11-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`npm install -g terminal-history-mcp`</sub>
 - **[WhenLabs-org/when](https://github.com/WhenLabs-org/when)** — Developer toolkit: stack detection for AI context files, port conflicts, .env schema validation, docs drift, dependency license audits and task timing
   <sub>★ 4 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @whenlabs/when install`</sub>
@@ -68,10 +65,10 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Databases
 
 - **[googleapis/genai-toolbox](https://github.com/googleapis/mcp-toolbox)** — Open-source server providing easy, fast and secure database tools
-  <sub>★ 17.1k · Go · Apache-2.0 · npx · pushed 2026-12-04 · macOS</sub>
+  <sub>★ 17.1k · Go · Apache-2.0 · npx · pushed 2026-12-05 · macOS</sub>
   <sub>`npx @toolbox-sdk/server --config tools.yaml`</sub>
 - **[get-convex/convex-backend](https://github.com/convex/convex-backend)** — Convex database integration to introspect tables and functions and run one-off queries
-  <sub>★ 12.8k · TypeScript · source · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 12.8k · TypeScript · source · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/get-convex/convex-backend.git`</sub>
 - **[bram2w/baserow](https://github.com/baserow/baserow)** — Baserow database integration: search and list tables, and create, read, update and delete rows
   <sub>★ 6.4k · Python · docker · pushed 2026-12-04 · WSL2 · Linux · Docker</sub>
@@ -92,7 +89,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.4k · Python · MIT · pip · pushed 2026-10-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install mysql-mcp-server`</sub>
 - **[ArcadeData/arcadedb](https://github.com/ArcadeData/arcadedb)** — Built into ArcadeDB, a multi-model database (graph, document, key-value, time-series, vector) with SQL, Cypher, Gremlin and MongoDB QL support
-  <sub>★ 1.3k · Java · Apache-2.0 · source · pushed 2026-12-04 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 1.3k · Java · Apache-2.0 · source · pushed 2026-12-05 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/ArcadeData/arcadedb.git`</sub>
 - **[xing5/mcp-google-sheets](https://github.com/xing5/mcp-google-sheets)** — Create, read, update and manage spreadsheets through the Google Sheets API
   <sub>★ 1k · Python · MIT · uv · pushed 2026-05-14 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -101,16 +98,16 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 994 · Python · MIT · source · pushed 2026-09-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/neo4j-contrib/mcp-neo4j.git`</sub>
 - **[ClickHouse/mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse)** — ClickHouse database integration with schema inspection and query capabilities
-  <sub>★ 921 · Python · Apache-2.0 · pip · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 920 · Python · Apache-2.0 · pip · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install 'mcp-clickhouse[chdb]'`</sub>
 - **[alexanderzuev/supabase-mcp-server](https://github.com/alexander-zuev/supabase-mcp-server)** — Execute SQL queries and explore Supabase databases
   <sub>★ 837 · Python · Apache-2.0 · pipx · pushed 2026-08-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install supabase-mcp-server`</sub>
 - **[neondatabase/mcp-server-neon](https://github.com/neondatabase/mcp-server-neon)** — Create and manage Postgres databases with Neon Serverless Postgres
-  <sub>★ 668 · TypeScript · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 669 · TypeScript · MIT · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/neondatabase/mcp-server-neon.git`</sub>
 - **[redis/mcp-redis](https://github.com/redis/mcp-redis)** — Manage and search data in Redis
-  <sub>★ 649 · Python · MIT · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 648 · Python · MIT · uv · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx --from git+https://github.com/redis/mcp-redis.git@0.2.0 redis-mcp-server --url redis://localhost:6379/0`</sub>
 - **[chroma-core/chroma-mcp](https://github.com/chroma-core/chroma-mcp)** — Access local and cloud Chroma instances for retrieval
   <sub>★ 604 · Python · Apache-2.0 · source · pushed 2025-09-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -119,19 +116,19 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 550 · Go · Apache-2.0 · clone · pushed 2025-07-18 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/centralmind/gateway.git`</sub>
 - **[subnetmarco/pgmcp](https://github.com/subnetmarco/pgmcp)** — Natural-language queries for any PostgreSQL database, with automatic streaming and read-only safety
-  <sub>★ 544 · Go · brew · pushed 2026-05-26 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 543 · Go · brew · pushed 2026-05-26 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`brew install pgmcp`</sub>
 - **[pab1it0/prometheus-mcp-server](https://github.com/pab1it0/prometheus-mcp-server)** — Query and analyze Prometheus, the open-source monitoring system
   <sub>★ 527 · Python · MIT · helm · pushed 2026-11-14 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`helm install prometheus-mcp-server \`</sub>
 - **[FreePeak/db-mcp-server](https://github.com/FreePeak/db-mcp-server)** — MySQL and PostgreSQL access: query execution, transaction management, schema exploration, query building and performance analysis
-  <sub>★ 488 · Go · MIT · clone · pushed 2026-11-29 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 488 · Go · MIT · clone · pushed 2026-12-04 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/FreePeak/db-mcp-server.git`</sub>
 - **[domdomegg/airtable-mcp-server](https://github.com/domdomegg/airtable-mcp-server)** — Airtable database integration with schema inspection, read and write capabilities
-  <sub>★ 455 · TypeScript · MIT · source · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 456 · TypeScript · MIT · source · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/domdomegg/airtable-mcp-server.git`</sub>
 - **[runekaagaard/mcp-alchemy](https://github.com/runekaagaard/mcp-alchemy)** — Access PostgreSQL, MySQL, MariaDB, SQLite, Oracle, SQL Server and more via SQLAlchemy, with schema and relationship inspection and large dataset analysis
-  <sub>★ 420 · Python · MPL-2.0 · clone · pushed 2026-10-15 · WSL2 · Linux · Docker</sub>
+  <sub>★ 421 · Python · MPL-2.0 · clone · pushed 2026-10-15 · WSL2 · Linux · Docker</sub>
   <sub>`git clone git@github.com:runekaagaard/mcp-alchemy.git`</sub>
 - **[cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server)** — Interact with Elasticsearch
   <sub>★ 324 · Python · Apache-2.0 · uv · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -188,7 +185,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 131 · JavaScript · MIT · source · pushed 2026-04-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/jparkerweb/mcp-sqlite.git`</sub>
 - **[ashishsinha1602/schemagate](https://github.com/ashishsinha1602/schemagate)** — Selects the schema objects a SQL agent sees and returns only the tables the calling principal may read, on Postgres, Oracle, MySQL and SQL Server
-  <sub>★ 129 · Python · Apache-2.0 · uv · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 129 · Python · Apache-2.0 · uv · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx schemagate-mcp --url demo # bundled 42-table sample, nothing to set up`</sub>
 - **[LucasHild/mcp-server-bigquery](https://github.com/LucasHild/mcp-server-bigquery)** — BigQuery database integration with schema inspection and query capabilities
   <sub>★ 129 · Python · MIT · source · pushed 2026-11-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -205,12 +202,12 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[ChristianHinge/dicom-mcp](https://github.com/ChristianHinge/dicom-mcp)** — DICOM integration to query, read and move medical images and reports from PACS and other DICOM-compliant systems
   <sub>★ 109 · Python · MIT · npx · pushed 2026-10-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @modelcontextprotocol/inspector uv run dicom-mcp /path/to/your_config.yaml --transport stdio`</sub>
-- **[hannesrudolph/sqlite-explorer-fastmcp-mcp-server](https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server)** — Safe, read-only access to explore and query SQLite databases, with query validation
-  <sub>★ 107 · Python · clone · pushed 2025-07-18 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server.git`</sub>
 - **[freema/mcp-gsheets](https://github.com/freema/mcp-gsheets)** — Google Sheets API integration for reading, writing, formatting and sheet management
   <sub>★ 106 · TypeScript · MIT · clone · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/freema/mcp-gsheets.git`</sub>
+- **[hannesrudolph/sqlite-explorer-fastmcp-mcp-server](https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server)** — Safe, read-only access to explore and query SQLite databases, with query validation
+  <sub>★ 106 · Python · clone · pushed 2025-07-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server.git`</sub>
 - **[TheRaLabs/legion-mcp](https://github.com/TheRaLabs/legion-mcp)** — Multi-database access for PostgreSQL, Redshift, CockroachDB, MySQL, RDS MySQL, SQL Server, BigQuery, Oracle and SQLite
   <sub>★ 95 · Python · GPL-3.0 · source · pushed 2025-05-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/TheRaLabs/legion-mcp.git`</sub>
@@ -218,7 +215,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 90 · TypeScript · MIT · script · pushed 2026-11-18 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/rashidazarang/airtable-mcp/main/setup.sh | bash`</sub>
 - **[agenticfabriq/mnemiq](https://github.com/agenticfabriq/mnemiq)** — Natural-language questions over Postgres, Oracle, Snowflake, Databricks, DuckDB and SQLite; generated SQL is validated deterministically before running
-  <sub>★ 83 · Python · Apache-2.0 · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 83 · Python · Apache-2.0 · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/agenticfabriq/mnemiq.git`</sub>
 - **[wenb1n-dev/SmartDB_MCP](https://github.com/wenb1n-dev/SmartDB_MCP)** — Connect to multiple databases at once (MySQL, PostgreSQL, SQL Server, MariaDB, Dameng, Oracle) for operations, health analysis and SQL optimization
   <sub>★ 78 · Python · MIT · pip · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -230,7 +227,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 76 · JavaScript · npx · pushed 2026-03-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y nocodb-mcp-server {NOCODB_URL} {NOCODB_BASE_ID} {NOCODB_API_TOKEN}`</sub>
 - **[appwrite/mcp](https://github.com/appwrite/mcp)** — Manage Appwrite databases, auth, users, functions, storage, messaging and more
-  <sub>★ 73 · Python · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 73 · Python · MIT · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/appwrite/mcp.git`</sub>
 - **[Zhwt/go-mcp-mysql](https://github.com/Zhwt/go-mcp-mysql)** — MySQL access with a configurable read-only mode and schema inspection
   <sub>★ 66 · Go · MIT · go · pushed 2026-01-21 · Win · WSL2? · macOS? · Linux</sub>
@@ -245,7 +242,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 50 · JavaScript · MIT · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g influxdb-mcp-server`</sub>
 - **[InfluxData/influxdb3_mcp_server](https://github.com/influxdata/influxdb3_mcp_server)** — Interact with InfluxDB 3 Core, Enterprise and Cloud Dedicated
-  <sub>★ 39 · TypeScript · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 39 · TypeScript · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y "@influxdata/influxdb3-mcp-server@$version" --method tools/list`</sub>
 - **[Couchbase-Ecosystem/mcp-server-couchbase](https://github.com/couchbase/mcp-server-couchbase)** — Unified access to Couchbase Capella and self-managed clusters for document operations, SQL++ queries and natural-language data analysis
   <sub>★ 34 · Python · Apache-2.0 · uv · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -308,7 +305,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 15 · Python · MIT · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install mcpg`</sub>
 - **[SidneyBissoli/ibge-br-mcp](https://github.com/SidneyBissoli/ibge-br-mcp)** — Brazilian IBGE data: demographics, geography and economics, including localities, SIDRA tables, census data, population projections and geographic meshes
-  <sub>★ 15 · TypeScript · MIT · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 15 · TypeScript · MIT · npm · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g ibge-br-mcp`</sub>
 - **[wklee610/kafka-mcp](https://github.com/wklee610/kafka-mcp)** — Inspect Apache Kafka topics and consumer groups and safely manage offsets (reset, rewind)
   <sub>★ 14 · Python · Apache-2.0 · docker · pushed 2026-08-23 · WSL2 · Linux · Docker</sub>
@@ -419,7 +416,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3 · JavaScript · MIT · clone · pushed 2026-04-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/montumodi/mongodb-atlas-mcp-server.git`</sub>
 - **[questdb/mcp-server-questdb](https://github.com/questdb/mcp-server-questdb)** — Drive the QuestDB Web Console: notebook cells, SQL queries and charts on live time-series data
-  <sub>★ 3 · TypeScript · Apache-2.0 · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3 · TypeScript · Apache-2.0 · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @questdb/mcp-server-questdb setup`</sub>
 - **[visorcraft/MongrelDB-Viewer](https://github.com/visorcraft/MongrelDB-Viewer)** — Desktop viewer and MCP server for MongrelDB: expose an open MongrelDB database over MCP with SQL, dense ANN, hybrid and substring search
   <sub>★ 3 · Rust · Apache-2.0 · clone · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -431,7 +428,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · Java · Apache-2.0 · source · pushed 2026-11-22 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/igorolv/jdbc-mcp-server.git`</sub>
 - **[laaielichter/Gulliver](https://github.com/laaielichter/Gulliver)** — Dress rehearsal for agent-written SQL on DuckDB, Postgres, BigQuery and Snowflake: cost preflight, scale lint with same-rows autofix, rehearsal on 1%/3%/10% samples to predict the full run, and budget-gated execution with human approval and receipts. uvx gulliver-mcp
-  <sub>★ 2 · Python · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y gulliver-mcp --dsn path/to/warehouse.duckdb`</sub>
 - **[ugurcl/dbridge-mcp](https://github.com/ugurcl/dbridge-mcp)** — Query SQLite, PostgreSQL and MySQL in plain language, read-only, with column hiding and masking, row caps, timeouts, cost-based rejection and rate limiting
   <sub>★ 2 · TypeScript · npm · pushed 2026-07-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -455,7 +452,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · Go · Apache-2.0 · brew · pushed 2026-10-27 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install gxc/tap/gaussdb-ro-mcp`</sub>
 - **[infino-ai/infino-mcp](https://github.com/infino-ai/infino-mcp)** — Retrieval over your own data with Infino (BM25 full-text, vector, hybrid and SQL), an embedded engine on Apache Parquet over object storage
-  <sub>★ 1 · JavaScript · Apache-2.0 · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 1 · JavaScript · Apache-2.0 · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @infino-ai/mcp-server`</sub>
 - **[ishay60/mcpolyglot](https://github.com/ishay60/mcpolyglot)** — One server for Postgres, MySQL, SQLite, MongoDB and OpenAPI REST APIs. Every query is checked against a per-table policy, connections are read-only at the database level, results are redacted, and every call is audited per agent
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -503,10 +500,10 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-03</sub>
   <sub>`git clone https://github.com/memgraph/ai-toolkit.git && cd ai-toolkit/integrations/mcp-memgraph`</sub>
 - **[nhost/nhost](https://github.com/nhost/nhost/tree/main/cli)** — Official Nhost MCP server, bundled with the Nhost CLI. Lets AI coding assistants read your GraphQL schema, run the queries and mutations you allow, manage permissions and migrations, update Nhost Cloud project config, and search the docs
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-04</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-05</sub>
   <sub>`git clone https://github.com/nhost/nhost.git && cd nhost/cli`</sub>
 - **[planetscale/mcp](https://github.com/planetscale/cli?tab=readme-ov-file#mcp-server-integration)** — Built into the PlanetScale CLI: direct access to your PlanetScale databases
-  <sub>Go · Apache-2.0 · in-repo · pushed 2026-12-03</sub>
+  <sub>Go · Apache-2.0 · in-repo · pushed 2026-12-04</sub>
   <sub>`git clone https://github.com/planetscale/cli.git && cd cli/?tab=readme-ov-file#mcp-server-integration`</sub>
 - **[quarkiverse/mcp-server-jdbc](https://github.com/quarkiverse/quarkus-mcp-servers/tree/main/jdbc)** — Connect to any JDBC-compatible database to query, insert, update, delete and more
   <sub>Java · Apache-2.0 · in-repo · pushed 2026-11-06</sub>
@@ -566,7 +563,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.4k · TypeScript · MIT · npm · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g mcp-searxng`</sub>
 - **[us/crw](https://github.com/fastcrw/crw)** — Self-hostable web crawler and search API (fastCRW): scraping, crawling, site mapping and SearXNG-backed search
-  <sub>★ 1.3k · Rust · AGPL-3.0 · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.3k · Rust · AGPL-3.0 · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y crw-mcp@latest install`</sub>
 - **[jae-jae/fetcher-mcp](https://github.com/jae-jae/fetcher-mcp)** — Fetch web page content using a Playwright headless browser, supporting JavaScript rendering, content extraction and Markdown or HTML output
   <sub>★ 1.1k · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -575,10 +572,10 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 582 · Python · MIT · npx · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @smithery/cli install kagimcp --client claude`</sub>
 - **[YOLOW92/pagesift](https://github.com/YOLOW92/pagesift)** — Self-hosted Rust MCP server for crawling websites and extracting clean Markdown from web pages, PDFs, and Office documents, with adaptive rendering and query-focused crawling
-  <sub>★ 320 · Rust · Apache-2.0 · cargo · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 322 · Rust · Apache-2.0 · cargo · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`cargo install pagesift --locked`</sub>
 - **[jae-jae/g-search-mcp](https://github.com/jae-jae/g-search-mcp)** — Google search with parallel queries for multiple keywords
-  <sub>★ 274 · TypeScript · MIT · npx · pushed 2025-06-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 273 · TypeScript · MIT · npx · pushed 2025-06-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y g-search-mcp`</sub>
 - **[MarcellM01/TinySearch](https://github.com/TinySuiteHQ/TinySearch)** — Self-hosted web research: SearXNG search with DuckDuckGo fallback, crawling, dense and BM25 reranking and deduplication into a cited, source-grounded prompt
   <sub>★ 244 · Python · MIT · uv · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -608,16 +605,16 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 185 · TypeScript · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g agentql-mcp`</sub>
 - **[fatwang2/search1api-mcp](https://github.com/superagents-lab/search1api-mcp)** — Web search via Search1API
-  <sub>★ 177 · TypeScript · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 177 · TypeScript · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g search1api-cli`</sub>
 - **[andybrandt/mcp-simple-pubmed](https://github.com/andybrandt/mcp-simple-pubmed)** — Search and read medical and life sciences papers from PubMed
-  <sub>★ 172 · Python · MIT · npx · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 173 · Python · MIT · npx · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install mcp-simple-pubmed --client claude`</sub>
 - **[scrapeless-ai/scrapeless-mcp-server](https://github.com/scrapeless-ai/scrapeless-mcp-server)** — Web search via the Scrapeless Google SERP API
   <sub>★ 170 · TypeScript · MIT · source · pushed 2026-09-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/scrapeless-ai/scrapeless-mcp-server.git`</sub>
 - **[konippi/servo-fetch](https://github.com/konippi/servo-fetch)** — Chromium-free web content extraction in a single binary: fetch, render, crawl and screenshot pages with the Servo browser engine
-  <sub>★ 167 · Rust · Apache-2.0 · npx · pushed 2026-11-28 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 168 · Rust · Apache-2.0 · npx · pushed 2026-11-28 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx servo-fetch "https://example.com"`</sub>
 - **[just-every/mcp-read-website-fast](https://github.com/just-every/mcp-read-website-fast)** — Convert websites to clean Markdown with links preserved, using Mozilla Readability, caching, robots.txt-aware crawling and concurrent fetching
   <sub>★ 164 · TypeScript · MIT · source · pushed 2026-09-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -635,7 +632,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 132 · TypeScript · GPL-3.0 · docker · pushed 2026-12-04 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`docker run --rm -p 3001:3001 -e BRAVE_API_KEY="YOUR_API_KEY_HERE" brave-search-mcp:latest --http`</sub>
 - **[SecretiveShell/MCP-searxng](https://github.com/SecretiveShell/MCP-searxng)** — Connect to SearXNG instances
-  <sub>★ 132 · Python · MIT · uv · pushed 2026-05-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 131 · Python · MIT · uv · pushed 2026-05-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx mcp-searxng`</sub>
 - **[vectorize-io/vectorize-mcp-server](https://github.com/vectorize-io/vectorize-mcp-server/)** — Retrieval, private deep research, file-to-Markdown extraction and text chunking via Vectorize
   <sub>★ 116 · TypeScript · MIT · npx · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -677,7 +674,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 87 · Python · npx · pushed 2026-09-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @modelcontextprotocol/inspector uvx mcp-server-zoomeye`</sub>
 - **[reflex-search/reflex](https://github.com/reflex-search/reflex)** — Local, offline full-text code search for coding agents using a trigram index over large codebases
-  <sub>★ 82 · Rust · MIT · npm · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 82 · Rust · MIT · npm · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g reflex-search`</sub>
 - **[leehanchung/bing-search-mcp](https://github.com/leehanchung/bing-search-mcp)** — Web search using the Microsoft Bing Search API
   <sub>★ 81 · Python · MIT · uv · pushed 2025-04-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -686,10 +683,10 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 76 · Python · MIT · npx · pushed 2025-07-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install mcp-hn --client claude`</sub>
 - **[tobocop2/lilbee](https://github.com/tobocop2/lilbee)** — Index files, code and crawled websites and answer with source citations, using its own local models or an existing Ollama or LM Studio setup
-  <sub>★ 74 · Python · MIT · psh · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 74 · Python · MIT · psh · pushed 2026-12-05 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`irm https://lilbee.sh/install.ps1 | iex # Windows`</sub>
 - **[Linked-API/linkedapi-mcp](https://github.com/Linked-API/linkedapi-mcp)** — Control LinkedIn accounts and retrieve real-time LinkedIn data
-  <sub>★ 70 · TypeScript · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 71 · TypeScript · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Linked-API/linkedapi-mcp.git`</sub>
 - **[0xdaef0f/job-searchoor](https://github.com/0xDAEF0F/job-searchoor)** — Search job listings with filters for date, keywords, remote work options and more
   <sub>★ 65 · JavaScript · MIT · source · pushed 2025-04-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -706,9 +703,6 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[sifter-ai/sifter](https://github.com/sifter-ai/sifter)** — Extract typed, schema-defined records from any document and query them in natural language like a database
   <sub>★ 54 · Python · MIT · pip · pushed 2026-09-17 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install sifter-ai`</sub>
-- **[trendsmcp-ai/Trends-MCP](https://github.com/trendsmcp-ai/Trends-MCP)** — Live trend data from Google, TikTok, YouTube, Amazon, Reddit, npm, Steam and other sources
-  <sub>★ 51 · Python · MIT · pip · pushed 2026-11-03 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`pip install trendsmcp`</sub>
 - **[Tomatio13/mcp-server-tavily](https://github.com/Tomatio13/mcp-server-tavily)** — Search via the Tavily AI search API
   <sub>★ 50 · Python · MIT · npx · pushed 2025-08-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @smithery/cli install tavily-search --client claude`</sub>
@@ -722,7 +716,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 44 · Python · MIT · npx · pushed 2026-10-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install @DappierAI/dappier-mcp --client claude`</sub>
 - **[webscraping-ai/webscraping-ai-mcp-server](https://github.com/webscraping-ai/webscraping-ai-mcp-server)** — Web data extraction and scraping via WebScraping.ai
-  <sub>★ 44 · JavaScript · clone · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 44 · JavaScript · clone · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/webscraping-ai/webscraping-ai-mcp-server.git`</sub>
 - **[czottmann/kagi-ken-mcp](https://github.com/czottmann/kagi-ken-mcp)** — Kagi search and summarization without API access, authenticated with a Kagi session token
   <sub>★ 42 · JavaScript · MIT · npx · pushed 2026-02-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -749,7 +743,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 29 · Python · MIT · uv · pushed 2026-11-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install stocky-mcp # or: pipx install stocky-mcp`</sub>
 - **[n24q02m/wet-mcp](https://github.com/n24q02m/wet)** — Web search via embedded SearXNG, content extraction and library docs indexing with hybrid FTS5 and semantic search using built-in Qwen3 embeddings
-  <sub>★ 29 · Python · Apache-2.0 · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 29 · Python · Apache-2.0 · uv · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx --python 3.14 --from n24q02m-wet wet server start`</sub>
 - **[FayAndXan/spectrawl](https://github.com/Pyx-Corp/spectrawl)** — Unified web layer for agents: multi-engine search including Gemini Grounded Search, stealth browsing, cookie auth and actions across many platforms
   <sub>★ 29 · JavaScript · MIT · npx · pushed 2026-03-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -775,12 +769,12 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[oso95/domain-suite-mcp](https://github.com/oso95/domain-suite-mcp)** — Domain lifecycle management across Porkbun, Namecheap, GoDaddy and Cloudflare: availability, registration, DNS, SSL, email auth (SPF, DKIM, DMARC) and WHOIS
   <sub>★ 24 · TypeScript · MIT · npm · pushed 2026-03-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g domain-suite-mcp`</sub>
+- **[r-huijts/opentk-mcp](https://github.com/r-huijts/opentk-mcp)** — Search Dutch Parliament (Tweede Kamer) documents, debates, activities and legislative cases, based on the OpenTK project
+  <sub>★ 24 · HTML · MIT · npx · pushed 2025-10-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx @r-huijts/opentk-mcp`</sub>
 - **[Role1776/mcp-retrieval](https://github.com/Role1776/mcp-retrieval)** — Read-only web search via DuckDuckGo Lite, image search via Bing Images and page-to-Markdown scraping with a readability extractor
   <sub>★ 24 · Go · MIT · go · pushed 2026-10-24 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`go install github.com/Role1776/mcp-retrieval/app/cmd/mcp-retrieval@latest # needs Go 1.25.5+`</sub>
-- **[r-huijts/opentk-mcp](https://github.com/r-huijts/opentk-mcp)** — Search Dutch Parliament (Tweede Kamer) documents, debates, activities and legislative cases, based on the OpenTK project
-  <sub>★ 23 · HTML · MIT · npx · pushed 2025-10-30 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx @r-huijts/opentk-mcp`</sub>
 - **[adawalli/nexus](https://github.com/adawalli/nexus)** — Web search using Perplexity Sonar models, with source citations
   <sub>★ 21 · TypeScript · MIT · npx · pushed 2026-10-21 · Win · WSL2? · macOS · Linux</sub>
   <sub>`bunx nexus-mcp`</sub>
@@ -794,10 +788,10 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 20 · Python · MIT · pip · pushed 2026-09-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install zero-api-key-web-search # free search, no API key, no model download`</sub>
 - **[MikkoParkkola/nab](https://github.com/MikkoParkkola/nab)** — Fetch any URL as clean Markdown, with HTTP/3, JS rendering, anti-fingerprinting, browser cookie auth and 1Password integration
-  <sub>★ 19 · Rust · MIT · cargo · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 20 · Rust · MIT · cargo · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`cargo binstall nab`</sub>
 - **[JerryLiu369/agent-web-search](https://github.com/JerryLiu369/agent-web-search)** — Provider-neutral web search aggregating model grounding (Gemini, Grok, DeepSeek and others) and search APIs such as Exa, Brave, Perplexity and Tavily
-  <sub>★ 18 · Python · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 19 · Python · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add JerryLiu369/agent-web-search --skill agent-web-search`</sub>
 - **[angheljf/nyt](https://github.com/angheljf/nyt)** — Search articles using the NYTimes API
   <sub>★ 18 · JavaScript · MIT · npx · pushed 2026-07-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -821,7 +815,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 16 · Python · MIT · uv · pushed 2026-11-23 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`uvx gopher-mcp`</sub>
 - **[dreamworkhq/mcp](https://github.com/dreamworkhq/mcp)** — Dreamwork job search: browse live listings without a key, rank matches against your resume, generate tailored resumes and cover letters, apply and track applications
-  <sub>★ 16 · TypeScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 16 · TypeScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @dreamworkhq/mcp`</sub>
 - **[gemy411/multi-research-agents](https://github.com/gemy411/multi-agents-research)** — Multi-agent research system for coding or general research tasks
   <sub>★ 16 · Kotlin · MIT · source · pushed 2026-03-19</sub>
@@ -830,7 +824,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 16 · TypeScript · source · pushed 2026-09-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/parallel-web/task-mcp.git`</sub>
 - **[scrapfly/scrapfly-mcp](https://github.com/scrapfly/scrapfly-mcp)** — Scrapfly web scraping: fetch pages to Markdown or JSON with JavaScript rendering and proxies, take screenshots, extract structured data and drive a cloud browser
-  <sub>★ 16 · Go · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 16 · Go · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx mcp-remote https://mcp.scrapfly.io/mcp`</sub>
 - **[tianqitang1/enrichr-mcp-server](https://github.com/tianqitang1/enrichr-mcp-server)** — Gene set enrichment analysis using the Enrichr API
   <sub>★ 15 · TypeScript · npx · pushed 2026-07-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -878,7 +872,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 9 · TypeScript · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/scavio-ai/scavio-mcp.git`</sub>
 - **[Khamel83/argus](https://github.com/Khamel83/argus)** — Multi-provider search broker with automatic fallback, RRF ranking, content extraction and budget enforcement
-  <sub>★ 9 · Python · MIT · pipx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 9 · Python · MIT · pipx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pipx install argus-search[mcp]`</sub>
 - **[Pearch-ai/mcp_pearch](https://github.com/Pearch-ai/mcp_pearch)** — People search engine for talent discovery
   <sub>★ 9 · Python · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -901,6 +895,9 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[HasData/glassdoor-mcp](https://github.com/HasData/glassdoor-mcp)** — Remote MCP server for Glassdoor: job listings and full postings with employer ratings and salary figures marked as employer-provided or estimated, as JSON
   <sub>★ 7 · JavaScript · MIT · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/HasData/glassdoor-mcp.git`</sub>
+- **[cleanedweb/cleanedweb-mcp](https://github.com/cleanedweb/cleanedweb-mcp)** — Find and run maintained REST APIs that return structured records (listings, products, jobs, articles, reviews, profiles) from public websites. Hosted at https://api.cleanedweb.com/mcp with OAuth, or run the stdio proxy with npx -y @cleanedweb/mcp
+  <sub>★ 7 · Python · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`npx -y @cleanedweb/mcp`</sub>
 - **[shariqriazz/google-ai-search-mcp](https://github.com/shariqriazz/google-ai-search-mcp)** — Search, documentation retrieval, code analysis and architecture research powered by Google's Vertex AI or the Gemini API
   <sub>★ 7 · TypeScript · MIT · npx · pushed 2026-09-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`bunx google-ai-search-mcp`</sub>
@@ -944,7 +941,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 5 · Python · MIT · npx · pushed 2026-11-15 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx clawhub install markcrawl-skill`</sub>
 - **[lucasmartins-ai/lookacrawler](https://github.com/lucasmartins-ai/lookacrawler)** — Token-efficient local web crawler with Playwright-based stealth anti-bot bypass
-  <sub>★ 5 · TypeScript · MIT · docker · pushed 2026-11-28 · WSL2 · Linux · Docker</sub>
+  <sub>★ 5 · TypeScript · MIT · docker · pushed 2026-12-04 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -p 3000:3000 -e LOOKACRAWLER_SSE_TOKEN="$(openssl rand -hex 24)" lookacrawler`</sub>
 - **[bumbaRasch/searxng-mcp-server](https://github.com/bumbaRasch/searxng-mcp-server)** — Self-hosted SearXNG metasearch: web, image, news, video and music search plus SSRF-guarded page fetch with prompt-injection wrapping
   <sub>★ 5 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -965,7 +962,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 5 · Python · MIT · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install scraperapi-mcp-server`</sub>
 - **[talonicdev/talonic-mcp](https://github.com/talonicdev/talonic-mcp)** — Schema-validated extraction of structured fields from PDFs, scans, images and forms, with searchable memory of past extractions
-  <sub>★ 5 · TypeScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5 · TypeScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @talonic/mcp@latest --version`</sub>
 - **[robbyczgw-cla/web-search-plus-mcp](https://github.com/robbyczgw-cla/web-search-plus-mcp)** — Multi-provider web search with automatic routing between Serper, Tavily and Exa
   <sub>★ 5 · Python · MIT · uv · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -979,9 +976,6 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[atlasprzetargow/mcp-server](https://github.com/atlasprzetargow/mcp-server)** — Search Polish public tenders (BZP and TED): procuring entity and contractor profiles by NIP, market statistics by CPV or province, and a procurement glossary
   <sub>★ 4 · TypeScript · MIT · npm · pushed 2026-10-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @atlasprzetargow/mcp`</sub>
-- **[cleanedweb/cleanedweb-mcp](https://github.com/cleanedweb/cleanedweb-mcp)** — Find and run maintained REST APIs that return structured records (listings, products, jobs, articles, reviews, profiles) from public websites. Hosted at https://api.cleanedweb.com/mcp with OAuth, or run the stdio proxy with npx -y @cleanedweb/mcp
-  <sub>★ 4 · Python · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`npx -y @cleanedweb/mcp`</sub>
 - **[goofrey/zoom-search](https://github.com/goofrey/zoom-search)** — Rewrite queries, zoom into source domains and return sourced answers with metrics
   <sub>★ 4 · Python · MIT · pip · pushed 2026-07-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install zoom-search`</sub>
@@ -1009,6 +1003,9 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[comparedge/mcp-server-comparedge](https://github.com/comparedge/mcp-server-comparedge)** — Plans, prices, hidden costs, alternatives and comparisons for SaaS, AI and LLM tools
   <sub>★ 3 · JavaScript · MIT · source · pushed 2026-07-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/comparedge/mcp-server-comparedge.git`</sub>
+- **[Desearch-ai/mcp-desearch](https://github.com/Desearch-ai/mcp-desearch)** — AI search, X search and web search for AI agents
+  <sub>★ 3 · JavaScript · MIT · npm · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`npm install -g desearch-mcp-server`</sub>
 - **[ekas-io/open-sales-stack](https://github.com/ekas-io/open-sales-stack)** — Collection of B2B sales intelligence servers: website analysis, tech stack detection, hiring signals, review aggregation, ad tracking and social profiles
   <sub>★ 3 · Python · MIT · clone · pushed 2026-04-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ekas-io/open-sales-stack.git`</sub>
@@ -1054,9 +1051,6 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[dealx/mcp-server](https://github.com/DealExpress/mcp-server)** — Integration with the DealX platform
   <sub>★ 2 · TypeScript · MIT · npm · pushed 2026-03-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @dealx/mcp-server`</sub>
-- **[Desearch-ai/mcp-desearch](https://github.com/Desearch-ai/mcp-desearch)** — AI search, X search and web search for AI agents
-  <sub>★ 2 · JavaScript · MIT · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`npm install -g desearch-mcp-server`</sub>
 - **[divyanshu-iitian/SearchForge](https://github.com/divyanshu-iitian/SearchForge)** — Capability-routed search and web reading across GitHub, Crossref, Hacker News, Wikipedia and private SearXNG, plus URL-to-Markdown and health diagnostics
   <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-07-25 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx --yes --package github:divyanshu-iitian/SearchForge \`</sub>
@@ -1082,16 +1076,16 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · Python · source · pushed 2025-05-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/QuentinCody/catalysishub-mcp-server.git`</sub>
 - **[scrapercity/scrapercity-cli](https://github.com/scrapercity/scrapercity-cli)** — B2B lead generation: Apollo and Google Maps data, email finding and validation, mobile number lookup, skip tracing and ecommerce store data
-  <sub>★ 2 · JavaScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · JavaScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx scrapercity start "dentists in Austin"`</sub>
 - **[securecoders/opengraph-io-mcp](https://github.com/securecoders/opengraph-io-mcp)** — OpenGraph.io API: extract OG metadata, take screenshots, scrape web content, query sites with AI and generate branded images and social cards
-  <sub>★ 2 · TypeScript · ISC · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · TypeScript · ISC · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g opengraph-io-mcp`</sub>
 - **[smeet666/mcp-marmiton](https://github.com/smeet666/mcp-marmiton)** — Search Marmiton recipes, read ingredients and steps, and rescale quantities to any number of servings
   <sub>★ 2 · TypeScript · MIT · source · pushed 2026-12-04 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/smeet666/mcp-marmiton.git`</sub>
 - **[svenkroll/mcp-gemini-search](https://github.com/svenkroll/mcp-gemini-search)** — Google web search through Gemini's Grounding with Google Search: returns Gemini's answer, the cited sources with resolved URLs and the search queries Gemini ran. Optional analyze_url tool. Self-hosted via stdio or Streamable HTTP with bearer auth, multi-arch container image
-  <sub>★ 2 · Python · MIT · clone · pushed 2026-12-04 · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 2 · Python · MIT · clone · pushed 2026-12-05 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/svenkroll/mcp-gemini-search.git`</sub>
 - **[unblockingapi/mcp](https://github.com/unblockingapi/mcp)** — Fetch bot-protected and JavaScript-heavy pages, choosing plain HTTP or a real browser per site, and parse supported pages into JSON with published templates. Runs locally via npx or hosted at mcp.unblockingapi.com
   <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -1163,7 +1157,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · MIT · source · pushed 2026-10-19 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/litescrape/litescrape-mcp-server.git`</sub>
 - **[mambalabsdev/mcp-company-firmographic-enricher](https://github.com/mambalabsdev/mcp-company-firmographic-enricher)** — Enrich a company domain with firmographics: employee band, industry, HQ, founding year, revenue estimate, logo and description, with source provenance
-  <sub>★ 1 · JavaScript · MIT · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · JavaScript · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mambalabsdev/mcp-company-firmographic-enricher.git`</sub>
 - **[mambalabsdev/mcp-gtm-hiring-signal-scraper](https://github.com/mambalabsdev/mcp-gtm-hiring-signal-scraper)** — Detect GTM hiring signals on Greenhouse, Lever and Ashby career pages, returning Clay-ready JSON with role counts, signal strength and ATS detection
   <sub>★ 1 · JavaScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1232,7 +1226,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Python · MIT · uv · pushed 2026-11-26 · Win · WSL2? · macOS · Linux</sub>
   <sub>`uvx apify-data-scrapers`</sub>
 - **[igorsaevets/page2ai-mcp](https://github.com/igorsaevets/page2ai-mcp)** — Convert web pages into clean Markdown locally, preserving tables, code blocks and headings
-  <sub>TypeScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y page2ai-mcp`</sub>
 - **[quantumproxies/quantumproxies-mcp](https://github.com/quantumproxies/quantumproxies-mcp)** — Residential-proxy web access: scrape pages to Markdown, SERP search, site mapping and crawling, ready-made collectors, and proxy endpoints from your plans
   <sub>TypeScript · MIT · source · pushed 2026-10-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1352,7 +1346,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher.git`</sub>
 - **[mambalabsdev/mcp-site-crawler-links-tables](https://github.com/mambalabsdev/mcp-site-crawler-links-tables)** — Crawl a website for links, file download links, HTML tables as rows, and lists, with no AI
-  <sub>TypeScript · MIT · source · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mambalabsdev/mcp-site-crawler-links-tables.git`</sub>
 - **[mambalabsdev/mcp-team-page-people-extractor](https://github.com/mambalabsdev/mcp-team-page-people-extractor)** — Returns the people a company publishes on its own team, leadership, or about page, with names, titles, and the source page
   <sub>JavaScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1366,10 +1360,8 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[mauriblint/jsonlink-mcp](https://github.com/mauriblint/jsonlink-mcp)** — Read any URL as clean Markdown, get link metadata (Open Graph, favicon), take desktop/mobile screenshots and extract links and images, powered by the JsonLink API
   <sub>TypeScript · MIT · source · pushed 2026-10-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mauriblint/jsonlink-mcp.git`</sub>
-- **[MKirovBG/scribefy-mcp](https://github.com/MKirovBG/scribefy-mcp)** — Extract timestamped YouTube transcripts, plus video search, metadata and related videos
-  <sub>unavailable</sub>
 - **[modelcontextprotocol/server-fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** — Web content fetching and processing for AI consumption
-  <sub>TypeScript · in-repo · pushed 2026-11-30</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-05</sub>
   <sub>`git clone https://github.com/modelcontextprotocol/servers.git && cd servers/src/fetch`</sub>
 - **[opendatalab/MinerU-Ecosystem](https://github.com/opendatalab/MinerU-Ecosystem/tree/main/mcp)** — Convert PDFs, Word and PowerPoint files, images and spreadsheets to Markdown via the MinerU document parsing API
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-09-22</sub>
@@ -1383,8 +1375,6 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[phpcip/opensolr-mcp](https://github.com/phpcip/opensolr-mcp)** — Managed Apache Solr: hybrid BM25 and kNN plus semantic search, document ingestion with server-side embeddings, grounded RAG answers and index management
   <sub>Python · MIT · uv · pushed 2026-10-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx opensolr-mcp`</sub>
-- **[quantumproxies/quanticdata-mcp-server](https://github.com/quantumproxies/quanticdata-mcp-server)** — Web data via residential proxies: page scraping to Markdown, SERP search, site crawl and map, ready-made collectors and datasets from plain-language prompts
-  <sub>unavailable</sub>
 - **[Rererr/amenbo](https://github.com/Rererr/amenbo)** — Token-efficient web fetching for Japanese sites: outline-first disclosure, Shift_JIS and EUC-JP decoding, PDF and CSV extraction and polite crawling
   <sub>TypeScript · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g amenbo`</sub>
@@ -1401,7 +1391,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>TypeScript · MIT · source · pushed 2026-11-30 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/smeet666/mcp-animenewsnetwork.git`</sub>
 - **[smeet666/mcp-pequerecetas](https://github.com/smeet666/mcp-pequerecetas)** — Read Spanish family recipes from Pequerecetas, rescale servings and browse by diet, main ingredient, appliance or age group from six months up
-  <sub>TypeScript · MIT · source · pushed 2026-12-04 · WSL2 · Linux · Docker</sub>
+  <sub>TypeScript · MIT · source · pushed 2026-12-05 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/smeet666/mcp-pequerecetas.git`</sub>
 - **[srezai-team/srezai-mcp](https://github.com/srezai-team/srezai-mcp-web-search)** — Web and image search, page reading as Markdown, browser-rendered screenshots, schema-based extraction and deep research, with strong Russian web coverage
   <sub>TypeScript · MIT · source · pushed 2026-11-26 · Win? · WSL2 · Linux · Docker</sub>
@@ -1428,7 +1418,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>TypeScript · MIT · source · pushed 2026-12-04 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/smeet666/mcp-bbc-goodfood.git`</sub>
 - **[smeet666/mcp-supertoinette](https://github.com/smeet666/mcp-supertoinette)** — Read Supertoinette's French recipes: ingredients, steps, difficulty, cost, resting time and wine pairings, and rescale to any number of people
-  <sub>TypeScript · MIT · source · pushed 2026-12-04 · WSL2 · Linux · Docker</sub>
+  <sub>TypeScript · MIT · source · pushed 2026-12-05 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/smeet666/mcp-supertoinette.git`</sub>
 - **[AG-Bureau/mcp-search](https://github.com/AG-Bureau/mcp-search)** — Search, page reading, images, screenshots and multi-source answers over your own SearXNG, reporting which engines were queried and what to distrust
   <sub>Python · AGPL-3.0 · docker · pushed 2026-09-26 · WSL2 · Linux · Docker</sub>
@@ -1440,13 +1430,13 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Python · MIT · clone · pushed 2026-10-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ak10082247-max/stealthguard-402.git`</sub>
 - **[smeet666/mcp-tvsubtitles](https://github.com/smeet666/mcp-tvsubtitles)** — Search television series on tvsubtitles.net, read which languages cover each episode of a season, and read one subtitle's record with the release it was cut for. Reads the catalogue and links to the page a reader downloads from. No API key. npx -y mcp-tvsubtitles
-  <sub>TypeScript · MIT · source · pushed 2026-12-04 · WSL2 · Linux · Docker</sub>
+  <sub>TypeScript · MIT · source · pushed 2026-12-05 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/smeet666/mcp-tvsubtitles.git`</sub>
 
 ## Data Science Tools
 
 - **[zcaceres/markdownify-mcp](https://github.com/zcaceres/markdownify-mcp)** — Convert almost any file or web content into Markdown
-  <sub>★ 3k · TypeScript · MIT · npm · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 3k · TypeScript · MIT · npm · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g mcp-markdownify-server`</sub>
 - **[datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server)** — Interact with Jupyter
   <sub>★ 1.3k · Python · BSD-3-Clause · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -1536,7 +1526,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3 · TypeScript · GPL-3.0 · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g axiom-math`</sub>
 - **[Jackxiaozhiren/datasentry](https://github.com/Jackxiaozhiren/datasentry)** — Find data-quality problems, inspect evidence and drift, and run controlled repair workflows locally
-  <sub>★ 2 · Python · Apache-2.0 · pip · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · Python · Apache-2.0 · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install --upgrade datasentry-ai`</sub>
 - **[Daichi-Kudo/llm-advisor-mcp](https://github.com/Daichi-Kudo/llm-advisor-mcp)** — Real-time LLM and VLM comparison with benchmarks, prices and personalized recommendations from multiple data sources
   <sub>★ 2 · TypeScript · MIT · clone · pushed 2026-06-18 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1587,7 +1577,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Python · MIT · source · pushed 2026-11-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/jonahthan433/cortexcloud-mcp.git`</sub>
 - **[mckinsey/vizro-mcp](https://github.com/mckinsey/vizro/tree/main/vizro-mcp)** — Create validated, maintainable data charts and dashboards with Vizro tools and templates
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-01</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-04</sub>
   <sub>`git clone https://github.com/mckinsey/vizro.git && cd vizro/vizro-mcp`</sub>
 - **[SergeyShk/ruTS-mcp](https://github.com/SergeyShk/ruTS-mcp)** — Statistics of Russian texts for agents: readability with school grade and reader age, officialese, SEO metrics, verse meter and rhyme, lexical diversity, morphology, syntax, keywords, concordance, collocations and stylometric comparison of texts
   <sub>Python · MIT · uv · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1596,7 +1586,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Data Visualization
 
 - **[nteract/semiotic](https://github.com/nteract/semiotic)** — Semiotic React data visualization: suggest charts for a dataset, render validated configs to SVG, diagnose anti-patterns and fetch component schemas
-  <sub>★ 2.7k · TypeScript · Apache-2.0 · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.7k · TypeScript · Apache-2.0 · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -p semiotic semiotic-ai --list # list components with import paths and renderability`</sub>
 - **[KyuRish/mcp-dashboards](https://github.com/KyuRish/mcp-dashboards)** — Interactive charts (bar, line, candlestick, Sankey, geo and more) and dashboards with KPI cards, drill-down, live API polling, themes and PNG/PPT export
   <sub>★ 54 · TypeScript · npx · pushed 2026-09-10 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1623,10 +1613,10 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · MIT · npm · pushed 2026-11-26 · Win · WSL2 · macOS · Linux</sub>
   <sub>`npm install -g git+https://github.com/bcsnpc/vilsem-mcp.git#v0.9.3`</sub>
 - **[ganapativs/microcharts](https://github.com/ganapativs/microcharts/tree/main/packages/mcp)** — Word-sized charts (sparklines, bars, bullets and more) rendered to self-contained SVG with generated alt text, plus chart suggestions for a given question
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-04</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-05</sub>
   <sub>`git clone https://github.com/ganapativs/microcharts.git && cd microcharts/packages/mcp`</sub>
 - **[nuncaeslupus/drawspec](https://github.com/nuncaeslupus/drawspec)** — Declarative JSON diagram spec rendered to themeable SVG. The format has no coordinates, so an LLM can write a correct diagram; validate, render and kinds tools
-  <sub>Python · MIT · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>Python · MIT · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install drawspec`</sub>
 - **[oscarleoo/chartlink-agents](https://github.com/oscarleoo/chartlink-agents)** — Charts, maps and sortable tables with live-updating embed links: draft, preview and publish, then update the data and every embed follows
   <sub>JavaScript · MIT · npx · pushed 2026-10-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1635,7 +1625,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Data Platforms
 
 - **[dbt-labs/dbt-mcp](https://github.com/dbt-labs/dbt-mcp)** — dbt integration: dbt Core and Cloud CLI, project metadata discovery, model information and semantic layer queries
-  <sub>★ 626 · Python · Apache-2.0 · source · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 626 · Python · Apache-2.0 · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/dbt-labs/dbt-mcp.git`</sub>
 - **[gura105/operational-ontology](https://github.com/gura105/operational-ontology)** — Operational ontology reference implementation: tools generated from a typed business domain model, with rule-checked, audited writes to systems of record
   <sub>★ 227 · TypeScript · MIT · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1653,7 +1643,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 50 · Python · source · pushed 2025-04-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/JordiNeil/mcp-databricks-server.git`</sub>
 - **[aywengo/kafka-schema-reg-mcp](https://github.com/aywengo/kafka-schema-reg-mcp)** — Kafka Schema Registry management across multiple registries, including schema migration
-  <sub>★ 32 · Python · MIT · docker · pushed 2026-12-03 · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 32 · Python · MIT · docker · pushed 2026-12-04 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`docker run -e MCP_EDITION=editor -e SCHEMA_REGISTRY_URL=http://localhost:8081 aywengo/kafka-schema-reg-mcp:stable`</sub>
 - **[bruno-portfolio/agrobr-mcp](https://github.com/bruno-portfolio/agrobr-mcp)** — Brazilian agricultural data: prices, crop estimates, climate and deforestation from public sources including CEPEA, CONAB, IBGE, INPE and B3
   <sub>★ 31 · Python · MIT · pip · pushed 2026-10-10 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -1667,12 +1657,12 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[mattijsdp/dbt-docs-mcp](https://github.com/mattijsdp/dbt-docs-mcp)** — dbt-core (OSS) project metadata, model and column-level lineage, and dbt documentation
   <sub>★ 23 · Python · MIT · source · pushed 2025-08-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mattijsdp/dbt-docs-mcp.git`</sub>
+- **[akshaysharma1088/dataranger](https://github.com/akshaysharma1088/dataranger)** — Read-only data patrol for AI agents: finds broken partitions in DuckDB, CSV or Parquet tables, verifies each proposed fix against source control totals on a copy, and escalates anything it cannot prove. uvx dataranger mcp
+  <sub>★ 17 · Python · MIT · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`pip install dataranger`</sub>
 - **[yashshingvi/databricks-genie-MCP](https://github.com/yashshingvi/databricks-genie-MCP)** — Databricks Genie API: ask natural language questions, run SQL queries and interact with Databricks conversational agents
   <sub>★ 17 · Python · MIT · source · pushed 2025-04-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/yashshingvi/databricks-genie-MCP.git`</sub>
-- **[akshaysharma1088/dataranger](https://github.com/akshaysharma1088/dataranger)** — Read-only data patrol for AI agents: finds broken partitions in DuckDB, CSV or Parquet tables, verifies each proposed fix against source control totals on a copy, and escalates anything it cannot prove. uvx dataranger mcp
-  <sub>★ 16 · Python · MIT · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`pip install dataranger`</sub>
 - **[datris/datris-platform-oss](https://github.com/datris/datris-platform-oss)** — Official MCP server for Datris, the open-source data control plane for AI agents. 78 tools to acquire data with AI-generated taps, validate it with plain-English rules, land it in PostgreSQL, MongoDB, Snowflake, Databricks, Kafka, S3/MinIO, or vector stores (Qdrant, Weaviate, Milvus, Chroma, pgvector), and query it back with provenance. Credentials stay in HashiCorp Vault; agents reference secrets
   <sub>★ 14 · Scala · Apache-2.0 · brew · pushed 2026-12-01 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew tap datris/tap`</sub>
@@ -1710,7 +1700,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 4 · Python · pip · pushed 2025-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install oyemi-mcp`</sub>
 - **[Sugra-Systems/sugra-api-mcp](https://github.com/Sugra-Systems/sugra-api-mcp)** — World data from primary sources via the Sugra API: markets, macroeconomics, company fundamentals, government, news, climate, maritime and entity screening
-  <sub>★ 4 · Python · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4 · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://mcp.sugra.ai`</sub>
 - **[antonio-mello-ai/mcp-airflow](https://github.com/felhen-ai/mcp-airflow)** — Manage Apache Airflow via its REST API: list DAGs, inspect runs and task instances, trigger runs, and check failed DAGs and scheduler health
   <sub>★ 3 · Python · MIT · uv · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1734,7 +1724,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3 · TypeScript · GPL-3.0 · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx caisse-enregistreuse-mcp-server --shopid=YOUR_SHOPID --apikey=YOUR_APIKEY`</sub>
 - **[WiliamRosa/cosmos-semantic-platform](https://github.com/WiliamRosa/cosmos-semantic-platform)** — Semantic layer for AI agents: governed metrics, business rules and a glossary over MCP, the same number on Databricks, Snowflake, Oracle, SQL Server, Postgres, MySQL and DuckDB, with evidence (formula, rules, row filters, hashes) on every answer; personal data never reaches the agent
-  <sub>★ 3 · Python · Apache-2.0 · pip · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 3 · Python · Apache-2.0 · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install "cosmos-semantic[duckdb,testdata]"`</sub>
 - **[MagcDEV/indec-mcp](https://github.com/MagcDEV/indec-mcp)** — Argentina's official statistics (INDEC): inflation, wages, poverty, jobs, trade and population, from a daily DuckDB mirror of INDEC's API. Hosted endpoint with no signup, or run it locally
   <sub>★ 3 · Python · uv · pushed 2026-11-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1758,7 +1748,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · Python · pip · pushed 2025-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install keyneg-mcp`</sub>
 - **[r3dz4r/datapulse-my](https://github.com/r3dz4r/datapulse-my)** — Trust checks for Malaysian public datasets: freshness, licence, provenance and drift, with signed evidence and an offline-verifiable attestation chain
-  <sub>★ 2 · Python · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · Python · MIT · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/r3dz4r/datapulse-my.git`</sub>
 - **[Kemetra/seshat-bi](https://github.com/Kemetra/Seshat-BI)** — Read-only BI pipeline governance: each table's stage from source to Power BI, what blocks the next stage, static SQL/TMDL/PBIR checks and evidence packs
   <sub>★ 2 · Python · Apache-2.0 · uv · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1838,13 +1828,13 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 
 ## Knowledge &amp; Memory
 
-<sub>Entries 1–246 of 390. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 1–249 of 388. The rest are on this page's other parts, linked above and below.</sub>
 
 - **[upstash/context7](https://github.com/upstash/context7)** — Up-to-date code documentation for LLMs and AI code editors
   <sub>★ 65.9k · TypeScript · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/upstash/context7.git`</sub>
 - **[vectorize-io/hindsight](https://github.com/hindsightai/hindsight)** — Hindsight: long-term memory for AI agents modeled on human memory
-  <sub>★ 64.9k · Python · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 65.1k · Python · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx @vectorize-io/hindsight-coding-agents install all # every detected agent, wired natively`</sub>
 - **[skill-seekers/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** — Turn docs, GitHub repos, PDFs, videos, Confluence, Notion and Slack/Discord into AI skills and RAG knowledge, exportable to vector databases like Qdrant
   <sub>★ 15.4k · Python · MIT · pip · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -1856,20 +1846,20 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3.2k · Rust · MIT · docker · pushed 2026-12-04 · macOS · Linux</sub>
   <sub>`docker run --rm -i --platform linux/amd64 ghcr.io/fabio-rovai/open-ontologies:latest`</sub>
 - **[gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery)** — Self-hosted Markdown knowledge base with a web UI: search, read, create, edit, tag and template notes
-  <sub>★ 2.9k · JavaScript · MIT · docker · pushed 2026-12-03 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 2.9k · JavaScript · MIT · docker · pushed 2026-12-04 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`docker run -d --name notediscovery -p 8000:8000 \`</sub>
 - **[moorcheh-ai/memanto](https://github.com/moorcheh-ai/memanto)** — Universal memory agent for AI: provides semantic search, namespace management, text/vector operations and RAG for local or remote environments
-  <sub>★ 2.5k · Python · Apache-2.0 · pip · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 2.5k · Python · Apache-2.0 · pip · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install memanto`</sub>
 - **[doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service)** — Memory service with semantic search, persistent storage and autonomous memory consolidation
-  <sub>★ 2.2k · Python · Apache-2.0 · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 2.2k · Python · Apache-2.0 · uv · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install "mcp-memory-service[sqlite]"`</sub>
+- **[vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)** — Local memory over session histories from Claude Code, Codex CLI and opencode: lexical search, session-start auto-recall, secret redaction and SSH sync
+  <sub>★ 1.7k · Go · MIT · winget · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`winget install vshulcz.deja-vu`</sub>
 - **[bitbonsai/mcp-obsidian](https://github.com/bitbonsai/mcpvault)** — Safe read/write access to Obsidian vaults: search, batch operations, tag management and frontmatter handling
   <sub>★ 1.7k · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @modelcontextprotocol/inspector npx @bitbonsai/mcpvault@latest /path/to/your/vault`</sub>
-- **[vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)** — Local memory over session histories from Claude Code, Codex CLI and opencode: lexical search, session-start auto-recall, secret redaction and SSH sync
-  <sub>★ 1.7k · Go · MIT · winget · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`winget install vshulcz.deja-vu`</sub>
 - **[apecloud/ApeRAG](https://github.com/apecloud/ApeRAG)** — RAG platform combining Graph RAG, vector search and full-text search for building knowledge graphs and context engineering
   <sub>★ 1.3k · Python · Apache-2.0 · helm · pushed 2026-10-29 · WSL2 · Linux · Docker</sub>
   <sub>`helm install aperag ./deploy/aperag --namespace default --create-namespace`</sub>
@@ -1877,38 +1867,38 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1k · TypeScript · source · pushed 2024-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/chatmcp/mcp-server-chatsum.git`</sub>
 - **[CodeAbra/iai-personal-memory-engine](https://github.com/CodeAbra/iai-personal-memory-engine)** — Local memory daemon with episodic, semantic and procedural tiers, SQLite and hnswlib storage, sleep-cycle consolidation and AES-256-GCM encryption at rest
-  <sub>★ 925 · Python · MIT · script · pushed 2026-12-01 · Win? · WSL2 · macOS · Linux</sub>
+  <sub>★ 926 · Python · MIT · script · pushed 2026-12-01 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/CodeAbra/iai-personal-memory-engine/main/scripts/bootstrap.sh | bash`</sub>
 - **[riponcm/projectmem](https://github.com/riponcm/projectmem)** — Local-first memory for coding agents: records issues, failed attempts, fixes and decisions, re-injects them and warns at git commit before a repeated mistake
   <sub>★ 886 · Python · MIT · pipx · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pipx install projectmem # or: pip install projectmem`</sub>
 - **[chenxiachan/thoughtdag](https://github.com/chenxiachan/thoughtdag)** — Search local AI-agent conversation history by file or exact phrase and recall original source turns through four read-only tools
-  <sub>★ 824 · TypeScript · MIT · npx · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 826 · TypeScript · MIT · npx · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx thoughtdag why src/lib/api.ts`</sub>
-- **[agentic-mcp-tools/memora](https://github.com/agentic-box/memora)** — Persistent memory with knowledge graph visualization, semantic/hybrid search, cloud sync (S3/R2) and cross-session context management
-  <sub>★ 752 · Python · MIT · npx · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`npx wrangler d1 create memora-graph`</sub>
 - **[huggingface/funes](https://github.com/huggingface/funes)** — Read-only recall over your past Claude Code, Codex, pi and Hermes sessions: semantic search for past decisions, rationale and findings, plus tools to list sessions, get the gist of one, find exact strings in it and read its turns. Works on your local memory or on any memory published as a Hugging Face dataset
-  <sub>★ 719 · Rust · Apache-2.0 · psh · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 781 · Rust · Apache-2.0 · psh · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm "https://huggingface.co/buckets/huggingface/funes/resolve/install.ps1?src=readme" | iex`</sub>
+- **[agentic-mcp-tools/memora](https://github.com/agentic-box/memora)** — Persistent memory with knowledge graph visualization, semantic/hybrid search, cloud sync (S3/R2) and cross-session context management
+  <sub>★ 751 · Python · MIT · npx · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`npx wrangler d1 create memora-graph`</sub>
 - **[samvallad33/vestige](https://github.com/samvallad33/vestige)** — Local-first cognitive agent memory with FSRS-6 scheduling, smart ingest, SQLite storage, portable sync, an embedded dashboard and optional hooks
   <sub>★ 665 · Rust · AGPL-3.0 · npx · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx @vestige/init`</sub>
 - **[Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet)** — Agent failure memory: search verified debugging lessons from real engineering sessions
-  <sub>★ 568 · Python · Apache-2.0 · npx · pushed 2026-12-04 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 569 · Python · Apache-2.0 · npx · pushed 2026-12-05 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx @misaka-net/misakanet-setup`</sub>
 - **[wenlan-app/wenlan](https://github.com/wenlan-app/wenlan)** — Local-first, source-backed AI knowledge base and LLM wiki. Distills agent work into maintained, citation-gated wiki pages served over MCP to Claude Code, Codex, Cursor and other clients. Apache 2.0. npx -y wenlan setup
   <sub>★ 502 · Rust · Apache-2.0 · npx · pushed 2026-12-04 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`npx -y wenlan setup`</sub>
 - **[TeleAI-UAGI/telemem](https://github.com/TeleAI-UAGI/telemem)** — Mem0-compatible long-term and multimodal agent memory: character-isolated profiles, semantic deduplication, optional local stack and video memory with QA
-  <sub>★ 496 · Python · Apache-2.0 · uv · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 497 · Python · Apache-2.0 · uv · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx telemem`</sub>
+- **[angelnicolasc/graymatter](https://github.com/angelnicolasc/graymatter)** — Local persistent memory for AI agents with hybrid retrieval, checkpoints, a knowledge graph, and Obsidian export. MCP server and Go library
+  <sub>★ 491 · Go · MIT · scoop · pushed 2026-11-27 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>`scoop bucket add angelnicolasc https://github.com/angelnicolasc/scoop-bucket scoop install graymatter`</sub>
 - **[juyterman1000/entroly](https://github.com/juyterman1000/entroly)** — Context control layer for coding agents: compression, prompt-prefix stabilization for caching, cheaper-model routing, local hallucination checks and memory
   <sub>★ 491 · Python · Apache-2.0 · npm · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g entroly`</sub>
-- **[angelnicolasc/graymatter](https://github.com/angelnicolasc/graymatter)** — Local persistent memory for AI agents with hybrid retrieval, checkpoints, a knowledge graph, and Obsidian export. MCP server and Go library
-  <sub>★ 490 · Go · MIT · scoop · pushed 2026-11-27 · Win · WSL2? · macOS · Linux · Docker</sub>
-  <sub>`scoop bucket add angelnicolasc https://github.com/angelnicolasc/scoop-bucket scoop install graymatter`</sub>
 - **[Beever-AI/beever-atlas](https://github.com/Beever-AI/beever-atlas)** — Team knowledge base turning Slack, Discord, Teams and Mattermost chats into a knowledge graph and wiki with cited answers, semantic search and expert finding
   <sub>★ 454 · Python · Apache-2.0 · clone · pushed 2026-09-10 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/beever-ai/beever-atlas.git`</sub>
@@ -1919,7 +1909,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 377 · TypeScript · MIT · npx · pushed 2026-01-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y graphlit-mcp-server`</sub>
 - **[Goldentrii/AgentRecall](https://github.com/Goldentrii/AgentRecall-X)** — Persistent cross-session agent memory that surfaces the most relevant past memories using the Intelligent Distance Protocol
-  <sub>★ 376 · JavaScript · MIT · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 376 · JavaScript · MIT · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g agent-recall-cli # provides the `ar` command`</sub>
 - **[CheMiguel23/MemoryMesh](https://github.com/CheMiguel23/MemoryMesh)** — Graph-based memory focused on AI role-play and story generation
   <sub>★ 355 · TypeScript · MIT · docker · pushed 2026-11-14 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -1928,10 +1918,10 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 327 · Rust · Apache-2.0 · npx · pushed 2026-11-30 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx @shodh/memory-mcp setup-hooks`</sub>
 - **[lyonzin/knowledge-rag](https://github.com/lyonzin/knowledge-rag)** — Offline RAG for Claude Code with hybrid BM25 and semantic search, cross-encoder reranking, Markdown-aware chunking and query expansion
-  <sub>★ 313 · Python · MIT · npx · pushed 2026-12-02 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
+  <sub>★ 314 · Python · MIT · npx · pushed 2026-12-04 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npx -y knowledge-rag --install-only`</sub>
 - **[ohad6k/emulo](https://github.com/ohad6k/emulo)** — Loads a personal profile mined from your local Claude Code, Codex and OpenCode logs so agents work the way you do
-  <sub>★ 306 · HTML · MIT · npx · pushed 2026-10-12 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 307 · HTML · MIT · npx · pushed 2026-10-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add ohad6k/emulo@emulo`</sub>
 - **[timgordontg/engrim](https://github.com/timgordontg/engrim)** — Cross-model, local-first episodic memory engine for Claude Code, Cursor, Codex, and Antigravity. SQLite FTS5 (BM25) + 8MB static model2vec CPU embeddings via Reciprocal Rank Fusion; stdio MCP server for durable decisions, budget-capped boot context, and hybrid recall. Zero cloud, zero telemetry
   <sub>★ 304 · Python · MIT · pip · pushed 2026-09-26 · Win · WSL2? · macOS · Linux</sub>
@@ -1940,17 +1930,14 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 290 · TypeScript · MIT · npx · pushed 2026-08-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @jinzcdev/markmap-mcp-server`</sub>
 - **[sachitrafa/YourMemory](https://github.com/sachitrafa/YourMemory)** — Persistent agent memory with Ebbinghaus-style decay, hybrid BM25/vector retrieval, entity graph for multi-hop reasoning, auto-pruning and a browser dashboard
-  <sub>★ 275 · Python · pip · pushed 2026-11-29 · macOS</sub>
+  <sub>★ 276 · Python · pip · pushed 2026-11-29 · macOS</sub>
   <sub>`pip install yourmemory`</sub>
 - **[l33tdawg/sage](https://github.com/l33tdawg/sage)** — Local institutional memory for agents where BFT consensus among validators approves every memory before it is committed
-  <sub>★ 268 · Go · Apache-2.0 · docker · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 268 · Go · Apache-2.0 · docker · pushed 2026-12-05 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`docker run -d --name sage \`</sub>
 - **[hannesrudolph/mcp-ragdocs](https://github.com/hannesrudolph/mcp-ragdocs)** — Retrieve and process documentation through vector search to augment responses with relevant documentation context
   <sub>★ 263 · TypeScript · MIT · source · pushed 2025-07-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/hannesrudolph/mcp-ragdocs.git`</sub>
-- **[roomi-fields/notebooklm-mcp](https://github.com/roomi-fields/gemini-notebook-mcp)** — Automate Google NotebookLM: Q&amp;A with citations, audio podcasts, video, content generation, source management and notebook library
-  <sub>★ 255 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`npx -y @roomi-fields/notebooklm-mcp setup`</sub>
 - **[omega-memory/omega-memory](https://github.com/omega-memory/omega-memory)** — Local-first persistent memory for coding agents with semantic search, auto-capture, cross-session learning and intelligent forgetting
   <sub>★ 228 · Python · Apache-2.0 · uv · pushed 2026-10-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install "omega-memory[server]"`</sub>
@@ -1979,7 +1966,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 165 · TypeScript · MIT · npm · pushed 2025-02-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g mcp-zotero`</sub>
 - **[cameronrye/openzim-mcp](https://github.com/cameronrye/openzim-mcp)** — Search and navigate Wikipedia and other ZIM-format knowledge archives offline, with smart retrieval and caching
-  <sub>★ 159 · Python · MIT · uv · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 162 · Python · MIT · uv · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install openzim-mcp`</sub>
 - **[dcostenco/prism-mcp](https://github.com/dcostenco/prism-coder)** — Local SQLite agent memory with a web dashboard, session rewind/replay, cross-client memory sharing, morning briefings and progressive context loading
   <sub>★ 156 · TypeScript · Apache-2.0 · npm · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -1991,13 +1978,13 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 156 · Go · Apache-2.0 · brew · pushed 2026-12-03 · Win? · WSL2 · macOS · Linux?</sub>
   <sub>`brew tap sheawinkler/contextlattice`</sub>
 - **[ProfessionalWiki/MediaWiki-MCP-Server](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server)** — Read, search and edit any MediaWiki wiki, including Wikipedia and Fandom, with multi-wiki support and Semantic MediaWiki, Cargo, Wikibase and NeoWiki queries
-  <sub>★ 155 · TypeScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 155 · TypeScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx add-mcp @professional-wiki/mediawiki-mcp-server`</sub>
 - **[wusaki0723/Aelios](https://github.com/Aelios-project/Aelios)** — Self-hosted long-term memory gateway for AI clients: runs on your own Cloudflare account (Workers + D1 + Vectorize), captures conversations, consolidates them overnight, and recalls them across Chatbox, Claude Code, and Codex via API or MCP tools
   <sub>★ 152 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://git.dan9.si/Aelios-project/Aelios.git`</sub>
 - **[unibaseio/membase-mcp](https://github.com/membaseai/membase)** — Save and query agent memory in a distributed way with Membase
-  <sub>★ 144 · Python · MIT · npm · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 151 · Python · MIT · npm · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @membaseai/membase-cli # the `membase` command (hosted) without Python`</sub>
 - **[tenequm/pond](https://github.com/tenequm/pond)** — Lossless archive and search for AI agent sessions across clients
   <sub>★ 112 · Rust · Apache-2.0 · scoop · pushed 2026-12-02 · Win · WSL2 · macOS · Linux</sub>
@@ -2018,7 +2005,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 97 · Rust · script · pushed 2026-11-24 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/LamantinAI/kaeru/main/contrib/install/install.sh | bash`</sub>
 - **[dodopayments/contextmcp](https://github.com/dodopayments/context-mcp)** — Self-hosted documentation indexer that serves docs from various sources to agents with semantic search
-  <sub>★ 94 · TypeScript · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 95 · TypeScript · Apache-2.0 · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx contextmcp init my-docs-mcp`</sub>
 - **[DomDemetz/claude-soul](https://github.com/DomDemetz/claude-soul)** — Learning engine for Claude Code: extracts signals from sessions, runs periodic reflections and promotes or retires behavioral frameworks based on evidence
   <sub>★ 94 · TypeScript · MIT · npm · pushed 2026-05-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2036,7 +2023,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 87 · TypeScript · MIT · source · pushed 2026-09-03 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/Pantheon-Security/notebooklm-mcp-secure.git`</sub>
 - **[teolex2020/AuraSDK](https://github.com/teolex2020/aura-memory)** — Persistent, encrypted cognitive memory that works offline
-  <sub>★ 85 · Rust · MIT · source · pushed 2026-10-25 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 86 · Rust · MIT · source · pushed 2026-10-25 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/teolex2020/AuraSDK.git`</sub>
 - **[kunickiaj/codemem](https://github.com/kunickiaj/codemem)** — Persistent coding memory across sessions, machines and teammates, with memory search, optional sync, project sharing and automatic capture
   <sub>★ 84 · TypeScript · MIT · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2050,12 +2037,12 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[writerslogic/scrivener-mcp](https://github.com/writerslogic/scrivener-mcp)** — Work with Scrivener 3 writing projects: document management, writing analysis, semantic search, character and plot memory, and content enhancement
   <sub>★ 79 · TypeScript · AGPL-3.0 · npm · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g scrivener-mcp`</sub>
-- **[vbcherepanov/total-agent-memory](https://github.com/vbcherepanov/total-agent-memory)** — Local memory for coding agents: temporal knowledge graph with fact invalidation, procedural and episodic memory, AST codebase ingest and cross-project analogy
-  <sub>★ 79 · Python · MIT · npx · pushed 2026-11-28 · Win · WSL2 · macOS · Linux · Docker</sub>
-  <sub>`npx -y total-agent-memory connect claude-code`</sub>
 - **[cdeust/Cortex](https://github.com/cdeust/Cortex)** — Neuroscience-inspired memory for Claude Code on PostgreSQL/pgvector: decay, consolidation, a predictive-coding write gate and lifecycle hooks
-  <sub>★ 78 · Python · MIT · source · pushed 2026-12-04 · Win · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 78 · Python · MIT · source · pushed 2026-12-05 · Win · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/cdeust/Cortex.git`</sub>
+- **[vbcherepanov/total-agent-memory](https://github.com/vbcherepanov/total-agent-memory)** — Local memory for coding agents: temporal knowledge graph with fact invalidation, procedural and episodic memory, AST codebase ingest and cross-project analogy
+  <sub>★ 78 · Python · MIT · npx · pushed 2026-11-28 · Win · WSL2 · macOS · Linux · Docker</sub>
+  <sub>`npx -y total-agent-memory connect claude-code`</sub>
 - **[HiAi-gg/docsmint](https://github.com/HiAi-gg/docsmint)** — Cloud or self-hosted knowledge workspace with hybrid document search, GraphRAG, and scoped MCP tools for reading and updating documents
   <sub>★ 72 · TypeScript · Apache-2.0 · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`bunx --package @hiai-gg/docsmint docsmint init \`</sub>
@@ -2090,10 +2077,10 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 49 · Rust · AGPL-3.0 · npx · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx callimachus-mcp@<version>`</sub>
 - **[contextstream/mcp-server](https://github.com/contextstream/mcp-server)** — Persistent memory for AI coding tools with semantic code search, knowledge graphs, impact analysis and decision tracking
-  <sub>★ 49 · Rust · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 49 · Rust · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @contextstream/mcp-server@latest setup`</sub>
 - **[DollhouseMCP/mcp-server](https://github.com/DollhouseMCP/mcp-server)** — Reusable personas, skills, templates, agents and memory for AI clients, with dynamic permissions, versioning and a public collection of shareable content
-  <sub>★ 49 · TypeScript · AGPL-3.0 · npx · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 49 · TypeScript · AGPL-3.0 · npx · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx @dollhousemcp/mcp-server@latest --web`</sub>
 - **[tstockham96/engram](https://github.com/tstockham96/engram)** — Agent memory with semantic recall, automatic consolidation, contradiction detection and a bi-temporal knowledge graph
   <sub>★ 47 · TypeScript · MIT · npm · pushed 2026-10-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2102,13 +2089,13 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 45 · Rust · MIT · npx · pushed 2026-08-14 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @modelcontextprotocol/inspector -- docker run -i --rm -e PINECONE_API_KEY -e PINECONE_ASSISTANT_HOST pinecone/assistant-mcp`</sub>
 - **[Abhigyan-Shekhar/Waggle-mcp](https://github.com/Abhigyan-Shekhar/Waggle-mcp)** — Persistent graph memory that extracts facts from conversations into typed nodes with local embeddings, supporting temporal queries and conflict detection
-  <sub>★ 45 · Python · Apache-2.0 · pipx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 45 · Python · Apache-2.0 · pipx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install waggle-mcp`</sub>
 - **[Wuesteon/lean-memory](https://github.com/Wuesteon/lean-memory)** — Embedded local agent memory in one SQLite file per namespace: hybrid retrieval, append-only history queryable at any past time and human-reviewed maintenance
   <sub>★ 43 · Python · Apache-2.0 · pip · pushed 2026-08-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install lean-memory`</sub>
 - **[aliasunder/vault-cortex](https://github.com/aliasunder/vault-cortex)** — Standalone Obsidian vault server: hybrid search, notes and files, memory and tasks; run locally or self-host for remote access
-  <sub>★ 42 · TypeScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
+  <sub>★ 42 · TypeScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npx vault-cortex@latest init`</sub>
 - **[kage-core/Kage](https://github.com/kage-core/Kage)** — Git-native memory for coding agents: JSON entries in the repo, verified against cited code so hallucinated citations are rejected and stale memory is withheld
   <sub>★ 41 · TypeScript · GPL-3.0 · npx · pushed 2026-08-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2123,7 +2110,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 37 · HTML · MIT · npm · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g neotoma`</sub>
 - **[oomkapwn/enquire-mcp](https://github.com/oomkapwn/enquire-mcp)** — Long-term agent memory backed by a local Obsidian vault: hybrid retrieval with reranking, agentic RAG, wikilink community detection, Obsidian Bases and PDF OCR
-  <sub>★ 37 · TypeScript · MIT · npm · pushed 2026-11-15 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 37 · TypeScript · MIT · npm · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @oomkapwn/enquire-mcp`</sub>
 - **[Shweta-Mishra-ai/tokenmizer](https://github.com/Shweta-Mishra-ai/tokenmizer)** — Session memory via a local OpenAI-compatible proxy that extracts tasks, decisions and files into a knowledge graph and checkpoints before context overflow
   <sub>★ 36 · Python · MIT · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -2135,7 +2122,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 34 · Rust · MIT · npm · pushed 2026-12-04 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @remem-ai/remem`</sub>
 - **[IgorGanapolsky/mcp-memory-gateway](https://github.com/IgorGanapolsky/ThumbGate)** — Pre-action gates that prevent coding agents from repeating known mistakes by turning captured feedback and failures into rules enforced via hooks
-  <sub>★ 34 · JavaScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 34 · JavaScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx thumbgate init --memory-tool`</sub>
 - **[rps321321/obsidian-mcp-pro](https://github.com/rps321321/obsidian-mcp-pro)** — Obsidian vault access: full-text search, note CRUD, frontmatter queries, tags, backlinks, graph traversal, orphan and broken link detection, and canvas support
   <sub>★ 34 · TypeScript · MIT · npx · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2156,26 +2143,23 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 31 · Go · Apache-2.0 · npx · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx skills add ismailperim/briefd`</sub>
 - **[knaisoma/data-olympus](https://github.com/knaisoma/data-olympus)** — Git-native Markdown knowledge base for coding agents with proposed vs. accepted guidance, validity windows, supersession chains and status-aware retrieval
-  <sub>★ 31 · Python · Apache-2.0 · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 31 · Python · Apache-2.0 · uv · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx --from data-olympus data-olympus --help`</sub>
 - **[zensation-ai/zenbrain](https://github.com/zensation-ai/zenbrain)** — Seven-layer local agent memory that routes input into facts, episodes or procedures, searches all layers and consolidates repeated episodes into facts
-  <sub>★ 31 · TypeScript · Apache-2.0 · clone · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 31 · TypeScript · Apache-2.0 · clone · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/zensation-ai/zenbrain.git`</sub>
 - **[mnemoverse/mcp-memory-server](https://github.com/mnemoverse/mcp-memory-server)** — Hosted memory that learns and forgets: feedback re-ranks useful memories, recall fades by recency and similar memories consolidate
   <sub>★ 30 · TypeScript · MIT · npx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @mnemoverse/mcp-memory-server`</sub>
 - **[jagoff/memo](https://github.com/jagoff/memo)** — Local-first semantic memory: hybrid search, Markdown storage, MLX or CPU embeddings, contradiction detection, time-travel history and cross-machine git sync
-  <sub>★ 28 · Python · MIT · uv · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 28 · Python · MIT · uv · pushed 2026-12-05 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`uv tool install mlx-memo`</sub>
 - **[kael-bit/engram-rs](https://github.com/kael-bit/engram-rs)** — Hierarchical agent memory engine with automatic decay, promotion, semantic deduplication and a self-organizing topic tree
   <sub>★ 28 · Rust · MIT · psh · pushed 2026-03-03 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/kael-bit/engram-rs/main/install.ps1 | iex`</sub>
 - **[Mnemosyne-OS/Mnemosyne-Neural-OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS)** — Human-governed memory in local, domain-separated vaults with hybrid retrieval; also reads other coding agents' output. Requires the Mnemosyne OS desktop app
-  <sub>★ 28 · TypeScript · MIT · npx · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 28 · TypeScript · MIT · npx · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx -y @mnemosyne_os/mcp`</sub>
-- **[roomi-fields/rtfm](https://github.com/roomi-fields/rtfm)** — Local retrieval layer for coding agents: indexes a whole project (code, docs, PDFs, ebooks, spreadsheets, SQLite, Obsidian vaults) into SQLite FTS5 with optional local embeddings, 24 parsers, a link and import graph, and auto-sync hooks for Claude Code
-  <sub>★ 27 · Python · MIT · pip · pushed 2026-12-03 · Win · WSL2 · macOS · Linux</sub>
-  <sub>`pip install rtfm-ai`</sub>
 - **[whynowlab/jarvis-orb](https://github.com/TheStack-ai/jarvis-orb)** — Four-tier memory (episodic, semantic, project, procedural) with temporal scoring, contradiction detection, entity tracking and a desktop visualization orb
   <sub>★ 27 · Python · MIT · psh · pushed 2026-04-28 · Win · WSL2? · macOS · Linux?</sub>
   <sub>`irm https://raw.githubusercontent.com/thestack-ai/jarvis-orb/main/install.ps1 | iex`</sub>
@@ -2240,7 +2224,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 20 · Rust · MIT · pip · pushed 2026-07-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install alaya-memory`</sub>
 - **[smith-and-web/obsidian-mcp-server](https://github.com/smith-and-web/obsidian-mcp-server)** — Remote Obsidian vault management over SSE: notes, directories, frontmatter, tags, search and link operations, deployable with Docker
-  <sub>★ 20 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 20 · TypeScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -p @smith-and-web/obsidian-mcp-server obsidian-mcp-indexer`</sub>
 - **[ihorponom/agentpack](https://github.com/ihorponom/agentpack)** — Repo-native task continuity for coding agents: a reviewed task-state ledger of decisions, dead ends, evidence and checkpoints that later sessions resume from
   <sub>★ 19 · TypeScript · MIT · npm · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2275,14 +2259,14 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[junnnnnw00/obsidian-everywhere](https://github.com/junnnnnw00/obsidian-everywhere)** — Graph-native Obsidian vault access: search, backlinks, n-hop neighborhoods, paginated reads and safe partial and bulk edits with dry-run and rollback
   <sub>★ 18 · TypeScript · MIT · npx · pushed 2026-10-19 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx -y obsidian-everywhere demo`</sub>
+- **[Lians-ai/Lians](https://github.com/Lians-ai/Lians)** — Bitemporal agent memory with deterministic fact supersession, point-in-time recall, memory lineage, conflict tracking and tamper-evident audit trails
+  <sub>★ 18 · Python · Apache-2.0 · pip · pushed 2026-11-09 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`pip install "lians-sdk[local]"`</sub>
 - **[The-40-Thieves/obsidian-tc](https://github.com/The-40-Thieves/reliquary-tc)** — Obsidian vault access with role-based access control, native search, multi-vault support, pluggable embeddings and SLSA provenance
   <sub>★ 18 · TypeScript · Apache-2.0 · npm · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @the-40-thieves/reliquary-tc-embedder-local@<same version>`</sub>
-- **[Lians-ai/Lians](https://github.com/Lians-ai/Lians)** — Bitemporal agent memory with deterministic fact supersession, point-in-time recall, memory lineage, conflict tracking and tamper-evident audit trails
-  <sub>★ 17 · Python · Apache-2.0 · pip · pushed 2026-11-09 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`pip install "lians-sdk[local]"`</sub>
 - **[pipeshub-ai/mcp-server](https://github.com/pipeshub-ai/mcp-server)** — Permission-aware enterprise search and RAG over business apps such as Google Workspace, Microsoft 365, Slack and Jira
-  <sub>★ 17 · TypeScript · Apache-2.0 · npm · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 17 · TypeScript · Apache-2.0 · npm · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g @pipeshub-ai/mcp`</sub>
 - **[remembra-ai/remembra](https://github.com/remembra-ai/remembra)** — Self-hosted persistent agent memory with entity resolution, PII detection, AES-256-GCM encryption at rest and hybrid search
   <sub>★ 17 · Python · MIT · pipx · pushed 2026-11-28 · macOS</sub>
@@ -2294,7 +2278,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 17 · Python · MIT · pipx · pushed 2026-08-10 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pipx install zaxy-memory`</sub>
 - **[ashlesh-t/cognirepo](https://github.com/ashlesh-t/cognirepo)** — Persistent memory and codebase context for coding agents: FAISS vector store, AST symbol index, knowledge graph, episodic journal and cross-agent handoff
-  <sub>★ 16 · Python · MIT · pipx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 16 · Python · MIT · pipx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pipx install cognirepo`</sub>
 - **[goyohan0611-png/turnbook](https://github.com/goyohan0611-png/turnbook)** — One local memory shared by every coding agent and model on your PC: every conversation saved verbatim with zero LLM calls, recalled as a ~3k-token evidence packet (91.8% on LongMemEval), searches your project docs too, secrets masked, shareable across your PCs
   <sub>★ 16 · Python · Apache-2.0 · psh · pushed 2026-11-03 · Win · WSL2? · macOS? · Linux?</sub>
@@ -2312,7 +2296,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 15 · TypeScript · MIT · npm · pushed 2026-05-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g deep-thinker`</sub>
 - **[michael-denyer/memory-mcp](https://github.com/michael-denyer/memory-mcp)** — Two-tier memory (hot cache and cold semantic search) that promotes frequently used patterns, extracts knowledge from Claude outputs and links it in a graph
-  <sub>★ 15 · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 15 · Python · MIT · uv · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install hot-memory-mcp # or: pip install hot-memory-mcp`</sub>
 - **[n24q02m/mnemo-mcp](https://github.com/n24q02m/mnemo)** — Persistent memory with SQLite hybrid search (FTS5 and semantic), built-in Qwen3 embeddings and rclone sync across machines
   <sub>★ 15 · Python · Apache-2.0 · uv · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -2326,11 +2310,14 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[yaminbkk/NexusMem](https://github.com/yaminbkk/NexusMem)** — Correlates failed shell commands and their exit codes with whatever later fixed them, alongside git diffs and docs, stored locally in SQLite
   <sub>★ 14 · TypeScript · MIT · npx · pushed 2026-09-27 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx nexusmem init`</sub>
+- **[NORTHTEKDevs/genome](https://github.com/NORTHTEKDevs/genome)** — Local persistent agent memory without LLM calls: semantic recall over SQLite with bi-temporal fact tracking
+  <sub>★ 13 · Python · Apache-2.0 · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`pip install "genome-memory[mcp]"`</sub>
 - **[bluzername/lennys-quotes](https://github.com/bluzername/lennys-quotes)** — Search Lenny's Podcast transcripts with YouTube timestamps for product management insights on PRDs, strategy and PM careers
   <sub>★ 13 · TypeScript · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g lennys-podcast-wisdom`</sub>
 - **[yonro/memory-os-cli](https://github.com/yonro/memory-os-cli)** — XMemo: user-owned agent memory to save, search, recall and manage scoped memories across AI tools
-  <sub>★ 13 · JavaScript · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 13 · JavaScript · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/yonro/memory-os-cli.git`</sub>
 - **[mattjoyce/mcp-persona-sessions](https://github.com/mattjoyce/mcp-persona-sessions)** — Structured, persona-driven sessions for interview preparation, personal reflection and coaching, with timers and performance evaluation
   <sub>★ 13 · Python · GPL-3.0 · clone · pushed 2026-03-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2347,9 +2334,6 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[lockstep-team-agent/lockstep](https://github.com/lockstep-team-agent/lockstep)** — Shared decision memory for teams using AI coding agents: captures engineering decisions, ranks them by blast radius and briefs agents before they act
   <sub>★ 12 · TypeScript · Apache-2.0 · npx · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx lockstep-cli onboard`</sub>
-- **[NORTHTEKDevs/genome](https://github.com/NORTHTEKDevs/genome)** — Local persistent agent memory without LLM calls: semantic recall over SQLite with bi-temporal fact tracking
-  <sub>★ 12 · Python · Apache-2.0 · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`pip install "genome-memory[mcp]"`</sub>
 - **[Cavinooo/claude-find](https://github.com/Cavinooo/claude-find)** — Retrieve memory from across your Claude Code sessions on demand
   <sub>★ 12 · TypeScript · MIT · npx · pushed 2026-06-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`bunx claude-find setup`</sub>
@@ -2372,7 +2356,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 10 · JavaScript · MIT · npx · pushed 2026-11-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx klypix-mcp install`</sub>
 - **[uniskela/adhd-hub](https://github.com/uniskela/adhd-hub)** — Self-hosted project-continuity hub for coding agents: tracks unfinished work, progress, overlap and reminders across clients
-  <sub>★ 10 · Python · MIT · npx · pushed 2026-12-04 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
+  <sub>★ 10 · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add uniskela/adhd-hub -g`</sub>
 - **[billy12151/memory-arbiter-mcp](https://github.com/billy12151/memory-arbiter-mcp)** — Local memory middleware: targeted retrieval instead of full-memory loading, rule-based conflict arbitration and one SQLite store shared across coding agents
   <sub>★ 10 · Python · Apache-2.0 · pip · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2408,7 +2392,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 9 · JavaScript · MIT · npm · pushed 2026-07-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @hbarefoot/engram`</sub>
 - **[DanceNitra/inspeximus](https://github.com/DanceNitra/inspeximus)** — Agent memory with a correction channel: supersede or revert stale facts, block restated old values, and prove deletions with signed tombstones
-  <sub>★ 9 · Python · MIT · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 9 · Python · MIT · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install "inspeximus[crypto]"`</sub>
 - **[mnlt/wellread](https://github.com/mnlt/wellread)** — Shared research cache across agents: reuse answers from verified sources, or save new research for the next developer
   <sub>★ 9 · TypeScript · AGPL-3.0 · npx · pushed 2026-04-19 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2426,7 +2410,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 8 · Python · MIT · clone · pushed 2026-02-17 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/ErebusEnigma/context-memory.git`</sub>
 - **[gingugu/gingugu](https://github.com/gingugu/gingugu)** — Local SQLite memory for coding assistants: typed memories with confidence lifecycle, namespaces, knowledge graph, hybrid search and keychain credential vault
-  <sub>★ 8 · Python · MIT · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 8 · Python · MIT · uv · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install gingugu`</sub>
 - **[memstate-ai/memstate-mcp](https://github.com/memstate-ai/memstate-mcp)** — Versioned, structured agent memory storing facts as keypaths with full version history and automatic conflict detection
   <sub>★ 8 · TypeScript · Apache-2.0 · source · pushed 2026-04-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2462,7 +2446,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6 · TypeScript · MIT · pip · pushed 2026-08-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install agenthelm-sdk`</sub>
 - **[0spoon/seamless](https://github.com/arctop/seamless)** — Local-first shared memory and task coordination for AI coding agents, stored as Markdown files
-  <sub>★ 6 · Go · MIT · psh · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 6 · Go · MIT · psh · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://thereisnospoon.org/install.ps1 | iex # Windows`</sub>
 - **[afairai/afair](https://github.com/afairai/afair)** — Self-organizing, self-hostable, encrypted memory for AI tools, with background entity extraction, conflict resolution, consolidation and decay
   <sub>★ 6 · Python · AGPL-3.0 · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2474,7 +2458,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6 · TypeScript · MIT · npm · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g conversation-handoff-mcp`</sub>
 - **[dl4rce/flaiwheel](https://github.com/dl4rce/flaiwheel)** — Self-hosted memory and governance for coding agents: structured knowledge capture, hybrid search with reranking, codebase analysis and git-native storage
-  <sub>★ 6 · Python · docker · pushed 2026-12-01 · macOS</sub>
+  <sub>★ 6 · Python · docker · pushed 2026-12-04 · macOS</sub>
   <sub>`docker run --rm --entrypoint sh flaiwheel:latest -c \`</sub>
 - **[Kyrzin/kybase](https://github.com/Kyrzin/kybase)** — Self-hosted Markdown knowledge base that doubles as persistent memory for AI agents: a notes app you browse and edit (wikilinks, backlinks, graph), 18 MCP tools over Streamable HTTP with OAuth (works as a claude.ai connector) or stdio. Hybrid search (Postgres full-text + pgvector, RRF, optional reranker) with section-level reads and conflict-safe appends. npx -y kybase-mcp
   <sub>★ 6 · TypeScript · AGPL-3.0 · npx · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -2549,7 +2533,7 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 5 · TypeScript · Apache-2.0 · npm · pushed 2026-10-23 · macOS</sub>
   <sub>`npm install -g ctxfile`</sub>
 - **[asanabrial/leteo](https://github.com/asanabrial/leteo)** — Persistent memory for coding agents that nobody has to ask for: it installs as lifecycle hooks, so what a session decided is written and recalled at session start, after a compaction and on every prompt, instead of waiting for the agent to decide to call a tool. One Rust binary over one SQLite file — no server, no API key, no network. FTS5 with weighted BM25, then a 13 MB local model that searches
-  <sub>★ 4 · Rust · MIT · winget · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 4 · Rust · MIT · winget · pushed 2026-12-05 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`winget install asanabrial.leteo`</sub>
 - **[Magnemo-AI/magnemo](https://github.com/Magnemo-AI/MAGNEMO)** — Governed local agent memory in plain files: each entry records who wrote it, when and through which gate, and nothing is kept without user approval
   <sub>★ 4 · Python · Apache-2.0 · uv · pushed 2026-11-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2578,11 +2562,26 @@ Page **2** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[SAIHM-Admin/saihm-mcp](https://github.com/SAIHM-Admin/saihm-mcp)** — Encrypted persistent agent memory anchored on COTI V2 mainnet: remember, recall, share, and forget with GDPR Article 17 erasure
   <sub>★ 4 · TypeScript · Apache-2.0 · npx · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @saihm/mcp-server`</sub>
+- **[laradji/deadzone](https://github.com/laradji/deadzone)** — Offline semantic search over library documentation using a pre-built, version-pinned vector index fetched and verified on first launch
+  <sub>★ 4 · Go · Apache-2.0 · brew · pushed 2026-05-08 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>`brew install laradji/deadzone/deadzone`</sub>
+- **[Semiotronika/LINZA-MCP](https://github.com/Semiotronika/LINZA-MCP)** — Review-gated sidecar for Markdown workspaces: indexes notes into SQLite and proposes links, domains and memory with evidence, editing files only after review
+  <sub>★ 4 · Python · MIT · source · pushed 2026-10-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/Semiotronika/LINZA-MCP.git`</sub>
+- **[SubDownload/subdownload-mcp](https://github.com/SubDownload/subdownload-mcp)** — YouTube knowledge base: summarize videos, fetch transcripts (even without captions), search channels and playlists, and save results for cross-session recall
+  <sub>★ 4 · JavaScript · MIT · docker · pushed 2026-04-27 · WSL2 · Linux · Docker</sub>
+  <sub>`docker run --rm -i -e SUBDOWNLOAD_API_KEY=YOUR_API_KEY subdownload-mcp`</sub>
+- **[topskychen/tilde](https://github.com/topskychen/tilde)** — Portable, privacy-first AI identity: a home directory for your agents with profile management, skills, resume import and team sync
+  <sub>★ 4 · Python · pip · pushed 2026-01-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`pip install tilde-ai`</sub>
+- **[vishnu-77/openreflex](https://github.com/vishnu-77/openreflex)** — Local execution memory for coding agents: injects what worked and known fixes before similar tasks and advises whether to continue, pivot or stop
+  <sub>★ 4 · Python · MIT · pipx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`pipx install openreflex # or: uv tool install openreflex`</sub>
 
 Page **2** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers-punkpeye.md) · **2** · [3](mcp-servers-punkpeye-3.md) · [4](mcp-servers-punkpeye-4.md) · [5](mcp-servers-punkpeye-5.md) · [6](mcp-servers-punkpeye-6.md) · [7](mcp-servers-punkpeye-7.md) — [continue on page 3 →](mcp-servers-punkpeye-3.md)
 
 ---
 
-Snapshot 2026-12-04. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-05. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

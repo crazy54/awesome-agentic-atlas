@@ -11,9 +11,9 @@ Curated by **[machinae/awesome-claws](https://github.com/machinae/awesome-claws)
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/openclaw/openclaw"><img src="https://opengraph.githubassets.com/1/openclaw/openclaw" width="260"></a> | <a href="https://github.com/NousResearch/hermes-agent"><img src="https://opengraph.githubassets.com/1/NousResearch/hermes-agent" width="260"></a> | <a href="https://github.com/HKUDS/nanobot"><img src="https://opengraph.githubassets.com/1/HKUDS/nanobot" width="260"></a> |
-| **[OpenClaw](https://github.com/openclaw/openclaw)**<br>★ 395.6k | **[Hermes Agent](https://github.com/NousResearch/hermes-agent)**<br>★ 268.2k | **[nanobot](https://github.com/HKUDS/nanobot)**<br>★ 50.5k |
+| **[OpenClaw](https://github.com/openclaw/openclaw)**<br>★ 395.7k | **[Hermes Agent](https://github.com/NousResearch/hermes-agent)**<br>★ 268.4k | **[nanobot](https://github.com/HKUDS/nanobot)**<br>★ 50.6k |
 | <a href="https://github.com/AstrBotDevs/AstrBot"><img src="https://github.com/user-attachments/assets/f17cdb90-52d7-4773-be2e-ff64b566af6b" width="260"></a> | <a href="https://github.com/zeroclaw-labs/zeroclaw"><img src="https://opengraph.githubassets.com/1/zeroclaw-labs/zeroclaw" width="260"></a> | <a href="https://github.com/nanocoai/nanoclaw"><img src="https://opengraph.githubassets.com/1/qwibitai/nanoclaw" width="260"></a> |
-| **[AstrBot](https://github.com/AstrBotDevs/AstrBot)**<br>★ 47.9k | **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)**<br>★ 33.7k | **[NanoClaw](https://github.com/nanocoai/nanoclaw)**<br>★ 31.2k |
+| **[AstrBot](https://github.com/AstrBotDevs/AstrBot)**<br>★ 48k | **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)**<br>★ 33.7k | **[NanoClaw](https://github.com/nanocoai/nanoclaw)**<br>★ 31.2k |
 
 ## Contents
 
@@ -22,19 +22,19 @@ Curated by **[machinae/awesome-claws](https://github.com/machinae/awesome-claws)
 ## Main Projects
 
 - **[OpenClaw](https://github.com/openclaw/openclaw)** — TypeScript - The original full-featured personal AI assistant with multi-agent routing, voice wake, live canvas, companion apps, and 15+ messaging channels
-  <sub>★ 395.6k · TypeScript · MIT · npm · pushed 2026-12-04 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 395.7k · TypeScript · MIT · npm · pushed 2026-12-05 · Win · WSL2 · macOS · Linux</sub>
   <sub>`npm install -g openclaw@latest --allow-scripts=openclaw`</sub>
 - **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** — Python / TypeScript - Self-improving AI agent with autonomous skill creation, persistent memory, multi-platform messaging, and subagent delegation
-  <sub>★ 268.2k · Python · MIT · script · pushed 2026-12-04 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 268.4k · Python · MIT · script · pushed 2026-12-05 · Win · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash`</sub>
 - **[nanobot](https://github.com/HKUDS/nanobot)** — Python - Ultra-lightweight OpenClaw-style assistant focused on research workflows, one-click deploy, MCP support, and agent social networking
-  <sub>★ 50.5k · Python · MIT · psh · pushed 2026-12-04 · Win · WSL2? · macOS? · Linux · Docker</sub>
+  <sub>★ 50.6k · Python · MIT · psh · pushed 2026-12-05 · Win · WSL2? · macOS? · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/HKUDS/nanobot/main/scripts/install.ps1 | iex`</sub>
 - **[AstrBot](https://github.com/AstrBotDevs/AstrBot)** — Python - Agentic IM chatbot infrastructure with broad IM platform support, LLM integrations, plugins, and AI features
-  <sub>★ 47.9k · Python · AGPL-3.0 · psh · pushed 2026-12-04 · Win · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 48k · Python · AGPL-3.0 · psh · pushed 2026-12-05 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`irm https://docs.astrbot.app/install.ps1 | iex`</sub>
 - **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)** — Rust - Trait-driven, zero-overhead AI infrastructure with a fully swappable core that deploys across environments
-  <sub>★ 33.7k · Rust · Apache-2.0 · script · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 33.7k · Rust · Apache-2.0 · script · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/master/install.sh | sh`</sub>
 - **[NanoClaw](https://github.com/nanocoai/nanoclaw)** — TypeScript - Lightweight container-sandboxed assistant designed to be simple to understand and extend via skills
   <sub>★ 31.2k · TypeScript · MIT · clone · pushed 2026-12-04 · Win · WSL2 · macOS · Linux</sub>
@@ -52,7 +52,7 @@ Curated by **[machinae/awesome-claws](https://github.com/machinae/awesome-claws)
   <sub>★ 8.2k · Zig · MIT · brew · pushed 2026-10-08 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`brew install nullclaw`</sub>
 - **[MimiClaw](https://github.com/memovai/mimiclaw)** — C - Pocket assistant for ESP32-S3 with no OS, low power usage, and local-first memory running continuously on USB power
-  <sub>★ 5.9k · C · MIT · clone · pushed 2026-10-04 · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5.8k · C · MIT · clone · pushed 2026-12-04 · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/memovai/mimiclaw.git`</sub>
 - **[TinyClaw](https://github.com/TinyAGI/tinyagi)** — Shell / TypeScript - Multi-agent, multi-team, multi-channel assistant where agents collaborate via chain execution and fan-out in isolated workspaces
   <sub>★ 3.6k · TypeScript · MIT · npx · pushed 2026-03-30 · Win · WSL2 · macOS · Linux · Docker</sub>
@@ -70,7 +70,7 @@ Curated by **[machinae/awesome-claws](https://github.com/machinae/awesome-claws)
   <sub>★ 1.3k · Go · MIT · docker · pushed 2026-09-17 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`docker run -d --name picobot \`</sub>
 - **[Microclaw](https://github.com/microclaw/microclaw)** — Rust - An agentic AI assistant for chat surfaces, inspired by nanoclaw and incorporating some of its design ideas
-  <sub>★ 759 · Rust · MIT · brew · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 759 · Rust · MIT · brew · pushed 2026-12-05 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`brew tap microclaw/tap`</sub>
 - **[ZeptoClaw](https://github.com/qhkm/zeptoclaw)** — Rust - Ultra-lightweight ~4MB binary with 7-layer security (container isolation, prompt injection detection, secret scanning). One-command OpenClaw migration
   <sub>★ 655 · Rust · Apache-2.0 · cargo · pushed 2026-11-24 · Win? · WSL2? · macOS · Linux · Docker</sub>
@@ -130,6 +130,6 @@ Curated by **[machinae/awesome-claws](https://github.com/machinae/awesome-claws)
 
 ---
 
-Snapshot 2026-12-04. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-05. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

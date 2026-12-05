@@ -11,7 +11,7 @@ Curated by **[ProjectRecon/awesome-ai-agents-security](https://github.com/Projec
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/OpenHands/OpenHands"><img src="https://assets.openhands.dev/screenshot/automation-preview.png" width="260"></a> | <a href="https://github.com/usestrix/strix"><img src="https://raw.githubusercontent.com/usestrix/.github/main/imgs/cover.png" width="260"></a> | <a href="https://github.com/BerriAI/litellm"><img src="https://github.com/user-attachments/assets/c5ee0412-6fb5-4fb6-ab5b-bafae4209ca6" width="260"></a> |
-| **[OpenHands](https://github.com/OpenHands/OpenHands)**<br>★ 94.9k | **[Strix](https://github.com/usestrix/strix)**<br>★ 79k | **[LiteLLM Guardrails](https://github.com/BerriAI/litellm)**<br>★ 64.5k |
+| **[OpenHands](https://github.com/OpenHands/OpenHands)**<br>★ 94.9k | **[Strix](https://github.com/usestrix/strix)**<br>★ 79.2k | **[LiteLLM Guardrails](https://github.com/BerriAI/litellm)**<br>★ 64.5k |
 | <a href="https://github.com/NVIDIA/garak"><img src="https://opengraph.githubassets.com/1/leondz/garak" width="260"></a> | <a href="https://github.com/bridgecrewio/checkov"><img src="https://raw.githubusercontent.com/bridgecrewio/checkov/main/docs/checkov-jenkins.png" width="260"></a> | <a href="https://github.com/guardrails-ai/guardrails"><img src="https://opengraph.githubassets.com/1/guardrails-ai/guardrails" width="260"></a> |
 | **[Garak](https://github.com/NVIDIA/garak)**<br>★ 10.3k | **[Checkov](https://github.com/bridgecrewio/checkov)**<br>★ 9.2k | **[Guardrails](https://github.com/guardrails-ai/guardrails)**<br>★ 7.7k |
 
@@ -28,13 +28,13 @@ Curated by **[ProjectRecon/awesome-ai-agents-security](https://github.com/Projec
 ## Sandboxing &amp; Isolation Environments
 
 - **[OpenHands](https://github.com/OpenHands/OpenHands)** — Formerly OpenDevin, this platform includes a secure runtime environment for autonomous coding agents to operate without accessing the host machine's sensitive files
-  <sub>★ 94.9k · TypeScript · MIT · npm · pushed 2026-12-04 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
+  <sub>★ 94.9k · TypeScript · MIT · npm · pushed 2026-12-05 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @openhands/agent-canvas`</sub>
 - **[Agent-Infra Sandbox](https://github.com/agent-infra/sandbox)** — An "All-In-One" sandbox combining Browser, Shell, VSCode, and File System access in a single Docker container, optimized for agentic tasks
   <sub>★ 6.4k · Python · Apache-2.0 · pip · pushed 2026-09-14 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install agent-sandbox`</sub>
 - **[Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox)** — A Kubernetes Native project providing a Sandbox Custom Resource Definition (CRD) to manage isolated, stateful workloads for AI agents
-  <sub>★ 4.8k · Go · Apache-2.0 · pip · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4.8k · Go · Apache-2.0 · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install k8s-agent-sandbox`</sub>
 - **[SandboxAI](https://github.com/substratusai/sandboxai)** — An open-source runtime for executing AI-generated code (Python/Shell) in isolated containers with granular permission controls
   <sub>★ 144 · Go · pip · pushed 2025-02-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -43,7 +43,7 @@ Curated by **[ProjectRecon/awesome-ai-agents-security](https://github.com/Projec
 ## Red Teaming &amp; Vulnerability Scanners
 
 - **[Strix](https://github.com/usestrix/strix)** — An autonomous AI agent designed for penetration testing. It runs inside a docker sandbox to actively probe applications and generate verified exploit capabilities
-  <sub>★ 79k · Python · Apache-2.0 · npx · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 79.2k · Python · Apache-2.0 · npx · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add usestrix/strix`</sub>
 - **[Garak](https://github.com/NVIDIA/garak)** — The "Nmap for LLMs." A vulnerability scanner that probes models for hallucination, data leakage, and prompt injection susceptibilities
   <sub>★ 10.3k · Python · Apache-2.0 · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -64,16 +64,16 @@ Curated by **[ProjectRecon/awesome-ai-agents-security](https://github.com/Projec
 ## Guardrails &amp; Compliance
 
 - **[LiteLLM Guardrails](https://github.com/BerriAI/litellm)** — While known for model proxying, LiteLLM includes built-in guardrail features to filter requests and responses across multiple LLM providers
-  <sub>★ 64.5k · Python · uv · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 64.5k · Python · uv · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install 'litellm[proxy]'`</sub>
 - **[Guardrails](https://github.com/guardrails-ai/guardrails)** — A Python framework for validating LLM outputs against structural and semantic rules (e.g., "must return valid JSON," "must not contain PII")
   <sub>★ 7.7k · Python · Apache-2.0 · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install guardrails-ai`</sub>
 - **[NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)** — NVIDIA's toolkit for adding programmable rails to LLM-based apps. It ensures agents stay on topic, avoid jailbreaks, and adhere to defined safety policies
-  <sub>★ 7.6k · Python · pip · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 7.6k · Python · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install nemoguardrails`</sub>
 - **[OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard)** — An official OWASP project that detects and blocks AI agent memory poisoning attacks (OWASP ASI06). Provides a drop-in middleware for LangChain, AutoGen, and CrewAI pipelines with real-time threat detection, sanitization hooks, and audit logging. pip install agent-memory-guard
-  <sub>★ 214 · Python · Apache-2.0 · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 214 · Python · Apache-2.0 · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install agent-memory-guard`</sub>
 
 ## Static Analysis &amp; Linters
@@ -88,16 +88,16 @@ Curated by **[ProjectRecon/awesome-ai-agents-security](https://github.com/Projec
   <sub>★ 448 · TypeScript · MIT · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g agent-threat-rules`</sub>
 - **[Aguara](https://github.com/garagon/aguara)** — A static security scanner for AI agent skills and MCP server configurations. Detects prompt injection, credential leaks, data exfiltration, and supply-chain attacks with 173 built-in rules, 4 analysis layers, and remediation guidance
-  <sub>★ 94 · Go · Apache-2.0 · go · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 95 · Go · Apache-2.0 · go · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`go install github.com/garagon/aguara/cmd/aguara@v0.30.0`</sub>
 
 ## Agent Firewalls &amp; Gateways (Runtime Protection)
 
 - **[AgentGateway](https://github.com/agentgateway/agentgateway)** — A Linux Foundation project providing an AI-native proxy for secure connectivity (A2A &amp; MCP protocols). It adds RBAC, observability, and policy enforcement to agent-tool interactions
-  <sub>★ 6.6k · Rust · Apache-2.0 · source · pushed 2026-12-04 · WSL2? · macOS · Linux</sub>
+  <sub>★ 6.7k · Rust · Apache-2.0 · source · pushed 2026-12-05 · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/agentgateway/agentgateway.git`</sub>
 - **[Immunity Agent](https://github.com/PrismorSec/prismor)** — Security-focused AI agent runtime for scanning prompt injection, MCP risks, unsafe package installs, and dangerous agent actions before execution
-  <sub>★ 886 · Python · Apache-2.0 · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 887 · Python · Apache-2.0 · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install prismor`</sub>
 - **[Envoy AI Gateway](https://gateway.envoyproxy.io/)** — An Envoy-based gateway that manages request traffic to GenAI services, providing a control point for rate limiting and policy enforcement
   <sub>website</sub>
@@ -107,7 +107,7 @@ Curated by **[ProjectRecon/awesome-ai-agents-security](https://github.com/Projec
 
 - **[OneCLI](https://github.com/onecli/onecli)** — Open-source credential vault for AI agents. A Rust HTTP gateway intercepts agent requests and injects API credentials transparently, so agents never handle raw keys. Supports per-agent scoped tokens and AES-256-GCM encryption at rest
   <sub>★ 3.7k · TypeScript · Apache-2.0 · script · pushed 2026-12-04 · Win? · WSL2 · macOS · Linux · Docker</sub>
-  <sub>`curl -fsSL onecli.sh/cli/install | sh`</sub>
+  <sub>`curl -fsSL https://onecli.sh/start | sh`</sub>
 - **[WSO2](https://github.com/wso2)** — An identity management solution that treats AI agents as first-class identities, enabling secure authentication and authorization for agent actions
   <sub>website</sub>
   <sub>`https://github.com/wso2`</sub>
@@ -115,12 +115,12 @@ Curated by **[ProjectRecon/awesome-ai-agents-security](https://github.com/Projec
 ## Benchmarks &amp; Datasets
 
 - **[CVE Bench](https://github.com/uiuc-kang-lab/cve-bench)** — A benchmark for evaluating an AI agent's ability to exploit real-world web application vulnerabilities (useful for testing defensive agents)
-  <sub>★ 327 · Python · Apache-2.0 · source · pushed 2026-09-24 · WSL2 · Linux · Docker</sub>
+  <sub>★ 328 · Python · Apache-2.0 · source · pushed 2026-09-24 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/uiuc-kang-lab/cve-bench.git`</sub>
 
 
 ---
 
-Snapshot 2026-12-04. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-05. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
