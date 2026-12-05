@@ -2,11 +2,11 @@
 
 Targets Claude or the Anthropic API, whether or not it goes through Claude Code.
 
-**6,111 projects** · 5,510 with stars to rank by · 16,850,248 combined stars
+**6,111 projects** · 5,510 with stars to rank by · 16,858,132 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic)
 
-✨ **13 new to the atlas** in the 12/05/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic&new=1).
+✨ **15 new to the atlas** in the 12/05/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic&new=1).
 
 Page **8** of 8, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](claude-anthropic.md) · [2](claude-anthropic-2.md) · [3](claude-anthropic-3.md) · [4](claude-anthropic-4.md) · [5](claude-anthropic-5.md) · [6](claude-anthropic-6.md) · [7](claude-anthropic-7.md) · **8**.
 
@@ -14,10 +14,8 @@ Page **8** of 8, because this list is longer than the 512 KB GitHub will render 
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 159–601 of 601. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 161–601 of 601. The rest are on this page's other parts, linked above and below.</sub>
 
-- **[davidmosiah/uap-pulse](https://github.com/davidmosiah/uap-pulse)** — Read-only search of declassified U.S. federal UAP/UFO records, with hotspots, timelines, a live map dataset and direct source links
-- **[dbhq-uk/heliograph](https://github.com/heliograph-io/heliograph)** — Run commands on machines you cannot SSH into, such as air-gapped or bastion-only hosts, via git, file shares or S3, with timestamped run logs
 - **[dbwls99706/deadends.dev](https://github.com/dbwls99706/deadends.dev)** — Known dead ends for code errors and country-specific rules (visa, banking, legal): fixes that look right but fail, and workarounds with success rates
 - **[dealport-hq/dealport](https://github.com/Dealport-HQ/dealport)** — Source for dealport-us-company-filings
 - **[debitura/Debitura.MCP](https://github.com/debitura/Debitura.MCP)** — Cross-border debt collection with Debitura: submit cases to local partners, check case status, read partner messages and get quotes

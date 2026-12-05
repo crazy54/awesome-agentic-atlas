@@ -87,7 +87,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.2k · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx token-savior-recall`</sub>
 - **[sbroenne/mcp-server-excel](https://github.com/sbroenne/mcp-server-excel)** — #️⃣ 🏠 🪟 - Automate the Excel app on Windows: Power Query, DAX, VBA, PivotTables, tables, charts, ranges and formatting
-  <sub>★ 987 · C# · MIT · source · pushed 2026-12-04 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 987 · C# · MIT · source · pushed 2026-12-05 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/sbroenne/mcp-server-excel.git`</sub>
 - **[bgauryy/octocode-mcp](https://github.com/bgauryy/octocode)** — Research, analysis and discovery across GitHub and npm in real time
   <sub>★ 976 · Rust · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -222,7 +222,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 173 · TypeScript · Apache-2.0 · source · pushed 2026-10-14 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/docker/hub-mcp.git`</sub>
 - **[getmockd/mockd](https://github.com/getmockd/mockd)** — Mock HTTP, GraphQL, gRPC, WebSocket, MQTT, SSE and SOAP APIs with chaos engineering, stateful CRUD, spec imports and deterministic seeded responses
-  <sub>★ 165 · Go · Apache-2.0 · go · pushed 2026-09-17 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 166 · Go · Apache-2.0 · go · pushed 2026-09-17 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`go install github.com/getmockd/mockd/cmd/mockd@latest # Go`</sub>
 - **[aashari/mcp-server-atlassian-bitbucket](https://github.com/aashari/mcp-server-atlassian-bitbucket)** — Atlassian Bitbucket Cloud: work with repositories, pull requests, workspaces and code
   <sub>★ 163 · TypeScript · npm · pushed 2026-03-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2316,7 +2316,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx openapi-agentify init --write`</sub>
 - **[alexar76/warden](https://github.com/alexar76/warden)** — MCP security firewall: static tool-definition scanning, a signed threat feed, origin checks and pinning before third-party tools reach the model
-  <sub>TypeScript · MIT · npm · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>TypeScript · MIT · npm · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @aimarket/warden@0.42.0`</sub>
 - **[ljppanda/mcp-longjobs](https://github.com/ljppanda/mcp-longjobs)** — Durable, resumable MCP operations: background tool execution with progress polling, mid-flight input, cancellation and resumable chunked file transfers
   <sub>TypeScript · MIT · npx · pushed 2026-09-03 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2552,7 +2552,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6 · Python · MIT · uv · pushed 2026-10-13 · WSL2 · macOS? · Linux</sub>
   <sub>`uvx mcp-tmux # run directly with uv (no install)`</sub>
 - **[getremcp/remcp](https://github.com/getremcp/remcp)** — Secure remote MCP bridge to paired computers: files, terminal sessions, screenshots, search, processes, and binary transfers with outbound-only device agents
-  <sub>★ 5 · JavaScript · MIT · psh · pushed 2026-12-04 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5 · JavaScript · MIT · psh · pushed 2026-12-05 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://remcp.site/i | iex`</sub>
 - **[dwgx/SmartCLI](https://github.com/dwgx/SmartCLI)** — Drive full-screen terminal programs such as vim, htop and lazygit by reading the screen as a live cell grid with cursor, selection and alt-screen state
   <sub>★ 5 · Python · MIT · uv · pushed 2026-10-11 · WSL2 · macOS? · Linux</sub>

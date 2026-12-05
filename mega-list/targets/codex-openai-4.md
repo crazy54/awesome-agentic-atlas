@@ -2,11 +2,11 @@
 
 Targets Codex, the OpenAI API, or the OpenAI Agents SDK.
 
-**3,012 projects** · 2,845 with stars to rank by · 12,259,484 combined stars
+**3,012 projects** · 2,845 with stars to rank by · 12,265,883 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=codex-openai)
 
-✨ **9 new to the atlas** in the 12/05/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=codex-openai&new=1).
+✨ **10 new to the atlas** in the 12/05/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=codex-openai&new=1).
 
 Page **4** of 4, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](codex-openai.md) · [2](codex-openai-2.md) · [3](codex-openai-3.md) · **4**.
 

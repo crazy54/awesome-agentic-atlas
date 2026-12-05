@@ -1,6 +1,6 @@
 # Docker
 
-Every project across all 39 lists that ships a container image, a Dockerfile or a compose file — **2,291** of 12,354 distinct repos, deduplicated to one row per repo.
+Every project across all 39 lists that ships a container image, a Dockerfile or a compose file — **2,291** of 12,355 distinct repos, deduplicated to one row per repo.
 
 For building a container environment. Membership is evidence-based, not aspirational: a row is here because something in the repo or its README actually names a container.
 

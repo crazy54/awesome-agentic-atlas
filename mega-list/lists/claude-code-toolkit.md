@@ -2107,7 +2107,7 @@ Curated by **[rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/
   <sub>★ 59.4k · Python · source · pushed 2026-12-05 · macOS</sub>
   <sub>`git clone https://github.com/hesreallyhim/awesome-claude-code.git`</sub>
 - **[antigravity-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — 1,326+ installable agentic skills with CLI
-  <sub>★ 50.8k · Python · MIT · source · pushed 2026-12-05 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 50.9k · Python · MIT · source · pushed 2026-12-05 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/sickn33/antigravity-awesome-skills.git`</sub>
 - **[awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)** — Open-source and closed-source AI agents
   <sub>★ 31.2k · source · pushed 2026-08-21 · Win? · WSL2? · Linux?</sub>

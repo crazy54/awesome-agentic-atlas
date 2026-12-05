@@ -120,8 +120,8 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · JavaScript · MIT · source · pushed 2026-04-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AgentModule/mcp.git`</sub>
 - **[gordonkjlee/facthouse](https://github.com/gordonkjlee/facthouse)** — Local memory engine for AI tools, stored in a SQLite file you own
-  <sub>★ 2 · TypeScript · MIT · npm · pushed 2026-11-30 · Win? · WSL2 · macOS? · Linux?</sub>
-  <sub>`npm install -g @facthouse/mcp@0.42.0`</sub>
+  <sub>★ 2 · TypeScript · MIT · npm · pushed 2026-12-05 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>`npm install -g @facthouse/mcp@0.42.1`</sub>
 - **[AntonioTF5/soul-mcp-server](https://github.com/AntonioTF5/soul-mcp-server)** — Validate and generate SOUL.md agent identity files, a YAML format for an agent's personality, voice, values and behavioral constraints
   <sub>★ 2 · JavaScript · MIT · source · pushed 2026-04-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AntonioTF5/soul-mcp-server.git`</sub>
@@ -962,7 +962,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 88 · MIT · source · pushed 2026-09-24</sub>
   <sub>`git clone https://github.com/alchemyplatform/alchemy-mcp-server.git`</sub>
 - **[QuantConnect/mcp-server](https://github.com/QuantConnect/mcp-server)** — QuantConnect API access: create projects, backtest strategies, manage collaborators and deploy live trading
-  <sub>★ 85 · Apache-2.0 · source · pushed 2026-10-26</sub>
+  <sub>★ 87 · Apache-2.0 · source · pushed 2026-10-26</sub>
   <sub>`git clone https://github.com/QuantConnect/mcp-server.git`</sub>
 - **[bankless/onchain-mcp](https://github.com/Bankless/onchain-mcp/)** — Interact with smart contracts and query transaction and token information via the Bankless Onchain API
   <sub>★ 78 · TypeScript · npx · pushed 2026-05-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1139,7 +1139,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 16 · Python · MIT · uv · pushed 2025-04-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx mcp install -m defi_yields_mcp --name "DeFi Yields Server"`</sub>
 - **[@frihet/mcp-server](https://github.com/Frihet-io/frihet-mcp)** — Frihet business management: invoices, expenses, clients, products and quotes
-  <sub>★ 15 · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 15 · TypeScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Frihet-io/frihet-mcp`</sub>
 - **[atomno-mcp/mcp-fns-check](https://github.com/atomno-mcp/mcp-fns-check)** — Russian counterparty due diligence: INN/OGRN lookup across EGRUL/EGRIP, bankruptcy, tax debt, enforcement and arbitration records, with a risk verdict
   <sub>★ 15 · Python · MIT · pipx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1586,7 +1586,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · HTML · MIT · pip · pushed 2026-04-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install "arbitova[path_b]"`</sub>
 - **[Sofiia7/ARC](https://github.com/Sofiia7/ARC)** — Browse, take and submit USDC bounties on ArcBounty (Arc Network, ERC-8183 escrow and ERC-8004 reputation), with a credential-free read-only mode
-  <sub>★ 2 · Solidity · MIT · npx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · Solidity · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Sofiia7/ARC`</sub>
 - **[Fabio662/yieldagentx402-sdks](https://github.com/Fabio662/yieldagentx402-sdks)** — Non-custodial, policy-gated execution layer for AI agents on EVM chains, Bitcoin, Solana, NEAR and more, with MPC signing, TEE attestation and x402 settlement
   <sub>★ 2 · TypeScript · MIT · source · pushed 2026-05-19 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2470,7 +2470,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 8 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y warp-agent-mcp`</sub>
 - **[zyqzyq/Unfour](https://github.com/zyqzyq/Unfour)** — Local-first backend dev workspace: API debugging, SSH, database and diagnostics tools, with scoped safety policies and confirmation for risky actions
-  <sub>★ 5 · Rust · Apache-2.0 · source · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 5 · Rust · Apache-2.0 · source · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/zyqzyq/Unfour.git`</sub>
 - **[catrinmdonnelly/royalmail-mcp](https://github.com/catrinmdonnelly/royalmail-mcp)** — Book, label, track and cancel Royal Mail and Parcelforce shipments across UK and international services
   <sub>★ 3 · JavaScript · MIT · npm · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>

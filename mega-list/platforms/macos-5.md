@@ -1,6 +1,6 @@
 # macOS
 
-Every project across all 39 lists that runs on macOS — Apple silicon or Intel — **10,887** of 12,354 distinct repos, deduplicated to one row per repo.
+Every project across all 39 lists that runs on macOS — Apple silicon or Intel — **10,887** of 12,355 distinct repos, deduplicated to one row per repo.
 
 Confirmed first, then inferred, each block by stars. Confirmation means a .dmg/.pkg asset or explicit README prose; inference from a portable runtime alone only ever earns Likely.
 

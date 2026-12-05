@@ -113,7 +113,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 1.2k · Python · MIT · pip · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux</sub>
   <sub>`pip install minference`</sub>
 - **[Kapitsa](https://github.com/nace-ai/kapitsa)** — Native C++ LLM inference engine for Apple silicon (Metal kernels and the Neural Engine) with OpenAI- and Anthropic-compatible APIs
-  <sub>★ 958 · C++ · Apache-2.0 · brew · pushed 2026-12-05 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>★ 959 · C++ · Apache-2.0 · brew · pushed 2026-12-05 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`brew install nace-ai/tap/kapitsa`</sub>
 - **[MLServer](https://github.com/SeldonIO/MLServer)** — An inference server for your machine learning models, including support for multiple frameworks, multi-model serving and more
   <sub>★ 909 · Python · Apache-2.0 · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -236,7 +236,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 3 · Python · MIT · pip · pushed 2026-10-18 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install llm-cache-router`</sub>
 - **[OpenPaths](https://github.com/lee101/openpaths)** — Open-source, OpenAI-compatible model router/AI gateway routing chat, image, video, music, speech, transcription, embeddings and reasoning models to the lowest-latency provider via a unified API
-  <sub>★ 3 · TypeScript · clone · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3 · TypeScript · clone · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/lee101/openpaths.git`</sub>
 
 ## AI Gateway
@@ -410,7 +410,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## AI Terminal
 
 - **[OpenCode](https://github.com/anomalyco/opencode)** — The AI coding agent built for the terminal
-  <sub>★ 231.1k · TypeScript · MIT · npm · pushed 2026-12-05 · macOS · Linux</sub>
+  <sub>★ 231.2k · TypeScript · MIT · npm · pushed 2026-12-05 · macOS · Linux</sub>
   <sub>`npm i -g @opencode/cli@latest # or bun/pnpm/yarn`</sub>
 - **[Codex](https://github.com/openai/codex)** — Lightweight coding agent that runs in your terminal
   <sub>★ 137.4k · Rust · Apache-2.0 · npm · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
@@ -629,7 +629,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## FineTune
 
 - **[unsloth](https://github.com/unslothai/unsloth)** — Finetune Llama 3.3, DeepSeek-R1 &amp; Reasoning LLMs 2x faster with 70% less memory! 🦥
-  <sub>★ 80.9k · Python · Apache-2.0 · winget · pushed 2026-12-05 · Win · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 81k · Python · Apache-2.0 · winget · pushed 2026-12-05 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`winget install --id UnslothAI.Unsloth -e`</sub>
 - **[LLaMa-Factory](https://github.com/hiyouga/LlamaFactory)** — Unified Efficient Fine-Tuning of 100+ LLMs &amp; VLMs (ACL 2024)
   <sub>★ 76.4k · Python · Apache-2.0 · docker · pushed 2026-12-01 · Win? · WSL2 · macOS? · Linux · Docker</sub>

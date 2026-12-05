@@ -105,7 +105,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 411 · Python · AGPL-3.0 · psh · pushed 2026-12-04 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://openprogram.io/install.ps1 | iex`</sub>
 - **[Octochains](https://github.com/ahmadvh/octochains)** — Parallel isolated reasoning with an aggregator
-  <sub>★ 384 · Python · pip · pushed 2026-10-21 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 385 · Python · pip · pushed 2026-10-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install octochains`</sub>
 - **[Neurolink](https://github.com/juspay/neurolink)** — One interface across 12+ LLM providers
   <sub>★ 170 · TypeScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -279,7 +279,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 228 · Python · Apache-2.0 · uv · pushed 2026-10-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install "omega-memory[server]"`</sub>
 - **[Inite Brain](https://github.com/inite-ai/inite-brain-service)** — Bitemporal knowledge graph as agent memory
-  <sub>★ 45 · TypeScript · AGPL-3.0 · script · pushed 2026-12-04 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 45 · TypeScript · AGPL-3.0 · script · pushed 2026-12-05 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://brain.inite.ai/install.sh | sh`</sub>
 
 ## Retrieval &amp; Data

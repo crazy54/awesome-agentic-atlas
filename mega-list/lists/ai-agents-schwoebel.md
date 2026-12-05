@@ -1635,7 +1635,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 127 · Jupyter Notebook · source · pushed 2024-03-13</sub>
   <sub>`git clone https://github.com/feifeibear/LLMRoofline.git`</sub>
 - **[Dnd-Llm-Game](https://github.com/tegridydev/dnd-llm-game)** — MVP of an idea using multiple local LLM models to simulate and play D&amp;D
-  <sub>★ 126 · Python · source · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 126 · Python · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tegridydev/dnd-llm-game.git`</sub>
 - **[Langchain-Projects-Llm](https://github.com/ananthanarayanan431/Langchain-Projects-LLM)** — Various projects using Large Language Model (GPT &amp; LLAMA) other open source model from HuggingFace and OpenAI. OpenAI API required for ru…
   <sub>★ 124 · Jupyter Notebook · Unlicense · source · pushed 2026-10-25</sub>
@@ -2193,7 +2193,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 606 · source · pushed 2024-03-06</sub>
   <sub>`git clone https://github.com/jondot/awesome-rust-llm.git`</sub>
 - **[Are-Copilots-Local-Yet](https://github.com/ErikBjare/are-copilots-local-yet)** — Are Copilots Local Yet? The frontier of local LLM Copilots for code completion, project generation, shell assistance, and more. Find tools …
-  <sub>★ 596 · Python · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 595 · Python · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ErikBjare/are-copilots-local-yet.git`</sub>
 - **[Awesome-Mlsecops](https://github.com/RiccardoBiosas/awesome-MLSecOps)** — A curated list of MLSecOps tools, articles and other resources on security applied to Machine Learning and MLOps systems
   <sub>★ 499 · Astro · MIT · source · pushed 2026-11-30</sub>

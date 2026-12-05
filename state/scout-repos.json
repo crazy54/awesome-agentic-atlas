@@ -1412,7 +1412,7 @@
   },
   "FuRongJun-1999/dsh-memory": {
    "id": 1334211162,
-   "section": "MCP Servers",
+   "section": "Context, Memory & RAG",
    "since": "2026-10-11"
   },
   "FullAgent/fulling": {
@@ -2554,6 +2554,11 @@
    "id": 1296191071,
    "section": "Plugins, Themes & Clients",
    "since": "2026-11-20"
+  },
+  "Minglink/dsh-infinite-gen-5": {
+   "id": 1335211378,
+   "section": "MCP Servers",
+   "since": "2026-12-05"
   },
   "Minglink/dsh-jailbreak-workflow": {
    "id": 1441494479,
@@ -4680,6 +4685,11 @@
    "section": "Agent Skills",
    "since": "2026-11-20"
   },
+  "ailushfoeaorn/fgra": {
+   "id": 1203185600,
+   "section": "Agent Skills",
+   "since": "2026-11-26"
+  },
   "aimeoa/hanshuang-codex": {
    "id": 1358948316,
    "section": "Sandbox, Security & Governance",
@@ -5139,11 +5149,6 @@
    "id": 1219151193,
    "section": "Agent Skills",
    "since": "2026-10-11"
-  },
-  "asgdtgtrgar/fgra": {
-   "id": 1203185600,
-   "section": "Agent Skills",
-   "since": "2026-11-26"
   },
   "asgeirtj/system_prompts_leaks": {
    "id": 976921297,

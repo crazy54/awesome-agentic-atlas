@@ -2,21 +2,20 @@
 
 Targets Claude or the Anthropic API, whether or not it goes through Claude Code.
 
-**6,111 projects** · 5,510 with stars to rank by · 16,850,248 combined stars
+**6,111 projects** · 5,510 with stars to rank by · 16,858,132 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic)
 
-✨ **13 new to the atlas** in the 12/05/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic&new=1).
+✨ **15 new to the atlas** in the 12/05/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic&new=1).
 
 Page **7** of 8, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](claude-anthropic.md) · [2](claude-anthropic-2.md) · [3](claude-anthropic-3.md) · [4](claude-anthropic-4.md) · [5](claude-anthropic-5.md) · [6](claude-anthropic-6.md) · **7** · [8](claude-anthropic-8.md) — [continue on page 8 →](claude-anthropic-8.md)
 
 ## Ranked by stars (5,510)
 
-<sub>Projects 4,809–5,510 of 5,510. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 4,810–5,510 of 5,510. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Category | Runs on | Install / Run | What it does |
 |--:|---|--:|--:|---|---|---|---|
-| 4809 | **[yaniswav/TopicForge](https://github.com/yaniswav/TopicForge)**<br><sub>yaniswav/TopicForge</sub> | 3 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2 · macOS? · Linux?</sub> | `uvx --from "topicforge[image]" topicforge` | Read-only ROS 2 and DDS inspection: topics, message samples, rosbags, QoS mismatches and DDS participants across vendors. No write path: it cannot publish or command a robot |
 | 4810 | **[yumaheymans/carejobs-mcp](https://github.com/yumaheymans/carejobs-mcp)**<br><sub>yumaheymans/carejobs-mcp</sub> | 3 | 1 | <sub>Agent Skills</sub> | <sub>—</sub> | `git clone https://github.com/yumaheymans/carejobs-mcp.git` | MIT source for the healthcare-job-search skill - US healthcare job and posted-pay lookup for nursing, CNA, allied health, therapy, imaging, pharmacy and physician roles through Ca… |
 | 4811 | **[yunfeng-enrich/usemymac](https://github.com/yunfeng-enrich/usemymac)**<br><sub>yunfeng-enrich/usemymac</sub> | 3 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `uvx usemymac up` | Turn a Mac into a remote computer-use server via CUA: screenshots, mouse, keyboard, windows and apps, token-protected and exposed through a Cloudflare tunnel |
 | 4812 | **[ztemerbekov/a1-yandex-kit-skills](https://github.com/ztemerbekov/a1-yandex-kit-skills)**<br><sub>ztemerbekov/a1-yandex-kit-skills</sub> | 3 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills@latest add ztemerbekov/a1-yandex-kit-skills -y` | Yandex KIT e-commerce platform: manage products and variants, prices, orders, discounts, promo codes, collections, warehouses and webhooks |
@@ -288,7 +287,7 @@ Page **7** of 8, because this list is longer than the 512 KB GitHub will render 
 | 5078 | **[Vulnify MCP](https://github.com/vulnify/vulnify-mcp)**<br><sub>vulnify/vulnify-mcp</sub> | 2 | 1 | <sub>Frameworks &amp; SDKs</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `npx -y @vulnify/mcp` | MCP server for Vulnify: MCP clients such as Claude and Cursor check an agent action and get ALLOW, REVIEW or BLOCK. Hosted at mcp.vulnify.io with OAuth, or run locally over stdio |
 | 5079 | **[wazionapps/mcp-server](https://github.com/franciscocp123/mcp-server)**<br><sub>franciscocp123/mcp-server</sub> | 2 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx -y @wazion/mcp-server` | WhatsApp Business tools: send messages, automate workflows, run campaigns and manage CRM |
 | 5080 | **[webly-ai/webly-plugin](https://github.com/Webly-AI/webly-plugin)**<br><sub>Webly-AI/webly-plugin</sub> | 2 | 1 | <sub>Agent Skills</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills update webly -g # npx skills installs` | Source for webly |
-| 5081 | **[webmilmind1/deskcrew-mcp](https://github.com/webmilmind1/deskcrew-mcp)**<br><sub>webmilmind1/deskcrew-mcp</sub> | 2 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `npx deskcrew-mcp # public demo desk` | Support desk for AI agents: run tickets with per-action x402 USDC payments, or create and run a bounty board owned by the paying wallet |
+| 5081 | **[webmilmind1/deskcrew-mcp](https://github.com/deskcrew-io/deskcrew-mcp)** ✨ <sub>Added 12/05/26</sub><br><sub>deskcrew-io/deskcrew-mcp</sub> | 2 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `npx deskcrew-mcp # public demo desk` | Support desk for AI agents: run tickets with per-action x402 USDC payments, or create and run a bounty board owned by the paying wallet |
 | 5082 | **[wjc2830/Easy-AutoResearch-for-DeepLearning](https://github.com/wjc2830/Easy-AutoResearch-for-DeepLearning)**<br><sub>wjc2830/Easy-AutoResearch-for-DeepLearning</sub> | 2 | 1 | <sub>Research &amp; Data Agents</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/wjc2830/Easy-AutoResearch-for-DeepLearning.git` | Claude Code skill that runs an autoresearch-style, human-gated deep-learning loop across six roles, versioned experiments, and evidence-checked completion |
 | 5083 | **[wppoland/woocommerce-mcp](https://github.com/wppoland/woocommerce-mcp)**<br><sub>wppoland/woocommerce-mcp</sub> | 2 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npm install -g @wppoland/woocommerce-mcp` | Read-only WordPress and WooCommerce access via REST APIs: search products, product details, recent orders, sales reports and blog-post search |
 | 5084 | **[WRG-11/wrg-sigma-rules](https://github.com/WRG-11/wrg-sigma-rules)**<br><sub>WRG-11/wrg-sigma-rules</sub> | 2 | 1 | <sub>MCP Servers</sub> | <sub>Win · WSL2? · macOS · Linux</sub> | `git clone https://github.com/WRG-11/wrg-sigma-rules.git` | Write, validate and convert Sigma detection rules for Splunk, Elastic, Kibana and Wazuh, backed by a rule corpus covering MITRE ATT&amp;CK tactics |
@@ -723,7 +722,7 @@ Page **7** of 8, because this list is longer than the 512 KB GitHub will render 
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 1–158 of 601. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 1–160 of 601. The rest are on this page's other parts, linked above and below.</sub>
 
 - **[0xArchiveIO/backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest)** — Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed holdout and a verdict you can rerun, on 0x…
 - **[263311487-ux/falsify](https://github.com/263311487-ux/falsify)** — Source for the falsify skill - a scientific reasoning protocol for explicit hypotheses, adversarial checks, evidence grading, and calibrated conclusions (MIT)
@@ -883,6 +882,8 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[datakoot/weather-intel-mcp](https://github.com/datakoot/weather-intel-mcp)** — Keyless US weather and geo: NWS forecasts, current conditions and alerts, USGS earthquakes and elevation, plus Census geocoding. Remote at weather.datakoot.com/mcp, no API key
 - **[davidmosiah/astral-mcp](https://github.com/davidmosiah/astral-mcp)** — Astrology tools for natal charts, current transits, synastry, Moon phases and birthplace lookup, with privacy modes for compact payloads
 - **[davidmosiah/delx-mcp-server](https://github.com/davidmosiah/delx-mcp-server)** — Local stdio bridge to the hosted Delx Protocol MCP endpoint, with client install, doctor checks and live tool discovery
+- **[davidmosiah/uap-pulse](https://github.com/davidmosiah/uap-pulse)** — Read-only search of declassified U.S. federal UAP/UFO records, with hotspots, timelines, a live map dataset and direct source links
+- **[dbhq-uk/heliograph](https://github.com/heliograph-io/heliograph)** — Run commands on machines you cannot SSH into, such as air-gapped or bastion-only hosts, via git, file shares or S3, with timestamped run logs
 
 Page **7** of 8, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](claude-anthropic.md) · [2](claude-anthropic-2.md) · [3](claude-anthropic-3.md) · [4](claude-anthropic-4.md) · [5](claude-anthropic-5.md) · [6](claude-anthropic-6.md) · **7** · [8](claude-anthropic-8.md) — [continue on page 8 →](claude-anthropic-8.md)
 

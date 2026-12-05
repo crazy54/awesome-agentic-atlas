@@ -11,7 +11,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/anomalyco/opencode"><img src="https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/assets/lander/screenshot.png" width="260"></a> | <a href="https://github.com/anomalyco/opencode-sdk-go"><img src="https://opengraph.githubassets.com/1/anomalyco/opencode-sdk-go" width="260"></a> | <a href="https://github.com/obra/superpowers"><img src="https://opengraph.githubassets.com/1/obra/superpowers" width="260"></a> |
-| **[opencode](https://github.com/anomalyco/opencode)**<br>★ 231.1k | **[opencode-sdk-go](https://github.com/anomalyco/opencode-sdk-go)**<br>★ 166 | **[Superpowers](https://github.com/obra/superpowers)**<br>★ 333k |
+| **[opencode](https://github.com/anomalyco/opencode)**<br>★ 231.2k | **[opencode-sdk-go](https://github.com/anomalyco/opencode-sdk-go)**<br>★ 166 | **[Superpowers](https://github.com/obra/superpowers)**<br>★ 333.1k |
 | <a href="https://github.com/code-yeongyu/oh-my-openagent"><img src="https://opengraph.githubassets.com/1/code-yeongyu/oh-my-opencode" width="260"></a> | <a href="https://github.com/mem0ai/mem0"><img src="https://raw.githubusercontent.com/mem0ai/mem0/main/docs/images/banner-sm.png" width="260"></a> | <a href="https://github.com/backnotprop/plannotator"><img src="https://opengraph.githubassets.com/1/backnotprop/plannotator" width="260"></a> |
 | **[Oh My Opencode](https://github.com/code-yeongyu/oh-my-openagent)**<br>★ 71.3k | **[Mem0 OpenCode Plugin](https://github.com/mem0ai/mem0)**<br>★ 70.1k | **[Plannotator](https://github.com/backnotprop/plannotator)**<br>★ 16.5k |
 
@@ -27,7 +27,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
 ## Official Repositories
 
 - **[opencode](https://github.com/anomalyco/opencode)** — The official opencode AI coding agent
-  <sub>★ 231.1k · TypeScript · MIT · npm · pushed 2026-12-05 · macOS · Linux</sub>
+  <sub>★ 231.2k · TypeScript · MIT · npm · pushed 2026-12-05 · macOS · Linux</sub>
   <sub>`npm i -g @opencode/cli@latest # or bun/pnpm/yarn`</sub>
 - **[opencode-sdk-go](https://github.com/anomalyco/opencode-sdk-go)** — Official Go SDK for opencode
   <sub>★ 166 · Go · MIT · source · pushed 2026-01-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -36,7 +36,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
 ## PLUGINS
 
 - **[Superpowers](https://github.com/obra/superpowers)** — Complete software development methodology with composable skills for coding agents
-  <sub>★ 333k · Shell · MIT · clone · pushed 2026-11-28</sub>
+  <sub>★ 333.1k · Shell · MIT · clone · pushed 2026-11-28</sub>
   <sub>`git clone https://github.com/obra/superpowers.git`</sub>
 - **[Oh My Opencode](https://github.com/code-yeongyu/oh-my-openagent)** — Agents &amp; Pre-built tools
   <sub>★ 71.3k · TypeScript · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -261,7 +261,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 24 · TypeScript · MIT · clone · pushed 2026-10-21 · WSL2 · Linux</sub>
   <sub>`git clone https://github.com/Mark1708/opencode-agents-sidebar.git`</sub>
 - **[kibi-opencode](https://github.com/Looted/kibi)** — Repo-local, branch-scoped knowledge and traceability for OpenCode
-  <sub>★ 14 · TypeScript · AGPL-3.0 · npx · pushed 2026-12-04 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 14 · TypeScript · AGPL-3.0 · npx · pushed 2026-12-05 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx --no-install kibi-mcp`</sub>
 - **[BRHP](https://github.com/ZanzyTHEbar/brhp)** — Persistent planning state
   <sub>★ 12 · TypeScript · MIT · source · pushed 2026-10-18 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -348,10 +348,10 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
 ## PROJECTS
 
 - **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** — Spec-driven development
-  <sub>★ 76.4k · TypeScript · MIT · psh · pushed 2026-12-05 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 76.5k · TypeScript · MIT · psh · pushed 2026-12-05 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://openspec.dev/cli/install.ps1 | iex`</sub>
 - **[CLI Proxy API](https://github.com/router-for-me/CLIProxyAPI)** — Multi-model proxy
-  <sub>★ 60k · Go · MIT · source · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 60.1k · Go · MIT · source · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/router-for-me/CLIProxyAPI.git`</sub>
 - **[Handy](https://github.com/cjpais/Handy)** — Speech to Text
   <sub>★ 41.5k · Rust · MIT · winget · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
@@ -432,7 +432,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 849 · Python · MIT · pip · pushed 2026-10-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install 'foreman-core[openai]'`</sub>
 - **[Open Agent](https://github.com/Th0rgal/orb)** — Self-hosted control plane
-  <sub>★ 735 · Lean · source · pushed 2026-12-04 · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 735 · Lean · source · pushed 2026-12-05 · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Th0rgal/openagent.git`</sub>
 - **[agent-manager](https://github.com/wainmann/agent-manager)** — Terminal UI that runs OpenCode and other coding-agent CLIs side by side in persistent tmux sessions
   <sub>★ 722 · Go · Apache-2.0 · scoop · pushed 2026-12-05 · Win · WSL2 · macOS · Linux</sub>

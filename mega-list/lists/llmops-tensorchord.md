@@ -249,7 +249,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 1.4k · Python · MIT · source · pushed 2026-11-22 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/Softcatala/whisper-ctranslate2.git`</sub>
 - **[Kapitsa](https://github.com/nace-ai/kapitsa)** — Native C++ LLM inference engine for Apple silicon (Metal kernels and the Neural Engine) with OpenAI- and Anthropic-compatible APIs
-  <sub>★ 958 · C++ · Apache-2.0 · brew · pushed 2026-12-05 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>★ 959 · C++ · Apache-2.0 · brew · pushed 2026-12-05 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`brew install nace-ai/tap/kapitsa`</sub>
 - **[x-stable-diffusion](https://github.com/stochasticai/x-stable-diffusion)** — Real-time inference for Stable Diffusion - 0.88s latency. Covers AITemplate, nvFuser, TensorRT, FlashAttention. *(Archived)
   <sub>★ 556 · Jupyter Notebook · Apache-2.0 · pip · pushed 2023-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -429,7 +429,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 29.1k · C++ · Apache-2.0 · source · pushed 2026-12-05</sub>
   <sub>`git clone https://github.com/dmlc/xgboost.git`</sub>
 - **[PaddlePaddle](https://github.com/PaddlePaddle/Paddle)** — Machine Learning Framework from Industrial Practice
-  <sub>★ 24.1k · C++ · Apache-2.0 · source · pushed 2026-12-04 · WSL2? · Linux</sub>
+  <sub>★ 24.1k · C++ · Apache-2.0 · source · pushed 2026-12-05 · WSL2? · Linux</sub>
   <sub>`git clone https://github.com/PaddlePaddle/Paddle.git`</sub>
 - **[Candle](https://github.com/huggingface/candle)** — Minimalist ML framework for Rust
   <sub>★ 21.5k · Rust · Apache-2.0 · source · pushed 2026-12-03 · Win? · WSL2 · Linux · Docker</sub>
@@ -663,7 +663,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 64.5k · Python · uv · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install 'litellm[proxy]'`</sub>
 - **[FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi)** — OpenAI-compatible proxy that stacks the free tiers of 28 LLM providers (~4B free tokens/month) behind one /v1 endpoint — smart routing, automatic failover, encrypted keys
-  <sub>★ 62.4k · TypeScript · MIT · npx · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 62.4k · TypeScript · MIT · npx · pushed 2026-12-05 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx freellmapi setup-claude --url http://localhost:3001 --api-key <unified-key>`</sub>
 - **[LLMApp](https://github.com/pathwaycom/serviette)** — LLM App is a Python library that helps you build real-time LLM-enabled data pipelines with few lines of code
   <sub>★ 58.6k · Python · MIT · clone · pushed 2026-11-10 · WSL2 · Linux · Docker</sub>
@@ -849,7 +849,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 28 · Vue · docker · pushed 2026-04-17 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -d --name hypersigil -p 8080:80 -v $(pwd)/hypersigil:/app/data --init codefibers/hypersigil:latest`</sub>
 - **[Distil](https://github.com/dshakes/distil)** — Reversible, certified context compression for LLM agents: gates each compression through a statistical non-inferiority test so the agent's decisions don't change. Stdlib-only, zero-dependency proxy for Anthropic/OpenAI/Gemini
-  <sub>★ 21 · Python · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 21 · Python · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx distil-llm wrap -- <agent>`</sub>
 - **[MorrowCache](https://github.com/kushals256/jevcache)** — Open-source (MIT) LLM response cache that runs as a local OpenAI-compatible proxy: change the client base URL and repeated or reworded questions are answered from cache. Similarity only proposes candidates; an LLM judge (cloud or local) must admit a hit, and the proxy fails open to the model. Agent retries hit only on the same prior turns, and responses with tool calls are never stored
   <sub>★ 19 · TypeScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -876,7 +876,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 3 · Python · Apache-2.0 · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx --from agent-reliability-ci arci demo`</sub>
 - **[claude-router](https://github.com/roli-lpci/claude-router)** — Local prompt router that picks the right Claude model tier and prepends the right scaffold using local embeddings, before the API call
-  <sub>★ 3 · Python · MIT · pip · pushed 2026-09-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3 · Python · MIT · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install claude-router`</sub>
 - **[App AI Gateway](https://github.com/maxceem/app-ai-gateway)** — Open-source (Apache-2.0) AI gateway for iOS apps: provider keys stay on the server instead of shipping in the app, every request is checked with Apple App Attest, and per-install and per-user rate limits and budgets cap spending. Self-host on Cloudflare or use the hosted service
   <sub>★ 2 · TypeScript · Apache-2.0 · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>

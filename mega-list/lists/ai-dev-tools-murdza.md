@@ -740,7 +740,7 @@ Curated by **[jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/aw
   <sub>★ 5.4k · Rust · MIT · choco · pushed 2026-12-05 · Win · WSL2? · Linux</sub>
   <sub>`choco install --pre mirrord`</sub>
 - **[Open Agent](https://github.com/Th0rgal/orb)** — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming
-  <sub>★ 735 · Lean · source · pushed 2026-12-04 · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 735 · Lean · source · pushed 2026-12-05 · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Th0rgal/openagent.git`</sub>
 - **[brood-box](https://github.com/stacklok/brood-box)** — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control
   <sub>★ 82 · Go · Apache-2.0 · source · pushed 2026-12-05 · WSL2 · macOS · Linux · Docker</sub>
@@ -866,7 +866,7 @@ Curated by **[jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/aw
 ## Resources
 
 - **[AI Coding Guide (中文)](https://github.com/jnMetaCode/ai-coding-guide)** — Chinese best practices for 8 AI coding tools (Claude Code, Cursor, Copilot, Windsurf, Gemini CLI, Kiro, Aider, Trae) with copy-paste config templates and multi-tool collaboration workflows
-  <sub>★ 563 · CSS · Apache-2.0 · source · pushed 2026-11-30</sub>
+  <sub>★ 562 · CSS · Apache-2.0 · source · pushed 2026-11-30</sub>
   <sub>`git clone https://github.com/jnMetaCode/ai-coding-guide.git`</sub>
 - **[Awesome Code Docs](https://github.com/johnxie/awesome-code-docs)** — Curated deep-dive tutorials for open-source AI and developer tooling projects
   <sub>★ 66 · Python · MIT · source · pushed 2026-11-30 · WSL2 · macOS · Linux</sub>

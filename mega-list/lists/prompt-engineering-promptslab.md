@@ -659,7 +659,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 80.6k · MDX · MIT · source · pushed 2026-03-11</sub>
   <sub>`git clone https://github.com/dair-ai/Prompt-Engineering-Guide.git`</sub>
 - **[OpenAI Cookbook](https://github.com/openai/openai-cookbook)** — Official recipes for prompts, tools, RAG, and evaluations
-  <sub>★ 77.7k · Jupyter Notebook · MIT · source · pushed 2026-12-03</sub>
+  <sub>★ 77.7k · Jupyter Notebook · MIT · source · pushed 2026-12-05</sub>
   <sub>`git clone https://github.com/openai/openai-cookbook.git`</sub>
 - **[Embedchain](https://github.com/mem0ai/mem0)** — Framework to create ChatGPT-like bots over your dataset
   <sub>★ 70.1k · Python · Apache-2.0 · npm · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>

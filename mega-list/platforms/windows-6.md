@@ -1,6 +1,6 @@
 # Windows
 
-Every project across all 39 lists that runs natively on Windows, or is reachable through WSL2 — **11,235** of 12,354 distinct repos, deduplicated to one row per repo.
+Every project across all 39 lists that runs natively on Windows, or is reachable through WSL2 — **11,235** of 12,355 distinct repos, deduplicated to one row per repo.
 
 Native first, then WSL2-only, each block by stars. A Homebrew-only project that ships a Windows build shows its releases page instead of a command that cannot run here.
 
