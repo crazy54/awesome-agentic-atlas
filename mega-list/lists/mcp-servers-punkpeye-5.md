@@ -925,12 +925,12 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[damientilman/mailchimp-mcp-server](https://github.com/damientilman/mailchimp-mcp-server)** — Mailchimp Marketing API: manage campaigns, audiences, reports, automations, landing pages, e-commerce data and batch operations
   <sub>★ 26 · Python · MIT · uv · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx mailchimp-mcp # no install required`</sub>
+- **[hermoso-ai/hermoso](https://github.com/hermoso-ai/hermoso)** — Ad studio: generate video, image and UGC avatar ads with script, voiceover and music, and research competitor ads in Meta, Google and LinkedIn ad libraries
+  <sub>★ 23 · JavaScript · Apache-2.0 · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`npx skills add hermoso-ai/hermoso # any agent that reads skills`</sub>
 - **[alexey-pelykh/lhremote](https://github.com/alexey-pelykh/lhremote)** — LinkedHelper automation CLI: campaign management, messaging and profile queries via the Chrome DevTools Protocol
   <sub>★ 22 · TypeScript · AGPL-3.0 · npm · pushed 2026-09-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g lhremote # or: npx lhremote --help`</sub>
-- **[hermoso-ai/hermoso](https://github.com/hermoso-ai/hermoso)** — Ad studio: generate video, image and UGC avatar ads with script, voiceover and music, and research competitor ads in Meta, Google and LinkedIn ad libraries
-  <sub>★ 22 · JavaScript · Apache-2.0 · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`npx skills add hermoso-ai/hermoso # any agent that reads skills`</sub>
 - **[MatiousCorp/google-ad-manager-mcp](https://github.com/MatiousCorp/google-ad-manager-mcp)** — Google Ad Manager API integration for managing campaigns, orders, line items, creatives and advertisers, with bulk upload support
   <sub>★ 22 · Python · MIT · pip · pushed 2026-05-29 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install google-ad-manager-mcp`</sub>
@@ -944,7 +944,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 21 · TypeScript · MIT · npx · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx -y @synterai/mcp-server@1.4.7 --help`</sub>
 - **[askads/mcp-vk-ads](https://github.com/askads/mcp-vk-ads)** — VK Ads API: manage ad plans, ad groups and banners, and pull statistics
-  <sub>★ 16 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 17 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y mcp-vk-ads@latest`</sub>
 - **[Brand-System/brandsystem-mcp](https://github.com/Brandcode-Studio/brandsystem-mcp)** — Extract brand identity (colors, fonts, logo, voice, visual rules) from websites into DTCG tokens and brand policies, and score content for compliance
   <sub>★ 16 · TypeScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -961,12 +961,12 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[AppVisionOS/apple-search-ads-mcp](https://github.com/AppVisionOS/apple-search-ads-mcp)** — Apple Ads (formerly Apple Search Ads) Campaign Management API: campaigns, ad groups, ads, creatives, keywords, reports, budget orders and multi-org support
   <sub>★ 12 · TypeScript · MIT · clone · pushed 2026-05-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AppVisionOS/apple-search-ads-mcp.git`</sub>
+- **[askads/mcp-yandex-direct](https://github.com/askads/mcp-yandex-direct)** — Yandex Direct API: manage PPC campaigns, ad groups, ads, keywords, bid modifiers, sitelinks, callouts and vCards, and pull statistics
+  <sub>★ 11 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx -y mcp-yandex-direct@latest`</sub>
 - **[askads/mcp-yandex-wordstat](https://github.com/askads/mcp-yandex-wordstat)** — Read-only Yandex Wordstat keyword demand data: top and related queries, demand dynamics and regional distribution
   <sub>★ 11 · TypeScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y mcp-yandex-wordstat@latest`</sub>
-- **[askads/mcp-yandex-direct](https://github.com/askads/mcp-yandex-direct)** — Yandex Direct API: manage PPC campaigns, ad groups, ads, keywords, bid modifiers, sitelinks, callouts and vCards, and pull statistics
-  <sub>★ 10 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx -y mcp-yandex-direct@latest`</sub>
 - **[askads/mcp-yandex-metrica](https://github.com/askads/mcp-yandex-metrica)** — Read-only Yandex Metrica web analytics: list counters and goals, and pull traffic and conversion statistics
   <sub>★ 10 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y mcp-yandex-metrica@latest`</sub>
@@ -1655,7 +1655,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 187 · Python · Apache-2.0 · npx · pushed 2025-01-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @modelcontextprotocol/inspector uv --directory C:\Users\YUNYING\Documents\project\python\mcp\playwright-server run playwright-server`</sub>
 - **[swimmwatch/cloakbrowser-mcp](https://github.com/swimmwatch/cloakbrowser-mcp)** — Playwright MCP-compatible browser automation using CloakBrowser Chromium
-  <sub>★ 186 · TypeScript · MIT · npx · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 187 · TypeScript · MIT · npx · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx -y cloakbrowser-mcp@latest`</sub>
 - **[hanzili/comet-mcp](https://github.com/hanzili/comet-mcp)** — Connect to the Perplexity Comet browser for agentic browsing, deep research and real-time task monitoring
   <sub>★ 183 · TypeScript · MIT · source · pushed 2026-01-13 · Win? · WSL2 · macOS? · Linux?</sub>
@@ -2362,13 +2362,13 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.1k · Python · MIT · uv · pushed 2025-12-17 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx pixelle@latest`</sub>
 - **[ronak-create/FableCut](https://github.com/ronak-create/FableCut)** — Browser video editor driven through a JSON timeline: clips, keyframes, transitions, text animations, filters, reference-video analysis and ffmpeg export
-  <sub>★ 844 · JavaScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 844 · JavaScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y fablecut # → http://localhost:7777`</sub>
 - **[ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio)** — Drive the Clips Kitty desktop clipper over stdio: queue a Twitch, Kick or YouTube VOD or a local video, start the queue, follow the job, list the 9:16 clips it picked, read their captions, schedule posts to the user's own connected accounts and read each post's live link. Transcription, highlight picking and speaker tracking run on the user's PC
   <sub>★ 812 · Python · Apache-2.0 · winget · pushed 2026-12-06 · Win · WSL2? · macOS? · Linux · Docker</sub>
   <sub>`winget install ColinGPT9.ClipsKitty`</sub>
 - **[WeftCut/WeftCut](https://github.com/WeftCut/WeftCut)** — Drive the WeftCut desktop video editor: trim and split clips, keyframes, effects, captions, audio mixing, markers and export, with live edits and dry runs
-  <sub>★ 551 · TypeScript · MIT · brew · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 553 · TypeScript · MIT · brew · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install --cask weftcut`</sub>
 - **[BeatAPI/BeatDesign](https://github.com/BeatAPI/BeatDesign)** — Local-first AI media workbench with a canvas, short-form timeline editor and shared assets, controllable by agents
   <sub>★ 392 · TypeScript · Apache-2.0 · clone · pushed 2026-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2383,7 +2383,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 297 · Python · Apache-2.0 · pip · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install kinocut==2.2.0`</sub>
 - **[Cassette-Editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette)** — Turn raw clips into a finished cut through chat
-  <sub>★ 218 · Python · MIT · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 219 · Python · MIT · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx oh-my-cassette==0.7.5 login`</sub>
 - **[DareDev256/fcpxml-mcp-server](https://github.com/DareDev256/fcp-mcp-server)** — Parse, edit and generate Final Cut Pro FCPXML timelines: health checks, flash frame detection, chapter markers, rough cuts and NLE export
   <sub>★ 173 · Python · MIT · clone · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2398,7 +2398,7 @@ Page **5** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 139 · TypeScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add guimatheus92/mcp-video-analyzer`</sub>
 - **[stabgan/openrouter-mcp-multimodal](https://github.com/stabgan/openrouter-mcp-multimodal)** — Multimodal access to OpenRouter models: text chat, image, audio and video analysis, and image, audio and video generation (Veo, Sora, Seedance, Wan)
-  <sub>★ 105 · TypeScript · Apache-2.0 · npm · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 105 · TypeScript · Apache-2.0 · npm · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @stabgan/openrouter-mcp-multimodal`</sub>
 - **[AceDataCloud/MCPSuno](https://github.com/AceDataCloud/SunoMCP)** — Suno AI music generation, lyrics, covers and vocal extraction via the Ace Data Cloud API
   <sub>★ 80 · Python · MIT · clone · pushed 2026-12-06 · Win? · WSL2 · macOS? · Linux · Docker</sub>

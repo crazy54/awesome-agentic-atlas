@@ -4,7 +4,7 @@ Awesome Agentic Atlas is your guide to all the top Awesome repos for AI.
 
 Curated by **[crazy54/awesome-agentic-atlas](https://github.com/crazy54/awesome-agentic-atlas)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-2,587 entries · 2,587 distinct repos · 10 sections
+2,589 entries · 2,589 distinct repos · 10 sections
 
 [← back to the mega list](../README.md)
 
@@ -16,8 +16,17 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
 
 ## Plugins, Themes &amp; Clients
 
-<sub>Entries 53–233 of 233. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 50–233 of 233. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[petdex](https://github.com/crafter-station/petdex)** — A public gallery of animated pets for Codex, Claude Code, DeepSeek Harness, Hermes, OpenCode, Gemini CLI, and more.
+  <sub>★ 4.4k · TypeScript · MIT · npx · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`npx petdex install boba`</sub>
+- **[CodexMonitor](https://github.com/Dimillian/CodexMonitor)** — An app to monitor the (Codex) situation
+  <sub>★ 4.4k · TypeScript · MIT · source · pushed 2026-03-26 · macOS</sub>
+  <sub>`git clone https://github.com/Dimillian/CodexMonitor.git`</sub>
+- **[open-claude-cowork](https://github.com/composio-community/open-claude-cowork)** — Open Source version of Claude Cowork with 500+ SaaS app integrations
+  <sub>★ 4.3k · JavaScript · MIT · clone · pushed 2026-05-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/ComposioHQ/open-claude-cowork.git`</sub>
 - **[check-cc](https://github.com/yacuo/check-cc)** — https://checkcc.org 是一个 Claude 运行环境检测与账号风险分析工具，面向正在注册 Claude 账号、订阅 Claude Pro、申请 Claude API、使用 Claude Code，或担心 Claude 封号、账号受限、订阅失败的用户。
   <sub>★ 4.2k · TypeScript · MIT · source · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/yacuo/check-cc.git`</sub>
@@ -96,12 +105,12 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[ccs](https://github.com/kaitranntt/ccs)** — Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Visual dashboard, remote proxy support, WebSearch fallback. Zero-config to production-ready.
   <sub>★ 2.9k · TypeScript · MIT · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @kaitranntt/ccs`</sub>
-- **[Claude-to-IM-skill](https://github.com/op7418/Claude-to-IM-skill)** — Bridge Claude Code / Codex to IM platforms — chat with AI coding agents from Telegram, Discord, or Feishu/Lark.
-  <sub>★ 2.9k · TypeScript · MIT · npx · pushed 2026-03-23 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add op7418/Claude-to-IM-skill`</sub>
 - **[codex-auth](https://github.com/Loongphy/codex-auth)** — A CLI tool to switch and manage Codex accounts
   <sub>★ 2.9k · Zig · MIT · npm · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @loongphy/codex-auth`</sub>
+- **[Claude-to-IM-skill](https://github.com/op7418/Claude-to-IM-skill)** — Bridge Claude Code / Codex to IM platforms — chat with AI coding agents from Telegram, Discord, or Feishu/Lark.
+  <sub>★ 2.9k · TypeScript · MIT · npx · pushed 2026-03-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add op7418/Claude-to-IM-skill`</sub>
 - **[animate](https://github.com/cth9191/animate)** — Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.
   <sub>★ 2.8k · JavaScript · MIT · source · pushed 2026-10-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/cth9191/animate.git`</sub>
@@ -130,7 +139,7 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2.5k · TypeScript · Apache-2.0 · source · pushed 2026-11-17 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/RAIT-09/obsidian-agent-client.git`</sub>
 - **[codex2api](https://github.com/james-6-23/codex2api)** — Codex2API 是一个基于 Go + Gin + React/Vite 的 Codex 反向代理与管理后台项目
-  <sub>★ 2.4k · Go · clone · pushed 2026-12-05 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 2.4k · Go · clone · pushed 2026-12-06 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/james-6-23/codex2api.git`</sub>
 - **[claude-code](https://github.com/tanbiralam/claude-code)** — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. All original source code is the property of Anthropic.
   <sub>★ 2.4k · TypeScript · source · pushed 2026-05-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -192,15 +201,15 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[codex-proxy-rs](https://github.com/zyycn/codex-proxy-rs)** — 基于 Rust 的低风控、高性能、自托管多账号透明代理网关
   <sub>★ 1.4k · Rust · Apache-2.0 · source · pushed 2026-12-06 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/zyycn/codex-proxy-rs.git`</sub>
+- **[mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api)** — Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.
+  <sub>★ 1.4k · MIT · source · pushed 2026-12-04</sub>
+  <sub>`git clone https://github.com/rinbayconra1977/mit-institute-free-ai-api.git`</sub>
 - **[claude-share](https://github.com/Paradigm-Study/claude-share)** — Multiplayer sessions for Claude Code. Share a link, work together live, and review the same replies, tools and previews.
   <sub>★ 1.4k · TypeScript · MIT · clone · pushed 2026-10-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Paradigm-Study/claude-share.git`</sub>
 - **[opus-video-prompts](https://github.com/joeseesun/opus-video-prompts)** — Claude Opus 5.5 用代码生成视频：全网案例与可直接复制的提示词 | Copy-ready prompts &amp; 54 cases of Opus 5.5 code-rendered videos
   <sub>★ 1.3k · source · pushed 2026-09-27 · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/joeseesun/opus-video-prompts.git`</sub>
-- **[mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api)** — Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.
-  <sub>★ 1.3k · MIT · source · pushed 2026-12-04</sub>
-  <sub>`git clone https://github.com/rinbayconra1977/mit-institute-free-ai-api.git`</sub>
 - **[litellm-agent-control-plane](https://github.com/LiteLLM-Labs/litellm-agent-control-plane)** — 1 place to call all your agents - OpenCode, Hermes, Claude Managed Agents, Cursor Agents API, DeepAgents.
   <sub>★ 1.3k · Rust · MIT · source · pushed 2026-10-24 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/LiteLLM-Labs/litellm-agent-control-plane.git`</sub>
@@ -240,17 +249,17 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[draw-your-font](https://github.com/danilo-znamerovszkij/draw-your-font)** — Turn a photo of your handwriting into a real font (TTF/WOFF/WOFF2) - free, open source, no uploads. Node CLI + Claude Code skill.
   <sub>★ 899 · JavaScript · MIT · npx · pushed 2026-08-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add danilo-znamerovszkij/draw-your-font`</sub>
-- **[chatgpt-plus-codex](https://github.com/leon7482/chatgpt-plus-codex)** — 2026最新ChatGPT Plus/Pro 代充教程：如何代充值GPT会员？怎样购买 ChatGPT Plus 成品账号？如何代充值 Codex 会员？（附国内使用ChatGPT Codex指南）
-  <sub>★ 884 · MIT · source · pushed 2026-09-13</sub>
-  <sub>`git clone https://github.com/leon7482/chatgpt-plus-codex.git`</sub>
+- **[tv-home](https://github.com/mihirgupta0900/tv-home)** — Debloat a slow, ad-filled Android TV over Wi-Fi and give it a fast Apple TV-style home screen. One prompt for Claude Code, or do it by hand.
+  <sub>★ 884 · Java · source · pushed 2026-10-18 · macOS?</sub>
+  <sub>`git clone https://github.com/mihirgupta0900/tv-home.git`</sub>
 - **[claude-keysmith](https://github.com/Jia-Ethan/claude-keysmith)** — Managed Claude Code instruction deployment with safe CLI recovery and an unsigned macOS/Windows desktop beta.
   <sub>★ 883 · Python · MIT · source · pushed 2026-11-26 · Win · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/Jia-Ethan/claude-keysmith.git`</sub>
-- **[tv-home](https://github.com/mihirgupta0900/tv-home)** — Debloat a slow, ad-filled Android TV over Wi-Fi and give it a fast Apple TV-style home screen. One prompt for Claude Code, or do it by hand.
-  <sub>★ 882 · Java · source · pushed 2026-10-18 · macOS?</sub>
-  <sub>`git clone https://github.com/mihirgupta0900/tv-home.git`</sub>
+- **[chatgpt-plus-codex](https://github.com/leon7482/chatgpt-plus-codex)** — 2026最新ChatGPT Plus/Pro 代充教程：如何代充值GPT会员？怎样购买 ChatGPT Plus 成品账号？如何代充值 Codex 会员？（附国内使用ChatGPT Codex指南）
+  <sub>★ 883 · MIT · source · pushed 2026-09-13</sub>
+  <sub>`git clone https://github.com/leon7482/chatgpt-plus-codex.git`</sub>
 - **[gongwen-gbt9704-skill](https://github.com/mizzlelover/gongwen-gbt9704-skill)** — 信息安全提醒：请勿上传企业禁止对外公开的文件；可在本地或企业内网部署大模型后使用。中文公文排版 Skill：按 GB/T 9704-2012 生成可编辑 DOCX。配套 CEB：https://github.com/mizzlelover/CEB
-  <sub>★ 879 · JavaScript · MIT · source · pushed 2026-09-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 880 · JavaScript · MIT · source · pushed 2026-09-13 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/mizzlelover/gongwen-gbt9704-skill.git`</sub>
 - **[oh-my-taiyiforge](https://github.com/Dong90/oh-my-taiyiforge)** — AI workflow automation plugin for intelligent code generation with Claude/Codex
   <sub>★ 855 · TypeScript · MIT · npx · pushed 2026-11-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -274,7 +283,7 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 783 · JavaScript · MIT · source · pushed 2026-11-01 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/HRuiCcc/RuiC-oc-ferry.git`</sub>
 - **[my-claude-code-mods](https://github.com/YeonwooSung/my-claude-code-mods)** — Custom Claude Code Mods that I need
-  <sub>★ 772 · TypeScript · Apache-2.0 · source · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 771 · TypeScript · Apache-2.0 · source · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/YeonwooSung/my-claude-code-mods.git`</sub>
 - **[codex-relay](https://github.com/gronxb/codex-relay)** — Use Codex from your phone while the real work stays on your computer.
   <sub>★ 766 · TypeScript · Apache-2.0 · npx · pushed 2026-12-06 · Win? · WSL2 · macOS? · Linux?</sub>
@@ -313,10 +322,10 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 672 · HTML · source · pushed 2026-12-06 · Win?</sub>
   <sub>`git clone https://github.com/daichongaixiamo/chatgpt-plus-pro-codex-cn-guide.git`</sub>
 - **[oral-paper-skill](https://github.com/Adkid-Zephyr/oral-paper-skill)** — 向顶会优秀论文学科研｜Oral Paper Skill — 从 883 篇 Oral 论文摘要中“蒸馏”共通做法，用于论文对照改进与学习复盘 · Skill + prompt pack (CN/EN). Learn from 883 Oral paper abstracts to improve your research and writing.
-  <sub>★ 626 · Python · clone · pushed 2026-09-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 627 · Python · clone · pushed 2026-09-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Adkid-Zephyr/oral-paper-skill.git`</sub>
 - **[mimo2codex](https://github.com/7as0nch/mimo2codex)** — 让最新版 OpenAI Codex CLI / Codex 桌面端接入主流大模型的本地代理(新增mac/win包支持，后台运行，开机自动重启)。内置 小米 MiMo V2.5/DeepSeek V4 Pro，并提供通用 provider 机制，**OpenAI Chat Completions 兼容**（Qwen / GLM / Kimi / 本地 vLLM / Ollama / LM Studio …）或**原生 Responses API**（OpenAI 自家）的上游接到新版 Codex。把 Codex 的 Responses API 实时翻译成上游的 Chat Completions API，按客户端发的 `model` 字段在 provider 之间自动路由.
-  <sub>★ 620 · TypeScript · MIT · npm · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 619 · TypeScript · MIT · npm · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g mimo2codex # 1. install (Node ≥ 18)`</sub>
 - **[CodexSaver](https://github.com/fendouai/CodexSaver)** — Make Codex cheaper without making it dumber with DeepSeek.
   <sub>★ 619 · Python · clone · pushed 2026-05-31 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -331,22 +340,22 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 617 · JavaScript · MIT · source · pushed 2026-10-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Nyankomintsu/world-execute-me-lyric-mv.git`</sub>
 - **[franco](https://github.com/GortexAI/franco)** — Franco: an outbound sales agent that runs on your Claude Code or Codex subscription
-  <sub>★ 607 · Python · MIT · npm · pushed 2026-12-02 · WSL2 · macOS? · Linux? · Docker</sub>
+  <sub>★ 606 · Python · MIT · npm · pushed 2026-12-02 · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @openai/codex@0.159.3 # the only version Franco accepts`</sub>
 - **[Claude-anti-ban](https://github.com/Fishason/Claude-anti-ban)** — 2026 最新 Claude 防封号深度指南：6 大封号原因解析 + 实战防封方案对比 + Claude Code 国内安全使用全攻略 · 持续更新
   <sub>★ 605 · MIT · source · pushed 2026-06-23 · WSL2 · Linux</sub>
   <sub>`git clone https://github.com/Fishason/Claude-anti-ban.git`</sub>
-- **[OpenDirector](https://github.com/ThinkFlowLab/OpenDirector)** — Build an easy-to-use workflow for the next generation of video creation with agent
-  <sub>★ 598 · Python · Apache-2.0 · clone · pushed 2026-12-06 · macOS</sub>
-  <sub>`git clone https://github.com/ThinkFlowLab/OpenDirector.git`</sub>
 - **[antigem](https://github.com/antigem/antigem)** — A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding environment. Features an advanced code editor, integrated AI chat, built-in Git client, and full Termux terminal access for on-the-go development.
-  <sub>★ 597 · Kotlin · GPL-3.0 · clone · pushed 2026-12-06 · WSL2? · Linux?</sub>
+  <sub>★ 599 · Kotlin · GPL-3.0 · clone · pushed 2026-12-06 · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/antigem/antigem.git`</sub>
+- **[OpenDirector](https://github.com/ThinkFlowLab/OpenDirector)** — Build an easy-to-use workflow for the next generation of video creation with agent
+  <sub>★ 599 · Python · Apache-2.0 · clone · pushed 2026-12-06 · macOS</sub>
+  <sub>`git clone https://github.com/ThinkFlowLab/OpenDirector.git`</sub>
 - **[purrge](https://github.com/RabbittuX/purrge)** — 🐾 Purrge — macOS AI 磁盘清理工具，支持 Claude Code 和 Codex：空间不足时提醒，AI 逐项判断能清什么，你勾选确认后才清理
   <sub>★ 594 · Python · brew · pushed 2026-11-14 · Win? · macOS</sub>
   <sub>`brew install rabbittux/tap/purrge`</sub>
 - **[PrintLab](https://github.com/AFangTeam/PrintLab)** — A 3D printing workbench for Codex on Mac and Windows. Track designs, slices, materials and print results.
-  <sub>★ 590 · Python · clone · pushed 2026-12-02 · macOS</sub>
+  <sub>★ 591 · Python · clone · pushed 2026-12-02 · macOS</sub>
   <sub>`git clone https://github.com/AFangTeam/PrintLab.git`</sub>
 - **[quiet-tizen](https://github.com/jss8649/quiet-tizen)** — Native Quiet Home launcher, reversible cleanup tools, and an agent-readable guide for the Samsung U8000F running Tizen 9.
   <sub>★ 583 · Python · source · pushed 2026-10-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -361,7 +370,7 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 567 · Shell · MIT · clone · pushed 2026-12-01 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/yuting0624/antigravity-for-claude-code`</sub>
 - **[chatgpt-plus-pro-codex-cn-guide](https://github.com/Romeroc751700/chatgpt-plus-pro-codex-cn-guide)** — ChatGPT Pro 国内开通、充值与续费指南，涵盖 Pro100（10x，原5x）与 Pro200（20x）。Pro100 的 Work／Codex 套餐内用量翻倍、售价不变；支持本人账号代充、支付宝付款及自助或人工办理，提供30天订阅保障。含中文、English、Русский。Codex 中文指南涵盖 GPT-6.2 Astra／Sol 选型、套餐用量与 API 计费。
-  <sub>★ 551 · HTML · MIT · source · pushed 2026-12-06</sub>
+  <sub>★ 554 · HTML · MIT · source · pushed 2026-12-06</sub>
   <sub>`git clone https://github.com/Romeroc751700/chatgpt-plus-pro-codex-cn-guide.git`</sub>
 - **[prismantis](https://github.com/NahumLitvin/prismantis)** — Colorful, themeable Claude Code replies: tables, code, diagrams, charts and tool rows in 15 themes, with copy buttons. A Claude Code mod.
   <sub>★ 547 · TypeScript · MIT · source · pushed 2026-12-01 · WSL2 · macOS · Linux</sub>
@@ -370,7 +379,7 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 547 · TypeScript · clone · pushed 2026-11-24 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/sv3nbeast/agent-manager-lite.git`</sub>
 - **[open-carrusel](https://github.com/Hainrixz/open-carrusel)** — AI-powered Instagram carousel builder. Chat with Claude to design slides; export as PNGs at exact Instagram dimensions. Type /start in Claude Code to bootstrap.
-  <sub>★ 540 · TypeScript · MIT · clone · pushed 2026-10-25 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 541 · TypeScript · MIT · clone · pushed 2026-10-25 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Hainrixz/open-carrusel.git`</sub>
 - **[chorus](https://github.com/chorus-codes/chorus)** — Multi-LLM peer review for code decisions. Bring your own CLI; Chorus convenes 2-4 other LLMs to review the work before you ship.
   <sub>★ 535 · TypeScript · Apache-2.0 · npm · pushed 2026-08-13 · Win · WSL2? · macOS · Linux</sub>
@@ -388,10 +397,10 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 484 · Python · source · pushed 2026-06-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AI272/speaker.git`</sub>
 - **[antigravity-bypass-russia](https://github.com/vezlin1/antigravity-bypass-russia)** — Google Antigravity &amp; Gemini bypass in Russia (Windows &amp; macOS, No VPN, SmartDNS NRPT &amp; SIMD binary patcher)
-  <sub>★ 478 · Rust · MIT · script · pushed 2026-11-27 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 479 · Rust · MIT · script · pushed 2026-11-27 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/vezlin1/antigravity-bypass-russia/main/scripts/install.sh | bash`</sub>
 - **[DirectorSKILL](https://github.com/wuwangzhang1216/DirectorSKILL)** — Claude Code skill for AI filmmaking — shot lists, keyframe &amp; video prompts, with 10 director-style overlays (Spielberg, Kubrick, Wong Kar-wai, Nolan...).
-  <sub>★ 470 · MIT · clone · pushed 2026-08-31</sub>
+  <sub>★ 472 · MIT · clone · pushed 2026-08-31</sub>
   <sub>`git clone https://github.com/wuwangzhang1216/DirectorSKILL.git`</sub>
 - **[gpt-image2-ecommerce](https://github.com/buluslan/gpt-image2-ecommerce)** — E-commerce product image generator skill — 39 scenario templates, GPT-Image-2/2.5 (Flare/Sunburst) model routing, campaign consistency lock, platform compliance. 电商做图 Skill：39 场景模板×双模型路由×套图一致性×平台合规。
   <sub>★ 468 · Shell · MIT · clone · pushed 2026-09-17 · WSL2? · Linux?</sub>
@@ -450,15 +459,15 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[claude-unlimited](https://github.com/DevDock-AI/claude-unlimited)** — Rotate Claude and GPT subscriptions and API keys seamlessly inside the Claude Code CLI — switch on usage limits without interrupting your session, all from a local dashboard. 100% local.
   <sub>★ 381 · Python · MIT · psh · pushed 2026-12-01 · macOS</sub>
   <sub>`irm https://raw.githubusercontent.com/DevDock-AI/claude-unlimited/main/install.ps1 | iex`</sub>
+- **[chatgpt-plus-codex-cn-guide](https://github.com/cabbagecabbage/chatgpt-plus-codex-cn-guide)** — 2026.11.16 更新：ChatGPT Plus 国内订阅教程，涵盖 Gmail 注册、美区 Apple ID 礼品卡充值、Codex 手机号验证与二次验证、接码、CC Switch、中转、性价比对比，以及模型与推理强度选择。
+  <sub>★ 370 · source · pushed 2026-11-16</sub>
+  <sub>`git clone https://github.com/cabbagecabbage/chatgpt-plus-codex-cn-guide.git`</sub>
 - **[Turbo-IO](https://github.com/Turbo1123/Turbo-IO)** — 雷鸟 iO / RayNeo iO 非官方 SDK：原生鸿蒙 HarmonyOS SDK/客户端、iOS 客户端及 iOS/Android 官方 App 扩展。自有模型、联网搜索、眼镜导航、录音研究、Codex 与 Web 预览，各平台能力以文档为准。面向开发者，仅供非商业学习研究；只提供源码，不提供 IPA/APK/HAP 或签名包。
   <sub>★ 370 · Objective-C · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Turbo1123/Turbo-IO --skill turboio-developer -g`</sub>
 - **[codex-island](https://github.com/ericjypark/codex-island)** — CodexIsland - AI usage limits in your MacBook notch
   <sub>★ 369 · Swift · MIT · brew · pushed 2026-10-23 · macOS</sub>
   <sub>`brew install --cask ericjypark/tap/codexisland`</sub>
-- **[chatgpt-plus-codex-cn-guide](https://github.com/cabbagecabbage/chatgpt-plus-codex-cn-guide)** — 2026.11.16 更新：ChatGPT Plus 国内订阅教程，涵盖 Gmail 注册、美区 Apple ID 礼品卡充值、Codex 手机号验证与二次验证、接码、CC Switch、中转、性价比对比，以及模型与推理强度选择。
-  <sub>★ 368 · source · pushed 2026-11-16</sub>
-  <sub>`git clone https://github.com/cabbagecabbage/chatgpt-plus-codex-cn-guide.git`</sub>
 - **[quota-float](https://github.com/change-42-yhmm/quota-float)** — A lightweight Windows/macOS desktop widget that keeps your Codex quota visible from your local Codex Desktop session.
   <sub>★ 364 · Rust · MIT · source · pushed 2026-09-21 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/change-42-yhmm/quota-float.git`</sub>
@@ -495,12 +504,12 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[Quosparr](https://github.com/Licoy/Quosparr)** — 🐦 Native menu bar &amp; tray app for macOS, Windows and Linux: track Codex, Claude, Gemini (Antigravity) and Grok quotas, resets, API-equivalent cost and local sessions, with multi-account and API relay switching | 原生 macOS、Windows、Linux 菜单栏与托盘应用，统一查看 Codex、Claude、Gemini（Antigravity）、Grok 额度、重置动态、API 等价成本与本机会话，支持多账号与中转 API 切换
   <sub>★ 345 · Go · AGPL-3.0 · source · pushed 2026-12-05 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/Licoy/Quosparr.git`</sub>
+- **[roblox-ai](https://github.com/isaiahagi/roblox-ai)** — A curated collection of Roblox UI references for Claude Code, Codex, and other AI coding assistants to study and use as design inspiration - over 12K References.
+  <sub>★ 335 · Python · MIT · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/isaiahagi/roblox-ai.git`</sub>
 - **[saas-motion-kit](https://github.com/tugrawork-creator/saas-motion-kit)** — Promo &amp; motion videos for software products with HyperFrames + Claude Code. No two films should feel the same: tone matrix, variety audit, 24-transition atlas, 100 storyboard themes.
   <sub>★ 335 · Python · clone · pushed 2026-10-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tugrawork-creator/saas-motion-kit`</sub>
-- **[roblox-ai](https://github.com/isaiahagi/roblox-ai)** — A curated collection of Roblox UI references for Claude Code, Codex, and other AI coding assistants to study and use as design inspiration - over 12K References.
-  <sub>★ 333 · Python · MIT · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/isaiahagi/roblox-ai.git`</sub>
 - **[vocaloid-style-mv-pipeline](https://github.com/EGSECDA/vocaloid-style-mv-pipeline)** — Production pipeline and Claude Code skill for Vocaloid-style hand-drawn (手書き) lyric music videos: deterministic Canvas2D/WebGL2 animation engine, JIZURA lyric motion, AI illustration, Blender toon 3D, headless rendering to 16:9 and 9:16.
   <sub>★ 332 · JavaScript · MIT · source · pushed 2026-11-04 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/EGSECDA/vocaloid-style-mv-pipeline.git`</sub>
@@ -531,6 +540,9 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[zen-gate](https://github.com/LAGcomcom/zen-gate)** — 把 OpenCode Zen 免费模型装进你所有的 AI Agent —— Windows 托盘网关，OpenAI/Anthropic 兼容，自动适配 10+ Agent，限流自动切换
   <sub>★ 308 · Go · source · pushed 2026-11-06 · Win · WSL2? · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/LAGcomcom/zen-gate.git`</sub>
+- **[golden-line](https://github.com/StarKnightt/golden-line)** — An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet Next.
+  <sub>★ 308 · HTML · MIT · clone · pushed 2026-11-30 · Win?</sub>
+  <sub>`git clone https://github.com/StarKnightt/golden-line.git`</sub>
 - **[scenario-lab](https://github.com/YSLAB-ai/scenario-lab)** — Experimental scenario analysis for real-life events forecasting with Codex or Claude
   <sub>★ 308 · Python · MIT · clone · pushed 2026-04-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone git@github.com:YSLAB-ai/scenario-lab.git`</sub>
@@ -543,9 +555,6 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
 - **[claude-code-japanese-guard](https://github.com/minorun365/claude-code-japanese-guard)** — 応答が英語になったら日本語で書き直させる Claude Code の Stop hook
   <sub>★ 306 · Python · Apache-2.0 · source · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/minorun365/claude-code-japanese-guard.git`</sub>
-- **[golden-line](https://github.com/StarKnightt/golden-line)** — An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet Next.
-  <sub>★ 306 · HTML · MIT · clone · pushed 2026-11-30 · Win?</sub>
-  <sub>`git clone https://github.com/StarKnightt/golden-line.git`</sub>
 - **[reviewable-html-workbench](https://github.com/u-ichi/reviewable-html-workbench)** — Claude Code / Codex CLI plugin for generating reviewable HTML documents with preview, inline review comments, and agent feedback ingestion.
   <sub>★ 305 · Python · MIT · clone · pushed 2026-09-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/u-ichi/reviewable-html-workbench.git`</sub>

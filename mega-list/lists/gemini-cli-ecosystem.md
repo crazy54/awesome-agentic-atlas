@@ -13,7 +13,7 @@ Curated by **[Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/aweso
 | <a href="https://github.com/google-gemini/gemini-cli"><img src="https://raw.githubusercontent.com/google-gemini/gemini-cli/main/docs/assets/gemini-screenshot.png" width="260"></a> | <a href="https://github.com/QwenLM/qwen-code/"><img src="https://img.alicdn.com/imgextra/i3/O1CN01l5GyhGuOPGC3XHtt_!!6000000005884-2-tps-1742-903.png" width="260"></a> | <a href="https://github.com/google-gemini/cookbook"><img src="https://opengraph.githubassets.com/1/google-gemini/cookbook" width="260"></a> |
 | **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>★ 109.7k | **[Qwen Code](https://github.com/QwenLM/qwen-code/)**<br>★ 31.1k | **[Gemini CLI cookbook](https://github.com/google-gemini/cookbook)**<br>★ 18.2k |
 | <a href="https://github.com/google-github-actions/run-gemini-cli"><img src="https://opengraph.githubassets.com/1/google-github-actions/run-gemini-cli" width="260"></a> | <a href="https://github.com/vybestack/llxprt-code"><img src="https://opengraph.githubassets.com/1/vybestack/llxprt-code" width="260"></a> | <a href="https://github.com/heygen-com/hyperframes"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/biennale-yellow.png" width="260"></a> |
-| **[Run Gemini CLI](https://github.com/google-github-actions/run-gemini-cli)**<br>★ 2.1k | **[LLxprt Code](https://github.com/vybestack/llxprt-code)**<br>★ 703 | **[HyperFrames](https://github.com/heygen-com/hyperframes)**<br>★ 96.4k |
+| **[Run Gemini CLI](https://github.com/google-github-actions/run-gemini-cli)**<br>★ 2.1k | **[LLxprt Code](https://github.com/vybestack/llxprt-code)**<br>★ 703 | **[HyperFrames](https://github.com/heygen-com/hyperframes)**<br>★ 96.5k |
 
 ## Contents
 
@@ -56,10 +56,10 @@ Curated by **[Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/aweso
 ## Commands &amp; Extensions
 
 - **[HyperFrames](https://github.com/heygen-com/hyperframes)** — Official Gemini CLI extension for HeyGen's open-source AI video editor (88K+ GitHub stars): make launch videos, explainers and motion graphics, caption your own footage and remake any video, rendered from HTML, CSS and GSAP to MP4. Install: gemini extensions install https://github.com/heygen-com/hyperframes --auto-update
-  <sub>★ 96.4k · TypeScript · Apache-2.0 · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 96.5k · TypeScript · Apache-2.0 · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add heygen-com/hyperframes # pick "Core Skills" in the picker`</sub>
 - **[last30days](https://github.com/mvanhorn/last30days-skill)** — Gemini CLI extension and Agent Skill that researches any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub and the web from the last 30 days, ranks results by real engagement (upvotes, likes, prediction-market odds), and writes one cited brief. Reddit, Hacker News, Polymarket and GitHub work with no API key. MIT. Install: gemini extensions install https://github.com/mvanhorn
-  <sub>★ 81.2k · Python · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 81.3k · Python · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add mvanhorn/last30days-skill -g`</sub>
 - **[AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent)** — Gives Gemini CLI a real Firefox to drive from plain-English instructions: opens pages, clicks, types, reads and screenshots through the real pointer and keyboard. Open source, MIT. Install via gemini extensions install https://github.com/feder-cr/AIHawk
   <sub>★ 32.8k · Python · MIT · psh · pushed 2026-12-02 · Win · WSL2? · macOS? · Linux?</sub>
@@ -77,7 +77,7 @@ Curated by **[Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/aweso
   <sub>★ 318 · Shell · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add talkstream/ru-text`</sub>
 - **[ArchLang](https://github.com/ChanMeng666/archlang)** — Gemini CLI extension for ArchLang, floor plans as code: Gemini writes a plain-text .arch file and the compiler draws a dimensioned plan (SVG, DXF, PDF) and reports what is wrong. Bundles the ArchLang MCP server (compile, describe, lint, validate, fix and more). MIT. Install: gemini extensions install https://github.com/ChanMeng666/archlang
-  <sub>★ 307 · TypeScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 308 · TypeScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @chanmeng666/archlang context`</sub>
 - **[Supercov](https://github.com/supercorp-ai/supercov)** — Coverage, security and code quality for coding agents. Gemini CLI extension that runs the project's existing tests, measures line, branch and MC/DC coverage, and hands Gemini the untested code to test next. Install with gemini extensions install https://github.com/supercorp-ai/supercov
   <sub>★ 178 · Rust · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -125,7 +125,7 @@ Curated by **[Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/aweso
   <sub>★ 24 · Python · MIT · brew · pushed 2026-12-06 · macOS</sub>
   <sub>`brew install xberg-io/tap/<tool>`</sub>
 - **[Hermoso](https://github.com/hermoso-ai/hermoso)** — Gemini CLI extension for marketing: research competitors' ads in the Meta, Google and LinkedIn ad libraries, generate image, video and UGC avatar ads, post and schedule to your own social channels, and manage Meta Ads, Google Ads and TikTok Ads campaigns, through skills that drive the hermoso CLI. Install: gemini extensions install https://github.com/hermoso-ai/hermoso
-  <sub>★ 22 · JavaScript · Apache-2.0 · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 23 · JavaScript · Apache-2.0 · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add hermoso-ai/hermoso # any agent that reads skills`</sub>
 - **[AdKit](https://github.com/adkit/ads-mcp)** — Gemini CLI extension for running ads: read campaign results, create and edit campaigns, and search competitor ads on Google, Meta, TikTok, LinkedIn, Reddit, X, Microsoft and Pinterest Ads, through AdKit's hosted MCP server. Changes are saved as drafts until you publish them. Install: gemini extensions install https://github.com/adkit/ads-mcp
   <sub>★ 21 · JavaScript · MIT · source · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -305,7 +305,7 @@ Curated by **[Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/aweso
 ## Prompts
 
 - **[OrcaPromptVault](https://github.com/Continuum-AI-Corp/OrcaPromptVault)** — Dated archive of the system prompts and tool schemas shipped AI agents send, including the one Gemini CLI itself puts on the wire
-  <sub>★ 818 · AGPL-3.0 · clone · pushed 2026-10-01</sub>
+  <sub>★ 828 · AGPL-3.0 · clone · pushed 2026-10-01</sub>
   <sub>`git clone https://github.com/Continuum-AI-Corp/OrcaReplay`</sub>
 
 ## MCP Servers
@@ -538,6 +538,9 @@ Curated by **[Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/aweso
 - **[Public Records Data](https://github.com/GeminiGeorge22/publicrecords-skills)** — Gemini CLI extension and hosted MCP servers for public-records and market data from 18 Apify Actors: US federal contracts and grants (SAM.gov, Grants.gov, USAspending), UK and EU tenders, city council meetings, ATS job postings, company social links, Etsy market research, competitor Google ads, sports odds, Spotify play counts, forecast track records and Skool community search. Tool calls run on y
   <sub>★ 1 · MIT · npx · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add GeminiGeorge22/publicrecords-skills`</sub>
+- **[AI Science Tracker](https://github.com/marcello-pichini/ai-science-tracker)** — Free, read-only remote MCP server (Streamable HTTP, no API key) and Gemini CLI extension for an open catalog of about 5,400 AI-enabled scientific discoveries, each linked to its original source with an evidence level, plus open research problems, math problems solved by AI agents and a vulnerability dataset. Install: gemini extensions install https://github.com/marcello-pichini/ai-science-tracker
+  <sub>★ 1 · HTML · CC-BY-4.0 · source · pushed 2026-12-06</sub>
+  <sub>`git clone https://github.com/marcello-pichini/ai-science-tracker.git`</sub>
 - **[RockDesk](https://github.com/rockdesk-io/rockdesk-skill)** — AI-native remote control MCP server (18 stdio tools: rds mcp / npx -y rockdesk-mcp) and Gemini CLI extension (gemini extensions install https://github.com/rockdesk-io/rockdesk-skill): run shell commands with real exit codes and background tasks, copy/sync files, mount remote directories (1-RTT), capture screenshots and drive mouse/keyboard, and forward TCP ports, serial ports, and USB devices acro
   <sub>★ 1 · JavaScript · MIT · npx · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx -y rockdesk-mcp # 18-tool stdio MCP server for any MCP client`</sub>
@@ -557,7 +560,7 @@ Curated by **[Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/aweso
   <sub>website</sub>
   <sub>`https://skillagent.dev?utm_source=awesome-gemini-cli&utm_medium=referral`</sub>
 - **[Bestax](https://github.com/allxsmith/bestax/tree/main/bestax-mcp)** — MCP server that gives coding agents the props, examples, CSS variables and Agent Skills for the Bestax React component library (Bulma v1). Runs offline
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-05</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-06</sub>
   <sub>`git clone https://github.com/allxsmith/bestax.git && cd bestax/bestax-mcp`</sub>
 - **[LogNorm](https://lognorm.com?utm_source=awesome-gemini-cli&utm_medium=referral)** — Hosted remote MCP server that hands a website's SEO and AI-visibility (GEO) backlog (site audits, fixes, content drafts, AI-answer tracking) to coding agents. Remote Streamable HTTP with OAuth sign-in, no API key; free plan available. Source: lognorm/lognorm-mcp. Add with: gemini mcp add --transport http lognorm https://lognorm.com/api/mcp
   <sub>website</sub>
@@ -682,8 +685,6 @@ Curated by **[Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/aweso
 - **[PinnFeed](https://pinnfeed.io/docs/mcp?utm_source=awesome-gemini-cli&utm_medium=referral)** — Hosted MCP server that lets Gemini CLI read real-time Pinnacle odds (13 sports, no-vig fair odds, closing lines), plus REST and WebSocket APIs. Remote Streamable HTTP with an API key; free plan $0 (REST, 30 s delay), paid real-time plans from $49/mo (USD). Add with: gemini mcp add --transport http pinnfeed https://pinnfeed.io/mcp --header "Authorization: Bearer YOUR_KEY"
   <sub>website</sub>
   <sub>`https://pinnfeed.io/docs/mcp?utm_source=awesome-gemini-cli&utm_medium=referral`</sub>
-- **[AI Science Tracker](https://github.com/marcello-pichini/ai-science-tracker)** — Free, read-only remote MCP server (Streamable HTTP, no API key) and Gemini CLI extension for an open catalog of about 5,400 AI-enabled scientific discoveries, each linked to its original source with an evidence level, plus open research problems, math problems solved by AI agents and a vulnerability dataset. Install: gemini extensions install https://github.com/marcello-pichini/ai-science-tracker
-  <sub>unavailable</sub>
 - **[RestoSignals](https://restosignals.com/restoapi?utm_source=awesome-gemini-cli&utm_medium=referral)** — Hosted MCP server that finds US restaurants and bars 1-6 months before they open, scored from public liquor-license, food-permit and new-business filings, with owner contact. Tools: coverage, new_openings, venue_signals, watch_area. Works with Gemini CLI: gemini mcp add --transport http restosignals https://api.restosignals.com/mcp --header "X-API-Key: pk_YOUR_KEY" (free key, no card)
   <sub>website</sub>
   <sub>`https://restosignals.com/restoapi?utm_source=awesome-gemini-cli&utm_medium=referral`</sub>
@@ -748,8 +749,8 @@ Curated by **[Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/aweso
   <sub>★ 104 · TypeScript · MIT · script · pushed 2026-12-06 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://intentic.dev/connect | sh -s -- <SETUP_CODE>`</sub>
 - **[Preloop](https://github.com/preloop/preloop)** — Open-source AI agent control plane and software factory: every tool and model call allowed, denied or held for a human, budgeted and recorded, and agents run from tickets, webhooks and CI in hosted containers or on your own runners, landing work as pull requests. Works with Gemini CLI, Claude Code, Codex CLI, Cursor, OpenCode and Copilot CLI. Apache-2.0
-  <sub>★ 98 · Python · Apache-2.0 · script · pushed 2026-12-06 · Win · WSL2 · macOS · Linux · Docker</sub>
-  <sub>`curl -fsSL https://preloop.ai/install/cli | sh`</sub>
+  <sub>★ 98 · Python · Apache-2.0 · psh · pushed 2026-12-06 · Win · WSL2 · macOS · Linux · Docker</sub>
+  <sub>`irm https://preloop.ai/install/cli.ps1 | iex`</sub>
 - **[Crewly](https://github.com/stevehuang0115/crewly)** — MIT-licensed, local platform that runs a team of role-based agents (developer, QA, PM, orchestrator) on Gemini CLI, Claude Code, and Codex, with task delegation through agent skills, shared persistent memory, and a web dashboard of live agent terminals. Requires one of these agent CLIs installed and logged in
   <sub>★ 95 · TypeScript · MIT · psh · pushed 2026-12-06 · Win · WSL2? · macOS? · Linux · Docker</sub>
   <sub>`irm https://crewlyai.com/install.ps1 | iex`</sub>
@@ -799,7 +800,7 @@ Curated by **[Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/aweso
   <sub>★ 10 · TypeScript · MIT · brew · pushed 2026-11-29 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`brew install --cask aemresrbyk/tap/pilothouse`</sub>
 - **[DevIntern](https://github.com/getdevintern/devintern)** — Tool that picks up tickets from Jira, Linear, Trello, Asana, Azure DevOps, GitHub Issues, or markdown files and turns them into self-reviewed pull requests by driving Gemini CLI non-interactively (also supports Claude Code, Codex, and others). A feasibility gate flags vague tickets back to the tracker with questions; optional unattended mode schedules ticket pickup and turns PR review comments int
-  <sub>★ 6 · TypeScript · npx · pushed 2026-12-05 · Win? · WSL2? · macOS · Linux</sub>
+  <sub>★ 6 · TypeScript · npx · pushed 2026-12-06 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`bunx skills add getdevintern/devintern \`</sub>
 - **[Codo](https://github.com/DomaAI/Codo)** — Open-source (Apache-2.0) terminal agent and desktop app for macOS, Windows and Linux that drives Gemini CLI, Claude Code, Codex, ACP agents, any OpenAI-compatible API or a local model from one conversation on your own plans. When one plan hits its limit the same turn continues on the next brain; agent teams can compare, split work, cross review and vote
   <sub>★ 6 · Python · Apache-2.0 · psh · pushed 2026-12-05 · Win · WSL2? · macOS · Linux · Docker</sub>

@@ -355,12 +355,12 @@ Curated by **[caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschi
 - **[HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo)** — Tencent OSS. Consumer GPU. Multi-style
   <sub>★ 12.9k · Python · clone · pushed 2026-10-08 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/Tencent-Hunyuan/HunyuanVideo`</sub>
-- **[LTX Video](https://github.com/Lightricks/LTX-Video)** — OSS. Licensed data. Clear commercial terms
-  <sub>★ 11.6k · Python · Apache-2.0 · clone · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/Lightricks/LTX-Video.git`</sub>
 - **[InkOS](https://github.com/Narcooo/inkos)** — Autonomous novel-writing CLI agent. Agents collaborate to produce long-form fiction with continuity auditing, anti-AI-slop filtering, and style cloning
   <sub>★ 11.6k · TypeScript · AGPL-3.0 · npm · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g @actalk/inkos`</sub>
+- **[LTX Video](https://github.com/Lightricks/LTX-Video)** — OSS. Licensed data. Clear commercial terms
+  <sub>★ 11.6k · Python · Apache-2.0 · clone · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/Lightricks/LTX-Video.git`</sub>
 - **[Midjourney v7](https://midjourney.com)** — Best artistic quality. Unmatched aesthetics. Discord + web
   <sub>website</sub>
   <sub>`https://midjourney.com`</sub>
@@ -680,7 +680,7 @@ Curated by **[caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschi
   <sub>★ 189.3k · Go · MIT · psh · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://ollama.com/install.ps1 | iex`</sub>
 - **[Open WebUI](https://github.com/open-webui/open-webui)** — Self-hosted ChatGPT UI. Access control. Extensions
-  <sub>★ 160.3k · Svelte · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 160.4k · Svelte · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install open-webui`</sub>
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — C/C++ inference. CPU, GPU, Apple Silicon. Foundation of local AI
   <sub>★ 137.8k · C++ · MIT · psh · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
@@ -695,7 +695,7 @@ Curated by **[caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschi
   <sub>★ 77.3k · C++ · MIT · pip · pushed 2025-05-27 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install gpt4all`</sub>
 - **[Anything LLM](https://github.com/Mintplex-Labs/anything-llm)** — All-in-one AI app. RAG, agents. Desktop + Docker
-  <sub>★ 68.9k · JavaScript · MIT · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 69k · JavaScript · MIT · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Mintplex-Labs/anything-llm.git`</sub>
 - **[LocalAI](https://github.com/mudler/LocalAI)** — Drop-in OpenAI API replacement. No GPU required
   <sub>★ 50.7k · Go · MIT · script · pushed 2026-12-06 · Win? · WSL2 · macOS · Linux · Docker</sub>

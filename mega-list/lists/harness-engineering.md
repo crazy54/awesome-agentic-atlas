@@ -11,7 +11,7 @@ Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/shareAI-lab/learn-claude-code"><img src="https://opengraph.githubassets.com/1/shareAI-lab/learn-claude-code" width="260"></a> | <a href="https://github.com/anthropics/claude-cookbooks"><img src="https://opengraph.githubassets.com/1/anthropics/claude-cookbooks" width="260"></a> | <a href="https://github.com/huggingface/smolagents"><img src="https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/smolagents/smolagents.png" width="260"></a> |
-| **[shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)**<br>★ 81.4k | **[anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks)**<br>★ 55.7k | **[huggingface/smolagents](https://github.com/huggingface/smolagents)**<br>★ 30.7k |
+| **[shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)**<br>★ 81.4k | **[anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks)**<br>★ 55.8k | **[huggingface/smolagents](https://github.com/huggingface/smolagents)**<br>★ 30.7k |
 | <a href="https://github.com/deusyu/harness-engineering"><img src="https://raw.githubusercontent.com/deusyu/harness-engineering/main/works/harness-engineering-intro-deck/cover.jpg" width="260"></a> | <a href="https://github.com/lintsinghua/claude-code-book"><img src="https://opengraph.githubassets.com/1/lintsinghua/claude-code-book" width="260"></a> | <a href="https://github.com/awslabs/agentcore-samples"><img src="https://opengraph.githubassets.com/1/awslabs/agentcore-samples" width="260"></a> |
 | **[Harness Engineering Study Archive (驭缰工程)](https://github.com/deusyu/harness-engineering)**<br>★ 6.3k | **[御舆：解码 Agent Harness (Decoding the Agent Harness)](https://github.com/lintsinghua/claude-code-book)**<br>★ 4.4k | **[awslabs/agentcore-samples](https://github.com/awslabs/agentcore-samples)**<br>★ 3.6k |
 
@@ -46,7 +46,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 81.4k · Python · MIT · npm · pushed 2026-11-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g @shareai-lab/kode`</sub>
 - **[anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks)** — Anthropic's official notebook collection covering orchestrator-worker patterns, parallel tool calling, programmatic tool calling (PTC), context compaction, and Agent SDK examples. The patterns/agents/ directory is the reference implementation of every orchestration pattern described in *Building Effective Agents
-  <sub>★ 55.7k · Jupyter Notebook · MIT · source · pushed 2026-11-20</sub>
+  <sub>★ 55.8k · Jupyter Notebook · MIT · source · pushed 2026-11-20</sub>
   <sub>`git clone https://github.com/anthropics/claude-cookbooks.git`</sub>
 - **[huggingface/smolagents](https://github.com/huggingface/smolagents)** — HuggingFace's deliberately minimal agent library (~1,000 lines of core code): the entire harness — tool validation, memory, monitoring, sandbox isolation (E2B, Docker, Pyodide) — is readable in an afternoon. The code-agent pattern (model writes Python that calls tools, eliminating JSON round-trips) is a concrete alternative loop design worth understanding
   <sub>★ 30.7k · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -472,13 +472,13 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 299 · TypeScript · Apache-2.0 · pip · pushed 2026-11-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install agent-trajectory`</sub>
 - **[Brain4Agent](https://github.com/SparkofSpike/Brain4Agent)** — Retrieves an agent's stored turns with BM25 and makes no model calls on the retrieval path, so memory costs no API key and no cold start. Two harness-level ideas are worth copying even if you never install it: character bigrams give CJK retrieval without a segmentation model, and the index and the query are tokenized differently (the index keeps words and bigrams, the query drops question words an
-  <sub>★ 188 · Python · Apache-2.0 · pip · pushed 2026-11-22 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 188 · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install "Brain4Agent[precise]" # recommended: adds jieba, hit@1 0.950`</sub>
 - **[Senrelay (ContextCore)](https://github.com/qingsongcui/ContextCore)** — Local-first macOS harness workbench combining raw cross-agent session relay (/contextcore bounded transcript paging with Git worktree disambiguation and must_not_execute=true gates) and dual-tier memory (working_tasks + source-quoted contents with explicit supersession and rollback snapshots), plus a 15-host MCP/skills/rules config path reference
   <sub>★ 102 · Python · MIT · pip · pushed 2026-12-04 · macOS</sub>
   <sub>`pip install contextcore`</sub>
 - **[Evolving Profile](https://github.com/ccygod/evolving-profile)** — Local-first memory layer (MIT) shared across Claude Code, Codex and other MCP hosts, with several harness-level design ideas worth borrowing: conditional preferences carry explicit hard_guardrail flags and exceptions rather than flat "user likes X" tags; a bi-temporal entity graph stamps superseded facts obsolete instead of letting them contradict; and agent process memory is evidence-gated — "it'
-  <sub>★ 55 · Python · MIT · clone · pushed 2026-12-03 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 55 · Python · MIT · clone · pushed 2026-12-06 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ccygod/evolving-profile.git`</sub>
 - **[QuoteMem](https://github.com/QuoteMem/QuoteMem)** — MIT memory service that runs as one local process shared by agent harnesses (Claude Code, Codex CLI, Cursor, Gemini CLI, OpenCode, Cline, goose, OpenClaw, DSH) through their hooks, plugins and MCP. For harness design it treats the memory write as an audited path: each memory keeps a byte-range quote of its source message, a review step stores each decision with the neighbouring memories it compare
   <sub>★ 31 · Python · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -946,7 +946,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
 ## Task Runners &amp; Orchestration
 
 - **[Orca](https://github.com/stablyai/orca)** — The AI orchestrator for running Codex, Claude Code, OpenCode, and Pi side-by-side in isolated git worktrees. It turns fleet-of-agents execution into a polished desktop IDE with a mobile companion, making parallel agent harness design accessible beyond shell-scripting teams
-  <sub>★ 159.2k · TypeScript · MIT · brew · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 159.4k · TypeScript · MIT · brew · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install --cask stablyai/orca/orca`</sub>
 - **[OmniRoute: Multi-Provider LLM Gateway](https://github.com/cheaper-inference/OmniRoute)** — Intelligent routing across multiple LLM providers with load balancing, intelligent fallbacks, rate limiting, and response caching. Achieves 40–60% token cost reduction through smart model routing (cheap models for simple tasks, capable models for complex reasoning). Essential infrastructure for harnesses operating under strict cost budgets where model selection is a per-turn decision
   <sub>★ 92.5k · TypeScript · MIT · npm · pushed 2026-12-06 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -1039,7 +1039,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 891 · Python · Apache-2.0 · pip · pushed 2026-06-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install agentscope-runtime`</sub>
 - **[waggle](https://github.com/modiqo/waggle)** — Attributed, resolvable artifact references for agent handoffs: a ~30-byte token replaces pasted context, letting each consumer resolve only the projection or slice it needs under byte budgets while propagating corrections to every holder. The first concrete primitive that turns multi-agent handoffs from a context-copy problem into a reference-and-projection problem
-  <sub>★ 582 · Rust · Apache-2.0 · cargo · pushed 2026-07-20 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 580 · Rust · Apache-2.0 · cargo · pushed 2026-07-20 · Win · WSL2? · macOS · Linux</sub>
   <sub>`cargo install waggle-cli # from crates.io`</sub>
 - **[Conductor](https://github.com/microsoft/conductor)** — Microsoft’s open-source YAML-first CLI for deterministic multi-agent orchestration: Jinja2 routing, static parallel groups, and per-agent model overrides across Claude and Copilot with zero token overhead on the orchestration layer itself. Treats workflows as version-controlled, diffable infrastructure rather than runtime-discovered topology
   <sub>★ 516 · Python · MIT · psh · pushed 2026-12-05 · Win · WSL2? · macOS? · Linux?</sub>
@@ -1177,7 +1177,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 162 · JavaScript · MIT · clone · pushed 2026-12-03 · Win · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/antropos17/Aegis.git`</sub>
 - **[TraceMetis](https://github.com/Tencent/TraceMetis)** — Reconstructs a means-end goal hierarchy and evidence cards from unmodified local session logs (Claude Code, Codex, Cursor, and others), then exports a self-contained HTML report for human review and auditing. Complements span-timeline platforms by adding the missing middle goal layer without instrumenting or changing the agent
-  <sub>★ 47 · TypeScript · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 48 · TypeScript · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g tracemetis`</sub>
 - **[OTel GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** — OpenTelemetry's standard attribute names for GenAI spans (gen_ai.system, gen_ai.request.model, etc.). The naming baseline that makes harness traces portable across any OTEL-compatible backend
   <sub>website</sub>
@@ -1279,7 +1279,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.2k · Python · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install nautilus-compass`</sub>
 - **[Claw-Eval](https://github.com/claw-eval/claw-eval)** — 300 human-verified tasks across 9 categories evaluating LLM-as-agent performance on completion, safety, and robustness with a Pass^3 methodology that requires success across three independent trials. Referenced by Meta, Kimi, Qwen, and Tencent as a trustworthy benchmark for general agentic capabilities — the most rigorous community-verified eval harness published in 2026
-  <sub>★ 966 · Python · MIT · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 966 · Python · MIT · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/claw-eval/claw-eval.git`</sub>
 - **[STATE-Bench](https://github.com/microsoft/STATE-Bench)** — Microsoft's open-source benchmark (May 2026) measuring whether agents actually improve with experience on 450 realistic enterprise tasks across customer support, travel, and shopping. The first eval to treat memory as an independent variable with explicit learning tracks, providing a concrete way to compare memory architectures beyond simple recall metrics
   <sub>★ 115 · Python · MIT · source · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1387,10 +1387,10 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
 ## Generators &amp; Meta-Harnesses
 
 - **[everything-claude-code](https://github.com/affaan-m/ECC)** — Anthropic Hackathon Winner (140K+ stars). The agent harness performance optimization system: skills, instincts, memory optimization, continuous learning, security scanning, and research-first development. Production-ready agents, skills, hooks, rules, and MCP configurations evolved over 10+ months of intensive daily use building real products. Works across Claude Code, Codex, Cursor, OpenCode, and
-  <sub>★ 317.3k · JavaScript · MIT · clone · pushed 2026-12-01 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 317.4k · JavaScript · MIT · clone · pushed 2026-12-01 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/affaan-m/ECC.git`</sub>
 - **[ECC](https://github.com/affaan-m/ECC)** — Affaan Momin's agent-harness operating system: 68 specialized agents, 286 skills, hooks, memory, continuous learning, and AgentShield security scanning across Claude Code, Codex, Cursor, OpenCode, and other harnesses. The clearest open-source example of packaging an end-to-end engineering workflow — plan, test, implement, review, verify, remember, improve — as installable harness infrastructure
-  <sub>★ 317.3k · JavaScript · MIT · npm · pushed 2026-12-01 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 317.4k · JavaScript · MIT · npm · pushed 2026-12-01 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`npm install -g ecc-universal@2.2.3`</sub>
 - **[oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)** — Claude Code plugin that externalizes multi-agent orchestration as installable skills and staged team pipelines, with cross-provider advisor routing and built-in requirement-clarification interviews. The most widely adopted example of turning a single-agent CLI into a team-ready meta-harness without rewriting the underlying loop
   <sub>★ 41.2k · TypeScript · MIT · source · pushed 2026-12-06 · WSL2 · macOS · Linux</sub>
@@ -1441,7 +1441,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 178 · Python · uv · pushed 2026-09-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install superagentic-metaharness`</sub>
 - **[Beagle](https://github.com/SalesforceAIResearch/Beagle)** — Salesforce AI Research's platform for evaluating and evolving agent harnesses at scale (September 2026), shipping the official implementation of DarwinX: natural-selection search over harness changes where each trial is driven faithfully by the benchmark's own framework (Harbor, PIER) and verifier-backed tasks guard against regressions. The evolved harness matches or beats prior SOTA on terminal-b
-  <sub>★ 106 · Python · Apache-2.0 · clone · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 107 · Python · Apache-2.0 · clone · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/SalesforceAIResearch/Beagle`</sub>
 - **[meta-agent](https://github.com/canvas-org/meta-agent)** — Lightweight continual harness optimizer (April 2026) built on the Claude Agent SDK. Runs an outer loop that reads task traces, rewrites harness configs, and re-evaluates — achieving 67% → 87% on tau-bench with no labeled training data. Demonstrates that even small, focused meta-harness loops can yield large reliability gains when harness configs are treated as learnable parameters
   <sub>★ 81 · Python · MIT · clone · pushed 2026-08-06 · Win? · WSL2? · macOS? · Linux?</sub>

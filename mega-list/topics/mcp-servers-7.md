@@ -2,20 +2,24 @@
 
 The Model Context Protocol ecosystem: reference and third-party servers, inspectors, gateways, transports, and the sibling agent-to-agent protocols.
 
-**5,709 projects** · 4,765 with stars to rank by · 2,871,907 combined stars
+**5,711 projects** · 4,768 with stars to rank by · 2,873,305 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers)
 
-✨ **6 new to the atlas** in the 12/06/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
+✨ **8 new to the atlas** in the 12/06/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
 
 Page **7** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers.md) · [2](mcp-servers-2.md) · [3](mcp-servers-3.md) · [4](mcp-servers-4.md) · [5](mcp-servers-5.md) · [6](mcp-servers-6.md) · **7**.
 
-## Also here, unranked (944)
+## Also here, unranked (943)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 163–944 of 944. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 158–943 of 943. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[brazaoo4/helios](https://github.com/brazaoo4/helios)** — Token-budgeted, drift-aware MCP memory engine for AI coding agents: strict 25-word facts, SQLite WAL with BM25 search, Git push webhook drift detection, and multi-client synchronization
+- **[brianbooms/steward-mcp](https://github.com/brianbooms/steward-mcp)** — Buy music, data APIs, and sync licenses via x402 micropayments (USDC on Base): 24 tools with operator-set spend caps, pre-purchase quotes, and an on-chain receipt for every call
+- **[bricelancasterwcp-sudo/sensorium](https://github.com/bricelancasterwcp-sudo/sensorium)** — Records Python, Rust and TypeScript program runs to local SQLite so coding agents can query call trees, exceptions and value flow
+- **[Bristlecone-Logic/bristlecone-logic](https://github.com/Bristlecone2026/bristlecone-logic)** — Deterministic execution guardrails, isolated AST-based math evaluation, SSRF-safe DNS routing and malformed JSON repair
 - **[brodesigns/gsc-readonly-mcp](https://github.com/brodesigns/gsc-readonly-mcp)** — Read-only Google Search Console MCP server: search analytics, sitemap status, URL inspection, property listing. No write scope requested from Google at all, not even gated. npx -y @brodesigns/gsc-rea…
 - **[BSVKey/inference-mcp](https://github.com/BSVKey/inference-mcp)** — Pay-per-token Claude &amp; Grok inference settled in BSV micropayments (HTTP 402 / x402). Prepay a channel once, then meter every token; OpenAI-compatible, optional web search, no account. On the officia…
 - **[bugiiiii11/rein](https://github.com/bugiiiii11/rein)** — Spend limits for AI agents that pay with x402: every paywall is policy-checked (per-call caps, budgets, human approval, kill switch) before a cent moves, with signed receipts

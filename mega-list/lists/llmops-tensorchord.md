@@ -249,13 +249,13 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 1.4k · Python · MIT · source · pushed 2026-11-22 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/Softcatala/whisper-ctranslate2.git`</sub>
 - **[Kapitsa](https://github.com/nace-ai/kapitsa)** — Native C++ LLM inference engine for Apple silicon (Metal kernels and the Neural Engine) with OpenAI- and Anthropic-compatible APIs
-  <sub>★ 973 · C++ · Apache-2.0 · brew · pushed 2026-12-06 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>★ 975 · C++ · Apache-2.0 · brew · pushed 2026-12-06 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`brew install nace-ai/tap/kapitsa`</sub>
 - **[x-stable-diffusion](https://github.com/stochasticai/x-stable-diffusion)** — Real-time inference for Stable Diffusion - 0.88s latency. Covers AITemplate, nvFuser, TensorRT, FlashAttention. *(Archived)
   <sub>★ 556 · Jupyter Notebook · Apache-2.0 · pip · pushed 2023-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install stochasticx`</sub>
 - **[OneComp](https://github.com/FujitsuResearch/OneCompression)** — Fujitsu Research's post-training quantization pipeline for LLMs (QEP, AutoBit, JointQ, rotation) with vLLM plugin (arXiv:2603.28845)
-  <sub>★ 448 · Python · MIT · pip · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 449 · Python · MIT · pip · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install onecomp`</sub>
 - **[LLMKube](https://github.com/defilantech/LLMKube)** — Kubernetes operator for LLM inference with pluggable runtimes (llama.cpp, PersonaPlex/Moshi, generic), multi-GPU sharding, NVIDIA CUDA and Apple Silicon Metal support, and GGUF/MLX/SafeTensors model formats
   <sub>★ 278 · Go · Apache-2.0 · brew · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
@@ -282,7 +282,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 4.7k · C++ · source · pushed 2025-05-09 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Tencent/TNN.git`</sub>
 - **[lean-ctx](https://github.com/yvgude/lean-ctx)** — Context runtime and MCP server that reduces AI coding agent token costs via session caching, AST-aware compression, and shell output patterns. Website
-  <sub>★ 4k · Rust · Apache-2.0 · npm · pushed 2026-12-04 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 4k · Rust · Apache-2.0 · npm · pushed 2026-12-06 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npm install -g lean-ctx-bin # Node.js`</sub>
 - **[PocketFlow](https://github.com/Tencent/PocketFlow)** — use AutoML to do model compression
   <sub>★ 2.9k · Python · source · pushed 2023-03-31 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -438,7 +438,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 20.8k · C++ · Apache-2.0 · source · pushed 2023-10-25 · Win?</sub>
   <sub>`git clone https://github.com/apache/mxnet.git`</sub>
 - **[LightGBM](https://github.com/lightgbm-org/LightGBM)** — A fast, distributed, high performance gradient boosting (GBT, GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for ranking, classification and many other machine learning tasks
-  <sub>★ 19k · C++ · MIT · source · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 19.1k · C++ · MIT · source · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/microsoft/LightGBM.git`</sub>
 - **[Horovod](https://github.com/horovod/horovod)** — Distributed training framework for TensorFlow, Keras, PyTorch, and Apache MXNet
   <sub>★ 14.7k · Python · source · pushed 2026-09-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -492,7 +492,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 9.3k · Python · Apache-2.0 · pip · pushed 2025-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip3 install autokeras`</sub>
 - **[auto-sklearn](https://github.com/automl/auto-sklearn)** — an automated machine learning toolkit and a drop-in replacement for a scikit-learn estimator
-  <sub>★ 8.2k · Python · BSD-3-Clause · source · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 8.1k · Python · BSD-3-Clause · source · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/automl/auto-sklearn.git`</sub>
 - **[Hyperopt](https://github.com/hyperopt/hyperopt)** — Distributed Asynchronous Hyperparameter Optimization in Python
   <sub>★ 7.6k · Python · pip · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -768,7 +768,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 833 · Python · Apache-2.0 · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y trinity-docs-mcp`</sub>
 - **[Overmind](https://github.com/overmind-core/overmind)** — Turns production traces into specialised models you own: OpenTelemetry trace ingest, datasets, evals, LoRA fine-tuning of open-weight models and OpenAI-compatible serving. Self-hostable
-  <sub>★ 803 · Python · AGPL-3.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 804 · Python · AGPL-3.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install "overmind[tracing]"`</sub>
 - **[SwarmClaw](https://github.com/swarmclawai/swarmclaw)** — Self-hosted multi-agent AI runtime with 23+ LLM providers, persistent memory, skills, schedules, sub-agent spawning, and MCP client + server support. Ships as desktop app, CLI, or Docker
   <sub>★ 722 · TypeScript · MIT · npm · pushed 2026-06-30 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -780,7 +780,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 615 · TypeScript · Apache-2.0 · pip · pushed 2026-06-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install contexto-hermes`</sub>
 - **[Caura](https://github.com/caura-ai/caura)** — Governed shared memory for AI agent fleets. Multi-agent, multi-tenant and MCP-native, with trust tiers, audit trails, a knowledge graph and self-improving retrieval
-  <sub>★ 578 · Python · Apache-2.0 · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 578 · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install caura-client`</sub>
 - **[Wenlan](https://github.com/wenlan-app/wenlan)** — Local-first AI knowledge base and LLM wiki that distills agent work into source-cited pages with graph context and hybrid retrieval across MCP clients
   <sub>★ 502 · Rust · Apache-2.0 · npx · pushed 2026-12-06 · Win? · WSL2? · macOS · Linux?</sub>
@@ -1110,7 +1110,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 4.8k · C++ · Apache-2.0 · pip · pushed 2026-12-06 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`pip install infinity-sdk==0.7.5`</sub>
 - **[Omnigraph](https://github.com/ModernRelay/omnigraph)** — Typed graph database where agents branch and merge like Git. S3-native, Rust, traversal + vector + BM25 in one runtime
-  <sub>★ 3.4k · Rust · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS · Linux</sub>
+  <sub>★ 3.4k · Rust · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add ModernRelay/omnigraph@omnigraph`</sub>
 - **[Vearch](https://github.com/vearch/vearch)** — A distributed system for embedding-based vector retrieval
   <sub>★ 2.3k · Python · Apache-2.0 · source · pushed 2026-07-27 · WSL2 · Linux · Docker</sub>
@@ -1182,7 +1182,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 6.3k · Go · Apache-2.0 · source · pushed 2025-02-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/pachyderm/pachyderm.git`</sub>
 - **[Quilt](https://github.com/quiltdata/quilt)** — A self-organizing data hub for S3
-  <sub>★ 1.4k · TypeScript · Apache-2.0 · clone · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.4k · TypeScript · Apache-2.0 · clone · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/quiltdata/quilt`</sub>
 - **[ArtiVC](https://github.com/InfuseAI/ArtiVC)** — A version control system to manage large files. Lake is a dataset format with a simple API for creating, storing, and collaborating on AI datasets of any size
   <sub>★ 313 · Go · Apache-2.0 · source · pushed 2026-08-08 · WSL2? · macOS · Linux</sub>
@@ -1593,13 +1593,13 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 2.3k · Python · source · pushed 2026-06-01 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/instill-ai/vdp.git`</sub>
 - **[Heym](https://github.com/heymrun/heym)** — Source-available, self-hosted AI workflow automation platform with a visual canvas for agent, RAG, and tool-using workflows. Includes MCP support, evals, traces, and cost tracking
-  <sub>★ 2k · Python · clone · pushed 2026-12-05 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 2k · Python · clone · pushed 2026-12-06 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/heymrun/heym.git`</sub>
 - **[aqueduct](https://github.com/RunLLM/aqueduct)** — An Open-Source Platform for Production Data Science
   <sub>★ 515 · Go · Apache-2.0 · pip · pushed 2023-06-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip3 install aqueduct-ml`</sub>
 - **[Kitaru](https://github.com/zenml-io/kitaru)** — Durable execution layer for AI agents. Checkpoints, replay, resume, and observability primitives that make agent workflows persistent and replayable — no graph DSL required
-  <sub>★ 328 · Python · Apache-2.0 · script · pushed 2026-12-04 · WSL2 · macOS · Linux</sub>
+  <sub>★ 328 · Python · Apache-2.0 · script · pushed 2026-12-06 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://kitaru.ai/install | bash`</sub>
 - **[simulate-sdk](https://github.com/future-agi/simulate-sdk)** — Enterprise-grade Voice AI simulation SDK for scenario-driven stress testing of multimodal and agentic systems
   <sub>★ 59 · Python · Apache-2.0 · pip · pushed 2026-06-30 · Win? · WSL2? · macOS? · Linux?</sub>

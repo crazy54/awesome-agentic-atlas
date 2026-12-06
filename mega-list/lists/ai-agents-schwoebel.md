@@ -456,7 +456,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 292 · TypeScript · MIT · npm · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g @shepai/cli # or install globally`</sub>
 - **[OpenLens AI](https://github.com/jarrycyx/openlens-ai)** — Fully Autonomous Research Agent for Health Infomatics. github
-  <sub>★ 284 · Python · MIT · clone · pushed 2026-09-09 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 282 · Python · MIT · clone · pushed 2026-09-09 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/jarrycyx/openlens-ai.git`</sub>
 - **[AgentOS](https://github.com/smartcomputer-ai/agent-os)** — The Agent OS is an experimental platform for creating self-evolving, autonomous AI agents capable of writing and executing their own code, designed to be a long-term environment for such agents and supports various programming languages github
   <sub>★ 253 · Rust · Apache-2.0 · source · pushed 2026-06-13 · Win? · WSL2? · macOS? · Linux?</sub>

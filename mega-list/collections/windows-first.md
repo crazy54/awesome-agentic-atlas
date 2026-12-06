@@ -4,7 +4,7 @@
 
 Most agentic tooling is written on a Mac and tested on Linux, and "it's Python, it'll be fine" is how a Windows afternoon disappears. The atlas records a per-platform verdict for every project, and it distinguishes stated support from support merely inferred from the language. Every project below has documented Windows support -- the build refuses to publish this page if one of them stops.
 
-7 picks · 977,304 combined stars · snapshot 2026-12-02
+7 picks · 979,680 combined stars · snapshot 2026-12-06
 
 [Open all 7 in the atlas](https://aaa.jeremyfhall.com/#list=openclaw/openclaw,earendil-works/pi,continuedev/continue,ollama/ollama,ggml-org/llama.cpp,headroomlabs-ai/headroom,nearai/ironclaw) — from there you can save them to your own projects or export the set as Markdown, HTML or a PDF.
 
@@ -24,7 +24,7 @@ The most-starred project in the atlas, and it puts Windows in the same sentence 
 npm install -g openclaw@latest --allow-scripts=openclaw
 ```
 
-**395,565** stars · 6 of 39 lists · TypeScript · MIT · pushed 2026-12-02
+**395,725** stars · 6 of 39 lists · TypeScript · MIT · pushed 2026-12-06
 
 Platforms: Win Y WSL Y mac Y Lin Y Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -44,7 +44,7 @@ A deliberately small terminal harness built around skills loaded on demand. Smal
 npm install -g --ignore-scripts @earendil-works/pi-coding-agent
 ```
 
-**125,228** stars · 1 list · TypeScript · MIT · pushed 2026-12-02
+**125,832** stars · 1 list · TypeScript · MIT · pushed 2026-12-06
 
 Platforms: Win Y WSL L mac Y Lin Y Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -64,7 +64,7 @@ Ships as an editor extension, which is why it works on Windows without a WSL det
 git clone https://github.com/continuedev/continue.git
 ```
 
-**36,604** stars · 7 of 39 lists · TypeScript · Apache-2.0 · pushed 2026-11-29
+**36,626** stars · 7 of 39 lists · TypeScript · Apache-2.0 · pushed 2026-12-03
 
 Platforms: Win Y WSL L mac Y Lin Y Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -84,7 +84,7 @@ A native Windows build, a one-line pull, and no Python environment to get wrong.
 irm https://ollama.com/install.ps1 | iex
 ```
 
-**188,840** stars · 4 of 39 lists · Go · MIT · pushed 2026-12-02
+**189,338** stars · 4 of 39 lists · Go · MIT · pushed 2026-12-05
 
 Platforms: Win Y WSL L mac Y Lin Y Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -104,7 +104,7 @@ The C++ layer under most of local AI, with first-class Windows builds and no run
 irm https://llama.app/install.ps1 | iex
 ```
 
-**137,009** stars · 3 of 39 lists · C++ · MIT · pushed 2026-12-02
+**137,839** stars · 3 of 39 lists · C++ · MIT · pushed 2026-12-06
 
 Platforms: Win Y WSL L mac Y Lin Y Doc N  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 
@@ -124,7 +124,7 @@ Compresses tool output, logs and files before they reach the window. Windows and
 uv tool install --python 3.13 "headroom-ai[all]"
 ```
 
-**81,339** stars · 2 of 39 lists · Python · Apache-2.0 · pushed 2026-12-02
+**81,601** stars · 2 of 39 lists · Python · Apache-2.0 · pushed 2026-12-06
 
 Platforms: Win Y WSL L mac Y Lin Y Doc Y  (Y stated · L inferred · N no evidence · a n/a · - unknown)
 

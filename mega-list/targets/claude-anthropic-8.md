@@ -2,11 +2,11 @@
 
 Targets Claude or the Anthropic API, whether or not it goes through Claude Code.
 
-**6,128 projects** · 5,520 with stars to rank by · 16,908,944 combined stars
+**6,130 projects** · 5,522 with stars to rank by · 16,912,506 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic)
 
-✨ **22 new to the atlas** in the 12/06/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic&new=1).
+✨ **24 new to the atlas** in the 12/06/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic&new=1).
 
 Page **8** of 8, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](claude-anthropic.md) · [2](claude-anthropic-2.md) · [3](claude-anthropic-3.md) · [4](claude-anthropic-4.md) · [5](claude-anthropic-5.md) · [6](claude-anthropic-6.md) · [7](claude-anthropic-7.md) · **8**.
 
@@ -14,8 +14,11 @@ Page **8** of 8, because this list is longer than the 512 KB GitHub will render 
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 145–608 of 608. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 142–608 of 608. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[csanadymiklos/lauther-js](https://github.com/csanadymiklos/lauther-js/tree/main/packages/lauther-mcp)** — Node client and MCP server for Lauther — push notifications and human approvals for anything that can make an HTTP request.
+- **[csitte/mailwarden](https://github.com/csitte/mailwarden)** — Gmail mailbox control via the live Gmail API: search, read, label, archive, trash, download attachments and snooze threads until a date
+- **[CSS-Electronics/cansub-reverse-engineering](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering)** — Claude Code skills for reverse-engineering CAN bus signals into DBC files using the CANsub CAN bus interface
 - **[cstamigo-droid/market-data-mcp](https://github.com/cstamigo-droid/market-data-mcp)** — Live market data over Finnhub's free tier (free API key required): quotes, company and market news, earnings calendar, a watchlist scanner and a composite verdict, plus optional read-only Alpaca pape…
 - **[cstamigo-droid/signal-scanner](https://github.com/cstamigo-droid/signal-scanner)** — Rule-based stock/crypto screener: define signals in YAML (RSI, SMA cross, volume, 52-week levels), scan a watchlist over keyless yfinance data, and get matches via MCP, console or Telegram
 - **[csthink/dashmotion](https://github.com/csthink/dashmotion/tree/main/skills/dashmotion)** — Animated technical diagrams from plain English or Mermaid — a Claude skill, self-contained HTML/SVG.

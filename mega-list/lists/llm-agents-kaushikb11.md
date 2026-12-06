@@ -249,7 +249,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 5.3k · Python · pip · pushed 2026-12-05 · Win · WSL2? · macOS · Linux?</sub>
   <sub>`pip install kiln-ai`</sub>
 - **[Heym](https://github.com/heymrun/heym)** — Visual builder for agentic workflow automation
-  <sub>★ 2k · Python · clone · pushed 2026-12-05 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 2k · Python · clone · pushed 2026-12-06 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/heymrun/heym.git`</sub>
 
 ## Agent Infrastructure
@@ -270,7 +270,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 65.2k · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx @vectorize-io/hindsight-coding-agents install all # every detected agent, wired natively`</sub>
 - **[Caura](https://github.com/caura-ai/caura)** — Governed shared memory for fleets of agents
-  <sub>★ 578 · Python · Apache-2.0 · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 578 · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install caura-client`</sub>
 - **[AnimaWorks](https://github.com/xuiltul/animaworks)** — Organization-as-code with brain-inspired memory
   <sub>★ 268 · Python · Apache-2.0 · psh · pushed 2026-12-05 · Win · WSL2 · macOS? · Linux · Docker</sub>
@@ -300,7 +300,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 502 · Go · helm · pushed 2026-12-03 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`helm install cordum oci://ghcr.io/cordum-io/cordum/charts/cordum \`</sub>
 - **[Kitaru](https://github.com/zenml-io/kitaru)** — Record, replay and improve agents in production
-  <sub>★ 328 · Python · Apache-2.0 · script · pushed 2026-12-04 · WSL2 · macOS · Linux</sub>
+  <sub>★ 328 · Python · Apache-2.0 · script · pushed 2026-12-06 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://kitaru.ai/install | bash`</sub>
 - **[Greywall](https://github.com/GreyhavenHQ/greywall)** — Deny-by-default sandbox for coding agents
   <sub>★ 319 · Go · Apache-2.0 · go · pushed 2026-10-17 · Win? · WSL2? · macOS · Linux</sub>

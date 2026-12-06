@@ -11,7 +11,7 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/obra/superpowers"><img src="https://opengraph.githubassets.com/1/obra/superpowers" width="260"></a> | <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"><img src="https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png" width="260"></a> | <a href="https://github.com/tt-a1i/archify"><img src="https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-demo-reach.png" width="260"></a> |
-| **[superpowers](https://github.com/obra/superpowers)**<br>★ 333.6k | **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>★ 159.7k | **[archify](https://github.com/tt-a1i/archify)**<br>★ 104.1k |
+| **[superpowers](https://github.com/obra/superpowers)**<br>★ 333.6k | **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>★ 159.7k | **[archify](https://github.com/tt-a1i/archify)**<br>★ 104.2k |
 | <a href="https://github.com/coreyhaines31/marketingskills"><img src="https://opengraph.githubassets.com/1/coreyhaines31/marketingskills" width="260"></a> | <a href="https://github.com/K-Dense-AI/scientific-agent-skills"><img src="https://opengraph.githubassets.com/1/K-Dense-AI/claude-scientific-skills" width="260"></a> | <a href="https://github.com/op7418/guizang-ppt-skill"><img src="https://github.com/user-attachments/assets/5dc316a2-401c-4e37-9123-ea081b6ae470" width="260"></a> |
 | **[marketingskills](https://github.com/coreyhaines31/marketingskills)**<br>★ 64.7k | **[scientific-skills](https://github.com/K-Dense-AI/scientific-agent-skills)**<br>★ 59.7k | **[guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)**<br>★ 30.9k |
 
@@ -35,7 +35,7 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
   <sub>★ 159.7k · Python · MIT · clone · pushed 2026-12-06 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git`</sub>
 - **[archify](https://github.com/tt-a1i/archify)** — Verifiable, exportable architecture and workflow diagrams
-  <sub>★ 104.1k · JavaScript · Apache-2.0 · npx · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 104.2k · JavaScript · Apache-2.0 · npx · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes`</sub>
 - **[text-to-cad](https://github.com/earthtojake/text-to-cad)** — CAD, CAE, and CAM agent skills
   <sub>★ 28.2k · Python · MIT · psh · pushed 2026-12-05 · Win · WSL2? · macOS? · Linux?</sub>

@@ -96,7 +96,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 513 · TypeScript · MIT · clone · pushed 2026-11-30 · WSL2 · Linux</sub>
   <sub>`git clone git@github.com:vtemian/micode.git`</sub>
 - **[bro](https://github.com/luchasarie/bro-skill)** — Re-explains the last reply in plain language
-  <sub>★ 493 · Shell · MIT · clone · pushed 2026-12-04</sub>
+  <sub>★ 494 · Shell · MIT · clone · pushed 2026-12-04</sub>
   <sub>`git clone https://github.com/luchasarie/bro-skill.git`</sub>
 - **[AIDevOps](https://github.com/marcusquinn/aidevops)** — AI DevOps framework and OpenCode plugin
   <sub>★ 482 · Shell · MIT · npm · pushed 2026-12-06 · WSL2 · macOS · Linux</sub>
@@ -114,7 +114,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 284 · TypeScript · source · pushed 2026-08-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ephraimduncan/opencode-cursor.git`</sub>
 - **[OpenCode Ensemble](https://github.com/hueyexe/opencode-ensemble)** — Parallel agent teams for OpenCode
-  <sub>★ 278 · TypeScript · MIT · npx · pushed 2026-11-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 279 · TypeScript · MIT · npx · pushed 2026-11-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills@latest add hueyexe/opencode-ensemble --skill opencode-ensemble`</sub>
 - **[Beads Plugin](https://github.com/joshuadavidthomas/opencode-beads)** — Beads issue tracker integration
   <sub>★ 268 · TypeScript · MIT · script · pushed 2026-11-20 · Win? · WSL2 · macOS · Linux</sub>
@@ -126,7 +126,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 233 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`bunx skills@1.5.3 add Xquik-dev/x-twitter-scraper`</sub>
 - **[Oh My Cassette](https://github.com/Cassette-Editor/oh-my-cassette)** — Chat your raw clips into a finished cut
-  <sub>★ 218 · Python · MIT · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 219 · Python · MIT · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx oh-my-cassette==0.7.5 login`</sub>
 - **[WakaTime](https://github.com/angristan/opencode-wakatime)** — WakaTime integration
   <sub>★ 206 · TypeScript · MIT · npm · pushed 2026-09-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -156,7 +156,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 148 · TypeScript · MIT · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/rashidrazak/opencode-cmd-provider.git`</sub>
 - **[OpenCode Claude Code Plugin](https://github.com/khalilgharbaoui/opencode-claude-code-plugin)** — Claude models through the official Claude Code CLI, using the login you already have
-  <sub>★ 133 · TypeScript · MIT · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 134 · TypeScript · MIT · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/khalilgharbaoui/opencode-claude-code-plugin.git`</sub>
 - **[GPT Imagegen](https://github.com/yuji-hatakeyama/opencode-gpt-imagegen)** — gpt-image-2 in OpenCode — no API cost when using your ChatGPT subscription
   <sub>★ 128 · TypeScript · MIT · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -240,14 +240,14 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 38 · TypeScript · MIT · source · pushed 2026-08-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/gintasz/neuralyzer.git`</sub>
 - **[Godmode](https://github.com/arbazkhan971/godmode)** — Discipline layer: measure → modify → verify → keep/revert
-  <sub>★ 35 · Shell · MIT · source · pushed 2026-08-28 · WSL2? · Linux?</sub>
+  <sub>★ 36 · Shell · MIT · source · pushed 2026-08-28 · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/arbazkhan971/godmode.git`</sub>
+- **[OpenCode Mission Control](https://github.com/nigel-dev/opencode-mission-control)** — Command center for parallel agents — worktree isolation, DAG plans, merge train, PRs
+  <sub>★ 33 · TypeScript · MIT · source · pushed 2026-12-05 · WSL2 · macOS? · Linux</sub>
+  <sub>`git clone https://github.com/nigel-dev/opencode-mission-control.git`</sub>
 - **[Systematic](https://github.com/marcusrbrown/systematic)** — Compound-engineering workflows for OpenCode, Pi, and Claude Code
   <sub>★ 33 · TypeScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @fro.bot/systematic setup --harness pi`</sub>
-- **[OpenCode Mission Control](https://github.com/nigel-dev/opencode-mission-control)** — Command center for parallel agents — worktree isolation, DAG plans, merge train, PRs
-  <sub>★ 32 · TypeScript · MIT · source · pushed 2026-12-05 · WSL2 · macOS? · Linux</sub>
-  <sub>`git clone https://github.com/nigel-dev/opencode-mission-control.git`</sub>
 - **[opencode-dir-tree-tui](https://github.com/aihaipeng/opencode-dir-tree-tui)** — File tree sidebar with Git status and quick file actions
   <sub>★ 32 · TypeScript · MIT · source · pushed 2026-10-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/aihaipeng/opencode-dir-tree-tui.git`</sub>
@@ -258,7 +258,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 28 · TypeScript · MIT · source · pushed 2026-10-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/nmdra/opencode-cache-stats.git`</sub>
 - **[Opencode Agents Sidebar](https://github.com/Mark1708/opencode-agents-sidebar)** — Browse configured OhMyOpenAgent agents in the TUI
-  <sub>★ 24 · TypeScript · MIT · clone · pushed 2026-10-21 · WSL2 · Linux</sub>
+  <sub>★ 25 · TypeScript · MIT · clone · pushed 2026-10-21 · WSL2 · Linux</sub>
   <sub>`git clone https://github.com/Mark1708/opencode-agents-sidebar.git`</sub>
 - **[kibi-opencode](https://github.com/Looted/kibi)** — Repo-local, branch-scoped knowledge and traceability for OpenCode
   <sub>★ 14 · TypeScript · AGPL-3.0 · npx · pushed 2026-12-05 · Win? · WSL2 · macOS? · Linux?</sub>
@@ -399,7 +399,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 2.2k · TypeScript · psh · pushed 2026-12-06 · Win · WSL2 · macOS · Linux</sub>
   <sub>`irm https://qualitylayer.dev/install.ps1 | iex # Windows PowerShell`</sub>
 - **[Heym](https://github.com/heymrun/heym)** — Visual AI workflows with OpenCode coding agents and Go usage tracking
-  <sub>★ 2k · Python · clone · pushed 2026-12-05 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 2k · Python · clone · pushed 2026-12-06 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/heymrun/heym.git`</sub>
 - **[self-host](https://github.com/ajnart/self-host)** — Lets your agent install self-hosted apps and set them up, asking before each step
   <sub>★ 1.6k · Go · Apache-2.0 · npx · pushed 2026-12-01 · Win? · WSL2 · macOS · Linux · Docker</sub>
@@ -495,7 +495,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 183 · TypeScript · MIT · winget · pushed 2026-12-06 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`winget install LoopTroopAI.LoopTroop`</sub>
 - **[UIZZE](https://github.com/uizze/uizze)** — UI quality workflow for OpenCode with an optional authenticated MCP
-  <sub>★ 178 · JavaScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 179 · JavaScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills@latest add uizze/uizze`</sub>
 - **[agenttrace](https://github.com/luoyuctl/agenttrace)** — Local TUI for OpenCode session cost, health, and trace reports
   <sub>★ 159 · Rust · MIT · psh · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>

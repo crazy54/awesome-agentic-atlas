@@ -62,7 +62,7 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1k · Go · Apache-2.0 · brew · pushed 2026-12-06 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install luckyPipewrench/tap/pipelock`</sub>
 - **[CybeDefend](https://github.com/CybeDefend/cybedefend)** — Open source Snyk alternative: one command in your coding agent runs SAST, SCA and secrets scanners, then the agent hunts business logic flaws and proves each with an exploit test
-  <sub>★ 369 · TypeScript · AGPL-3.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 376 · TypeScript · AGPL-3.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add CybeDefend/cybedefend -g`</sub>
 - **[repo-forensics](https://github.com/alexgreensh/repo-forensics)** — Offline security scanner for AI-agent repos, skills, plugins, and MCP servers; detects prompt injection, credential theft, and manifest drift
   <sub>★ 215 · Python · gh-action · pushed 2026-12-02</sub>

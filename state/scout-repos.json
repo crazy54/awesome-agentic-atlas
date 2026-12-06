@@ -1670,6 +1670,11 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
   },
+  "HamSanders/soundbox": {
+   "id": 1417977704,
+   "section": "MCP Servers",
+   "since": "2026-12-06"
+  },
   "HanyuanWang/LiveStream-Agent-Studio": {
    "id": 1342877083,
    "section": "Assistants & Domain Agents",
@@ -5055,7 +5060,7 @@
    "section": "MCP Servers",
    "since": "2026-10-11"
   },
-  "anymorph-ai/Claudable": {
+  "anymorph-ai/morph-code": {
    "id": 1041176052,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
@@ -9040,6 +9045,11 @@
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-11-20"
   },
+  "meka-im/google-trends-for-agent": {
+   "id": 1471739272,
+   "section": "MCP Servers",
+   "since": "2026-12-06"
+  },
   "melgarafael/DeskcommCRM": {
    "id": 1223939135,
    "section": "MCP Servers",
@@ -10717,7 +10727,7 @@
   },
   "rlaope/oh-my-hermes": {
    "id": 1258301311,
-   "section": "Agent Skills",
+   "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
   },
   "rllm-org/rllm": {

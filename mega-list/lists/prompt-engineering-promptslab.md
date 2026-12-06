@@ -275,7 +275,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 11.4k · TypeScript · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @modelcontextprotocol/inspector # web UI (default)`</sub>
 - **[MCP Specification](https://github.com/modelcontextprotocol/modelcontextprotocol)** — The core protocol specification and SDKs. ~15K+ ⭐
-  <sub>★ 9.8k · TypeScript · source · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 9.8k · TypeScript · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/modelcontextprotocol/modelcontextprotocol.git`</sub>
 - **[GitMCP](https://gitmcp.io/)** — Creates remote MCP servers for any GitHub repo by changing the domain
   <sub>website</sub>
@@ -719,7 +719,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 256 · source · pushed 2026-11-16</sub>
   <sub>`git clone https://github.com/YoungDubbyDu/LLM-Agent-Optimization.git`</sub>
 - **[openags/Awesome-AI-Scientist-Papers](https://github.com/openags/Awesome-AI-Scientist-Papers)** — Collection of AI Scientist / Robot Scientist papers
-  <sub>★ 183 · MIT · source · pushed 2026-11-30</sub>
+  <sub>★ 182 · MIT · source · pushed 2026-11-30</sub>
   <sub>`git clone https://github.com/openags/Awesome-AI-Scientist-Papers.git`</sub>
 - **[agenticscience.github.io](https://agenticscience.github.io/)** — Survey: "From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery."
   <sub>website</sub>
