@@ -11,9 +11,9 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/Significant-Gravitas/AutoGPT"><img src="https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/master/docs/home/.gitbook/assets/Banner_image.png" width="260"></a> | <a href="https://github.com/f/prompts.chat"><img src="https://raw.githubusercontent.com/f/prompts.chat/main/public/sponsors/clemta.webp" width="260"></a> | <a href="https://github.com/punkpeye/awesome-mcp-servers"><img src="https://opengraph.githubassets.com/1/punkpeye/awesome-mcp-servers" width="260"></a> |
-| **[AutoGPT Plugins](https://github.com/Significant-Gravitas/AutoGPT)**<br>★ 188.3k | **[awesome-chatgpt-prompts](https://github.com/f/prompts.chat)**<br>★ 179.3k | **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)**<br>★ 98.8k |
+| **[AutoGPT Plugins](https://github.com/Significant-Gravitas/AutoGPT)**<br>★ 188.3k | **[awesome-chatgpt-prompts](https://github.com/f/prompts.chat)**<br>★ 179.3k | **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)**<br>★ 98.9k |
 | <a href="https://github.com/e2b-dev/awesome-ai-agents"><img src="https://opengraph.githubassets.com/1/e2b-dev/awesome-ai-agents" width="260"></a> | <a href="https://github.com/promptfoo/promptfoo"><img src="https://raw.githubusercontent.com/promptfoo/promptfoo/main/site/static/img/claude-vs-gpt-example%402x.png" width="260"></a> | <a href="https://github.com/NVIDIA/NemoClaw"><img src="https://opengraph.githubassets.com/1/NVIDIA/NemoClaw" width="260"></a> |
-| **[awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)**<br>★ 31.2k | **[Promptfoo](https://github.com/promptfoo/promptfoo)**<br>★ 28k | **[NemoClaw](https://github.com/NVIDIA/NemoClaw)**<br>★ 23.2k |
+| **[awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)**<br>★ 31.2k | **[Promptfoo](https://github.com/promptfoo/promptfoo)**<br>★ 28.1k | **[NemoClaw](https://github.com/NVIDIA/NemoClaw)**<br>★ 23.2k |
 
 ## Contents
 
@@ -25,7 +25,7 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
 ## Agent Skill Specifications
 
 - **[AutoGPT Plugins](https://github.com/Significant-Gravitas/AutoGPT)** — Plugin system for autonomous agents
-  <sub>★ 188.3k · Python · source · pushed 2026-12-05 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 188.3k · Python · source · pushed 2026-12-06 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/Significant-Gravitas/AutoGPT.git`</sub>
 - **[AgentSkills.io](https://agentskills.io/specification)** — Agent skill definition and security requirements
   <sub>website</sub>
@@ -49,13 +49,13 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
 ## Related Awesome Lists
 
 - **[awesome-chatgpt-prompts](https://github.com/f/prompts.chat)** — Prompt engineering (includes adversarial examples)
-  <sub>★ 179.3k · MDX · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 179.3k · MDX · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx prompts.chat new my-prompt-library`</sub>
 - **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — MCP server ecosystem (attack surface reference)
-  <sub>★ 98.8k · MIT · source · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 98.9k · MIT · source · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/punkpeye/awesome-mcp-servers.git`</sub>
 - **[awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)** — AI agent frameworks and projects
-  <sub>★ 31.2k · source · pushed 2026-08-21 · Win? · WSL2? · Linux?</sub>
+  <sub>★ 31.2k · source · pushed 2026-12-05 · Win? · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/e2b-dev/awesome-ai-agents.git`</sub>
 - **[awesome-ml-for-cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity)** — ML applied to cybersecurity
   <sub>★ 9.6k · source · pushed 2024-08-19 · Win · WSL2? · macOS · Linux</sub>
@@ -70,13 +70,13 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
 ## Tools &amp; Frameworks
 
 - **[Promptfoo](https://github.com/promptfoo/promptfoo)** — LLM red teaming and evaluation framework
-  <sub>★ 28k · TypeScript · MIT · npm · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 28.1k · TypeScript · MIT · npm · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g promptfoo`</sub>
 - **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** — NVIDIA reference stack for running always-on AI agents more safely in sandboxes, with network policy, hardening, routed inference, and lifecycle controls
-  <sub>★ 23.2k · TypeScript · Apache-2.0 · source · pushed 2026-12-05 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 23.2k · TypeScript · Apache-2.0 · source · pushed 2026-12-06 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/NVIDIA/NemoClaw.git`</sub>
 - **[CubeSandbox](https://github.com/TencentCloud/CubeSandbox)** — Hardware-isolated (per-kernel) sub-60ms sandbox for secure AI agent code execution, with an out-of-sandbox credential vault, eBPF network isolation, and domain-allowlisted egress controls with audit logging
-  <sub>★ 13.6k · Go · source · pushed 2026-12-05 · WSL2? · Linux</sub>
+  <sub>★ 13.6k · Go · source · pushed 2026-12-06 · WSL2? · Linux</sub>
   <sub>`git clone https://github.com/TencentCloud/CubeSandbox.git`</sub>
 - **[Garak](https://github.com/NVIDIA/garak)** — LLM vulnerability scanner
   <sub>★ 10.3k · Python · Apache-2.0 · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -85,7 +85,7 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
   <sub>★ 7.9k · Python · Apache-2.0 · pip · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`pip install aig-infra-scan`</sub>
 - **[NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)** — NVIDIA's toolkit for adding guardrails to LLM-based applications
-  <sub>★ 7.6k · Python · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 7.6k · Python · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install nemoguardrails`</sub>
 - **[Agent Scan](https://github.com/snyk/agent-scan)** — Snyk's scanner for local agent supply chains, covering MCP servers and skills with checks for prompt injection, tool poisoning, toxic flows, and malware-laced skill files
   <sub>★ 3.3k · Python · Apache-2.0 · uv · pushed 2026-12-04 · Win · WSL2 · macOS · Linux</sub>
@@ -97,13 +97,13 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
   <sub>★ 1.5k · TypeScript · Apache-2.0 · pip · pushed 2024-08-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install rebuff`</sub>
 - **[HOL Guard](https://github.com/hashgraph-online/hol-guard)** — Local-first runtime firewall for AI coding agents: intercepts shell, secrets, MCP config changes, and package installs before execution
-  <sub>★ 1.1k · Rust · Apache-2.0 · pipx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 1.1k · Rust · Apache-2.0 · pipx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pipx install hol-guard`</sub>
 - **[Pipelock](https://github.com/pipelab-org/pipelock)** — Open-source AI agent firewall and MCP-aware egress proxy with DLP, prompt injection scanning, process sandboxing, and mediator-signed action receipts
-  <sub>★ 1k · Go · Apache-2.0 · brew · pushed 2026-12-05 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 1k · Go · Apache-2.0 · brew · pushed 2026-12-06 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install luckyPipewrench/tap/pipelock`</sub>
 - **[Tracekit](https://github.com/Cygnux-Labs/Tracekit)** — Out-of-process signer that coding-agent hooks, framework adapters and an MCP gateway ask before each tool call runs: it allows, denies or holds the call until a person approves the exact arguments, and signs every call, decision and result into a per-run hash chain that verifies offline; calls that bypass those hooks, adapters or the gateway aren't recorded
-  <sub>★ 1k · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 1k · Python · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @cygnuxlabs/tracekit up`</sub>
 - **[API Relay Audit](https://github.com/toby-bridges/api-relay-audit)** — Local checks of third-party AI API relays used by agents for prompt/context signals, package-command rewriting, error leakage, and SSE integrity before trusting upstream traffic
   <sub>★ 939 · Python · AGPL-3.0 · source · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -121,22 +121,22 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
   <sub>★ 279 · Python · Apache-2.0 · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install 'humanbound[engine]'`</sub>
 - **[node9](https://github.com/node9-ai/node9-proxy)** — Security and governance layer that checks every tool call from coding agents and MCP servers before it runs: credential jail, secret and PII detection, human approval for risky actions, MCP tool definition pinning, SHA-256 pinning of installed skills and plugins, and one audit record across agents
-  <sub>★ 226 · TypeScript · Apache-2.0 · npm · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 226 · TypeScript · Apache-2.0 · npm · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g node9-ai # any platform`</sub>
 - **[Argus](https://github.com/gy15901580825/Argus)** — Red-team CLI for AI agents that runs probes through hostile MCP servers, browser trap pages and a mock payment merchant, and installs a Claude Code skill in a throwaway container to record the decoy secrets it reads, the commands it runs and the hosts it contacts, with SARIF output and a GitHub Action
-  <sub>★ 221 · Python · Apache-2.0 · pipx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 221 · Python · Apache-2.0 · pipx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pipx install argus-probe # or: pip install argus-probe`</sub>
 - **[Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard)** — OWASP reference implementation for ASI06 (Memory Poisoning): runtime defense that screens every agent memory read/write through detectors + a declarative policy, with source-class provenance, forensic SecurityEvents, and snapshot rollback. LangChain/OpenAI-Agents/AutoGen/CrewAI/mem0 integrations
-  <sub>★ 214 · Python · Apache-2.0 · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 214 · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install agent-memory-guard`</sub>
 - **[SkillHawk](https://github.com/Berserk-hub150/skillhawk)** — Zero-dependency static security scanner for Agent Skills, SKILL.md, and MCP configurations; flags risky instruction patterns without executing the target
-  <sub>★ 118 · JavaScript · MIT · gh-action · pushed 2026-12-05</sub>
+  <sub>★ 118 · JavaScript · MIT · gh-action · pushed 2026-12-06</sub>
   <sub>`uses: Berserk-hub150/skillhawk@main # in .github/workflows/*.yml`</sub>
 - **[PIC Standard](https://github.com/pic-standard/pic-standard)** — Local-first standard and reference verifier that checks agent intent, provenance, and evidence at the action boundary and fails closed before high-impact tool calls; Python CLI, MCP/LangGraph/OpenClaw integrations, HTTP bridge, and a language-agnostic conformance suite
-  <sub>★ 74 · Python · Apache-2.0 · clone · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 74 · Python · Apache-2.0 · clone · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/pic-standard/pic-standard.git`</sub>
 - **[DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner)** — Open-source scanner for MCP servers that traces tool inputs to command, file and network sinks in source code and npm/PyPI packages, checks authentication on live servers, flags poisoned tool descriptions, and reports coverage gaps
-  <sub>★ 44 · Go · Apache-2.0 · go · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 45 · Go · Apache-2.0 · go · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
   <sub>`go install github.com/devlab-group/mcp-scanner/cmd/mcp-scanner@latest`</sub>
 - **[cfgaudit](https://github.com/cfgaudit/cfgaudit)** — Static auditor for the committed configuration of AI coding agents (Claude Code, Cursor, Codex, Copilot, Gemini CLI and others): flags over-broad permission grants, risky hooks, unpinned or typosquatted MCP servers, hardcoded secrets and hidden instructions, mapped to OWASP LLM Top 10, with SARIF output
   <sub>★ 31 · Go · Apache-2.0 · npx · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -151,16 +151,16 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
   <sub>★ 21 · Rust · Apache-2.0 · source · pushed 2026-09-04 · Win? · WSL2? · Linux</sub>
   <sub>`git clone https://github.com/TraceFold/tracefold.git`</sub>
 - **[agent-airlock](https://github.com/sattyamjjain/agent-airlock)** — Deny-by-default contract layer for agent tool calls that adds Pydantic strict validation, ghost-argument stripping and retryable fix hints through one decorator, for any agent framework or MCP server
-  <sub>★ 20 · Python · Apache-2.0 · pip · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 21 · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install "agent-airlock>=0.10.3"`</sub>
 - **[IPI-Proxy](https://github.com/VulcanLab/IPI-Proxy)** — Intercepting proxy for red-teaming web-browsing agents against indirect prompt injection on live whitelisted domains
   <sub>★ 16 · Python · pip · pushed 2026-05-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install mitmproxy fastapi uvicorn pyyaml requests pytest`</sub>
 - **[SkillTotal](https://github.com/pezhik/skilltotal)** — Static, offline scanner for AI components (MCP servers, agent skills, npm/PyPI packages, repos): supply-chain risk, dangerous capabilities, prompt-injection, exfiltration; deterministic, evidence-anchored, SARIF + pre-commit/GitHub Action
   <sub>★ 16 · Python · Apache-2.0 · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx -y --package=skilltotal@1.22.1 -- skilltotal scan https://github.com/owner/repo`</sub>
+  <sub>`npx -y --package=skilltotal@1.24.0 -- skilltotal scan https://github.com/owner/repo`</sub>
 - **[agent-audit-kit](https://github.com/sattyamjjain/agent-audit-kit)** — Offline static scanner for MCP and agent configurations with SARIF output, a GitHub Action, and a public ledger mapping each covered MCP CVE to the rule that detects it
-  <sub>★ 12 · Python · Apache-2.0 · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 12 · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install agent-audit-kit`</sub>
 - **[Ziran](https://github.com/taoq-ai/ziran)** — Security testing framework for AI agents that models tools as a graph to find dangerous tool chains, execution-level side effects, and multi-phase exploits
   <sub>★ 12 · Python · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -178,13 +178,13 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
   <sub>★ 8 · TypeScript · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g whatileaked # then just: whatileaked scan`</sub>
 - **[Creduent](https://github.com/idevsec/creduent)** — Open cryptographic identity and attestation protocol (creduent://) with Ed25519/RFC 8785 JCS verification, DNS TXT discovery, Python/JS SDKs, and an MCP server exposing a verify_agent tool
-  <sub>★ 8 · Python · Apache-2.0 · npm · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 8 · Python · Apache-2.0 · npm · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @idevsec/creduent-cli`</sub>
 - **[Clay Seal](https://github.com/clayseal/clayseal-identity)** — Attested runtime identity and Biscuit capability tokens for agents: real GCP/Kubernetes/AWS node attestation, SPIFFE JWT-SVID and X.509-SVID (mTLS), and per-tool MCP authorization that is sender-constrained, so a token lifted from a log without the workload key authorizes nothing (Python + JS verifier)
   <sub>★ 7 · Python · MIT · pip · pushed 2026-08-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install clayseal-identity`</sub>
 - **[OpenMoat](https://github.com/crocodile-labs/openmoat)** — Local Rust policy layer that checks coding-agent commands, file access, web requests and MCP calls through each agent's hooks before they run, with OS sandboxes for Claude Code, Codex and Cursor, an egress proxy, MCP server pinning and a hash-chained audit log
-  <sub>★ 6 · Rust · MIT · psh · pushed 2026-12-05 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 6 · Rust · MIT · psh · pushed 2026-12-06 · Win · WSL2 · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/crocodile-labs/openmoat/main/scripts/install.ps1 | iex`</sub>
 - **[AgentFox](https://github.com/architsharm/agentfox)** — Control plane that enforces declared capability grants on agent tool calls, tracks tainted arguments so retrieved or tool-returned content cannot reach a privileged parameter, and hash-chains every decision into an audit log; observe mode records without blocking and enforcement is a separate step
   <sub>★ 5 · Python · Apache-2.0 · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -201,6 +201,9 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
 - **[DScan](https://github.com/DeepScan-Security/dscan)** — Open-source agent security suite for runtime tool-call tracing, prompt-injection shielding, MCP audits, adversarial testing, and sequence-level attack detection
   <sub>★ 3 · Python · pip · pushed 2026-07-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install dscan-security`</sub>
+- **[skill-vet](https://github.com/ruslanlap/skill-vet)** — Zero-dependency Python static scanner for AI agent skills using regex heuristics to flag prompt injection, credential access, exfiltration, and destructive commands, with SARIF output, a pre-commit hook, and a GitHub Action
+  <sub>★ 3 · Python · MIT · pipx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`pipx install ruslanlap-skill-vet`</sub>
 - **[Spellwarden](https://github.com/spellwarden-ai/spellwarden)** — Deterministic static scanner for agent skills (SKILL.md and bundled scripts), Claude Code plugins and MCP configurations: 65 rules mapped to OWASP Agentic Top 10, OWASP MCP Top 10 and NIST SP 800-53, SARIF output, GitHub Action and GitLab component
   <sub>★ 3 · Python · Apache-2.0 · pip · pushed 2026-12-04 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`pip install spellwarden`</sub>
@@ -216,9 +219,6 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
 - **[bastyn-scan](https://github.com/bastyn-labs/bastyn-scan)** — Static scanner for AI agent repositories that flags model output reaching eval/exec, hardcoded secrets, unsafe MCP configs, risky Docker settings and hidden Unicode in SKILL.md/AGENTS.md, and reports provable defects separately from context-dependent observations
   <sub>★ 2 · Rust · Apache-2.0 · npx · pushed 2026-11-30 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx skills add bastyn-labs/bastyn-scan --skill bastyn-scan`</sub>
-- **[skill-vet](https://github.com/ruslanlap/skill-vet)** — Zero-dependency Python static scanner for AI agent skills using regex heuristics to flag prompt injection, credential access, exfiltration, and destructive commands, with SARIF output, a pre-commit hook, and a GitHub Action
-  <sub>★ 2 · Python · MIT · pipx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`pipx install ruslanlap-skill-vet`</sub>
 - **[agentwhy](https://github.com/karolkozer/agentwhy)** — Local CLI and hooks that refuse a coding agent's obvious reads of .env files and keys, and trace from Claude Code, Codex and GitHub Copilot session records which private file an agent or subagent reached, and why; not a sandbox
   <sub>★ 2 · TypeScript · Apache-2.0 · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @agentwhy/cli`</sub>
@@ -307,7 +307,7 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
   <sub>TypeScript · MIT · npx · pushed 2026-10-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx ultraprobe scan -p "You are a helpful assistant"`</sub>
 - **[Know Your Agent](https://github.com/RishabhPande/know-your-agent)** — Educational Python examples of Ed25519-signed agent credentials, narrowed delegation, revocation and scoped authorization for synthetic purchases
-  <sub>Python · MIT · clone · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>Python · MIT · clone · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/RishabhPande/know-your-agent.git`</sub>
 - **[TaintGuard](https://github.com/dortort/claude-plugins/tree/main/plugins/taint-guard)** — Claude Code session taint-tracking mod that remembers when sensitive or untrusted sources enter context and blocks risky downstream tool calls
   <sub>TypeScript · MIT · in-repo · pushed 2026-11-30</sub>
@@ -319,13 +319,13 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
 ## Benchmarks &amp; Datasets
 
 - **[Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive)** — Real-world agent security incidents (MCP, tool/skill supply chain, indirect prompt injection, rogue tool actions), each flagged confirmed victim vs. research demo
-  <sub>★ 817 · HTML · source · pushed 2026-12-03</sub>
+  <sub>★ 828 · HTML · source · pushed 2026-12-03</sub>
   <sub>`git clone https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive.git`</sub>
 - **[ASB](https://github.com/agiresearch/ASB)** — Comprehensive agent security
   <sub>★ 334 · Python · MIT · clone · pushed 2026-09-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Zhang-Henry/ASB.git`</sub>
 - **[InjecAgent](https://github.com/uiuc-kang-lab/InjecAgent)** — Indirect prompt injection
-  <sub>★ 194 · Python · MIT · clone · pushed 2024-07-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 195 · Python · MIT · clone · pushed 2024-07-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/uiuc-kang-lab/InjecAgent.git`</sub>
 - **[R-Judge](https://github.com/Lordog/R-Judge)** — 162 records, 27 scenarios
   <sub>★ 117 · Python · source · pushed 2026-01-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -466,6 +466,6 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
 
 ---
 
-Snapshot 2026-12-05. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-06. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

@@ -2,20 +2,23 @@
 
 Targets the Cursor editor — rules, agents and composer workflows.
 
-**1,706 projects** · 1,494 with stars to rank by · 5,216,927 combined stars
+**1,711 projects** · 1,494 with stars to rank by · 5,230,309 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=cursor)
 
-✨ **3 new to the atlas** in the 12/05/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=cursor&new=1).
+✨ **5 new to the atlas** in the 12/06/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=cursor&new=1).
 
 Page **3** of 3, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](cursor.md) · [2](cursor-2.md) · **3**.
 
-## Also here, unranked (212)
+## Also here, unranked (217)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 176–212 of 212. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 176–217 of 217. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[skill-slim](https://github.com/0718lol/skill-slim)** — Health check for the skills, rules and context files Gemini CLI (and eight other agents) loads into every conversation: prices always-on context in tokens and dollars, flags duplicate and never-invok…
+- **[skillwall](https://github.com/hamarshehmhmd/skillwall)** — Static scanner and lockfile for Claude Code/Codex/Cursor/OpenClaw skills, plugins, hooks and marketplaces: flags ! dynamic-context commands, Bash(*), credential exfiltration, index hijack, hidden Uni…
+- **[SlimePulse](https://github.com/waterdolphinkiller/slimepulse)** ✨ <sub>Added 12/06/26</sub> — Lightweight (&lt;10 MB) Tauri 2 + WebGL2 3D desktop pet and companion for Gemini CLI, Claude Code, Codex CLI, OpenCode, and Cursor. Ships a zero-dependency stdio MCP server (node mcp-server/index.mjs ex…
 - **[smplkit/mcp](https://github.com/smplkit/mcp)** — Schedule HTTP jobs (cron, one-off or on-demand) with retries and run history
 - **[snenenenenenene/transita-mcp-server](https://github.com/snenenenenenene/transita-mcp-server)** — Visa eligibility matching across immigration pathways in 15 countries: score a profile against government criteria and compare ranked pathways
 - **[socialgroundco/hellohop-mcp](https://github.com/socialgroundco/hellohop-mcp)** — HelloHop WhatsApp API: read chats and groups, send messages when allowed, and run groups and communities from an AI agent. Free sandbox
@@ -23,6 +26,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[sounny/sounnyforms-mcp](https://github.com/sounny/sounnyforms-mcp)** — Serverless form backend, lead triage and contact form generator for static sites, React and JAMstack apps
 - **[sp3ak/safenode-mcp-gateway](https://github.com/sp3ak/safenode-mcp-gateway)** — Fail-closed policy proxy for MCP tool calls that denies, warns on or holds each call for human approval before forwarding, with client-side redaction
 - **[specshield26/specshield-mcp-server](https://github.com/specshield-io/specshield-mcp-server)** — OpenAPI breaking-change detection and migration guides to check whether an API change is safe to ship
+- **[Sprites](https://github.com/sprites-ai/ads-mcp-servers)** ✨ <sub>Added 12/06/26</sub> — AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, through Sprites' hosted MCP server (OAuth sign-in). It audits accounts, finds wasted spend and propose…
 - **[srezai-team/srezai-mcp](https://github.com/srezai-team/srezai-mcp-web-search)** — Web and image search, page reading as Markdown, browser-rendered screenshots, schema-based extraction and deep research, with strong Russian web coverage
 - **[stablevoy/stablevoy-mcp](https://github.com/stablevoy/stablevoy-mcp)** — Create, cancel and look up USDT and USDC invoices, sum up payments and list unmatched transfers across your Stablevoy stores; the docs search works without a key. Store keys cannot move funds or chan…
 - **[stefanautomateed/shipvela-codex](https://github.com/stefanautomateed/shipvela-codex)** — MIT source for shipvela-publish — owner-confirmed website publishing and exact deployment tracking through an already connected Shipvela account. The hosted service is proprietary and plan-limited
@@ -37,6 +41,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[tattlr](https://github.com/kaygaaf/tattlr)** — Local CLI that reads session logs from Gemini CLI and other coding agents, and can hook those agents to block risky tool calls before they run
 - **[theluckystrike/mcp-statement-of-account](https://github.com/zovo-one/mcp-statement-of-account)** — Client statements of account built from a local invoice, credit-note and deposit ledger: opening balance, every invoice, payment and credit note in date order, closing balance, and receivables aged i…
 - **[think-first](https://github.com/ofershap/think-first)** — Plan-before-code behavior modifier for agents
+- **[tivrin/tivrin-claude-cursor-skills](https://github.com/Tivrin/tivrin-claude-cursor-skills)** ✨ <sub>Added 12/06/26</sub> — Source for tivrin-job-search
 - **[toby7979/sealmyapp-tools](https://github.com/toby7979/sealmyapp-tools)** — Offline security helpers for AI-built (vibe-coded) apps: classify whether a key is safe to expose, generate Supabase RLS audit SQL and owner-only policy templates, and pre-launch checklists for Lovab…
 - **[ToolTrace-io/mcp-server](https://github.com/ToolTrace-io/mcp-server)** — Web page data: scrape to Markdown, extract metadata, links and JSON-LD, audit on-page SEO, detect tech stacks and validate XML sitemaps
 - **[TVLSS/hirejack-mcp](https://github.com/TVLSS/hirejack-mcp)** — Tech-hiring data from HireJack: search live job postings, company hiring profiles and tech stacks, salary benchmarks, market pulse and skill trends
@@ -58,6 +63,6 @@ Page **3** of 3, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-05. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-06. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

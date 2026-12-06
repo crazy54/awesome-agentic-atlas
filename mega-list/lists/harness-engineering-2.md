@@ -4,7 +4,7 @@ How agent harnesses are built — primitives, papers and reference implementatio
 
 Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-551 entries · 305 distinct repos · 21 sections
+553 entries · 306 distinct repos · 21 sections
 
 [← back to the mega list](../README.md)
 
@@ -12,23 +12,33 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ## Contents
 
+- [Production Infrastructure &amp; Operations](#production-infrastructure--operations) (25)
 - [Adjacent Collections](#adjacent-collections) (7)
+
+## Production Infrastructure &amp; Operations
+
+<sub>Entries 25–25 of 25. The rest are on this page's other parts, linked above and below.</sub>
+
+- **[System Optimizations for Cost-Efficient Agent Harnesses](https://arxiv.org/abs/2611.12122)** — November 2026 UC Berkeley systems paper that treats the harness as an optimization target *without forking it*: Agency interposes on unmodified Claude Code and Codex binaries via ptrace/cgroups, translating every LLM call, syscall, and file access into a shared format where hooks apply five harness-side optimizations — mechanical tool-output compaction (~14% token reduction), LightGBM-predicted co
+  <sub>website</sub>
+  <sub>`https://arxiv.org/abs/2611.12122`</sub>
 
 ## Adjacent Collections
 
-<sub>Entries 2–7 of 7. The rest are on this page's other parts, linked above and below.</sub>
-
+- **[Picrew/awesome-agent-harness](https://github.com/Picrew/awesome-agent-harness)** — Implementation-first curated list (April 2026) with 150 entries, 84% GitHub projects, organized into 9 categories from harness architecture to sandboxing. The featured blogs section and catalog-style organization make it a strong complementary reference to this list's article-centric approach
+  <sub>★ 2k · Python · source · pushed 2026-11-04 · macOS</sub>
+  <sub>`git clone https://github.com/Picrew/awesome-agent-harness.git`</sub>
 - **[VoltAgent/awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers)** — Curated collection of 363+ arXiv papers from 2026 organized into five harness-relevant categories: Multi-Agent (51), Memory &amp; RAG (56), Eval &amp; Observability (79), Agent Tooling (95), AI Agent Security (82). Weekly updates make it the best single source for tracking research that will shape harness design decisions in 2026
   <sub>★ 1.9k · MIT · source · pushed 2026-11-29 · Win?</sub>
   <sub>`git clone https://github.com/VoltAgent/awesome-ai-agent-papers.git`</sub>
 - **[RyanAlberts/best-of-Agent-Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses)** — A curated, ranked list of 124 agent harnesses, rescored weekly and published as machine-readable data with an MCP server. The most practical complement for discovering and comparing harnesses, and a rare example of a list built to be consumed by agents themselves
-  <sub>★ 1.7k · Python · CC-BY-SA-4.0 · npx · pushed 2026-11-29 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 1.7k · Python · CC-BY-SA-4.0 · npx · pushed 2026-12-05 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx skills add https://github.com/RyanAlberts/best-of-Agent-Harnesses/tree/main/skills/<name>`</sub>
 - **[bradAGI/awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents)** — Catalog of 80+ terminal-native AI coding agents (open-source and proprietary) plus the harnesses that orchestrate, sandbox, and extend them: session managers, parallel runners, autonomous loop infrastructure, and credential vaults. The most comprehensive reference for the CLI agent layer that most harness infrastructure is designed to host
   <sub>★ 1.5k · Python · source · pushed 2026-11-30 · macOS</sub>
   <sub>`git clone https://github.com/bradAGI/awesome-cli-coding-agents.git`</sub>
 - **[EvoMap/awesome-agent-evolution](https://github.com/EvoMap/awesome-agent-evolution)** — April 2026 curated list covering agent evolution, memory systems, multi-agent architectures, and self-improvement. Complements this list with a forward-looking lens on the next generation of agent capabilities — where harnesses must adapt to agents that modify their own scaffolding over time
-  <sub>★ 248 · JavaScript · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 249 · JavaScript · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/EvoMap/awesome-agent-evolution.git`</sub>
 - **[jiji262/awesome-harness-engineering](https://github.com/jiji262/awesome-harness-engineering)** — Focuses on platform delivery governance, IDP, GitOps, and AI-native engineering. Overlaps with this list on the platform engineering side; more Harness-the-company oriented
   <sub>★ 52 · source · pushed 2026-11-23 · Win? · WSL2? · Linux?</sub>
@@ -41,6 +51,6 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-05. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-06. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

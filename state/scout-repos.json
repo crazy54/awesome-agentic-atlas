@@ -930,6 +930,11 @@
    "section": "MCP Servers",
    "since": "2026-10-11"
   },
+  "CybeDefend/cybedefend": {
+   "id": 1468954515,
+   "section": "Coding Agents",
+   "since": "2026-12-06"
+  },
   "CyberSunil/LLMVault": {
    "id": 1301372808,
    "section": "Sandbox, Security & Governance",
@@ -994,6 +999,11 @@
    "id": 1345838715,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
+  },
+  "Derrors/iphone-control": {
+   "id": 1441965478,
+   "section": "MCP Servers",
+   "since": "2026-12-06"
   },
   "DeusData/codebase-memory-mcp": {
    "id": 1166102148,
@@ -1104,6 +1114,11 @@
    "id": 1183845721,
    "section": "Plugins, Themes & Clients",
    "since": "2026-11-20"
+  },
+  "Drums-Labs/drumsd": {
+   "id": 1437948527,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-06"
   },
   "Dryxio/reagent": {
    "id": 1160245783,
@@ -2540,11 +2555,6 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-11-20"
   },
-  "MichaelKinsy/PiG": {
-   "id": 1374682325,
-   "section": "Coding Agents",
-   "since": "2026-10-11"
-  },
   "MicrosoftDocs/mcp": {
    "id": 998658053,
    "section": "Agent Skills",
@@ -3095,6 +3105,11 @@
    "section": "Context, Memory & RAG",
    "since": "2026-10-31"
   },
+  "Pi-in-Go/PiG": {
+   "id": 1374682325,
+   "section": "Coding Agents",
+   "since": "2026-10-11"
+  },
   "Piebald-AI/claude-code-system-prompts": {
    "id": 1099328966,
    "section": "Plugins, Themes & Clients",
@@ -3539,6 +3554,11 @@
    "id": 1248011103,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "StarKnightt/golden-line": {
+   "id": 1476348651,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-06"
   },
   "StashDock/StashDock": {
    "id": 1425507661,
@@ -4210,6 +4230,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-13"
   },
+  "YOLOW92/pagesift": {
+   "id": 1427352626,
+   "section": "MCP Servers",
+   "since": "2026-12-06"
+  },
   "YSLAB-ai/scenario-lab": {
    "id": 1215602802,
    "section": "Plugins, Themes & Clients",
@@ -4685,11 +4710,6 @@
    "section": "Agent Skills",
    "since": "2026-11-20"
   },
-  "ailushfoeaorn/fgra": {
-   "id": 1203185600,
-   "section": "Agent Skills",
-   "since": "2026-11-26"
-  },
   "aimeoa/hanshuang-codex": {
    "id": 1358948316,
    "section": "Sandbox, Security & Governance",
@@ -4955,6 +4975,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "andrewngcanton-gif/MCP-SuperAssistant-G": {
+   "id": 1471018789,
+   "section": "MCP Servers",
+   "since": "2026-12-06"
+  },
   "androoAGI/starnet": {
    "id": 1269603321,
    "section": "Orchestrators & Multi-Agent",
@@ -5140,6 +5165,11 @@
    "section": "Agent Skills",
    "since": "2026-11-20"
   },
+  "arwidcool/BetterSPICE": {
+   "id": 1449394872,
+   "section": "MCP Servers",
+   "since": "2026-12-06"
+  },
   "ascending-llc/jarvis-registry": {
    "id": 1069465928,
    "section": "Orchestrators & Multi-Agent",
@@ -5224,6 +5254,11 @@
    "id": 1382991317,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
+  },
+  "awarexone/AXguard": {
+   "id": 1370275466,
+   "section": "Sandbox, Security & Governance",
+   "since": "2026-12-06"
   },
   "awarexone/Agentic-Bug-Hunter": {
    "id": 1175748759,
@@ -5827,7 +5862,7 @@
   },
   "clipy-recorder/clipy": {
    "id": 1467736489,
-   "section": "Assistants & Domain Agents",
+   "section": "MCP Servers",
    "since": "2026-11-28"
   },
   "cloudflare/moltworker": {
@@ -6085,6 +6120,11 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
   },
+  "cth9191/blender-to-web": {
+   "id": 1366940325,
+   "section": "Agent Skills",
+   "since": "2026-12-06"
+  },
   "ctoldigital/axuse": {
    "id": 1419772313,
    "section": "MCP Servers",
@@ -6315,11 +6355,6 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
-  "devswha/ovis": {
-   "id": 1374928133,
-   "section": "Coding Agents",
-   "since": "2026-10-11"
-  },
   "devvmhq/devvm": {
    "id": 1447939618,
    "section": "Coding Agents",
@@ -6535,7 +6570,7 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
-  "echoVic/orca-agent": {
+  "echoVic/risso": {
    "id": 1260125959,
    "section": "Coding Agents",
    "since": "2026-10-21"
@@ -7690,6 +7725,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "iadiangingi/sfas": {
+   "id": 1203185600,
+   "section": "Agent Skills",
+   "since": "2026-11-26"
+  },
   "iamlukethedev/Herald-OS": {
    "id": 1407893845,
    "section": "Assistants & Domain Agents",
@@ -7715,6 +7755,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "ibelick/skills": {
+   "id": 1477558518,
+   "section": "Agent Skills",
+   "since": "2026-12-06"
+  },
   "icebird1998/drawio-scientific-illustrator": {
    "id": 1298244810,
    "section": "MCP Servers",
@@ -7739,6 +7784,11 @@
    "id": 956842312,
    "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "iffiX/neutrino": {
+   "id": 1351080076,
+   "section": "Coding Agents",
+   "since": "2026-12-06"
   },
   "ifixai-ai/iFixAi": {
    "id": 1222527844,
@@ -7819,6 +7869,11 @@
    "id": 1420920398,
    "section": "Assistants & Domain Agents",
    "since": "2026-11-28"
+  },
+  "isaiahagi/roblox-ai": {
+   "id": 1424095754,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-06"
   },
   "isjiamu/gzh-design-skill": {
    "id": 1285705904,
@@ -9395,6 +9450,11 @@
    "section": "MCP Servers",
    "since": "2026-10-11"
   },
+  "mromidev/claude-blender-skills": {
+   "id": 1433334909,
+   "section": "Agent Skills",
+   "since": "2026-12-06"
+  },
   "mrpulor-gh/nuphus-mcp": {
    "id": 1319093879,
    "section": "MCP Servers",
@@ -10104,6 +10164,11 @@
    "id": 1182887460,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-12-05"
+  },
+  "ovis-sh/ovis": {
+   "id": 1374928133,
+   "section": "Coding Agents",
+   "since": "2026-10-11"
   },
   "owainlewis/machinist": {
    "id": 1302544971,
@@ -12794,6 +12859,11 @@
    "id": 1305351688,
    "section": "Coding Agents",
    "since": "2026-11-26"
+  },
+  "yungSNAT/reformed-agent": {
+   "id": 1451242298,
+   "section": "Coding Agents",
+   "since": "2026-12-06"
   },
   "yushang657/DSH-YS-pojia": {
    "id": 1465571811,
