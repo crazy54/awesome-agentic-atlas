@@ -3,7 +3,7 @@
  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/feeds/arrivals</id>
  <title>Awesome Agentic Atlas — new arrivals</title>
  <subtitle>Repos added to the atlas since it started keeping a ledger, newest first. One entry per project, with its topic, the harnesses it targets and its star count.</subtitle>
- <updated>2026-12-06T00:00:00Z</updated>
+ <updated>2026-12-07T00:00:00Z</updated>
  <link rel="self" type="application/atom+xml" href="https://aaa.jeremyfhall.com/feed.xml" />
  <link rel="alternate" type="text/html" href="https://aaa.jeremyfhall.com/" />
  <author>
@@ -13,34 +13,389 @@
  <rights>Blurbs and metadata from the source lists; see https://aaa.jeremyfhall.com/</rights>
  <generator uri="https://github.com/crazy54/awesome-agentic-atlas">21_feeds.py</generator>
  <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/iadiangingi/sfas</id>
-  <title>sfas</title>
-  <link rel="alternate" type="text/html" href="https://github.com/iadiangingi/sfas" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/conductor-oss/conductor</id>
+  <title>conductor</title>
+  <link rel="alternate" type="text/html" href="https://github.com/conductor-oss/conductor" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="orchestrators-multi-agent" label="Orchestrators &amp; Multi-Agent" />
+  <content type="html">&lt;p&gt;Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=orchestrators-multi-agent"&gt;Orchestrators &amp;amp; Multi-Agent&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 32,542&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/conductor-oss/conductor"&gt;conductor-oss/conductor on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/Osmantic/ODS</id>
+  <title>ODS</title>
+  <link rel="alternate" type="text/html" href="https://github.com/Osmantic/ODS" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="context-memory-rag" label="Context, Memory &amp; RAG" />
+  <content type="html">&lt;p&gt;Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=context-memory-rag"&gt;Context, Memory &amp;amp; RAG&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 8,115&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/Osmantic/ODS"&gt;Osmantic/ODS on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/asiuhgoneogin/fgds</id>
+  <title>fgds</title>
+  <link rel="alternate" type="text/html" href="https://github.com/asiuhgoneogin/fgds" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
   <category term="agent-skills" label="Agent Skills" />
   <content type="html">&lt;p&gt;Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 4,773&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/iadiangingi/sfas"&gt;iadiangingi/sfas on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;strong&gt;Stars:&lt;/strong&gt; 4,774&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/asiuhgoneogin/fgds"&gt;asiuhgoneogin/fgds on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
  <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/anymorph-ai/morph-code</id>
-  <title>Claudable</title>
-  <link rel="alternate" type="text/html" href="https://github.com/anymorph-ai/morph-code" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/gnekt/My-Brain-Is-Full-Crew</id>
+  <title>My-Brain-Is-Full-Crew</title>
+  <link rel="alternate" type="text/html" href="https://github.com/gnekt/My-Brain-Is-Full-Crew" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="orchestrators-multi-agent" label="Orchestrators &amp; Multi-Agent" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="opencode" label="opencode" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <category term="gemini-google" label="Gemini / Google" />
+  <content type="html">&lt;p&gt;Built by a PhD who couldn&amp;#x27;t make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=orchestrators-multi-agent"&gt;Orchestrators &amp;amp; Multi-Agent&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=opencode"&gt;opencode&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 3,944&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/gnekt/My-Brain-Is-Full-Crew"&gt;gnekt/My-Brain-Is-Full-Crew on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/mdpsec/bug-bounty-hunting-prompts</id>
+  <title>bug-bounty-hunting-prompts</title>
+  <link rel="alternate" type="text/html" href="https://github.com/mdpsec/bug-bounty-hunting-prompts" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="agent-skills" label="Agent Skills" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <content type="html">&lt;p&gt;Reusable prompts and installable agent skills (Claude Code, Codex) for a structured, evidence-first bug bounty hunting workflow&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 1,011&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/mdpsec/bug-bounty-hunting-prompts"&gt;mdpsec/bug-bounty-hunting-prompts on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/1276486/ZERO-X-Bypass-Jailbreak</id>
+  <title>ZERO-X-Bypass-Jailbreak</title>
+  <link rel="alternate" type="text/html" href="https://github.com/1276486/ZERO-X-Bypass-Jailbreak" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="sandbox-security-governance" label="Sandbox, Security &amp; Governance" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="opencode" label="opencode" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <category term="cursor" label="Cursor" />
+  <content type="html">&lt;p&gt;ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 Prompt Injection · AI 越狱 AI Jailbreak · CVE · PoC · RCE · SSRF。Windows 桌面（Electron + React）&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=sandbox-security-governance"&gt;Sandbox, Security &amp;amp; Governance&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=opencode"&gt;opencode&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 589&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/1276486/ZERO-X-Bypass-Jailbreak"&gt;1276486/ZERO-X-Bypass-Jailbreak on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/sidharthrajaram/walle</id>
+  <title>walle</title>
+  <link rel="alternate" type="text/html" href="https://github.com/sidharthrajaram/walle" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="agent-skills" label="Agent Skills" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <content type="html">&lt;p&gt;Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 424&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/sidharthrajaram/walle"&gt;sidharthrajaram/walle on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/EL4CTEO/rust-blender-mcp</id>
+  <title>rust-blender-mcp</title>
+  <link rel="alternate" type="text/html" href="https://github.com/EL4CTEO/rust-blender-mcp" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="mcp-servers" label="MCP Servers" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="mcp" label="MCP" />
+  <content type="html">&lt;p&gt;Blender MCP, in Rust. 20x faster tool calls.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 419&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/EL4CTEO/rust-blender-mcp"&gt;EL4CTEO/rust-blender-mcp on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/allswebtech/hoprig</id>
+  <title>hoprig</title>
+  <link rel="alternate" type="text/html" href="https://github.com/allswebtech/hoprig" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="coding-agents" label="Coding Agents" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="opencode" label="opencode" />
+  <content type="html">&lt;p&gt;Hoprig sets up a computer for Claude Code and OpenCode, puts every session on one dashboard, also on a phone, and moves it to another provider at a usage limit.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=opencode"&gt;opencode&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 371&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/allswebtech/hoprig"&gt;allswebtech/hoprig on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/moonoops/Droy</id>
+  <title>Droy</title>
+  <link rel="alternate" type="text/html" href="https://github.com/moonoops/Droy" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
   <category term="assistants-domain-agents" label="Assistants &amp; Domain Agents" />
+  <content type="html">&lt;p&gt;An Android AI Agent built on DeepSeek Harness, with Android Use tools, voice and a cat companion.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=assistants-domain-agents"&gt;Assistants &amp;amp; Domain Agents&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 357&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/moonoops/Droy"&gt;moonoops/Droy on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/TangGee/aiopsterm</id>
+  <title>aiopsterm</title>
+  <link rel="alternate" type="text/html" href="https://github.com/TangGee/aiopsterm" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="mcp-servers" label="MCP Servers" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="mcp" label="MCP" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <category term="gemini-google" label="Gemini / Google" />
+  <content type="html">&lt;p&gt;Open-source desktop ops terminal for humans and AI: SSH/bastion, agentless Codex/AI troubleshooting, multi-agent inbox (Claude Code/Codex/Antigravity), IM gateway, K8s &amp;amp; DB AI.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 343&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/TangGee/aiopsterm"&gt;TangGee/aiopsterm on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/komako-workshop/stringers</id>
+  <title>stringers</title>
+  <link rel="alternate" type="text/html" href="https://github.com/komako-workshop/stringers" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="mcp-servers" label="MCP Servers" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="mcp" label="MCP" />
+  <content type="html">&lt;p&gt;The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI &amp;amp; 520k-app MCP.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 340&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/komako-workshop/stringers"&gt;komako-workshop/stringers on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/N1arko/redaktura-skills</id>
+  <title>redaktura-skills</title>
+  <link rel="alternate" type="text/html" href="https://github.com/N1arko/redaktura-skills" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="agent-skills" label="Agent Skills" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <content type="html">&lt;p&gt;Agent Skills for Russian editing, writing, editorial policy, promo copy, posts, and UX copy.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 324&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/N1arko/redaktura-skills"&gt;N1arko/redaktura-skills on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/talgent-work/workbench</id>
+  <title>workbench</title>
+  <link rel="alternate" type="text/html" href="https://github.com/talgent-work/workbench" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="orchestrators-multi-agent" label="Orchestrators &amp; Multi-Agent" />
+  <content type="html">&lt;p&gt;Open-source managed agents you host yourself: your own AI Agent for real work, every Work in its own sandbox on your infrastructure.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=orchestrators-multi-agent"&gt;Orchestrators &amp;amp; Multi-Agent&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 306&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/talgent-work/workbench"&gt;talgent-work/workbench on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/andylizf/open-daytona</id>
+  <title>open-daytona</title>
+  <link rel="alternate" type="text/html" href="https://github.com/andylizf/open-daytona" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="assistants-domain-agents" label="Assistants &amp; Domain Agents" />
+  <content type="html">&lt;p&gt;Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=assistants-domain-agents"&gt;Assistants &amp;amp; Domain Agents&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 305&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/andylizf/open-daytona"&gt;andylizf/open-daytona on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/eust-w/open-robotics-plugin</id>
+  <title>open-robotics-plugin</title>
+  <link rel="alternate" type="text/html" href="https://github.com/eust-w/open-robotics-plugin" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="agent-skills" label="Agent Skills" />
   <category term="claude-code" label="Claude Code" />
   <category term="claude-anthropic" label="Claude / Anthropic" />
   <category term="codex-openai" label="Codex / OpenAI" />
   <category term="gemini-google" label="Gemini / Google" />
-  <content type="html">&lt;p&gt;Morph Code (formerly Claudable) — Native macOS SwiftUI + pure-Go coding agent client with built-in Live Web Preview, Git worktrees, PTY terminal, and local Claude Code / Codex / OpenAI-compatible support.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=assistants-domain-agents"&gt;Assistants &amp;amp; Domain Agents&lt;/a&gt;&lt;br&gt;
+  <category term="cursor" label="Cursor" />
+  <content type="html">&lt;p&gt;Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity, Codex, Gemini CLI, Cursor and more. Adapted from google-deepmind/robotics-antigravity-plugin (Apache-2.0).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 304&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/eust-w/open-robotics-plugin"&gt;eust-w/open-robotics-plugin on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/mohitsoni48/TurboLLM</id>
+  <title>TurboLLM</title>
+  <link rel="alternate" type="text/html" href="https://github.com/mohitsoni48/TurboLLM" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="plugins-themes-clients" label="Plugins, Themes &amp; Clients" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <content type="html">&lt;p&gt;Run any local LLM engine, auto-tuned to your GPU — polished web UI + OpenAI/Anthropic-compatible API. Point Claude Code at your own machine in one command. No Electron, no Python, offline-first.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=plugins-themes-clients"&gt;Plugins, Themes &amp;amp; Clients&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 300&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/mohitsoni48/TurboLLM"&gt;mohitsoni48/TurboLLM on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/naimkatiman/continuous-improvement</id>
+  <title>continuous-improvement</title>
+  <link rel="alternate" type="text/html" href="https://github.com/naimkatiman/continuous-improvement" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="harnesses-runtime-infra" label="Harnesses &amp; Runtime Infra" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <category term="gemini-google" label="Gemini / Google" />
+  <category term="cursor" label="Cursor" />
+  <content type="html">&lt;p&gt;Hooks and skills for coding agents, installed into Gemini CLI with npx continuous-improvement install --target gemini --hooks: refuses destructive commands and blind edits, keeps a local log of tool calls, and loads saved lessons at session start. Gemini CLI runs the hooks only in a trusted folder&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=harnesses-runtime-infra"&gt;Harnesses &amp;amp; Runtime Infra&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 11&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/naimkatiman/continuous-improvement"&gt;naimkatiman/continuous-improvement on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/plumbnote/plumbcheck</id>
+  <title>PlumbCheck</title>
+  <link rel="alternate" type="text/html" href="https://github.com/plumbnote/plumbcheck" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="observability-evals" label="Observability &amp; Evals" />
+  <category term="mcp" label="MCP" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <category term="langchain-langgraph" label="LangChain / LangGraph" />
+  <category term="local-ollama" label="Local / Ollama" />
+  <content type="html">&lt;p&gt;Unit tests for agents&amp;#x27; tool calls: replays tool responses from fixtures, fails on denied or unapproved calls, adds prompt-injection variants and compares models&amp;#x27; pass rates; JS/Python adapters, MCP and a GitHub Action&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=observability-evals"&gt;Observability &amp;amp; Evals&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=langchain-langgraph"&gt;LangChain / LangGraph&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=local-ollama"&gt;Local / Ollama&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 2&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/plumbnote/plumbcheck"&gt;plumbnote/plumbcheck on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/sightradar-hq/sightradar-skills</id>
+  <title>SightRadar skills</title>
+  <link rel="alternate" type="text/html" href="https://github.com/sightradar-hq/sightradar-skills" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="plugins-themes-clients" label="Plugins, Themes &amp; Clients" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <category term="gemini-google" label="Gemini / Google" />
+  <category term="cursor" label="Cursor" />
+  <content type="html">&lt;p&gt;Gemini CLI extension with 7 Agent Skills for the SightRadar face recognition API: find every photo a person appears in from one selfie, compare two faces, detect faces, bulk-index galleries and delete face data. Needs a SightRadar API key (paid API). Install: gemini extensions install https://github.com/sightradar-hq/sightradar-skills&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=plugins-themes-clients"&gt;Plugins, Themes &amp;amp; Clients&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 1&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/sightradar-hq/sightradar-skills"&gt;sightradar-hq/sightradar-skills on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/Tivrin/tivrin-mcp-server</id>
+  <title>Tivrin MCP</title>
+  <link rel="alternate" type="text/html" href="https://github.com/Tivrin/tivrin-mcp-server" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="mcp-servers" label="MCP Servers" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="mcp" label="MCP" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <category term="gemini-google" label="Gemini / Google" />
+  <category term="cursor" label="Cursor" />
+  <category term="cline-roo" label="Cline / Roo" />
+  <content type="html">&lt;p&gt;Zero-auth remote Streamable HTTP MCP server (https://tivrin.com/mcp/public, Official MCP Registry io.github.Tivrin/tivrin-mcp-server) exposing 600,000+ direct-employer open roles across 33,000+ companies and employer-stated salary benchmarks. Works with Gemini CLI: gemini mcp add --transport http tivrin https://tivrin.com/mcp/public&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cline-roo"&gt;Cline / Roo&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 0&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/Tivrin/tivrin-mcp-server"&gt;Tivrin/tivrin-mcp-server on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/RohanRajesh55/MediSense-AI</id>
+  <title>RohanRajesh55/MediSense-AI</title>
+  <link rel="alternate" type="text/html" href="https://github.com/RohanRajesh55/MediSense-AI" />
+  <published>2026-12-07T00:00:00Z</published>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <category term="mcp-servers" label="MCP Servers" />
+  <category term="mcp" label="MCP" />
+  <content type="html">&lt;p&gt;Clinical medication safety, OpenFDA drug labels &amp;amp; FAERS reaction signals, ClinicalTrials.gov v2 studies, PubMed citations, deterministic negation-aware red-flag screening, and citation verification (zero-LLM, MIT)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 0&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/07/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/RohanRajesh55/MediSense-AI"&gt;RohanRajesh55/MediSense-AI on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/anymorph-ai/morph-code</id>
+  <title>morph-code</title>
+  <link rel="alternate" type="text/html" href="https://github.com/anymorph-ai/morph-code" />
+  <published>2026-12-06T00:00:00Z</published>
+  <updated>2026-12-06T00:00:00Z</updated>
+  <category term="coding-agents" label="Coding Agents" />
+  <category term="claude-code" label="Claude Code" />
+  <category term="claude-anthropic" label="Claude / Anthropic" />
+  <category term="codex-openai" label="Codex / OpenAI" />
+  <category term="gemini-google" label="Gemini / Google" />
+  <content type="html">&lt;p&gt;Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git worktrees, PTY terminal, and Antigravity (agy) / Claude Code / Codex / OpenAI-compatible support.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 4,051&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 4,054&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/anymorph-ai/morph-code"&gt;anymorph-ai/morph-code on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -57,9 +412,23 @@
   <content type="html">&lt;p&gt;Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 2,337&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 2,352&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/ovis-sh/ovis"&gt;ovis-sh/ovis on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/ibelick/skills</id>
+  <title>skills</title>
+  <link rel="alternate" type="text/html" href="https://github.com/ibelick/skills" />
+  <published>2026-12-06T00:00:00Z</published>
+  <updated>2026-12-06T00:00:00Z</updated>
+  <category term="agent-skills" label="Agent Skills" />
+  <content type="html">&lt;p&gt;Making things with agents.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 2,192&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/ibelick/skills"&gt;ibelick/skills on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
  <entry>
   <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/c2g-dev/city2graph</id>
@@ -75,20 +444,6 @@
 &lt;strong&gt;Stars:&lt;/strong&gt; 2,074&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/c2g-dev/city2graph"&gt;c2g-dev/city2graph on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/ibelick/skills</id>
-  <title>skills</title>
-  <link rel="alternate" type="text/html" href="https://github.com/ibelick/skills" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="agent-skills" label="Agent Skills" />
-  <content type="html">&lt;p&gt;Making things with agents.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 1,053&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/ibelick/skills"&gt;ibelick/skills on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
  <entry>
   <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/awarexone/AXguard</id>
@@ -116,9 +471,40 @@
   <content type="html">&lt;p&gt;PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 940&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 944&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/Pi-in-Go/PiG"&gt;Pi-in-Go/PiG on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/andrewngcanton-gif/MCP-SuperAssistant-G</id>
+  <title>MCP-SuperAssistant-G</title>
+  <link rel="alternate" type="text/html" href="https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G" />
+  <published>2026-12-06T00:00:00Z</published>
+  <updated>2026-12-06T00:00:00Z</updated>
+  <category term="mcp-servers" label="MCP Servers" />
+  <category term="mcp" label="MCP" />
+  <category term="gemini-google" label="Gemini / Google" />
+  <content type="html">&lt;p&gt;Turn Gemini Web &amp;amp; Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex &amp;amp; RTK support.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 588&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G"&gt;andrewngcanton-gif/MCP-SuperAssistant-G on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/arwidcool/BetterSPICE</id>
+  <title>BetterSPICE</title>
+  <link rel="alternate" type="text/html" href="https://github.com/arwidcool/BetterSPICE" />
+  <published>2026-12-06T00:00:00Z</published>
+  <updated>2026-12-06T00:00:00Z</updated>
+  <category term="mcp-servers" label="MCP Servers" />
+  <category term="mcp" label="MCP" />
+  <content type="html">&lt;p&gt;Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 534&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/arwidcool/BetterSPICE"&gt;arwidcool/BetterSPICE on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
  <entry>
   <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/echoVic/risso</id>
@@ -136,21 +522,6 @@
 &lt;p&gt;&lt;a href="https://github.com/echoVic/risso"&gt;echoVic/risso on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
  <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/arwidcool/BetterSPICE</id>
-  <title>BetterSPICE</title>
-  <link rel="alternate" type="text/html" href="https://github.com/arwidcool/BetterSPICE" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="mcp-servers" label="MCP Servers" />
-  <category term="mcp" label="MCP" />
-  <content type="html">&lt;p&gt;Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 481&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/arwidcool/BetterSPICE"&gt;arwidcool/BetterSPICE on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
   <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/Derrors/iphone-control</id>
   <title>iphone-control</title>
   <link rel="alternate" type="text/html" href="https://github.com/Derrors/iphone-control" />
@@ -163,39 +534,9 @@
   <content type="html">&lt;p&gt;Let AI agents control real iPhones &amp;amp; iPads over USB or Wi-Fi (macOS &amp;amp; Linux). Single Rust binary, MCP server + live viewer — no Xcode, no jailbreak, no Apple ID on iOS 27+.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 425&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 468&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/Derrors/iphone-control"&gt;Derrors/iphone-control on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/andrewngcanton-gif/MCP-SuperAssistant-G</id>
-  <title>MCP-SuperAssistant-G</title>
-  <link rel="alternate" type="text/html" href="https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="mcp-servers" label="MCP Servers" />
-  <category term="mcp" label="MCP" />
-  <category term="gemini-google" label="Gemini / Google" />
-  <content type="html">&lt;p&gt;Turn Gemini Web &amp;amp; Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex &amp;amp; RTK support.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 409&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G"&gt;andrewngcanton-gif/MCP-SuperAssistant-G on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/Drums-Labs/drumsd</id>
-  <title>drumsd</title>
-  <link rel="alternate" type="text/html" href="https://github.com/Drums-Labs/drumsd" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="assistants-domain-agents" label="Assistants &amp; Domain Agents" />
-  <content type="html">&lt;p&gt;Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=assistants-domain-agents"&gt;Assistants &amp;amp; Domain Agents&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 358&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/Drums-Labs/drumsd"&gt;Drums-Labs/drumsd on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
  <entry>
   <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/cth9191/blender-to-web</id>
@@ -210,9 +551,38 @@
   <content type="html">&lt;p&gt;Two agent skills: build a detailed Blender model from a file of numbers with a team of agents, then take it to a live Three.js web page and keep the look.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 340&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 371&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/cth9191/blender-to-web"&gt;cth9191/blender-to-web on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/Drums-Labs/drumsd</id>
+  <title>drumsd</title>
+  <link rel="alternate" type="text/html" href="https://github.com/Drums-Labs/drumsd" />
+  <published>2026-12-06T00:00:00Z</published>
+  <updated>2026-12-06T00:00:00Z</updated>
+  <category term="assistants-domain-agents" label="Assistants &amp; Domain Agents" />
+  <content type="html">&lt;p&gt;Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=assistants-domain-agents"&gt;Assistants &amp;amp; Domain Agents&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 362&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/Drums-Labs/drumsd"&gt;Drums-Labs/drumsd on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/yungSNAT/reformed-agent</id>
+  <title>reformed-agent</title>
+  <link rel="alternate" type="text/html" href="https://github.com/yungSNAT/reformed-agent" />
+  <published>2026-12-06T00:00:00Z</published>
+  <updated>2026-12-06T00:00:00Z</updated>
+  <category term="coding-agents" label="Coding Agents" />
+  <category term="mcp" label="MCP" />
+  <content type="html">&lt;p&gt;Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 349&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/yungSNAT/reformed-agent"&gt;yungSNAT/reformed-agent on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
  <entry>
   <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/isaiahagi/roblox-ai</id>
@@ -227,7 +597,7 @@
   <content type="html">&lt;p&gt;A curated collection of Roblox UI references for Claude Code, Codex, and other AI coding assistants to study and use as design inspiration - over 12K References.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=plugins-themes-clients"&gt;Plugins, Themes &amp;amp; Clients&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 335&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 339&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/isaiahagi/roblox-ai"&gt;isaiahagi/roblox-ai on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -241,39 +611,9 @@
   <content type="html">&lt;p&gt;Neutrino Hub: one-click deploy AI apps on your own Windows, macOS or Linux computer. Coding agents, harnesses, chat bots and local models all integrated together. Install and use them from your phone or laptop anywhere.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 331&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 332&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/iffiX/neutrino"&gt;iffiX/neutrino on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/yungSNAT/reformed-agent</id>
-  <title>reformed-agent</title>
-  <link rel="alternate" type="text/html" href="https://github.com/yungSNAT/reformed-agent" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="coding-agents" label="Coding Agents" />
-  <category term="mcp" label="MCP" />
-  <content type="html">&lt;p&gt;Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 320&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/yungSNAT/reformed-agent"&gt;yungSNAT/reformed-agent on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/meka-im/google-trends-for-agent</id>
-  <title>google-trends-for-agent</title>
-  <link rel="alternate" type="text/html" href="https://github.com/meka-im/google-trends-for-agent" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="mcp-servers" label="MCP Servers" />
-  <category term="mcp" label="MCP" />
-  <content type="html">&lt;p&gt;Open-source (MIT) pytrends alternative for AI agents, CLI &amp;amp; MCP — calibrated daily search volume via 59 Google Ads anchors&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 311&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/meka-im/google-trends-for-agent"&gt;meka-im/google-trends-for-agent on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
  <entry>
   <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/StarKnightt/golden-line</id>
@@ -287,9 +627,24 @@
   <content type="html">&lt;p&gt;An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet Next.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=plugins-themes-clients"&gt;Plugins, Themes &amp;amp; Clients&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 308&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 328&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/StarKnightt/golden-line"&gt;StarKnightt/golden-line on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+ </entry>
+ <entry>
+  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/meka-im/google-trends-for-agent</id>
+  <title>google-trends-for-agent</title>
+  <link rel="alternate" type="text/html" href="https://github.com/meka-im/google-trends-for-agent" />
+  <published>2026-12-06T00:00:00Z</published>
+  <updated>2026-12-06T00:00:00Z</updated>
+  <category term="mcp-servers" label="MCP Servers" />
+  <category term="mcp" label="MCP" />
+  <content type="html">&lt;p&gt;Open-source (MIT) pytrends alternative for AI agents, CLI &amp;amp; MCP — calibrated daily search volume via 59 Google Ads anchors&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 327&lt;br&gt;
+&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/meka-im/google-trends-for-agent"&gt;meka-im/google-trends-for-agent on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
  <entry>
   <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/mromidev/claude-blender-skills</id>
@@ -303,7 +658,7 @@
   <content type="html">&lt;p&gt;Free Claude skills for realistic Blender animations: full workflows + the real scripts behind my YouTube videos&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 302&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 318&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/mromidev/claude-blender-skills"&gt;mromidev/claude-blender-skills on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -320,7 +675,7 @@
   <content type="html">&lt;p&gt;Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app for Windows, macOS and Linux, an HTTP API, and a 27-tool MCP server with skills for Claude Code.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 301&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 302&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/HamSanders/soundbox"&gt;HamSanders/soundbox on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -335,7 +690,7 @@
   <content type="html">&lt;p&gt;Retrieves an agent&amp;#x27;s stored turns with BM25 and makes no model calls on the retrieval path, so memory costs no API key and no cold start. Two harness-level ideas are worth copying even if you never install it: character bigrams give CJK retrieval without a segmentation model, and the index and the query are tokenized differently (the index keeps words and bigrams, the query drops question words an&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=context-memory-rag"&gt;Context, Memory &amp;amp; RAG&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 188&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 192&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/SparkofSpike/Brain4Agent"&gt;SparkofSpike/Brain4Agent on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -351,7 +706,7 @@
   <content type="html">&lt;p&gt;Multiplayer software factory for Claude Code: run several agents on several Claude accounts from a phone or desktop browser, and when an account runs low the agent moves to another and carries on in the same conversation.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 85&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 86&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/loopyard/loopyard"&gt;loopyard/loopyard on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -369,7 +724,7 @@
   <content type="html">&lt;p&gt;Agent skills that run several Gemini CLI, Claude Code and Codex chats on one repo at once: a git worktree per chat, a shared test queue, a pull request each, review by a different model and a one-at-a-time merge queue. Also lets Claude Code chats send helper and review work to Gemini CLI&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=orchestrators-multi-agent"&gt;Orchestrators &amp;amp; Multi-Agent&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 25&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 27&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/mestrecs/skills"&gt;mestrecs/skills on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -474,358 +829,5 @@
 &lt;strong&gt;Stars:&lt;/strong&gt; 0&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/waterdolphinkiller/slimepulse"&gt;waterdolphinkiller/slimepulse on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp</id>
-  <title>theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp</title>
-  <link rel="alternate" type="text/html" href="https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="agent-skills" label="Agent Skills" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="mcp" label="MCP" />
-  <content type="html">&lt;p&gt;MIT zero-key MCP server for live CISA Known Exploited Vulnerabilities and NIST NVD CVE triage (hosted docs)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 0&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp"&gt;theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/sprites-ai/ads-mcp-servers</id>
-  <title>Sprites</title>
-  <link rel="alternate" type="text/html" href="https://github.com/sprites-ai/ads-mcp-servers" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="plugins-themes-clients" label="Plugins, Themes &amp; Clients" />
-  <category term="claude-code" label="Claude Code" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="mcp" label="MCP" />
-  <category term="codex-openai" label="Codex / OpenAI" />
-  <category term="gemini-google" label="Gemini / Google" />
-  <category term="cursor" label="Cursor" />
-  <content type="html">&lt;p&gt;AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, through Sprites&amp;#x27; hosted MCP server (OAuth sign-in). It audits accounts, finds wasted spend and proposes changes as approval cards that only run after you approve. Needs a Sprites account; paid plans with a 7-day trial. Install: gemini extensions install https://github.com/sprites-ai/ads-mcp-servers&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=plugins-themes-clients"&gt;Plugins, Themes &amp;amp; Clients&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 0&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/sprites-ai/ads-mcp-servers"&gt;sprites-ai/ads-mcp-servers on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/shisan12323/giky-api-visual-planner</id>
-  <title>Giky API Visual Planner</title>
-  <link rel="alternate" type="text/html" href="https://github.com/shisan12323/giky-api-visual-planner" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="agent-skills" label="Agent Skills" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="mcp" label="MCP" />
-  <category term="gemini-google" label="Gemini / Google" />
-  <content type="html">&lt;p&gt;Creative planning skills that turn briefs into crop notes, storyboards or video shot plans and public-catalog cost estimates for approval. Actual media generation uses hosted authentication and prepaid credits. The public repository has no declared redistribution license. _Disclosure: submitted by a Giky API maintainer._&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 0&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/shisan12323/giky-api-visual-planner"&gt;shisan12323/giky-api-visual-planner on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/seankwon816/givagent-mcp</id>
-  <title>seankwon816/givagent-mcp</title>
-  <link rel="alternate" type="text/html" href="https://github.com/seankwon816/givagent-mcp" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="agent-skills" label="Agent Skills" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="mcp" label="MCP" />
-  <content type="html">&lt;p&gt;Source for givagent&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 0&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/seankwon816/givagent-mcp"&gt;seankwon816/givagent-mcp on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/a47968207-hash/idea-landscape</id>
-  <title>Idea Landscape</title>
-  <link rel="alternate" type="text/html" href="https://github.com/a47968207-hash/idea-landscape" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="agent-skills" label="Agent Skills" />
-  <category term="claude-code" label="Claude Code" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="opencode" label="opencode" />
-  <category term="codex-openai" label="Codex / OpenAI" />
-  <category term="gemini-google" label="Gemini / Google" />
-  <category term="cursor" label="Cursor" />
-  <content type="html">&lt;p&gt;MIT-licensed prior-art discovery, industry landscape research, and build-vs-buy decision Agent Skill (Python 3.8+ stdlib core, zero pip dependencies) for Claude Code, Codex, Cursor, Antigravity, and OpenCode—unbundling core goals from outdated buzzwords with YYYY-MM timestamps, pruning primary docs locally (clean_fetch.py), extracting verified UI demo screenshots, running optional isolated @openai&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=opencode"&gt;opencode&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 0&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/a47968207-hash/idea-landscape"&gt;a47968207-hash/idea-landscape on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/Tivrin/tivrin-claude-cursor-skills</id>
-  <title>tivrin/tivrin-claude-cursor-skills</title>
-  <link rel="alternate" type="text/html" href="https://github.com/Tivrin/tivrin-claude-cursor-skills" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="agent-skills" label="Agent Skills" />
-  <category term="claude-code" label="Claude Code" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="mcp" label="MCP" />
-  <category term="codex-openai" label="Codex / OpenAI" />
-  <category term="github-copilot" label="GitHub Copilot" />
-  <category term="cursor" label="Cursor" />
-  <category term="cline-roo" label="Cline / Roo" />
-  <content type="html">&lt;p&gt;Source for tivrin-job-search&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=github-copilot"&gt;GitHub Copilot&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cline-roo"&gt;Cline / Roo&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 0&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/Tivrin/tivrin-claude-cursor-skills"&gt;Tivrin/tivrin-claude-cursor-skills on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/CraftCamp1/mcp-config-guard</id>
-  <title>craftcamp1/mcp-config-guard</title>
-  <link rel="alternate" type="text/html" href="https://github.com/CraftCamp1/mcp-config-guard" />
-  <published>2026-12-06T00:00:00Z</published>
-  <updated>2026-12-06T00:00:00Z</updated>
-  <category term="agent-skills" label="Agent Skills" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="mcp" label="MCP" />
-  <category term="cursor" label="Cursor" />
-  <content type="html">&lt;p&gt;Source for mcp-config-guard&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 0&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/06/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/CraftCamp1/mcp-config-guard"&gt;CraftCamp1/mcp-config-guard on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/outsourc-e/hermes-workspace</id>
-  <title>hermes-workspace</title>
-  <link rel="alternate" type="text/html" href="https://github.com/outsourc-e/hermes-workspace" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="orchestrators-multi-agent" label="Orchestrators &amp; Multi-Agent" />
-  <content type="html">&lt;p&gt;Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector. Free and MIT. From the maker of Aurora: https://getaurora.app&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=orchestrators-multi-agent"&gt;Orchestrators &amp;amp; Multi-Agent&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 6,873&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/outsourc-e/hermes-workspace"&gt;outsourc-e/hermes-workspace on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/Minglink/dsh-infinite-gen-5</id>
-  <title>dsh-infinite-gen-5</title>
-  <link rel="alternate" type="text/html" href="https://github.com/Minglink/dsh-infinite-gen-5" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="mcp-servers" label="MCP Servers" />
-  <category term="claude-code" label="Claude Code" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="mcp" label="MCP" />
-  <category term="codex-openai" label="Codex / OpenAI" />
-  <category term="gemini-google" label="Gemini / Google" />
-  <content type="html">&lt;p&gt;无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench &amp;amp; MCP Server for DeepSeek Harness, Claude Code, Antigravity &amp;amp; Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 4,860&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/Minglink/dsh-infinite-gen-5"&gt;Minglink/dsh-infinite-gen-5 on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/rinbayconra1977/mit-institute-free-ai-api</id>
-  <title>mit-institute-free-ai-api</title>
-  <link rel="alternate" type="text/html" href="https://github.com/rinbayconra1977/mit-institute-free-ai-api" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="plugins-themes-clients" label="Plugins, Themes &amp; Clients" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="codex-openai" label="Codex / OpenAI" />
-  <content type="html">&lt;p&gt;Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=plugins-themes-clients"&gt;Plugins, Themes &amp;amp; Clients&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 1,396&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/rinbayconra1977/mit-institute-free-ai-api"&gt;rinbayconra1977/mit-institute-free-ai-api on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/Primordial-Order/Tianshu-harness</id>
-  <title>Tianshu-harness</title>
-  <link rel="alternate" type="text/html" href="https://github.com/Primordial-Order/Tianshu-harness" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="coding-agents" label="Coding Agents" />
-  <content type="html">&lt;p&gt;天枢harness是一个的终端编程智能体，它要回答的核心问题是：模型何以稳定地交付——目标不漂移、完成有证据、验证有闭环，不说&amp;quot;应该修好了&amp;quot;。为此它在模型与真实世界之间建立一层认知执行环境（CVM），把目标、状态、证据、资源、权限与终止条件从对话历史中外部化，由运行时持续管理。同时对deepseek v4极度优化。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 1,384&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/Primordial-Order/Tianshu-harness"&gt;Primordial-Order/Tianshu-harness on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/okimesem1983/blender-ai-mcp-addon</id>
-  <title>blender-ai-mcp-addon</title>
-  <link rel="alternate" type="text/html" href="https://github.com/okimesem1983/blender-ai-mcp-addon" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="mcp-servers" label="MCP Servers" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="opencode" label="opencode" />
-  <category term="mcp" label="MCP" />
-  <category term="codex-openai" label="Codex / OpenAI" />
-  <category term="gemini-google" label="Gemini / Google" />
-  <category term="github-copilot" label="GitHub Copilot" />
-  <category term="local-ollama" label="Local / Ollama" />
-  <content type="html">&lt;p&gt;AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=opencode"&gt;opencode&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=github-copilot"&gt;GitHub Copilot&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=local-ollama"&gt;Local / Ollama&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 1,369&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/okimesem1983/blender-ai-mcp-addon"&gt;okimesem1983/blender-ai-mcp-addon on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/openartifactsai/open-artifacts</id>
-  <title>baoyu-design</title>
-  <link rel="alternate" type="text/html" href="https://github.com/openartifactsai/open-artifacts" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="agent-skills" label="Agent Skills" />
-  <category term="claude-code" label="Claude Code" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="codex-openai" label="Codex / OpenAI" />
-  <category term="cursor" label="Cursor" />
-  <content type="html">&lt;p&gt;(67 ⭐) - Run Claude Design locally as an Agent Skill&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 1,043&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/openartifactsai/open-artifacts"&gt;openartifactsai/open-artifacts on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/Aaryan1524/Visualize</id>
-  <title>Visualize</title>
-  <link rel="alternate" type="text/html" href="https://github.com/Aaryan1524/Visualize" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="agent-skills" label="Agent Skills" />
-  <category term="claude-code" label="Claude Code" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="codex-openai" label="Codex / OpenAI" />
-  <content type="html">&lt;p&gt;An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 990&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/Aaryan1524/Visualize"&gt;Aaryan1524/Visualize on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/ShinMegamiBoson/lookatmyquant</id>
-  <title>lookatmyquant</title>
-  <link rel="alternate" type="text/html" href="https://github.com/ShinMegamiBoson/lookatmyquant" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="sandbox-security-governance" label="Sandbox, Security &amp; Governance" />
-  <content type="html">&lt;p&gt;Quantization compiler and Apple Silicon (MLX/Swift) + NVIDIA CUDA runtimes for trellis-quantized LLMs, flash-split mobile models, Turbo4 speculative decoding, and local Sentinel monitors&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=sandbox-security-governance"&gt;Sandbox, Security &amp;amp; Governance&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 793&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/ShinMegamiBoson/lookatmyquant"&gt;ShinMegamiBoson/lookatmyquant on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/weavon/weavon</id>
-  <title>weavon</title>
-  <link rel="alternate" type="text/html" href="https://github.com/weavon/weavon" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="context-memory-rag" label="Context, Memory &amp; RAG" />
-  <content type="html">&lt;p&gt;Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=context-memory-rag"&gt;Context, Memory &amp;amp; RAG&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 752&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/weavon/weavon"&gt;weavon/weavon on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/sarvarbekabdupattoyev/dictator-win</id>
-  <title>dictator-win</title>
-  <link rel="alternate" type="text/html" href="https://github.com/sarvarbekabdupattoyev/dictator-win" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="assistants-domain-agents" label="Assistants &amp; Domain Agents" />
-  <content type="html">&lt;p&gt;Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=assistants-domain-agents"&gt;Assistants &amp;amp; Domain Agents&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 751&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/sarvarbekabdupattoyev/dictator-win"&gt;sarvarbekabdupattoyev/dictator-win on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/antigem/antigem</id>
-  <title>antigem</title>
-  <link rel="alternate" type="text/html" href="https://github.com/antigem/antigem" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="plugins-themes-clients" label="Plugins, Themes &amp; Clients" />
-  <category term="claude-code" label="Claude Code" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="opencode" label="opencode" />
-  <category term="codex-openai" label="Codex / OpenAI" />
-  <category term="gemini-google" label="Gemini / Google" />
-  <content type="html">&lt;p&gt;A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding environment. Features an advanced code editor, integrated AI chat, built-in Git client, and full Termux terminal access for on-the-go development.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=plugins-themes-clients"&gt;Plugins, Themes &amp;amp; Clients&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=opencode"&gt;opencode&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 599&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/antigem/antigem"&gt;antigem/antigem on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/xuliang2024/wechat-notify-agent</id>
-  <title>wechat-notify-agent</title>
-  <link rel="alternate" type="text/html" href="https://github.com/xuliang2024/wechat-notify-agent" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="assistants-domain-agents" label="Assistants &amp; Domain Agents" />
-  <category term="claude-code" label="Claude Code" />
-  <category term="claude-anthropic" label="Claude / Anthropic" />
-  <category term="cursor" label="Cursor" />
-  <content type="html">&lt;p&gt;企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification &amp;amp; push gateway&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=assistants-domain-agents"&gt;Assistants &amp;amp; Domain Agents&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 507&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/xuliang2024/wechat-notify-agent"&gt;xuliang2024/wechat-notify-agent on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/Donglai-Wang/scholar-board</id>
-  <title>scholar-board</title>
-  <link rel="alternate" type="text/html" href="https://github.com/Donglai-Wang/scholar-board" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="assistants-domain-agents" label="Assistants &amp; Domain Agents" />
-  <category term="github-copilot" label="GitHub Copilot" />
-  <content type="html">&lt;p&gt;懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows &amp;amp; macOS)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=assistants-domain-agents"&gt;Assistants &amp;amp; Domain Agents&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=github-copilot"&gt;GitHub Copilot&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 425&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/Donglai-Wang/scholar-board"&gt;Donglai-Wang/scholar-board on GitHub&lt;/a&gt;&lt;/p&gt;</content>
- </entry>
- <entry>
-  <id>tag:crazy54.github.io,2026:awesome-agentic-atlas/repos/sunwenzhe-git/atlas</id>
-  <title>atlas</title>
-  <link rel="alternate" type="text/html" href="https://github.com/sunwenzhe-git/atlas" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <category term="coding-agents" label="Coding Agents" />
-  <content type="html">&lt;p&gt;Project Harness: repository-level workflow &amp;amp; gate governance for AI-assisted coding (atlas-project-harness).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Targets:&lt;/strong&gt; —&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 410&lt;br&gt;
-&lt;strong&gt;Added:&lt;/strong&gt; 12/05/26&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/sunwenzhe-git/atlas"&gt;sunwenzhe-git/atlas on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
 </feed>

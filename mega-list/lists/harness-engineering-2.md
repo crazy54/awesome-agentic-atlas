@@ -4,7 +4,7 @@ How agent harnesses are built — primitives, papers and reference implementatio
 
 Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-553 entries · 306 distinct repos · 21 sections
+556 entries · 309 distinct repos · 21 sections
 
 [← back to the mega list](../README.md)
 
@@ -17,8 +17,14 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ## Production Infrastructure &amp; Operations
 
-<sub>Entries 25–25 of 25. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 23–25 of 25. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[Redesigning source control at Anthropic](https://www.anthropic.com/engineering/redesigning-source-control)** — Anthropic's October 13, 2026 account of agent-scale development breaking Git: merged changes went from ~2,500/day in May to 30,000+/day by September, CI performed ~25M checkouts daily, and the decentralized-clone model would have generated 600+ PB of daily traffic. Scion — a centralized, always-online VCS built by seven engineers in five months with server-side merges and blame, changeset-based st
+  <sub>website</sub>
+  <sub>`https://www.anthropic.com/engineering/redesigning-source-control`</sub>
+- **[Building an Agentic Harness That Outlasts the Model](https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model)** — Shopify's July 2026 account of the security-vulnerability hunting harness it runs across 80+ production applications (300+ verified findings, $50–$300 per full scan, $5–$50 for diff-based incremental rescans): files partitioned at 20–30% of the context window to leave room for tool use, and verifier agents on a *different* model that must prove exploitability with real integration tests before a f
+  <sub>website</sub>
+  <sub>`https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model`</sub>
 - **[System Optimizations for Cost-Efficient Agent Harnesses](https://arxiv.org/abs/2611.12122)** — November 2026 UC Berkeley systems paper that treats the harness as an optimization target *without forking it*: Agency interposes on unmodified Claude Code and Codex binaries via ptrace/cgroups, translating every LLM call, syscall, and file access into a shared format where hooks apply five harness-side optimizations — mechanical tool-output compaction (~14% token reduction), LightGBM-predicted co
   <sub>website</sub>
   <sub>`https://arxiv.org/abs/2611.12122`</sub>
@@ -32,13 +38,13 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.9k · MIT · source · pushed 2026-11-29 · Win?</sub>
   <sub>`git clone https://github.com/VoltAgent/awesome-ai-agent-papers.git`</sub>
 - **[RyanAlberts/best-of-Agent-Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses)** — A curated, ranked list of 124 agent harnesses, rescored weekly and published as machine-readable data with an MCP server. The most practical complement for discovering and comparing harnesses, and a rare example of a list built to be consumed by agents themselves
-  <sub>★ 1.7k · Python · CC-BY-SA-4.0 · npx · pushed 2026-12-05 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 1.7k · Python · CC-BY-SA-4.0 · npx · pushed 2026-12-06 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx skills add https://github.com/RyanAlberts/best-of-Agent-Harnesses/tree/main/skills/<name>`</sub>
 - **[bradAGI/awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents)** — Catalog of 80+ terminal-native AI coding agents (open-source and proprietary) plus the harnesses that orchestrate, sandbox, and extend them: session managers, parallel runners, autonomous loop infrastructure, and credential vaults. The most comprehensive reference for the CLI agent layer that most harness infrastructure is designed to host
   <sub>★ 1.5k · Python · source · pushed 2026-11-30 · macOS</sub>
   <sub>`git clone https://github.com/bradAGI/awesome-cli-coding-agents.git`</sub>
 - **[EvoMap/awesome-agent-evolution](https://github.com/EvoMap/awesome-agent-evolution)** — April 2026 curated list covering agent evolution, memory systems, multi-agent architectures, and self-improvement. Complements this list with a forward-looking lens on the next generation of agent capabilities — where harnesses must adapt to agents that modify their own scaffolding over time
-  <sub>★ 249 · JavaScript · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 250 · JavaScript · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/EvoMap/awesome-agent-evolution.git`</sub>
 - **[jiji262/awesome-harness-engineering](https://github.com/jiji262/awesome-harness-engineering)** — Focuses on platform delivery governance, IDP, GitOps, and AI-native engineering. Overlaps with this list on the platform engineering side; more Harness-the-company oriented
   <sub>★ 52 · source · pushed 2026-11-23 · Win? · WSL2? · Linux?</sub>
@@ -51,6 +57,6 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-06. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-07. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

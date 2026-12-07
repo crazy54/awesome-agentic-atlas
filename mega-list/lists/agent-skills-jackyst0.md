@@ -11,9 +11,9 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/obra/superpowers"><img src="https://opengraph.githubassets.com/1/obra/superpowers" width="260"></a> | <a href="https://github.com/anthropics/skills"><img src="https://opengraph.githubassets.com/1/anthropics/skills" width="260"></a> | <a href="https://github.com/addyosmani/agent-skills"><img src="https://addyosmani.com/assets/images/addys-agent-skills.jpg" width="260"></a> |
-| **[obra/superpowers](https://github.com/obra/superpowers)**<br>★ 333.6k | **[anthropics/skills](https://github.com/anthropics/skills)**<br>★ 205k | **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)**<br>★ 123k |
+| **[obra/superpowers](https://github.com/obra/superpowers)**<br>★ 334.2k | **[anthropics/skills](https://github.com/anthropics/skills)**<br>★ 205.3k | **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)**<br>★ 123.2k |
 | <a href="https://github.com/browser-use/browser-use"><img src="https://github.com/user-attachments/assets/135885e8-1141-4e10-b719-bf690ae7d260" width="260"></a> | <a href="https://github.com/career-ops-hq/career-ops"><img src="https://raw.githubusercontent.com/career-ops-hq/career-ops/main/docs/demo.gif" width="260"></a> | <a href="https://github.com/mvanhorn/last30days-skill"><img src="https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/media/pr-assets/last30days-ad.gif" width="260"></a> |
-| **[browser-use/browser-use](https://github.com/browser-use/browser-use)**<br>★ 122.9k | **[career-ops](https://github.com/career-ops-hq/career-ops)**<br>★ 86.7k | **[last30days](https://github.com/mvanhorn/last30days-skill)**<br>★ 81.3k |
+| **[browser-use/browser-use](https://github.com/browser-use/browser-use)**<br>★ 122.9k | **[career-ops](https://github.com/career-ops-hq/career-ops)**<br>★ 87k | **[last30days](https://github.com/mvanhorn/last30days-skill)**<br>★ 81.7k |
 
 ## Contents
 
@@ -29,22 +29,22 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
 ## Productivity
 
 - **[obra/superpowers](https://github.com/obra/superpowers)** — 324.3k ⭐ - Complete dev workflow (Debug/TDD/Code Review/Planning)
-  <sub>★ 333.6k · Shell · MIT · clone · pushed 2026-11-28</sub>
+  <sub>★ 334.2k · Shell · MIT · clone · pushed 2026-11-28</sub>
   <sub>`git clone https://github.com/obra/superpowers.git`</sub>
 - **[career-ops](https://github.com/career-ops-hq/career-ops)** — 84.3k ⭐ - Open-source AI job search agent for Claude Code, Codex and OpenCode: scans company career pages, scores each job posting 1-5 against your CV, tailors an ATS-friendly resume and tracks applications; you submit every application yourself. No telemetry; your CV goes only to the AI provider you choose. Website
-  <sub>★ 86.7k · JavaScript · MIT · npm · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 87k · JavaScript · MIT · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g @santifer/career-ops`</sub>
 - **[last30days](https://github.com/mvanhorn/last30days-skill)** — 72.7k ⭐ - Researches any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days, ranks results by real engagement (upvotes, likes, prediction-market odds), and writes one cited brief. Reddit, Hacker News, Polymarket and GitHub need no setup
-  <sub>★ 81.3k · Python · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 81.7k · Python · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add mvanhorn/last30days-skill -g`</sub>
 - **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** — 62.1k ⭐ - Marketing Skills (SEO/Copywriting/CRO/Ads)
-  <sub>★ 64.7k · JavaScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 64.9k · JavaScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add coreyhaines31/marketingskills`</sub>
 - **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** — 30.3k ⭐ - 20+ productivity tools with 8 expert Agents
   <sub>★ 31k · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add alirezarezvani/claude-skills`</sub>
 - **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** — 28.2k ⭐ - Persistent file-based planning with task plans, findings, progress tracking, and session recovery for long-running agent work
-  <sub>★ 28.4k · Shell · MIT · npx · pushed 2026-12-05 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 28.4k · Shell · MIT · npx · pushed 2026-12-06 · Win · WSL2 · macOS · Linux</sub>
   <sub>`npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g`</sub>
 - **[answer-me-with-html](https://github.com/QingYunA/answer-me-with-html)** — 6.6k ⭐ - Agent skill that writes the answer as a Markdown draft and renders one offline HTML page, using about 1/8 of the output tokens
   <sub>★ 6.9k · JavaScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -53,7 +53,7 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
   <sub>★ 2.3k · Python · MIT · npx · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add zhuyansen/new-term-radar`</sub>
 - **[claude-code-skill-factory](https://github.com/alirezarezvani/claude-code-skill-factory)** — 909 ⭐ - Skills factory for batch generation and deployment
-  <sub>★ 920 · Python · MIT · source · pushed 2025-11-12 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 921 · Python · MIT · source · pushed 2025-11-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/alirezarezvani/claude-code-skill-factory.git`</sub>
 - **[claude-code-workflows](https://github.com/shinpr/claude-code-workflows)** — 720 ⭐ - Production-grade dev workflows with quality checks
   <sub>★ 725 · JavaScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -65,22 +65,22 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
 ## Official Resources
 
 - **[anthropics/skills](https://github.com/anthropics/skills)** — 199.1k ⭐ - Official Anthropic Agent Skills repository
-  <sub>★ 205k · Python · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 205.3k · Python · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/anthropics/skills.git`</sub>
 - **[vercel-labs/skills](https://github.com/vercel-labs/skills)** — 40.5k ⭐ - Vercel official Skills CLI tool
-  <sub>★ 42.5k · TypeScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 42.7k · TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add vercel-labs/agent-skills`</sub>
 - **[GitHub Awesome Copilot](https://github.com/github/awesome-copilot)** — 41.5k ⭐ - Official Copilot resources collection
-  <sub>★ 41.9k · JavaScript · MIT · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 41.9k · JavaScript · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/github/awesome-copilot.git`</sub>
 - **[agentskills/agentskills](https://github.com/agentskills/agentskills)** — 27.5k ⭐ - Official Agent Skills specification and documentation repository
-  <sub>★ 27.9k · Python · Apache-2.0 · source · pushed 2026-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 28k · Python · Apache-2.0 · source · pushed 2026-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/agentskills/agentskills.git`</sub>
 - **[microsoft/skills](https://github.com/microsoft/skills)** — 3.2k ⭐ - Microsoft official 131 Azure SDK Skills
-  <sub>★ 3.3k · TypeScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3.3k · TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add microsoft/skills`</sub>
 - **[microsoft/azure-skills](https://github.com/microsoft/azure-skills)** — 1.7k ⭐ - Official Azure skills plugin with MCP server configurations and 20 curated Azure skills
-  <sub>★ 1.7k · JavaScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.7k · JavaScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/microsoft/azure-skills/tree/main/.github/plugins/azure-skills/skills -a github-copilot -g -y`</sub>
 - **[sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin)** — 0 ⭐ - Official Sendbird plugin with Agent Skills for adding Sendbird Chat, UIKit and Calls to iOS, Android, React and React Native apps, in Claude Code and Codex
   <sub>★ 20 · Shell · Apache-2.0 · source · pushed 2026-12-02</sub>
@@ -125,13 +125,13 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
 ## Development Tools
 
 - **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** — 119.8k ⭐ - Production-grade engineering skills and slash-command workflows for AI coding agents
-  <sub>★ 123k · JavaScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 123.2k · JavaScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add addyosmani/agent-skills # install all 26 skills`</sub>
 - **[browser-use/browser-use](https://github.com/browser-use/browser-use)** — 121.8k ⭐ - Browser automation Skill
-  <sub>★ 122.9k · Python · MIT · uv · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 122.9k · Python · MIT · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install browser-use==1.0.11`</sub>
 - **[vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)** — 34.8k ⭐ - Vercel React/Web design best practices Skills
-  <sub>★ 35.5k · JavaScript · npx · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 35.6k · JavaScript · npx · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add vercel-labs/agent-skills`</sub>
 - **[trailofbits/skills](https://github.com/trailofbits/skills)** — 8.4k ⭐ - Trail of Bits security research and audit Skills
   <sub>★ 8.7k · Python · CC-BY-SA-4.0 · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -155,7 +155,7 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
   <sub>★ 3.2k · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add supabase/agent-skills`</sub>
 - **[claude-code-skills](https://github.com/daymade/claude-code-skills)** — 1.5k ⭐ - Professional Skills marketplace
-  <sub>★ 1.6k · Python · MIT · npx · pushed 2026-12-06 · macOS</sub>
+  <sub>★ 1.6k · Python · MIT · npx · pushed 2026-12-07 · macOS</sub>
   <sub>`npx skills add`</sub>
 - **[skill-codex](https://github.com/skills-directory/skill-codex)** — 1.5k ⭐ - Delegate tasks to Codex Skill
   <sub>★ 1.5k · MIT · source · pushed 2026-10-21</sub>
@@ -170,31 +170,31 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
   <sub>Vue · MIT · in-repo · pushed 2026-11-27</sub>
   <sub>`git clone https://github.com/Simon-He95/markstream-vue.git && cd markstream-vue/.agents/skills/markstream-install`</sub>
 - **[code-review](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/code-review)** — 670 ⭐ - Smart code review example Skill
-  <sub>JavaScript · CC0-1.0 · in-repo · pushed 2026-12-03</sub>
+  <sub>JavaScript · CC0-1.0 · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/JackyST0/awesome-agent-skills.git && cd awesome-agent-skills/examples/code-review`</sub>
 - **[git-commit](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/git-commit)** — 670 ⭐ - Git commit message generator Skill
-  <sub>JavaScript · CC0-1.0 · in-repo · pushed 2026-12-03</sub>
+  <sub>JavaScript · CC0-1.0 · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/JackyST0/awesome-agent-skills.git && cd awesome-agent-skills/examples/git-commit`</sub>
 - **[unit-test-generator](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/unit-test-generator)** — 670 ⭐ - Unit test auto-generator Skill
-  <sub>JavaScript · CC0-1.0 · in-repo · pushed 2026-12-03</sub>
+  <sub>JavaScript · CC0-1.0 · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/JackyST0/awesome-agent-skills.git && cd awesome-agent-skills/examples/unit-test-generator`</sub>
 - **[api-doc-generator](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/api-doc-generator)** — 670 ⭐ - API documentation generator Skill
-  <sub>JavaScript · CC0-1.0 · in-repo · pushed 2026-12-03</sub>
+  <sub>JavaScript · CC0-1.0 · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/JackyST0/awesome-agent-skills.git && cd awesome-agent-skills/examples/api-doc-generator`</sub>
 - **[debug-helper](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/debug-helper)** — 670 ⭐ - Code debugging assistant Skill
-  <sub>JavaScript · CC0-1.0 · in-repo · pushed 2026-12-03</sub>
+  <sub>JavaScript · CC0-1.0 · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/JackyST0/awesome-agent-skills.git && cd awesome-agent-skills/examples/debug-helper`</sub>
 - **[reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything)** — 474.4k ⭐ - Inspect shipped binaries and JavaScript/Electron apps using REA CLI/MCP evidence; deep native analysis needs separately installed Hopper, Ghidra, or IDA
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-06</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/morluto/rea.git && cd rea/.agents/skills/reverse-engineer-anything`</sub>
 
 ## Skills Collections
 
 - **[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)** — 80.1k ⭐ - Claude Skills collection by Composio
-  <sub>★ 81.1k · Python · npx · pushed 2026-09-18 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 81.2k · Python · npx · pushed 2026-09-18 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add chrome-relay`</sub>
 - **[awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** — 58.6k ⭐ - Claude Code skills/hooks/plugins collection
-  <sub>★ 59.5k · Python · source · pushed 2026-12-06 · macOS</sub>
+  <sub>★ 59.5k · Python · source · pushed 2026-12-07 · macOS</sub>
   <sub>`git clone https://github.com/hesreallyhim/awesome-claude-code.git`</sub>
 - **[awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules)** — 41.2k ⭐ - The most comprehensive Cursor Rules collection
   <sub>★ 41.2k · JavaScript · CC0-1.0 · source · pushed 2026-05-30 · Win · WSL2? · macOS · Linux</sub>
@@ -203,7 +203,7 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
   <sub>★ 10.8k · TypeScript · npx · pushed 2026-01-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx openskills install anthropics/skills`</sub>
 - **[heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills)** — 6.4k ⭐ - Community-curated Agent Skills directory focused on real-world skills used by engineering teams
-  <sub>★ 6.5k · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 6.5k · TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills find [query] # Search for related skills`</sub>
 - **[best-skills](https://github.com/xstongxue/best-skills)** — 3.2k ⭐ - High-quality Skills collection for paper writing, dev workflow, and content creation
   <sub>★ 3.3k · Python · Apache-2.0 · source · pushed 2026-11-22 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -218,7 +218,7 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
   <sub>★ 1.6k · TypeScript · Apache-2.0 · npm · pushed 2026-06-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g skillkit # npm`</sub>
 - **[oh-my-agent](https://github.com/first-fluke/oh-my-agent)** — 1.5k ⭐ - 33 skills and 21 workflows kept in one .agents/skills folder and symlinked per skill into Claude Code, Codex, Cursor and other runtimes; oma link --dry-run previews what it will write
-  <sub>★ 1.5k · TypeScript · MIT · psh · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 1.5k · TypeScript · MIT · psh · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/first-fluke/oh-my-agent/main/cli/install.ps1 | iex`</sub>
 - **[youtube-skills](https://github.com/ZeroPointRepo/youtube-skills)** — 1.2k ⭐ - YouTube transcript, video search, channel and playlist skills for Claude Code, OpenClaw, Hermes Agent, and other agent runtimes
   <sub>★ 1.3k · MIT · npx · pushed 2026-11-03 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -226,17 +226,17 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
 - **[claude-skills-collection](https://github.com/abubakarsiddik31/claude-skills-collection)** — 1.1k ⭐ - Curated official and community Skills
   <sub>★ 1.1k · npx · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add https://github.com/anthropics/skills --list`</sub>
-- **[laolaoshiren/claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh)** — 927 ⭐ - Curated Claude Code skills collection for Chinese developers, with 438+ curated skills and 20 original skills
-  <sub>★ 934 · Python · MIT · npx · pushed 2026-12-01 · WSL2 · macOS? · Linux</sub>
-  <sub>`npx skills add laolaoshiren/claude-code-skills-zh --skill skill-translator`</sub>
 - **[nexscope-ai/Amazon-Skills](https://github.com/nexscope-ai/Amazon-Skills)** — 886 ⭐ - Free Amazon seller skills for keyword research, competitor analysis, listing audits, and more
-  <sub>★ 934 · Python · MIT · npx · pushed 2026-11-11 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 937 · Python · MIT · npx · pushed 2026-11-11 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add nexscope-ai/Amazon-Skills -g`</sub>
+- **[laolaoshiren/claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh)** — 927 ⭐ - Curated Claude Code skills collection for Chinese developers, with 438+ curated skills and 20 original skills
+  <sub>★ 935 · Python · MIT · npx · pushed 2026-12-07 · WSL2 · macOS? · Linux</sub>
+  <sub>`npx skills add laolaoshiren/claude-code-skills-zh --skill skill-translator`</sub>
 - **[simonw/claude-skills](https://github.com/simonw/claude-skills)** — 932 ⭐ - Claude Skills documentation by Simon Willison
   <sub>★ 931 · source · pushed 2025-12-12</sub>
   <sub>`git clone https://github.com/simonw/claude-skills.git`</sub>
 - **[sno-station-skills](https://github.com/sno-ai/sno-station-skills)** — 871 ⭐ - Skills for Claude Code and Codex: cross-vendor peer review, handoff when one agent hits its usage limit, delegation and reporting
-  <sub>★ 876 · Shell · Apache-2.0 · script · pushed 2026-12-05 · WSL2 · macOS · Linux</sub>
+  <sub>★ 876 · Shell · Apache-2.0 · script · pushed 2026-12-06 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://sno.ai/install | sh`</sub>
 
 ## Data Processing
@@ -245,13 +245,13 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
   <sub>★ 18.5k · Python · MIT · source · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git`</sub>
 - **[kordoc](https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc)** — 3.1k ⭐ - Korean document (HWP/HWPX/PDF) to Markdown conversion, form filling, and HWPX generation Skill
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-06</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/chrisryugj/kordoc.git && cd kordoc/plugins/kordoc/skills/kordoc`</sub>
 - **[jiangshan-atlas](https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas)** — 8.9k ⭐ - Interactive Chinese historical atlas Skill for locating ancient places, classical poems, and figure trajectories
-  <sub>JavaScript · GPL-3.0 · in-repo · pushed 2026-12-06</sub>
+  <sub>JavaScript · GPL-3.0 · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/DeanChensj/jiangshan-map.git && cd jiangshan-map/skills/jiangshan-atlas`</sub>
 - **[ava](https://github.com/antvis/AVA/tree/ai/skills/ava)** — 1.7k ⭐ - Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-04</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/antvis/AVA.git && cd AVA/skills/ava`</sub>
 
 ## DevOps
@@ -305,6 +305,6 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
 
 ---
 
-Snapshot 2026-12-06. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-07. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
