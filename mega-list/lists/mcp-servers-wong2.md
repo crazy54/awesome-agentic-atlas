@@ -11,9 +11,9 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/zed-industries/zed"><img src="https://opengraph.githubassets.com/1/zed-industries/zed" width="260"></a> | <a href="https://github.com/upstash/context7"><img src="https://raw.githubusercontent.com/upstash/context7/master/public/cover.png?raw=true" width="260"></a> | <a href="https://github.com/microsoft/playwright-mcp"><img src="https://opengraph.githubassets.com/1/microsoft/playwright-mcp" width="260"></a> |
-| **[Zed](https://github.com/zed-industries/zed)**<br>★ 96.5k | **[Context 7](https://github.com/upstash/context7)**<br>★ 66k | **[Playwright](https://github.com/microsoft/playwright-mcp)**<br>★ 40.6k |
+| **[Zed](https://github.com/zed-industries/zed)**<br>★ 96.5k | **[Context 7](https://github.com/upstash/context7)**<br>★ 66.1k | **[Playwright](https://github.com/microsoft/playwright-mcp)**<br>★ 40.7k |
 | <a href="https://github.com/continuedev/continue"><img src="https://raw.githubusercontent.com/continuedev/continue/main/media/github-readme.png" width="260"></a> | <a href="https://github.com/github/github-mcp-server"><img src="https://opengraph.githubassets.com/1/github/github-mcp-server" width="260"></a> | <a href="https://github.com/ScrapeGraphAI/Scrapegraph-ai"><img src="https://raw.githubusercontent.com/ScrapeGraphAI/Scrapegraph-ai/main/docs/assets/nodemaven-banner.png" width="260"></a> |
-| **[Continue](https://github.com/continuedev/continue)**<br>★ 36.6k | **[GitHub](https://github.com/github/github-mcp-server)**<br>★ 35k | **[ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai)**<br>★ 33.1k |
+| **[Continue](https://github.com/continuedev/continue)**<br>★ 36.6k | **[GitHub](https://github.com/github/github-mcp-server)**<br>★ 35.1k | **[ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai)**<br>★ 33.1k |
 
 ## Contents
 
@@ -26,16 +26,16 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
 ## Clients
 
 - **[Zed](https://github.com/zed-industries/zed)** — multiplayer code editor from the creators of atom
-  <sub>★ 96.5k · Rust · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 96.5k · Rust · source · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/zed-industries/zed.git`</sub>
 - **[Continue](https://github.com/continuedev/continue)** — vscode auto complete and chat tool (full feature support)
-  <sub>★ 36.6k · TypeScript · Apache-2.0 · source · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 36.6k · TypeScript · Apache-2.0 · source · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/continuedev/continue.git`</sub>
 - **[gpt-computer-assistant](https://github.com/Upsonic/Upsonic)** — dockerized mcp client with Anthropic, OpenAI and Langchain
   <sub>★ 8k · Python · MIT · source · pushed 2026-06-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Upsonic/gpt-computer-assistant.git`</sub>
 - **[genkit](https://github.com/genkit-ai/genkit)** — agent and data transformation framework
-  <sub>★ 6.7k · TypeScript · Apache-2.0 · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6.7k · TypeScript · Apache-2.0 · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g genkit-cli`</sub>
 - **[mcphub.nvim](https://github.com/ravitemer/mcphub.nvim)** — A Neovim plugin that provides a UI and api to interact with MCP servers
   <sub>★ 1.8k · Lua · MIT · source · pushed 2026-01-18</sub>
@@ -77,25 +77,25 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
 ## Official Servers
 
 - **[Context 7](https://github.com/upstash/context7)** — Context7 MCP - Up-to-date Docs For Any Cursor Prompt
-  <sub>★ 66k · TypeScript · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 66.1k · TypeScript · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/upstash/context7-mcp.git`</sub>
 - **[Playwright](https://github.com/microsoft/playwright-mcp)** — Playwright MCP server
-  <sub>★ 40.6k · TypeScript · Apache-2.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 40.7k · TypeScript · Apache-2.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @playwright/mcp@latest --config path/to/config.json`</sub>
 - **[GitHub](https://github.com/github/github-mcp-server)** — GitHub's official MCP Server
-  <sub>★ 35k · Go · MIT · source · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 35.1k · Go · MIT · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/github/github-mcp-server.git`</sub>
 - **[Apify](https://github.com/apify/apify-mcp-server)** — Actors MCP Server: Use 3,000+ pre-built cloud tools to extract data from websites, e-commerce, social media, search engines, maps, and more
-  <sub>★ 19.6k · TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 19.8k · TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @apify/actors-mcp-server --tools actors,docs,apify/web-search,apify/web-fetch`</sub>
 - **[MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox)** — Open source MCP server specializing in easy, fast, and secure tools for Databases
-  <sub>★ 17.1k · Go · Apache-2.0 · npx · pushed 2026-12-07 · macOS</sub>
+  <sub>★ 17.2k · Go · Apache-2.0 · npx · pushed 2026-12-08 · macOS</sub>
   <sub>`npx @toolbox-sdk/server --config tools.yaml`</sub>
 - **[Firecrawl](https://github.com/firecrawl/firecrawl-mcp-server)** — Extract web data with Firecrawl
-  <sub>★ 8k · JavaScript · MIT · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 8k · JavaScript · MIT · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g firecrawl-mcp`</sub>
 - **[21st.dev Magic](https://github.com/21st-dev/magic-mcp)** — Create crafted UI components inspired by the best 21st.dev design engineers
-  <sub>★ 6.9k · TypeScript · ISC · npx · pushed 2026-09-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6.9k · TypeScript · ISC · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @21st-dev/magic@latest API_KEY="..."`</sub>
 - **[Exa](https://github.com/exa-labs/exa-mcp-server)** — Search Engine made for AIs by Exa
   <sub>★ 5.3k · TypeScript · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -110,7 +110,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 4.4k · TypeScript · MIT · npm · pushed 2026-08-27 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @antv/mcp-server-chart`</sub>
 - **[Grafana](https://github.com/grafana/mcp-grafana)** — Search dashboards, investigate incidents and query datasources in your Grafana instance
-  <sub>★ 3.7k · Go · Apache-2.0 · uv · pushed 2026-12-07 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 3.7k · Go · Apache-2.0 · uv · pushed 2026-12-08 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`uvx mcp-grafana`</sub>
 - **[Browserbase](https://github.com/browserbase/mcp-server-browserbase)** — Automate browser interactions in the cloud (e.g. web navigation, data extraction, form filling, and more)
   <sub>★ 3.4k · TypeScript · Apache-2.0 · clone · pushed 2026-07-20 · WSL2 · Linux · Docker</sub>
@@ -119,7 +119,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 3k · TypeScript · Apache-2.0 · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/supabase-community/supabase-mcp.git`</sub>
 - **[Bright Data](https://github.com/brightdata/brightdata-mcp)** — Discover, extract, and interact with the web - one interface powering automated access across the public internet
-  <sub>★ 2.8k · JavaScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.8k · JavaScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @brightdata/mcp`</sub>
 - **[Perplexity](https://github.com/perplexityai/modelcontextprotocol)** — An MCP server that connects to Perplexity's Sonar API, enabling real-time web-wide research in conversational AI
   <sub>★ 2.7k · TypeScript · MIT · docker · pushed 2026-12-05 · WSL2 · Linux · Docker</sub>
@@ -131,7 +131,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 2.3k · Python · MIT · clone · pushed 2025-06-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/financial-datasets/mcp-server`</sub>
 - **[Stripe](https://github.com/stripe/ai)** — Interact with Stripe API
-  <sub>★ 2.1k · JavaScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.1k · JavaScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://docs.stripe.com`</sub>
 - **[Azure DevOps](https://github.com/microsoft/azure-devops-mcp)** — The MCP server for Azure DevOps, bringing the power of Azure DevOps directly to your agents
   <sub>★ 2.1k · TypeScript · MIT · source · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -146,10 +146,10 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 1.2k · TypeScript · MIT · source · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ref-tools/ref-tools-mcp.git`</sub>
 - **[Neo4j](https://github.com/neo4j-contrib/mcp-neo4j/)** — Neo4j graph database server (schema + read/write-cypher) and separate graph database backed memory
-  <sub>★ 995 · Python · MIT · source · pushed 2026-09-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 997 · Python · MIT · source · pushed 2026-09-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/neo4j-contrib/mcp-neo4j/.git`</sub>
 - **[Sentry](https://github.com/getsentry/toolkit)** — Official MCP server for Sentry
-  <sub>★ 990 · TypeScript · psh · pushed 2026-12-07 · Win</sub>
+  <sub>★ 989 · TypeScript · psh · pushed 2026-12-08 · Win</sub>
   <sub>`irm https://cli.sentry.dev/install.ps1 | iex`</sub>
 - **[Octocode](https://github.com/bgauryy/octocode)** — Leading AI-powered code assistant for advanced research, analysis and discovery across GitHub Repositories in large ecosystems
   <sub>★ 979 · Rust · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -158,25 +158,25 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 962 · JavaScript · Apache-2.0 · source · pushed 2026-01-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/JetBrains/mcp-jetbrains.git`</sub>
 - **[ClickHouse](https://github.com/ClickHouse/mcp-clickhouse)** — Query your ClickHouse database server
-  <sub>★ 922 · Python · Apache-2.0 · pip · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 923 · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install 'mcp-clickhouse[chdb]'`</sub>
 - **[LINE Official Account](https://github.com/line/line-bot-mcp-server)** — Integrates the LINE Messaging API to connect an AI Agent to the LINE Official Account
-  <sub>★ 810 · TypeScript · Apache-2.0 · clone · pushed 2026-11-29 · WSL2 · Linux · Docker</sub>
+  <sub>★ 812 · TypeScript · Apache-2.0 · clone · pushed 2026-11-29 · WSL2 · Linux · Docker</sub>
   <sub>`git clone git@github.com:line/line-bot-mcp-server.git`</sub>
 - **[Hyperbrowser](https://github.com/hyperbrowserai/mcp)** — Hyperbrowser is the next-generation platform empowering AI agents and enabling effortless, scalable browser automation
-  <sub>★ 795 · TypeScript · MIT · npx · pushed 2025-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 793 · TypeScript · MIT · npx · pushed 2025-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx hyperbrowser-mcp <YOUR-HYPERBROWSER-API-KEY>`</sub>
 - **[SonarQube](https://github.com/SonarSource/sonarqube-mcp-server)** — Provides seamless integration with SonarQube Server or Cloud, and enables analysis of code snippets directly within the agent context
-  <sub>★ 698 · Java · docker · pushed 2026-12-07 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 698 · Java · docker · pushed 2026-12-08 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`docker run --init --pull=always -i --rm -e SONARQUBE_TOKEN -e SONARQUBE_ORG sonarsource/sonarqube-mcp`</sub>
 - **[Semgrep](https://github.com/semgrep/mcp)** — Enable AI agents to secure code with Semgrep
   <sub>★ 686 · Python · MIT · uv · pushed 2025-10-28 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx semgrep-mcp # see --help for more options`</sub>
 - **[Neon](https://github.com/neondatabase/mcp-server-neon)** — Interact with the Neon serverless Postgres platform
-  <sub>★ 670 · TypeScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 671 · TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx neon@latest init`</sub>
 - **[Google Cloud Run](https://github.com/GoogleCloudPlatform/cloud-run-mcp)** — Official MCP Server to deploy to Google Cloud Run
-  <sub>★ 643 · JavaScript · Apache-2.0 · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 643 · JavaScript · Apache-2.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/GoogleCloudPlatform/cloud-run-mcp.git`</sub>
 - **[dbt](https://github.com/dbt-labs/dbt-mcp)** — Official MCP server for dbt (data build tool) providing integration with dbt Core/Cloud CLI, project metadata discovery, model information, and semantic layer querying capabilities
   <sub>★ 626 · Python · Apache-2.0 · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -197,34 +197,34 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 440 · TypeScript · MIT · source · pushed 2026-07-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/TencentEdgeOne/edgeone-pages-mcp.git`</sub>
 - **[Xero](https://github.com/XeroAPI/xero-mcp-server)** — Interact with the accounting data in your business using our official MCP server
-  <sub>★ 400 · TypeScript · MIT · source · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 401 · TypeScript · MIT · source · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/XeroAPI/xero-mcp-server.git`</sub>
 - **[E2B](https://github.com/e2b-dev/mcp-server)** — Run code in secure sandboxes hosted by E2B
   <sub>★ 395 · JavaScript · Apache-2.0 · npx · pushed 2026-04-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @smithery/cli install e2b --client claude`</sub>
 - **[Plane](https://github.com/makeplane/plane-mcp-server)** — The official Plane MCP server provides integration with Plane APIs, enabling full AI automation of Plane projects, work items, cycles and more
-  <sub>★ 381 · Python · MIT · clone · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 381 · Python · MIT · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/makeplane/plane-mcp-server`</sub>
 - **[Mapbox](https://github.com/mapbox/mcp-server)** — Unlock geospatial intelligence through Mapbox APIs like geocoding, POI search, directions, isochrones and more
-  <sub>★ 377 · TypeScript · MIT · source · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 378 · TypeScript · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mapbox/mcp-server.git`</sub>
 - **[Graphlit](https://github.com/graphlit/graphlit-mcp-server)** — Ingest anything from Slack to Gmail to podcast feeds, in addition to web crawling, into a searchable Graphlit project
   <sub>★ 376 · TypeScript · MIT · npx · pushed 2026-01-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y graphlit-mcp-server`</sub>
 - **[Apache Doris](https://github.com/apache/doris-mcp-server)** — MCP Server For Apache Doris, an MPP-based real-time data warehouse
-  <sub>★ 362 · Python · Apache-2.0 · pip · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 362 · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install doris-mcp-server==1.0.0`</sub>
 - **[Postman](https://github.com/postmanlabs/postman-mcp-server)** — Postman’s remote MCP server connects AI agents, assistants, and chatbots directly to your APIs on Postman
   <sub>★ 337 · TypeScript · Apache-2.0 · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @postman/postman-mcp-server`</sub>
 - **[ECharts](https://github.com/hustcc/mcp-echarts)** — Generate visual charts using ECharts with AI MCP dynamically, used for chart generation and data analysis
-  <sub>★ 271 · TypeScript · MIT · npm · pushed 2026-08-27 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 272 · TypeScript · MIT · npm · pushed 2026-08-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g mcp-echarts`</sub>
 - **[Milvus](https://github.com/zilliztech/mcp-server-milvus)** — Search, Query and interact with data in your Milvus Vector Database
   <sub>★ 245 · Python · Apache-2.0 · clone · pushed 2026-08-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/zilliztech/mcp-server-milvus.git`</sub>
 - **[Comet Opik](https://github.com/comet-ml/opik-mcp)** — Query and analyze your Opik logs, traces, prompts and all other telemtry data from your LLMs in natural language
-  <sub>★ 226 · Python · Apache-2.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 226 · Python · Apache-2.0 · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx add-mcp https://www.comet.com/opik/api/v1/mcp --name opik-mcp`</sub>
 - **[PayPal](https://github.com/paypal/agent-toolkit)** — The PayPal Model Context Protocol server allows you to integrate with PayPal APIs through function calling. This protocol supports various tools to interact with different PayPal services
   <sub>★ 203 · TypeScript · Apache-2.0 · source · pushed 2026-09-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -233,16 +233,16 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 198 · Python · MIT · npx · pushed 2026-10-28 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @modelcontextprotocol/inspector python -m src.meilisearch_mcp`</sub>
 - **[StarRocks](https://github.com/StarRocks/mcp-server-starrocks)** — Interact with StarRocks
-  <sub>★ 197 · Python · Apache-2.0 · clone · pushed 2026-11-30 · macOS</sub>
+  <sub>★ 198 · Python · Apache-2.0 · clone · pushed 2026-11-30 · macOS</sub>
   <sub>`git clone https://github.com/starrocks/mcp-server-starrocks.git`</sub>
 - **[AlibabaCloud DevOps MCP](https://github.com/aliyun/alibabacloud-devops-mcp-server)** — Yunxiao MCP Server provides AI assistants with the ability to interact with the Yunxiao platform
-  <sub>★ 192 · TypeScript · Apache-2.0 · npx · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 193 · TypeScript · Apache-2.0 · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y alibabacloud-devops-mcp-server --toolsets=code-management,project-management`</sub>
 - **[AgentQL](https://github.com/tinyfish-io/agentql-mcp)** — Enable AI agents to get structured data from unstructured web with AgentQL
   <sub>★ 185 · TypeScript · MIT · npm · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g agentql-mcp`</sub>
 - **[Hostinger](https://github.com/hostinger/api-mcp-server)** — Official Hostinger API MCP server for services managment
-  <sub>★ 180 · TypeScript · MIT · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 180 · TypeScript · MIT · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @hostinger/mcp`</sub>
 - **[Armor Crypto MCP](https://github.com/armorwallet/armor-crypto-mcp)** — MCP to interface with multiple blockchains, staking, DeFi, swap, bridging, wallet management, DCA, Limit Orders, Coin Lookup, Tracking and more
   <sub>★ 178 · Python · GPL-3.0 · source · pushed 2025-07-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -254,7 +254,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 176 · TypeScript · MIT · source · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/langfuse/mcp-server-langfuse.git`</sub>
 - **[Taskade](https://github.com/taskade/mcp)** — Connect to the Taskade platform via MCP. Access tasks, projects, workflows, and AI agents in real-time through a unified workspace and API
-  <sub>★ 172 · TypeScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 172 · TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @taskade/cli plug <client>`</sub>
 - **[Scrapeless](https://github.com/scrapeless-ai/scrapeless-mcp-server)** — Integrate real-time Scrapeless Google SERP(Google Search, Google Flight, Google Map, Google Jobs....) results into your LLM applications. This server enables dynamic context retrieval for AI workflows, chatbots, and research tools
   <sub>★ 170 · TypeScript · MIT · source · pushed 2026-09-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -263,7 +263,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 161 · Python · MIT · source · pushed 2026-07-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/pydantic/logfire-mcp.git`</sub>
 - **[BrowserStack](https://github.com/browserstack/mcp-server)** — Bring the full power of BrowserStack’s Test Platform to your AI tools, making testing faster and easier for every developer and tester on your team
-  <sub>★ 155 · TypeScript · AGPL-3.0 · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 155 · TypeScript · AGPL-3.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/browserstack/mcp-server.git`</sub>
 - **[Octagon](https://github.com/OctagonAI/octagon-mcp-server)** — Deliver real-time investment research with extensive private and public market data
   <sub>★ 149 · TypeScript · MIT · npm · pushed 2026-11-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -284,13 +284,13 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 128 · TypeScript · MIT · source · pushed 2026-09-09 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/its-dart/dart-mcp-server.git`</sub>
 - **[Mureka](https://github.com/SkyworkAI/Mureka-mcp)** — generate lyrics, song and background music(instrumental)
-  <sub>★ 127 · Python · MIT · source · pushed 2025-05-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 128 · Python · MIT · source · pushed 2025-05-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/SkyworkAI/Mureka-mcp.git`</sub>
 - **[DexPaprika](https://github.com/coinpaprika/dexpaprika-mcp)** — Access real-time DEX analytics across 20+ blockchains with DexPaprika API, tracking 5M+ tokens, pools, volumes, and historical market data. Built by CoinPaprika
   <sub>★ 120 · JavaScript · MIT · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g dexpaprika-mcp`</sub>
 - **[Harness](https://github.com/harness/mcp-server)** — Access and interact with Harness platform data, including pipelines, repositories, logs, and artifact registries
-  <sub>★ 120 · TypeScript · MIT · npm · pushed 2026-12-05 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 120 · TypeScript · MIT · npm · pushed 2026-12-08 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npm install -g harness-mcp-v2`</sub>
 - **[Vectorize](https://github.com/vectorize-io/vectorize-mcp-server/)** — Vectorize MCP server for advanced retrieval, Private Deep Research, Anything-to-Markdown file extraction and text chunking
   <sub>★ 116 · TypeScript · MIT · npx · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -301,12 +301,12 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
 - **[Twilio](https://github.com/twilio-labs/mcp)** — Interact with Twilio APIs to send messages, manage phone numbers, configure your account, and more
   <sub>★ 115 · TypeScript · MIT · source · pushed 2026-02-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/twilio-labs/mcp.git`</sub>
+- **[Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp)** — Predict anything with Chronulus AI forecasting and prediction agents
+  <sub>★ 113 · Python · MIT · pip · pushed 2025-07-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`pip install chronulus-mcp`</sub>
 - **[Square](https://github.com/square/square-mcp-server)** — A Model Context Protocol (MCP) server for square
   <sub>★ 113 · TypeScript · Apache-2.0 · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx square-mcp-server start`</sub>
-- **[Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp)** — Predict anything with Chronulus AI forecasting and prediction agents
-  <sub>★ 112 · Python · MIT · pip · pushed 2025-07-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`pip install chronulus-mcp`</sub>
 - **[OceanBase](https://github.com/oceanbase/awesome-oceanbase-mcp)** — MCP Server for OceanBase database and its tools
   <sub>★ 111 · Python · Apache-2.0 · source · pushed 2026-11-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/oceanbase/mcp-oceanbase.git`</sub>
@@ -320,22 +320,22 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 106 · Python · MIT · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/oxylabs/oxylabs-mcp.git`</sub>
 - **[Box](https://github.com/box-community/mcp-server-box)** — Interact with the Intelligent Content Management platform through Box AI
-  <sub>★ 101 · Python · MIT · clone · pushed 2026-04-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 100 · Python · MIT · clone · pushed 2026-04-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/box-community/mcp-server-box.git`</sub>
 - **[ThingsBoard](https://github.com/thingsboard/thingsboard-mcp)** — The ThingsBoard MCP Server provides a natural language interface for LLMs and AI agents to interact with your ThingsBoard IoT platform
   <sub>★ 99 · Java · Apache-2.0 · clone · pushed 2026-03-16 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/thingsboard/mcp-server.git`</sub>
 - **[CircleCI](https://github.com/CircleCI-Public/mcp-server-circleci)** — Enable AI Agents to fix build failures from CircleCI
-  <sub>★ 95 · TypeScript · npx · pushed 2026-10-21 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 95 · TypeScript · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @smithery/cli install @CircleCI-Public/mcp-server-circleci --client claude`</sub>
 - **[DeepResearch](https://github.com/OctagonAI/octagon-deep-research-mcp)** — Lightning-Fast, High-Accuracy Deep Research Agent 👉 8–10x faster 👉 Greater depth &amp; accuracy 👉 Unlimited parallel runs
-  <sub>★ 93 · JavaScript · MIT · npm · pushed 2026-02-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 94 · JavaScript · MIT · npm · pushed 2026-02-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g octagon-deep-research-mcp`</sub>
 - **[Twelve Data](https://github.com/twelvedata/mcp)** — Interact with Twelve Data APIs to access real-time and historical financial market data for your AI agents
   <sub>★ 92 · Python · docker · pushed 2026-11-16 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`docker run --rm --env-file .env -p 127.0.0.1:8000:8000 twelvedata-mcp`</sub>
 - **[Keboola](https://github.com/keboola/mcp-server)** — Build robust data workflows, integrations, and analytics on a single intuitive platform
-  <sub>★ 84 · Python · MIT · uv · pushed 2026-12-07 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
+  <sub>★ 84 · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`uvx keboola_mcp_server login --api-url https://connection.YOUR_REGION.keboola.com`</sub>
 - **[Tinybird](https://github.com/tinybirdco/mcp-tinybird)** — Interact with Tinybird serverless ClickHouse platform
   <sub>★ 79 · Python · Apache-2.0 · source · pushed 2025-09-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -374,7 +374,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 63 · JavaScript · MIT · source · pushed 2026-08-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/upnorthmedia/ScreenshotMCP/.git`</sub>
 - **[Last9](https://github.com/last9/last9-mcp-server)** — Seamlessly bring real-time production context—logs, metrics, and traces—into your local environment to auto-fix code faster
-  <sub>★ 62 · Go · Apache-2.0 · npm · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 62 · Go · Apache-2.0 · npm · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @last9/mcp-server@latest`</sub>
 - **[Trade Agent](https://github.com/trade-it-inc/trade-it-mcp)** — Execute stock and crypto trades via Trade Agent
   <sub>★ 62 · CC0-1.0 · npx · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -392,7 +392,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 60 · Python · MIT · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Teradata/teradata-mcp-server.git`</sub>
 - **[Buildkite](https://github.com/buildkite/buildkite-mcp-server)** — Manage Buildkite pipelines and builds
-  <sub>★ 57 · Go · MIT · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 57 · Go · MIT · source · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/buildkite/buildkite-mcp-server.git`</sub>
 - **[1mcpserver](https://github.com/particlefuture/1mcpserver)** — MCP of MCPs. Automatic discovery and configure MCP servers on your local machine. Fully REMOTE! Just use https://mcp.1mcpserver.com/mcp/
   <sub>★ 54 · Python · Apache-2.0 · npx · pushed 2025-12-31 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -413,7 +413,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 49 · TypeScript · MIT · source · pushed 2026-03-17 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/yepcode/mcp-server-js.git`</sub>
 - **[ZenML](https://github.com/zenml-io/mcp-zenml)** — Interact with your MLOps and LLMOps pipelines through your ZenML MCP server
-  <sub>★ 49 · Python · MIT · docker · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 49 · Python · MIT · docker · pushed 2026-12-08 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`docker run --rm -d --name mcp-zenml-apps -p 127.0.0.1:8001:8001 \`</sub>
 - **[VeyraX](https://github.com/VeyraX/veyrax-mcp)** — Single tool to control all 100+ API integrations, and UI components
   <sub>★ 48 · TypeScript · source · pushed 2025-04-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -446,10 +446,10 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 36 · TypeScript · ISC · docker · pushed 2026-03-04 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -p 3000:3000 membrane-mcp-server`</sub>
 - **[Ramp](https://github.com/ramp-public/ramp_mcp)** — Interact with Ramp's Developer API to run analysis on your spend and gain insights leveraging LLMs
-  <sub>★ 35 · Python · MIT · clone · pushed 2025-03-20 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 36 · Python · MIT · clone · pushed 2025-03-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone git@github.com:ramp/ramp-mcp.git`</sub>
 - **[Couchbase](https://github.com/couchbase/mcp-server-couchbase)** — Interact with the data stored in Couchbase clusters using natural language
-  <sub>★ 34 · Python · Apache-2.0 · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 34 · Python · Apache-2.0 · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx couchbase-mcp-server operational \`</sub>
 - **[FlyonUI](https://github.com/themeselection/flyonui-mcp)** — Build modern, production-ready UI blocks, components, and landing pages in minutes
   <sub>★ 34 · JavaScript · source · pushed 2025-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -473,7 +473,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 29 · Go · Apache-2.0 · source · pushed 2026-08-13 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/inspektor-gadget/ig-mcp-server.git`</sub>
 - **[Aiven](https://github.com/Aiven-Open/mcp-aiven)** — Navigate your Aiven projects and interact with the PostgreSQL®, Apache Kafka®, ClickHouse® and OpenSearch® services
-  <sub>★ 28 · TypeScript · Apache-2.0 · source · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
+  <sub>★ 28 · TypeScript · Apache-2.0 · source · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/Aiven-Open/mcp-aiven.git`</sub>
 - **[EduBase](https://github.com/EduBase/MCP)** — Interact with EduBase, a comprehensive e-learning platform with advanced quizzing, exam management, and content organization capabilities
   <sub>★ 28 · TypeScript · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -485,13 +485,13 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 25 · Python · MIT · clone · pushed 2025-04-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/inkeep/mcp-server-python.git`</sub>
 - **[GoLogin MCP server](https://github.com/gologinapp/gologin-mcp)** — Manage your GoLogin browser profiles and automation directly through AI conversations!
-  <sub>★ 24 · TypeScript · MIT · npx · pushed 2026-09-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 24 · TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y gologin-mcp`</sub>
 - **[QA Sphere](https://github.com/Hypersequent/qasphere-mcp)** — Integration with QA Sphere test management system, enabling LLMs to discover, summarize, and interact with test cases directly from AI-powered IDEs
   <sub>★ 23 · TypeScript · MIT · npx · pushed 2026-08-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y qasphere-mcp`</sub>
 - **[Currents](https://github.com/currents-dev/currents-mcp)** — Enable AI Agents to fix Playwright test failures reported to Currents
-  <sub>★ 22 · TypeScript · Apache-2.0 · source · pushed 2026-12-04 · WSL2 · Linux · Docker</sub>
+  <sub>★ 22 · TypeScript · Apache-2.0 · source · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/currents-dev/currents-mcp.git`</sub>
 - **[Hive Intelligence](https://github.com/hive-intel/hive-sdk)** — Hive Intelligence: Ultimate cryptocurrency MCP for AI assistants with unified access to crypto, DeFi, and Web3 analytics. Hive's remote mcp server guide remote server
   <sub>★ 22 · JavaScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -506,7 +506,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 19 · TypeScript · Apache-2.0 · source · pushed 2025-06-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AudienseCo/mcp-audiense-insights.git`</sub>
 - **[IP2Location.io](https://github.com/ip2location/mcp-ip2location-io)** — IP2Location.io API integration to retrieve the geolocation information for an IP address
-  <sub>★ 19 · Python · MIT · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 19 · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx mcp-ip2location-io`</sub>
 - **[Campertunity](https://github.com/campertunity/mcp-server)** — Search campgrounds around the world on campertunity, check availability, and provide booking links
   <sub>★ 17 · TypeScript · source · pushed 2026-04-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -523,17 +523,17 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
 - **[DAISYS](https://github.com/daisys-ai/daisys-mcp)** — Generate high-quality text-to-speech and text-to-voice outputs using the DAISYS platform
   <sub>★ 14 · Python · clone · pushed 2025-07-31 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/daisys-ai/daisys-mcp.git`</sub>
+- **[Gcore Cloud](https://github.com/G-Core/gcore-mcp-server)** — Gcore's Cloud Official MCP Server
+  <sub>★ 14 · Python · Apache-2.0 · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`uvx --from "gcore-mcp-server@git+https://github.com/G-Core/gcore-mcp-server.git" gcore-mcp-server`</sub>
 - **[Scrapezy](https://github.com/Scrapezy/mcp)** — Turn websites into datasets with Scrapezy
   <sub>★ 14 · JavaScript · MIT · npm · pushed 2025-03-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @scrapezy/mcp`</sub>
 - **[SlideSpeak](https://github.com/SlideSpeak/slidespeak-mcp)** — Create presentations and PowerPoints using AI and SlideSpeak MCP
   <sub>★ 14 · Python · source · pushed 2026-11-28 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/SlideSpeak/slidespeak-mcp.git`</sub>
-- **[Gcore Cloud](https://github.com/G-Core/gcore-mcp-server)** — Gcore's Cloud Official MCP Server
-  <sub>★ 13 · Python · Apache-2.0 · uv · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`uvx --from "gcore-mcp-server@git+https://github.com/G-Core/gcore-mcp-server.git" gcore-mcp-server`</sub>
 - **[ocireg](https://github.com/StacklokLabs/ocireg-mcp)** — An SSE-based MCP server that allows LLM-powered applications to interact with OCI registries. It provides tools for retrieving information about container images, listing tags, and more
-  <sub>★ 13 · Go · Apache-2.0 · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 13 · Go · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/StacklokLabs/ocireg-mcp.git`</sub>
 - **[Powerdrill](https://github.com/powerdrillai/powerdrill-mcp)** — An MCP server that provides tools to interact with Powerdrill datasets, enabling smart AI data analysis and insights
   <sub>★ 13 · TypeScript · MIT · npm · pushed 2025-11-18 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -563,7 +563,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 10 · TypeScript · source · pushed 2026-11-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/PhononX/cv-mcp-server.git`</sub>
 - **[Fulcra Context](https://github.com/fulcradynamics/fulcra-context-mcp)** — Fulcra Context MCP server for accessing your personal health, workouts, sleep, location, and more, all privately. Built around Context by Fulcra
-  <sub>★ 10 · HTML · Apache-2.0 · source · pushed 2026-12-05</sub>
+  <sub>★ 10 · HTML · Apache-2.0 · source · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/fulcradynamics/fulcra-context-mcp.git`</sub>
 - **[Kontent.ai](https://github.com/kontent-ai/mcp-server)** — Create, manage, and explore your content and content model using natural language in any MCP-compatible AI tool
   <sub>★ 10 · TypeScript · MIT · npx · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -593,7 +593,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 7 · TypeScript · clone · pushed 2025-03-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/apimatic/apimatic-validator-mcp.git`</sub>
 - **[DreamFactory](https://github.com/dreamfactorysoftware/df-mcp/)** — An MCP server for securely (via RBAC) talking to on-premise and cloud MS SQL Server, MySQL, PostgreSQL databases and other data sources
-  <sub>★ 7 · TypeScript · Apache-2.0 · source · pushed 2026-11-20 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 7 · TypeScript · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/dreamfactorysoftware/df-mcp/.git`</sub>
 - **[RAD Security](https://github.com/rad-security/mcp-server)** — Interact with the RAD Security platform which provides AI-powered security insights for Kubernetes and cloud environments
   <sub>★ 7 · TypeScript · MIT · source · pushed 2026-11-24 · WSL2 · Linux · Docker</sub>
@@ -605,7 +605,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 7 · TypeScript · npm · pushed 2026-09-10 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g anycrawl-mcp-server`</sub>
 - **[VISO TRUST](https://github.com/visotrust/viso-mcp-server)** — Access and manage your VISO TRUST third-party risk program directly through your AI assistant
-  <sub>★ 6 · Java · MIT · docker · pushed 2026-12-03 · WSL2 · Linux · Docker</sub>
+  <sub>★ 6 · Java · MIT · docker · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -i --rm -e VISOTRUST_API_TOKEN=<your-api-token> viso-mcp-server`</sub>
 - **[UnifAI](https://github.com/unifai-network/unifai-mcp-server)** — Dynamically search and call tools using UnifAI Network
   <sub>★ 5 · source · pushed 2025-06-13</sub>
@@ -665,22 +665,22 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>website</sub>
   <sub>`https://www.audioscrape.com/docs/mcp`</sub>
 - **[AWS Bedrock KB Retrieval](https://github.com/awslabs/mcp/tree/main/src/bedrock-kb-retrieval-mcp-server)** — Query Amazon Bedrock Knowledge Bases using natural language to retrieve relevant information from your data sources
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-06</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/awslabs/mcp.git && cd mcp/src/bedrock-kb-retrieval-mcp-server`</sub>
 - **[AWS CDK](https://github.com/awslabs/mcp/tree/main/src/cdk-mcp-server)** — Get prescriptive CDK advice, explain CDK Nag rules, check suppressions, generate Bedrock Agent schemas, and discover AWS Solutions Constructs patterns
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-06</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/awslabs/mcp.git && cd mcp/src/cdk-mcp-server`</sub>
 - **[AWS Core](https://github.com/awslabs/mcp/tree/main/src/core-mcp-server)** — Core AWS MCP server providing prompt understanding and server management capabilities
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-06</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/awslabs/mcp.git && cd mcp/src/core-mcp-server`</sub>
 - **[AWS Cost Analysis](https://github.com/awslabs/mcp/tree/main/src/cost-analysis-mcp-server)** — Analyze CDK projects to identify AWS services used and get pricing information from AWS pricing webpages and API
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-06</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/awslabs/mcp.git && cd mcp/src/cost-analysis-mcp-server`</sub>
 - **[AWS Documentation](https://github.com/awslabs/mcp/tree/main/src/aws-documentation-mcp-server)** — Fetch, convert, and search AWS documentation pages, with recommendations for related content
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-06</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/awslabs/mcp.git && cd mcp/src/aws-documentation-mcp-server`</sub>
 - **[AWS Nova Canvas](https://github.com/awslabs/mcp/tree/main/src/nova-canvas-mcp-server)** — Generate images using Amazon Nova Canvas with text prompts and color guidance
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-06</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/awslabs/mcp.git && cd mcp/src/nova-canvas-mcp-server`</sub>
 - **[Bankless Onchain](https://github.com/Bankless/onchain-mcp)** — Query Onchain data, like ERC20 tokens, transaction history, smart contract state
   <sub>source</sub>
@@ -704,10 +704,10 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>website</sub>
   <sub>`https://stack.convex.dev/convex-mcp-server`</sub>
 - **[Cua](https://github.com/trycua/cua/tree/main/libs/mcp-server)** — MCP server for the Computer-Use Agent (CUA), allowing you to run CUA through Claude Desktop or other MCP clients
-  <sub>Rust · MIT · in-repo · pushed 2026-12-07</sub>
+  <sub>Rust · MIT · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/trycua/cua.git && cd cua/libs/mcp-server`</sub>
 - **[Cycode](https://github.com/cycodehq/cycode-cli#mcp-command-experiment)** — Boost security in your dev lifecycle via SAST, SCA, Secrets &amp; IaC scanning with Cycode
-  <sub>Python · MIT · in-repo · pushed 2026-12-04</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/cycodehq/cycode-cli.git && cd cycode-cli/#mcp-command-experiment`</sub>
 - **[DeepWiki by Devin](https://docs.devin.ai/work-with-devin/deepwiki-mcp)** — Remote, no-auth MCP server providing AI-powered codebase context and answers
   <sub>website</sub>
@@ -725,7 +725,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>Rust · MIT · in-repo · pushed 2025-04-17</sub>
   <sub>`git clone https://github.com/jamsocket/forevervm.git && cd forevervm/javascript/mcp-server`</sub>
 - **[Inbox Zero](https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server)** — AI personal assistant for email Inbox Zero
-  <sub>TypeScript · in-repo · pushed 2026-12-06</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/elie222/inbox-zero.git && cd inbox-zero/apps/mcp-server`</sub>
 - **[InstantDB](https://github.com/instantdb/instant/tree/main/client/packages/mcp)** — Create, manage, and update applications on InstantDB, the modern Firebase
   <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-11-05</sub>
@@ -740,10 +740,10 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-02</sub>
   <sub>`git clone https://github.com/lingodotdev/lingo.dev.git && cd lingo.dev/mcp.md`</sub>
 - **[Mastra/mcp](https://github.com/mastra-ai/mastra/tree/main/packages/mcp)** — Client implementation for Mastra, providing seamless integration with MCP-compatible AI models and tools
-  <sub>TypeScript · in-repo · pushed 2026-12-07</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/mastra-ai/mastra.git && cd mastra/packages/mcp`</sub>
 - **[Mastra/mcp-docs-server](https://github.com/mastra-ai/mastra/tree/main/packages/mcp-docs-server)** — Provides AI assistants with direct access to Mastra.ai's complete knowledge base
-  <sub>TypeScript · in-repo · pushed 2026-12-07</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/mastra-ai/mastra.git && cd mastra/packages/mcp-docs-server`</sub>
 - **[Mercado Libre](https://mcp.mercadolibre.com/)** — Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration
   <sub>website</sub>
@@ -752,10 +752,10 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>website</sub>
   <sub>`https://mcp.mercadopago.com/`</sub>
 - **[Mux](https://github.com/muxinc/mux-node-sdk/tree/master/packages/mcp-server)** — Mux is a video API for developers. With Mux's official MCP you can upload videos, create live streams, generate thumbnails, add captions, manage playback policies, dig through engagement data, monitor video performance, and more
-  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-04</sub>
+  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-07</sub>
   <sub>`git clone https://github.com/muxinc/mux-node-sdk.git && cd mux-node-sdk/packages/mcp-server`</sub>
 - **[Notte](https://github.com/nottelabs/notte/tree/main/packages/notte-mcp)** — Leverage Notte Web AI agents &amp; cloud browser sessions for scalable browser automation &amp; scraping workflows
-  <sub>Python · in-repo · pushed 2026-12-07</sub>
+  <sub>Python · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/nottelabs/notte.git && cd notte/packages/notte-mcp`</sub>
 - **[OctoEverywhere For 3D Printing](https://octoeverywhere.com/mcp)** — A 3D Printing MCP server that allows for querying for live state, webcam snapshots, and 3D printer control
   <sub>website</sub>
@@ -815,7 +815,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 7.5k · TypeScript · Apache-2.0 · npx · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @browsermcp/mcp@latest`</sub>
 - **[Godot MCP](https://github.com/Coding-Solo/godot-mcp)** — MCP server for interacting with the Godot game engine, providing tools for editing, running, debugging, and managing scenes in Godot projects
-  <sub>★ 6.9k · JavaScript · MIT · npx · pushed 2026-04-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 7k · JavaScript · MIT · npx · pushed 2026-04-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @coding-solo/godot-mcp`</sub>
 - **[XcodeBuildMCP](https://github.com/getsentry/MobileBuildMCP)** —  Popular MCP server that enables AI agents to scaffold, build, run and test iOS, macOS, visionOS and watchOS apps or simulators and wired and wireless devices. It has powerful UI-automation capabilities like controlling the simulator, capturing run-time logs, as well as taking screenshots and viewing the accessibility hierarchy
   <sub>★ 6.6k · TypeScript · MIT · brew · pushed 2026-12-07 · macOS</sub>
@@ -824,16 +824,16 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 5.7k · TypeScript · MIT · npm · pushed 2025-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @executeautomation/playwright-mcp-server`</sub>
 - **[Peekaboo](https://github.com/openclaw/Peekaboo)** — a macOS-only MCP server that enables AI agents to capture screenshots of applications, or the entire system
-  <sub>★ 5.6k · Swift · MIT · npx · pushed 2026-12-06 · macOS</sub>
+  <sub>★ 5.6k · Swift · MIT · npx · pushed 2026-12-08 · macOS</sub>
   <sub>`npx -y @steipete/peekaboo --version`</sub>
 - **[Obsidian](https://github.com/MarkusPfundstein/mcp-obsidian)** — Interacting with Obsidian via REST API
   <sub>★ 4.6k · Python · MIT · npx · pushed 2026-08-31 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @modelcontextprotocol/inspector uv --directory /path/to/mcp-obsidian run mcp-obsidian`</sub>
 - **[Excel](https://github.com/haris-musa/excel-mcp-server)** — Excel manipulation including data reading/writing, worksheet management, formatting, charts, and pivot table
-  <sub>★ 4.4k · Python · MIT · uv · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 4.4k · Python · MIT · uv · pushed 2026-12-08 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`uvx excel-mcp-server streamable-http --allow-dir /srv/workbooks`</sub>
 - **[bytebase/dbhub](https://github.com/bytebase/dbhub)** — Universal database MCP server supporting mainstream databases.\
-  <sub>★ 4.1k · TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4.1k · TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @bytebase/dbhub@latest --transport http --port 8080 --dsn "postgres://user:password@localhost:5432/dbname?sslmode=disable"`</sub>
 - **[Unity3d Game Engine](https://github.com/CoderGamester/mcp-unity)** — MCP Server to control and interact with Unity3d Game Engine for game development
   <sub>★ 2k · C# · MIT · source · pushed 2026-10-11 · Win? · WSL2 · macOS? · Linux?</sub>
@@ -881,10 +881,10 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 870 · TypeScript · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/aymericzip/intlayer.git`</sub>
 - **[Android MCP](https://github.com/minhalvp/android-mcp-server)** — An MCP server that provides control over Android devices through ADB. Offers device screenshot capture, UI layout analysis, package management, and ADB command execution capabilities
-  <sub>★ 819 · Python · Apache-2.0 · clone · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 820 · Python · Apache-2.0 · clone · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/minhalvp/android-mcp-server.git`</sub>
 - **[clojure-mcp](https://github.com/bhauman/clojure-mcp)** — Clojure development tools, direct access to the running program via REPL
-  <sub>★ 790 · Clojure · EPL-2.0 · source · pushed 2026-12-03</sub>
+  <sub>★ 791 · Clojure · EPL-2.0 · source · pushed 2026-12-03</sub>
   <sub>`git clone https://github.com/bhauman/clojure-mcp.git`</sub>
 - **[Mermaid](https://github.com/hustcc/mcp-mermaid)** — Generate mermaid diagram and chart with AI MCP dynamically
   <sub>★ 655 · TypeScript · MIT · npm · pushed 2026-05-15 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -896,7 +896,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 555 · TypeScript · MIT · source · pushed 2026-08-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/anaisbetts/mcp-youtube.git`</sub>
 - **[Data Exploration](https://github.com/reading-plus-ai/mcp-server-data-exploration)** — MCP server for autonomous data exploration on .csv-based datasets, providing intelligent insights with minimal effort
-  <sub>★ 543 · Python · MIT · source · pushed 2025-03-22 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 544 · Python · MIT · source · pushed 2025-03-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/reading-plus-ai/mcp-server-data-exploration.git`</sub>
 - **[Vibe Check](https://github.com/PV-Bhat/vibe-check-mcp-server)** — The definitive Vibe Coder's sanity check MCP server: Prevents cascading errors by calling a "Vibe-check" agent to ensure alignment and prevent scope creep
   <sub>★ 507 · TypeScript · MIT · npx · pushed 2026-11-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -905,13 +905,13 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 506 · Python · MIT · npx · pushed 2024-12-14 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @smithery/cli install docker-mcp --client claude`</sub>
 - **[Binary Ninja](https://github.com/fosdickio/binary_ninja_mcp)** — A Binary Ninja plugin, MCP server, and bridge that seamlessly integrates Binary Ninja with your favorite MCP client
-  <sub>★ 494 · Python · GPL-3.0 · npx · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 493 · Python · GPL-3.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y binary-ninja-mcp`</sub>
 - **[Airtable](https://github.com/domdomegg/airtable-mcp-server)** — Read and write access to Airtable databases
   <sub>★ 456 · TypeScript · MIT · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/domdomegg/airtable-mcp-server.git`</sub>
 - **[Odoo](https://github.com/ivnvxd/mcp-server-odoo)** — Connect AI assistants to Odoo ERP systems for business data access and workflow automation
-  <sub>★ 424 · Python · MPL-2.0 · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 425 · Python · MPL-2.0 · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @modelcontextprotocol/inspector uvx mcp-server-odoo`</sub>
 - **[Apple Notes](https://github.com/RafalWilinski/mcp-apple-notes)** — Talk with your Apple Notes
   <sub>★ 418 · TypeScript · clone · pushed 2024-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -941,10 +941,10 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 351 · TypeScript · MIT · clone · pushed 2025-11-20 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/ttommyth/interactive-mcp.git`</sub>
 - **[ImageSorcery MCP](https://github.com/sunriseapps/imagesorcery-mcp)** — ComputerVision-based 🪄 sorcery of image recognition and editing tools for AI assistants
-  <sub>★ 338 · Python · MIT · uv · pushed 2026-05-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 339 · Python · MIT · uv · pushed 2026-05-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx imagesorcery-mcp --post-install`</sub>
 - **[Facebook Ads Library](https://github.com/proxy-intell/facebook-ads-library-mcp)** — Get any answer from the Facebook Ads Library, conduct deep research including messaging, creative testing and comparisons in seconds
-  <sub>★ 337 · Python · MIT · docker · pushed 2026-12-03 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 337 · Python · MIT · docker · pushed 2026-12-08 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`docker run -p 8000:8000 -e MCP_TRANSPORT=http -e MCP_AUTH_TOKEN=<long-random-string> -e SCRAPECREATORS_API_KEY=<key> facebook-ads-library-mcp`</sub>
 - **[Windows Control](https://github.com/claude-did-this/MCPControl)** — Programmatic control over Windows system operations including mouse, keyboard, window management, and screen capture using nut.js
   <sub>★ 334 · TypeScript · MIT · npm · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -953,13 +953,13 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 308 · Python · Apache-2.0 · uv · pushed 2026-11-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install "llm-context>=0.6.0"`</sub>
 - **[Tmux](https://github.com/nickgnd/tmux-mcp)** — Interact with your Tmux sessions, windows and pane, execute commands in tmux panes and retrieve result
-  <sub>★ 306 · JavaScript · MIT · source · pushed 2026-02-14 · WSL2 · Linux</sub>
+  <sub>★ 307 · JavaScript · MIT · source · pushed 2026-02-14 · WSL2 · Linux</sub>
   <sub>`git clone https://github.com/nickgnd/tmux-mcp.git`</sub>
 - **[FileScopeMCP](https://github.com/admica/FileScopeMCP)** — Analyzes your codebase identifying important files based on dependency relationships. Generates diagrams and importance scores per file, helping AI assistants understand the codebase. Automatically parses popular programming languages, Python, Lua, C, C++, Rust, Zig
   <sub>★ 300 · TypeScript · clone · pushed 2026-05-10 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/admica/FileScopeMCP.git`</sub>
 - **[consult7](https://github.com/szeider/consult7)** — Analyze large codebases and document collections using high-context models via OpenRouter, OpenAI, or Google AI -- very useful, e.g., with Claude Code
-  <sub>★ 295 · Python · MIT · uv · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 294 · Python · MIT · uv · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx consult7 <api-key> [--test]`</sub>
 - **[Google Search Console](https://github.com/ahonn/mcp-server-gsc)** — A Model Context Protocol (MCP) server providing access to Google Search Console
   <sub>★ 291 · TypeScript · MIT · npx · pushed 2026-11-24 · macOS</sub>
@@ -971,7 +971,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 264 · JavaScript · MIT · npx · pushed 2025-08-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @simonb97/server-win-cli --init-config ./config.json`</sub>
 - **[TikTok](https://github.com/Seym0n/tiktok-mcp)** — TikTok integration for getting post details and video subtitles
-  <sub>★ 211 · JavaScript · MIT · clone · pushed 2026-08-19 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 213 · JavaScript · MIT · clone · pushed 2026-08-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Seym0n/tiktok-mcp.git`</sub>
 - **[Notion](https://github.com/danhilse/notion_mcp)** — Integrates with Notion's API to manage personal todo list
   <sub>★ 210 · Python · MIT · clone · pushed 2024-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1010,7 +1010,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 158 · Python · MIT · pip · pushed 2025-04-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install git+https://github.com/dkruyt/mcp-hetzner.git`</sub>
 - **[Paperless-MCP](https://github.com/baruchiro/paperless-mcp)** — An MCP server for interacting with a Paperless-NGX API server. This server provides tools for managing documents, tags, correspondents, and document types in your Paperless-NGX instance
-  <sub>★ 156 · TypeScript · ISC · source · pushed 2026-11-29 · WSL2 · Linux · Docker</sub>
+  <sub>★ 157 · TypeScript · ISC · source · pushed 2026-11-29 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/baruchiro/paperless-mcp.git`</sub>
 - **[Svelte Documentation](https://github.com/khromov/svelte-llm-mcp)** — Remote server (SSE/Streamable) for the latest Svelte and SvelteKit documentation
   <sub>★ 156 · TypeScript · MIT · source · pushed 2026-11-10 · WSL2 · Linux · Docker</sub>
@@ -1034,14 +1034,14 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 133 · TypeScript · MIT · clone · pushed 2026-11-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ChanMeng666/server-google-news`</sub>
 - **[BigQuery](https://github.com/LucasHild/mcp-server-bigquery)** — (by LucasHild) - BigQuery database integration with schema inspection and query capabilities
-  <sub>★ 129 · Python · MIT · source · pushed 2026-11-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 129 · Python · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/LucasHild/mcp-server-bigquery.git`</sub>
+- **[Maya MCP](https://github.com/PatrickPalmer/MayaMCP)** — MCP server for Autodesk Maya
+  <sub>★ 127 · Python · MIT · source · pushed 2025-05-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/PatrickPalmer/MayaMCP.git`</sub>
 - **[Reloaderoo](https://github.com/cameroncooke/reloaderoo)** — A local MCP server for developers that mirrors your in-development MCP server, allowing seamless restarts and tool updates so you can build, test, and iterate on your MCP server within the same AI session without interruption
   <sub>★ 127 · TypeScript · MIT · npm · pushed 2026-02-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g reloaderoo`</sub>
-- **[Maya MCP](https://github.com/PatrickPalmer/MayaMCP)** — MCP server for Autodesk Maya
-  <sub>★ 126 · Python · MIT · source · pushed 2025-05-12 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/PatrickPalmer/MayaMCP.git`</sub>
 - **[Trino MCP Server](https://github.com/tuannvm/mcp-trino)** — A Go implementation of a Model Context Protocol (MCP) server for Trino, enabling LLM models to query distributed SQL databases through standardized tools
   <sub>★ 126 · Go · MIT · brew · pushed 2026-07-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install tuannvm/mcp/mcp-trino`</sub>
@@ -1052,7 +1052,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 120 · Python · MIT · source · pushed 2026-11-16 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/feuerdev/keep-mcp.git`</sub>
 - **[CalDAV MCP](https://github.com/langmail/caldav-mcp)** — A CalDAV MCP server to expose calendar operations as tools for AI assistants
-  <sub>★ 118 · TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 118 · TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y caldav-mcp`</sub>
 - **[LunchMoney](https://github.com/akutishevsky/lunchmoney-mcp)** — MCP server for LunchMoney personal finance and budgeting tool
   <sub>★ 116 · TypeScript · MIT · source · pushed 2026-11-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1061,7 +1061,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 112 · TypeScript · MIT · source · pushed 2026-09-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/just-every/mcp-screenshot-website-fast.git`</sub>
 - **[MCP Open Library](https://github.com/8enSmith/mcp-open-library)** — A Model Context Protocol (MCP) server for the Open Library API that enables AI assistants to search for book and author information
-  <sub>★ 103 · TypeScript · MIT · docker · pushed 2026-11-22 · WSL2 · Linux · Docker</sub>
+  <sub>★ 104 · TypeScript · MIT · docker · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -p 8080:8080 mcp-open-library`</sub>
 - **[FHIR MCP](https://github.com/the-momentum/fhir-mcp-server)** — MCP Server that connects AI agents to FHIR servers
   <sub>★ 102 · Python · MIT · source · pushed 2025-10-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1085,7 +1085,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 90 · TypeScript · MIT · npx · pushed 2026-07-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @modelcontextprotocol/inspector -e ANILIST_TOKEN=your_api_token npx anilist-mcp`</sub>
 - **[QuantConnect](https://github.com/QuantConnect/mcp-server)** — Dockerized Python MCP server that lets LLMs like Claude or OpenAI o3 Pro autonomously create projects, backtest strategies, and deploy live-trading workflows via the QuantConnect API
-  <sub>★ 89 · Apache-2.0 · source · pushed 2026-10-26</sub>
+  <sub>★ 90 · Apache-2.0 · source · pushed 2026-10-26</sub>
   <sub>`git clone https://github.com/QuantConnect/mcp-server.git`</sub>
 - **[xcodebuild](https://github.com/ShenghaiWang/xcodebuild)** — Build iOS Xcode workspace/project and feed back errors to llm
   <sub>★ 85 · Python · MIT · pip · pushed 2025-08-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1148,7 +1148,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 61 · JavaScript · MIT · npx · pushed 2025-03-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @bharathvaj/whois-mcp@latest`</sub>
 - **[MKP](https://github.com/StacklokLabs/mkp)** — Model Kontext Protocol Server for Kubernetes that allows LLM-powered applications to interact with Kubernetes clusters through native Go implementation with direct API integration and comprehensive resource management
-  <sub>★ 59 · Go · Apache-2.0 · clone · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 59 · Go · Apache-2.0 · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/StacklokLabs/mkp.git`</sub>
 - **[Memory-Plus](https://github.com/Yuchen20/Memory-Plus)** — a lightweight, local RAG memory store to record, retrieve, update, delete, and visualize persistent "memories" across sessions—perfect for developers working with multiple AI coders (like Windsurf, Cursor, or Copilot) or anyone who wants their AI to actually remember them
   <sub>★ 56 · Python · Apache-2.0 · npx · pushed 2025-05-25 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1181,10 +1181,10 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 47 · TypeScript · MIT · npx · pushed 2026-08-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx mcp-tasks add "Your new task text" "To Do" 0`</sub>
 - **[OSV](https://github.com/StacklokLabs/osv-mcp)** — Access the OSV (Open Source Vulnerabilities) database for vulnerability information. Query vulnerabilities by package version or commit, batch query multiple packages, and get detailed vulnerability information by ID
-  <sub>★ 46 · Go · Apache-2.0 · clone · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 46 · Go · Apache-2.0 · clone · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/StacklokLabs/osv-mcp.git`</sub>
 - **[Rootly-AI-Labs/Rootly-MCP-server](https://github.com/rootlyhq/rootly-mcp-server)** — MCP server for the incident management platform Rootly
-  <sub>★ 45 · Python · Apache-2.0 · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 45 · Python · Apache-2.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add rootlyhq/agent-skills --agent opencode --copy --yes`</sub>
 - **[Algorand](https://github.com/GoPlausible/algorand-mcp)** — A comprehensive MCP server for tooling interactions(40+) and resource accessibility(60+) plus many useful prompts to interact with Algorand Blockchain
   <sub>★ 44 · TypeScript · MIT · npm · pushed 2026-11-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1217,7 +1217,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 38 · Go · MIT · go · pushed 2026-03-19 · Win · WSL2? · macOS · Linux</sub>
   <sub>`go install github.com/yikakia/godoc-mcp-server/cmd/godoc-mcp-server@latest`</sub>
 - **[Maven Tools](https://github.com/arvindand/maven-tools-mcp)** — Enhanced Maven Central integration with intelligent caching, bulk operations, and version classification
-  <sub>★ 38 · Java · MIT · source · pushed 2026-11-23 · WSL2 · Linux · Docker</sub>
+  <sub>★ 38 · Java · MIT · source · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/arvindand/maven-tools-mcp.git`</sub>
 - **[gotoolkits/wecombot](https://github.com/gotoolkits/mcp-wecombot-server.git)** — An MCP server application that sends various types of messages to the WeCom group robot
   <sub>★ 36 · Go · GPL-3.0 · npx · pushed 2025-01-22 · Win? · WSL2? · macOS · Linux?</sub>
@@ -1247,7 +1247,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 30 · Python · MIT · clone · pushed 2025-06-23 · WSL2 · macOS? · Linux</sub>
   <sub>`git clone https://github.com/jeannier/homebrew-mcp`</sub>
 - **[SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler-AI-MCP-Server-Usage)** — Connect to any relational database, and be able to get valid SQL, and ask questions like what does a certain column prefix mean
-  <sub>★ 30 · Java · EPL-2.0 · source · pushed 2026-12-04 · WSL2 · Linux · Docker</sub>
+  <sub>★ 30 · Java · EPL-2.0 · source · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/schemacrawler/SchemaCrawler-MCP-Server-Usage.git`</sub>
 - **[Task Orchestrator](https://github.com/EchoingVesper/mcp-task-orchestrator)** — AI-powered task orchestration and workflow automation with specialized agent roles, intelligent task decomposition, and seamless integration across Claude Desktop, Cursor IDE, Windsurf, and VS Code
   <sub>★ 29 · Python · MIT · pipx · pushed 2025-08-15 · Win · WSL2 · macOS · Linux</sub>
@@ -1334,7 +1334,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 16 · JavaScript · MIT · npm · pushed 2026-02-20 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g npm-search-mcp-server`</sub>
 - **[IMAP MCP](https://github.com/langmail/imap-mcp)** — An IMAP Model Context Protocol (MCP) server to expose IMAP operations as tools for AI assistants
-  <sub>★ 15 · TypeScript · Apache-2.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 15 · TypeScript · Apache-2.0 · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y imap-mcp`</sub>
 - **[JSON MCP](https://github.com/VadimNastoyashchy/json-mcp)** — MCP server empowers LLMs to interact with JSON files efficiently. With JSON MCP, you can split, merge, etc
   <sub>★ 15 · JavaScript · MIT · npm · pushed 2025-05-26 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1357,12 +1357,12 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
 - **[TeamCity](https://github.com/itcaat/teamcity-mcp)** — MCP server for TeamCity, integrates with Claude Desktop and Cursor
   <sub>★ 12 · Go · MIT · helm · pushed 2026-09-23 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`helm install teamcity-mcp ./helm/teamcity-mcp \`</sub>
-- **[Box](https://github.com/hmk/box-mcp-server)** — File access and search for Box
-  <sub>★ 11 · JavaScript · BSD-3-Clause · clone · pushed 2025-08-22 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/YOUR_USERNAME/box-mcp-server.git`</sub>
 - **[Google Admin MCP](https://github.com/securityfortech/google-admin-mcp)** — A Model Context Protocol (MCP) server enabling interaction with Google Admin APIs
   <sub>★ 11 · JavaScript · MIT · docker · pushed 2025-07-07 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -e GOOGLE_TOKEN_JSON="your_base64_encoded_token" google-admin-mcp`</sub>
+- **[Box](https://github.com/hmk/box-mcp-server)** — File access and search for Box
+  <sub>★ 10 · JavaScript · BSD-3-Clause · clone · pushed 2025-08-22 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/YOUR_USERNAME/box-mcp-server.git`</sub>
 - **[Files](https://github.com/flesler/mcp-files)** — Enables agents to quickly find and edit code in a codebase with surgical precision. Find symbols, edit them everywhere
   <sub>★ 10 · TypeScript · MIT · npx · pushed 2026-08-06 · Win · WSL2 · macOS · Linux</sub>
   <sub>`npx mcp-files`</sub>
@@ -1373,7 +1373,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 9 · Python · uv · pushed 2025-09-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx --from . homey-mcp`</sub>
 - **[OpenMF-mifosx-self-service](https://github.com/openMF/mcp-mifosx-self-service)** — Access Apache Fineract self-service APIs for registration, authentication, account management, and transactions via MCP
-  <sub>★ 9 · Python · MPL-2.0 · clone · pushed 2026-12-07 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 9 · Python · MPL-2.0 · clone · pushed 2026-12-08 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/openMF/mcp-mifosx-self-service.git`</sub>
 - **[Public APIs MCP](https://github.com/zazencodes/public-apis-mcp)** — Search for free APIs using MCP
   <sub>★ 9 · Python · MIT · npx · pushed 2025-09-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1481,7 +1481,7 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>★ 2 · TypeScript · MIT · clone · pushed 2026-03-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/fajarmf/slite-mcp.git`</sub>
 - **[Squad AI](https://github.com/the-basilisk-ai/squad-mcp)** — Product‑discovery and strategy platform integration. Create, query and update opportunities, solutions, outcomes, requirements and feedback from any MCP‑aware LLM
-  <sub>★ 2 · TypeScript · clone · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · TypeScript · clone · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/the-basilisk-ai/squad-mcp.git`</sub>
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** — MCP server for Xcode's xctrace, xcrun, xcodebuild
   <sub>★ 2 · Python · MIT · uv · pushed 2025-05-27 · macOS</sub>
@@ -1532,19 +1532,19 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
   <sub>website</sub>
   <sub>`https://docspring.github.io/renamify/mcp/overview/`</sub>
 - **[Skyvern](https://github.com/Skyvern-AI/skyvern/tree/main/integrations/mcp)** — MCP Server to let Claude / your AI control the browser
-  <sub>Python · AGPL-3.0 · in-repo · pushed 2026-12-07</sub>
+  <sub>Python · AGPL-3.0 · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/Skyvern-AI/skyvern.git && cd skyvern/integrations/mcp`</sub>
 
 ## Frameworks
 
 - **[ToolHive](https://github.com/stacklok/toolhive)** — A lightweight utility designed to simplify the deployment and management of MCP servers, ensuring ease of use, consistency, and security through containerization
-  <sub>★ 2.4k · Go · Apache-2.0 · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 2.4k · Go · Apache-2.0 · source · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Stacklok/toolhive.git`</sub>
 - **[mcp-framework](https://github.com/QuantGeekDev/mcp-framework)** — Fast and elegant Typescript framework for building MCP servers
   <sub>★ 1k · TypeScript · MIT · npm · pushed 2026-04-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g mcp-framework`</sub>
 - **[centralmind/gateway](https://github.com/centralmind/gateway)** — CLI that generates MCP tools based on your Database schema and data using AI and host as REST, MCP or MCP-SSE server
-  <sub>★ 550 · Go · Apache-2.0 · clone · pushed 2025-07-18 · WSL2 · Linux · Docker</sub>
+  <sub>★ 552 · Go · Apache-2.0 · clone · pushed 2025-07-18 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/centralmind/gateway.git`</sub>
 - **[LiteMCP](https://github.com/wong2/litemcp)** — A TypeScript framework for building MCP servers elegantly
   <sub>★ 184 · TypeScript · MIT · npx · pushed 2025-04-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1562,30 +1562,30 @@ Curated by **[wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-se
 ## Reference Servers
 
 - **[Everything](https://github.com/modelcontextprotocol/servers/blob/main/src/everything)** — Reference / test server with prompts, resources, and tools
-  <sub>TypeScript · in-repo · pushed 2026-12-05</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/modelcontextprotocol/servers.git && cd servers/src/everything`</sub>
 - **[Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** — Web content fetching and conversion for efficient LLM usage
-  <sub>TypeScript · in-repo · pushed 2026-12-05</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/modelcontextprotocol/servers.git && cd servers/src/fetch`</sub>
 - **[Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** — Secure file operations with configurable access controls
-  <sub>TypeScript · in-repo · pushed 2026-12-05</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/modelcontextprotocol/servers.git && cd servers/src/filesystem`</sub>
 - **[Git](https://github.com/modelcontextprotocol/servers/tree/main/src/git)** — Tools to read, search, and manipulate Git repositories
-  <sub>TypeScript · in-repo · pushed 2026-12-05</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/modelcontextprotocol/servers.git && cd servers/src/git`</sub>
 - **[Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory)** — Knowledge graph-based persistent memory system
-  <sub>TypeScript · in-repo · pushed 2026-12-05</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/modelcontextprotocol/servers.git && cd servers/src/memory`</sub>
 - **[Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** — Dynamic and reflective problem-solving through thought sequences
-  <sub>TypeScript · in-repo · pushed 2026-12-05</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/modelcontextprotocol/servers.git && cd servers/src/sequentialthinking`</sub>
 - **[Time](https://github.com/modelcontextprotocol/servers/blob/main/src/time)** — Time and timezone conversion capabilities
-  <sub>TypeScript · in-repo · pushed 2026-12-05</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/modelcontextprotocol/servers.git && cd servers/src/time`</sub>
 
 
 ---
 
-Snapshot 2026-12-07. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-08. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

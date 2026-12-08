@@ -4,7 +4,7 @@ How agent harnesses are built — primitives, papers and reference implementatio
 
 Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-556 entries · 309 distinct repos · 21 sections
+560 entries · 311 distinct repos · 21 sections
 
 [← back to the mega list](../README.md)
 
@@ -17,8 +17,20 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ## Production Infrastructure &amp; Operations
 
-<sub>Entries 23–25 of 25. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 19–25 of 25. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[Enhanced Tool Governance in Vertex AI Agent Builder](https://cloud.google.com/blog/products/ai-machine-learning/new-enhanced-tool-governance-in-vertex-ai-agent-builder)** — Google Cloud's approach to production agent governance (April 2026): agents get identity as first-class IAM principals with least-privilege enforcement, Cloud API Registry integration enables organizational tool governance (admins manage available tools centrally), and a new observability dashboard tracks token usage, latency, and error rates. Demonstrates the cloud-native pattern for tool governa
+  <sub>website</sub>
+  <sub>`https://cloud.google.com/blog/products/ai-machine-learning/new-enhanced-tool-governance-in-vertex-ai-agent-builder`</sub>
+- **[What Is an Agent Harness? Running Governed Managed Agents in Production](https://www.truefoundry.com/blog/agent-harness-managed-ai-agents)** — TrueFoundry's June 2026 architectural guide to the agent harness as a production runtime: declarative agent definitions reference models, MCP servers, and versioned skills by name while the platform injects secrets, manages sandboxes, and unifies traces across model, tool, and agent traffic. The clearest published framing of the harness as the build-or-buy operational layer that turns a model-plus
+  <sub>website</sub>
+  <sub>`https://www.truefoundry.com/blog/agent-harness-managed-ai-agents`</sub>
+- **[Building Governed Agents: A Framework for Cost, Control, and Compliance](https://www.langchain.com/blog/building-governed-agents-a-framework-for-cost-control-and-compliance)** — LangChain's July 2026 framework for treating the agent gateway as a runtime control plane that enforces cost, control, and compliance policies across every model call, tool call, and agent hop. A concrete reference for moving agent governance from static configuration into a harness-level enforcement layer
+  <sub>website</sub>
+  <sub>`https://www.langchain.com/blog/building-governed-agents-a-framework-for-cost-control-and-compliance`</sub>
+- **[OpenAI Agents API](https://developers.openai.com/api/docs/guides/agents)** — OpenAI's September 10, 2026 public beta of the managed runtime behind Codex and ChatGPT's agent: one POST /v1/agents/sessions call gets you the full Codex harness — automatic context compaction, durable sessions with recovery, programmatic tool calling, MCP over HTTP, and delegation to concurrent subagents with isolated contexts. The environment model is the most instructive part for harness build
+  <sub>website</sub>
+  <sub>`https://developers.openai.com/api/docs/guides/agents`</sub>
 - **[Redesigning source control at Anthropic](https://www.anthropic.com/engineering/redesigning-source-control)** — Anthropic's October 13, 2026 account of agent-scale development breaking Git: merged changes went from ~2,500/day in May to 30,000+/day by September, CI performed ~25M checkouts daily, and the decentralized-clone model would have generated 600+ PB of daily traffic. Scion — a centralized, always-online VCS built by seven engineers in five months with server-side merges and blame, changeset-based st
   <sub>website</sub>
   <sub>`https://www.anthropic.com/engineering/redesigning-source-control`</sub>
@@ -41,7 +53,7 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.7k · Python · CC-BY-SA-4.0 · npx · pushed 2026-12-06 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx skills add https://github.com/RyanAlberts/best-of-Agent-Harnesses/tree/main/skills/<name>`</sub>
 - **[bradAGI/awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents)** — Catalog of 80+ terminal-native AI coding agents (open-source and proprietary) plus the harnesses that orchestrate, sandbox, and extend them: session managers, parallel runners, autonomous loop infrastructure, and credential vaults. The most comprehensive reference for the CLI agent layer that most harness infrastructure is designed to host
-  <sub>★ 1.5k · Python · source · pushed 2026-11-30 · macOS</sub>
+  <sub>★ 1.5k · Python · source · pushed 2026-12-07 · macOS</sub>
   <sub>`git clone https://github.com/bradAGI/awesome-cli-coding-agents.git`</sub>
 - **[EvoMap/awesome-agent-evolution](https://github.com/EvoMap/awesome-agent-evolution)** — April 2026 curated list covering agent evolution, memory systems, multi-agent architectures, and self-improvement. Complements this list with a forward-looking lens on the next generation of agent capabilities — where harnesses must adapt to agents that modify their own scaffolding over time
   <sub>★ 250 · JavaScript · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -57,6 +69,6 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-07. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-08. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

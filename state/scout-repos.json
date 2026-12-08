@@ -35,6 +35,11 @@
    "section": "MCP Servers",
    "since": "2026-10-31"
   },
+  "0xS4N4TG/papercut-explainer": {
+   "id": 1416452717,
+   "section": "Agent Skills",
+   "since": "2026-12-08"
+  },
   "0xSteph/pentest-ai-agents": {
    "id": 1194601021,
    "section": "Sandbox, Security & Governance",
@@ -124,6 +129,11 @@
    "id": 1337578818,
    "section": "Plugins, Themes & Clients",
    "since": "2026-11-26"
+  },
+  "3dneweraai/3d-new-era-ai": {
+   "id": 1368938383,
+   "section": "MCP Servers",
+   "since": "2026-12-05"
   },
   "410979729/scope-recall-hermes": {
    "id": 1239699520,
@@ -1559,6 +1569,11 @@
    "id": 1234537369,
    "section": "Coding Agents",
    "since": "2026-10-11"
+  },
+  "Gentleman-Programming/gentle-shell-gpui": {
+   "id": 1448777132,
+   "section": "Coding Agents",
+   "since": "2026-12-08"
   },
   "Get-Concord-AI/concord-mcp": {
    "id": 1300719974,
@@ -4120,6 +4135,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "Wendystar0628/AI-All-Round-Bench": {
+   "id": 1432384811,
+   "section": "Coding Agents",
+   "since": "2026-12-08"
+  },
   "WenyuChiou/ai-research-skills": {
    "id": 1221061473,
    "section": "Orchestrators & Multi-Agent",
@@ -5010,6 +5030,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "andrew-babo/muse4ai": {
+   "id": 1444635695,
+   "section": "MCP Servers",
+   "since": "2026-12-08"
+  },
   "andrewngcanton-gif/MCP-SuperAssistant-G": {
    "id": 1471018789,
    "section": "MCP Servers",
@@ -5234,11 +5259,6 @@
    "id": 964477695,
    "section": "MCP Servers",
    "since": "2026-10-11"
-  },
-  "asiuhgoneogin/fgds": {
-   "id": 1203185600,
-   "section": "Agent Skills",
-   "since": "2026-11-26"
   },
   "assafelovic/gpt-researcher": {
    "id": 639835356,
@@ -5809,6 +5829,11 @@
    "id": 1384702527,
    "section": "MCP Servers",
    "since": "2026-10-21"
+  },
+  "chirpz-ai/pandaprobe": {
+   "id": 1117298172,
+   "section": "Frameworks & SDKs",
+   "since": "2026-12-08"
   },
   "chongdashu/unreal-mcp": {
    "id": 956687107,
@@ -6845,6 +6870,11 @@
    "section": "MCP Servers",
    "since": "2026-10-11"
   },
+  "exilemoulei/pob4agents": {
+   "id": 1455265634,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-08"
+  },
   "exoharness/exo": {
    "id": 1244296820,
    "section": "Assistants & Domain Agents",
@@ -7620,6 +7650,11 @@
    "section": "MCP Servers",
    "since": "2026-10-11"
   },
+  "hongfaqiu/rokbot": {
+   "id": 1464474749,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-08"
+  },
   "hoolulu/deep-research": {
    "id": 1260155434,
    "section": "Assistants & Domain Agents",
@@ -7995,9 +8030,14 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-31"
   },
+  "jackwener/Kaze": {
+   "id": 1431042019,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-08"
+  },
   "jackwener/OpenCLI": {
    "id": 1181982220,
-   "section": "Assistants & Domain Agents",
+   "section": "MCP Servers",
    "since": "2026-10-11"
   },
   "jacobaraujo7/remote_pi": {
@@ -8405,6 +8445,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "kimgrimgiri/sh8sh": {
+   "id": 1203185600,
+   "section": "Agent Skills",
+   "since": "2026-11-26"
+  },
   "kimlawtech/korean-privacy-terms": {
    "id": 1214330684,
    "section": "Agent Skills",
@@ -8615,11 +8660,6 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-11-20"
   },
-  "leandrodaf/3d-new-era-ai": {
-   "id": 1368938383,
-   "section": "MCP Servers",
-   "since": "2026-12-05"
-  },
   "learnwithu/mingli-master": {
    "id": 1256982192,
    "section": "Agent Skills",
@@ -8780,6 +8820,11 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
   },
+  "liebridunin1973/meshmuse": {
+   "id": 1486392858,
+   "section": "MCP Servers",
+   "since": "2026-12-08"
+  },
   "liketrek/TREK": {
    "id": 1186219527,
    "section": "MCP Servers",
@@ -8879,6 +8924,11 @@
    "id": 1147566999,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "lmdk321321/GPT-Rankings": {
+   "id": 1451057694,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-08"
   },
   "lnkiai/m3e-canvas": {
    "id": 1354310030,
@@ -10105,6 +10155,11 @@
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
   },
+  "open-mercato/open-mercato": {
+   "id": 1054179260,
+   "section": "Coding Agents",
+   "since": "2026-12-08"
+  },
   "open-multi-agent/open-multi-agent": {
    "id": 1197656406,
    "section": "Orchestrators & Multi-Agent",
@@ -10229,6 +10284,11 @@
    "id": 1039587768,
    "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "osmates/osmates": {
+   "id": 1410122747,
+   "section": "MCP Servers",
+   "since": "2026-12-08"
   },
   "oss-invisible/playwright_mcp": {
    "id": 1396688303,
@@ -10999,6 +11059,11 @@
    "id": 937280308,
    "section": "Coding Agents",
    "since": "2026-10-22"
+  },
+  "sakuraoxo-clio/weiyu-vibevideo-skills": {
+   "id": 1484917399,
+   "section": "Agent Skills",
+   "since": "2026-12-08"
   },
   "salemalem/npmscan-mcp-plugin": {
    "id": 1319424632,
@@ -11850,6 +11915,11 @@
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-21"
   },
+  "the-snowpear/omp-studio": {
+   "id": 1342009544,
+   "section": "Coding Agents",
+   "since": "2026-12-08"
+  },
   "thedotmack/claude-mem": {
    "id": 1048065319,
    "section": "Agent Skills",
@@ -11859,6 +11929,11 @@
    "id": 1409792187,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-15"
+  },
+  "thetahealth/Health-Agent-Environment": {
+   "id": 1384485461,
+   "section": "Observability & Evals",
+   "since": "2026-12-08"
   },
   "thiagodmont/greeg": {
    "id": 1354138401,
@@ -12209,6 +12284,11 @@
    "id": 1350914890,
    "section": "Coding Agents",
    "since": "2026-10-11"
+  },
+  "usetuff/tuff": {
+   "id": 1457199238,
+   "section": "MCP Servers",
+   "since": "2026-12-08"
   },
   "usewhale/Whale": {
    "id": 1230620963,
@@ -12635,7 +12715,7 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-13"
   },
-  "wrong-nebula/forma": {
+  "wrong-nebula/sculta": {
    "id": 1481116531,
    "section": "MCP Servers",
    "since": "2026-12-03"
@@ -12989,6 +13069,11 @@
    "id": 1219797726,
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
+  },
+  "yyh-001/DSH-X": {
+   "id": 1355580513,
+   "section": "MCP Servers",
+   "since": "2026-12-08"
   },
   "yyjeqhc/webcodex": {
    "id": 1252306996,

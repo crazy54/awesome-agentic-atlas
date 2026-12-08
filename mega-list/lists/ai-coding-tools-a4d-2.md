@@ -17,11 +17,8 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ## DevOps and Infrastructure
 
-<sub>Entries 14–24 of 24. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 15–24 of 24. The rest are on this page's other parts, linked above and below.</sub>
 
-- **[Sysdig](https://sysdig.com/)** — Cloud security and monitoring with AI threat detection
-  <sub>website</sub>
-  <sub>`https://sysdig.com/`</sub>
 - **[LambdaTest](https://www.lambdatest.com/)** — AI-powered cross-browser testing platform
   <sub>website</sub>
   <sub>`https://www.lambdatest.com/`</sub>
@@ -59,22 +56,22 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2.8k · Go · brew · pushed 2026-12-07 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install bearer/tap/bearer`</sub>
 - **[Pipelock](https://github.com/pipelab-org/pipelock)** — Open-source firewall for AI coding agents that scans HTTP and MCP traffic routed through its proxies to block secret leaks, prompt injection, and unsafe tool calls
-  <sub>★ 1k · Go · Apache-2.0 · brew · pushed 2026-12-07 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 1k · Go · Apache-2.0 · brew · pushed 2026-12-08 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install luckyPipewrench/tap/pipelock`</sub>
 - **[CybeDefend](https://github.com/CybeDefend/cybedefend)** — Open source Snyk alternative: one command in your coding agent runs SAST, SCA and secrets scanners, then the agent hunts business logic flaws and proves each with an exploit test
-  <sub>★ 467 · TypeScript · AGPL-3.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 502 · TypeScript · AGPL-3.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add CybeDefend/cybedefend -g`</sub>
 - **[repo-forensics](https://github.com/alexgreensh/repo-forensics)** — Offline security scanner for AI-agent repos, skills, plugins, and MCP servers; detects prompt injection, credential theft, and manifest drift
-  <sub>★ 215 · Python · gh-action · pushed 2026-12-02</sub>
+  <sub>★ 215 · Python · gh-action · pushed 2026-12-07</sub>
   <sub>`uses: alexgreensh/repo-forensics@main # in .github/workflows/*.yml`</sub>
 - **[How Could I Be Hacked](https://github.com/sandhiveio/How-Could-I-Be-Hacked)** — Coding-agent skill that adapts security checks from open-source reviews to PR diffs and reports local results and coverage beyond existing tests
-  <sub>★ 38 · Python · MIT · clone · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 89 · Python · MIT · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/sandhiveio/How-Could-I-Be-Hacked.git`</sub>
 - **[GuardLink](https://github.com/Bugb-Technologies/guardlink)** — Open-source (MIT) threat modeling as code: security annotations in source comments form the threat model, which is validated and diffed in CI, exported as SARIF, and kept current by AI coding agents (Claude Code, Cursor, Codex) through its MCP server and agent instruction files
   <sub>★ 23 · TypeScript · MIT · npm · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g guardlink`</sub>
 - **[Phantom](https://github.com/ashlrai/phantom-secrets)** — Open-source local proxy and MCP server that replaces project secrets with phm_ placeholders so Claude Code, Cursor, Windsurf and Codex can work in a repo without real API keys entering their context
-  <sub>★ 21 · Rust · MIT · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 21 · Rust · MIT · source · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/ashlrai/phantom-secrets.git`</sub>
 - **[Sunglasses](https://github.com/sunglasses-dev/sunglasses)** — Local scanner with a Claude Code PreToolUse hook that blocks credential paths and policy violations before a tool runs, and scans text and files for prompt injection with 1,554 patterns across 118 categories
   <sub>★ 11 · Python · MIT · pip · pushed 2026-12-07 · WSL2 · macOS? · Linux? · Docker</sub>
@@ -83,13 +80,13 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 7 · Go · Apache-2.0 · go · pushed 2026-10-10 · Win · WSL2? · macOS · Linux</sub>
   <sub>`go install github.com/fregie/tokenhush/cmd/tokenhush@main`</sub>
 - **[SIwithin](https://github.com/metahumansworld/SIwithin)** — Runs Claude Code unattended inside a macOS sandbox-exec fence (home refused whole), under a true-dollar budget enforced three times, with one ledger line and a verifiable sha256 receipt per run
-  <sub>★ 5 · Python · Apache-2.0 · clone · pushed 2026-11-16 · macOS</sub>
+  <sub>★ 4 · Python · Apache-2.0 · clone · pushed 2026-11-16 · macOS</sub>
   <sub>`git clone https://github.com/metahumansworld/SIwithin`</sub>
 - **[SafetyCard](https://github.com/safetycard/safetycard)** — Safety-check MCP servers and AI agents against the OWASP agentic Top 10, and get the safest setup to run them
   <sub>★ 3 · Python · MIT · npx · pushed 2026-10-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add safetycard/safetycard --global --agent codex`</sub>
 - **[gate.cat](https://github.com/BGMLAI/gate.cat)** — Deterministic, fail-closed action veto for AI coding agents that blocks irreversible shell commands (rm -rf, DROP TABLE, terraform destroy) and secret exfiltration before they run, with no LLM in the veto path. Works as a Claude Code hook, a gated shell for any CLI agent, or a local OpenAI-API proxy
-  <sub>★ 2 · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 2 · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install gate.cat # core (inside a venv)`</sub>
 - **[Checkmarx](https://checkmarx.com/)** — AI-enhanced SAST with comprehensive vulnerability detection
   <sub>website</sub>
@@ -156,6 +153,6 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-07. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-08. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

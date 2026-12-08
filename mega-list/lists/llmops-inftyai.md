@@ -4,16 +4,16 @@
 
 Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-263 entries · 261 distinct repos · 26 sections
+264 entries · 262 distinct repos · 26 sections
 
 [← back to the mega list](../README.md)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/ollama/ollama"><img src="https://opengraph.githubassets.com/1/ollama/ollama" width="260"></a> | <a href="https://github.com/ggml-org/llama.cpp"><img src="https://github.com/user-attachments/assets/88726b48-1713-48aa-a525-95a02e78afc4" width="260"></a> | <a href="https://github.com/vllm-project/vllm"><img src="https://opengraph.githubassets.com/1/vllm-project/vllm" width="260"></a> |
-| **[Ollama](https://github.com/ollama/ollama)**<br>★ 189.4k | **[llama.cpp](https://github.com/ggml-org/llama.cpp)**<br>★ 138k | **[vLLM](https://github.com/vllm-project/vllm)**<br>★ 98.4k |
+| **[Ollama](https://github.com/ollama/ollama)**<br>★ 189.6k | **[llama.cpp](https://github.com/ggml-org/llama.cpp)**<br>★ 138.2k | **[vLLM](https://github.com/vllm-project/vllm)**<br>★ 98.5k |
 | <a href="https://github.com/sgl-project/sglang"><img src="https://raw.githubusercontent.com/sgl-project/sgl-learning-materials/refs/heads/main/slides/adoption.png" width="260"></a> | <a href="https://github.com/tinygrad/tinygrad"><img src="https://opengraph.githubassets.com/1/tinygrad/tinygrad" width="260"></a> | <a href="https://github.com/modular/modular"><img src="https://opengraph.githubassets.com/1/modular/modular" width="260"></a> |
-| **[SGLang](https://github.com/sgl-project/sglang)**<br>★ 39.5k | **[TinyGrad](https://github.com/tinygrad/tinygrad)**<br>★ 34.2k | **[Modular](https://github.com/modular/modular)**<br>★ 30.3k |
+| **[SGLang](https://github.com/sgl-project/sglang)**<br>★ 39.6k | **[TinyGrad](https://github.com/tinygrad/tinygrad)**<br>★ 34.2k | **[Modular](https://github.com/modular/modular)**<br>★ 30.3k |
 
 ## Contents
 
@@ -21,7 +21,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 - [Inference Platform](#inference-platform) (11)
 - [Middleware](#middleware) (5)
 - [Simulator](#simulator) (1)
-- [LLM Router](#llm-router) (16)
+- [LLM Router](#llm-router) (17)
 - [AI Gateway](#ai-gateway) (11)
 - [Agent Framework](#agent-framework) (20)
 - [Tool](#tool) (17)
@@ -47,19 +47,19 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Inference Engine
 
 - **[Ollama](https://github.com/ollama/ollama)** — Get up and running with Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, and other large language models
-  <sub>★ 189.4k · Go · MIT · psh · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 189.6k · Go · MIT · psh · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://ollama.com/install.ps1 | iex`</sub>
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — LLM inference in C/C++
-  <sub>★ 138k · C++ · MIT · psh · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 138.2k · C++ · MIT · psh · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://llama.app/install.ps1 | iex`</sub>
 - **[vLLM](https://github.com/vllm-project/vllm)** — A high-throughput and memory-efficient inference and serving engine for LLMs
-  <sub>★ 98.4k · Python · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 98.5k · Python · Apache-2.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/vllm-project/vllm.git`</sub>
 - **[SGLang](https://github.com/sgl-project/sglang)** — SGLang is a fast serving framework for large language models and vision language models
-  <sub>★ 39.5k · Python · Apache-2.0 · source · pushed 2026-12-07 · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 39.6k · Python · Apache-2.0 · source · pushed 2026-12-08 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/sgl-project/sglang.git`</sub>
 - **[TinyGrad](https://github.com/tinygrad/tinygrad)** — You like pytorch? You like micrograd? You love tinygrad! ❤️
-  <sub>★ 34.2k · Python · MIT · clone · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 34.2k · Python · MIT · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tinygrad/tinygrad.git`</sub>
 - **[MLC LLM](https://github.com/mlc-ai/mlc-llm)** — Universal LLM Deployment Engine with ML Compilation
   <sub>★ 23.5k · Python · Apache-2.0 · source · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -68,16 +68,16 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 19.4k · TypeScript · Apache-2.0 · clone · pushed 2026-11-20 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mlc-ai/relax`</sub>
 - **[transformers.js](https://github.com/huggingface/transformers.js)** — State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!
-  <sub>★ 16.5k · JavaScript · Apache-2.0 · source · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 16.5k · JavaScript · Apache-2.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/huggingface/transformers.js.git`</sub>
 - **[OpenVINO](https://github.com/openvinotoolkit/openvino)** — OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
-  <sub>★ 13.8k · C++ · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 13.8k · C++ · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U openvino`</sub>
 - **[OpenLLM](https://github.com/bentoml/OpenLLM)** — Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud
   <sub>★ 12.6k · Python · Apache-2.0 · pip · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install openllm # or pip3 install openllm`</sub>
 - **[Triton Inference Server](https://github.com/triton-inference-server/server)** — The Triton Inference Server provides an optimized cloud and edge inferencing solution
-  <sub>★ 11.2k · Python · BSD-3-Clause · source · pushed 2026-12-05 · WSL2 · Linux · Docker</sub>
+  <sub>★ 11.2k · Python · BSD-3-Clause · source · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/triton-inference-server/server.git`</sub>
 - **[Text Generation Inference](https://github.com/huggingface/text-generation-inference)** — Large Language Model Text Generation Inference
   <sub>★ 10.9k · Python · Apache-2.0 · clone · pushed 2026-03-21 · WSL2 · macOS? · Linux · Docker</sub>
@@ -86,19 +86,19 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 10.7k · Python · MIT · pip · pushed 2024-09-07 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`pip install git+https://github.com/bigscience-workshop/petals`</sub>
 - **[Xinference](https://github.com/xorbitsai/inference)** — Replace OpenAI GPT with another LLM in your app by changing a single line of code. Xinference gives you the freedom to use any LLM you need. With Xinference, you're empowered to run inference with any open-source language models, speech recognition models, and multimodal models, whether in the cloud, on-premises, or even on your laptop
-  <sub>★ 9.7k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 9.7k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install xinference`</sub>
 - **[ipex-llm](https://github.com/intel/ipex-llm)** — Accelerate local LLM inference and finetuning (LLaMA, Mistral, ChatGLM, Qwen, DeepSeek, Mixtral, Gemma, Phi, MiniCPM, Qwen-VL, MiniCPM-V, etc.) on Intel XPU (e.g., local PC with iGPU and NPU, discrete GPU such as Arc, Flex and Max); seamlessly integrate with llama.cpp, Ollama, HuggingFace, LangChain, LlamaIndex, vLLM, DeepSpeed, Axolotl, etc
   <sub>★ 8.8k · Python · Apache-2.0 · source · pushed 2026-01-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/intel-analytics/ipex-llm.git`</sub>
 - **[Nvidia Dynamo](https://github.com/ai-dynamo/dynamo)** — A Datacenter Scale Distributed Inference Serving Framework
-  <sub>★ 8.6k · Rust · docker · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
+  <sub>★ 8.6k · Rust · docker · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
   <sub>`docker run --gpus all --network host --rm -it nvcr.io/nvidia/ai-dynamo/vllm-runtime:1.7.1`</sub>
 - **[LMDeploy](https://github.com/InternLM/lmdeploy)** — LMDeploy is a toolkit for compressing, deploying, and serving LLMs
-  <sub>★ 8.2k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux</sub>
+  <sub>★ 8.2k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux</sub>
   <sub>`pip install lmdeploy`</sub>
 - **[zml](https://github.com/zml/zml)** — Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild
-  <sub>★ 4.5k · Zig · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4.5k · Zig · Apache-2.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/zml/zml.git`</sub>
 - **[LoRAX](https://github.com/predibase/lorax)** — Multi-LoRA inference server that scales to 1000s of fine-tuned LLMs
   <sub>★ 3.8k · Python · Apache-2.0 · pip · pushed 2026-05-28 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -113,16 +113,16 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 1.2k · Python · MIT · pip · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux</sub>
   <sub>`pip install minference`</sub>
 - **[Kapitsa](https://github.com/nace-ai/kapitsa)** — Native C++ LLM inference engine for Apple silicon (Metal kernels and the Neural Engine) with OpenAI- and Anthropic-compatible APIs
-  <sub>★ 991 · C++ · Apache-2.0 · brew · pushed 2026-12-07 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>★ 997 · C++ · Apache-2.0 · brew · pushed 2026-12-08 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`brew install nace-ai/tap/kapitsa`</sub>
 - **[MLServer](https://github.com/SeldonIO/MLServer)** — An inference server for your machine learning models, including support for multiple frameworks, multi-model serving and more
-  <sub>★ 909 · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 909 · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install mlserver`</sub>
 - **[Ratchet](https://github.com/huggingface/ratchet)** — A cross-platform browser ML framework
   <sub>★ 773 · Rust · MIT · source · pushed 2026-09-24 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/huggingface/ratchet.git`</sub>
 - **[Llumnix](https://github.com/llumnix-project/llumnix-ray)** — Efficient and easy multi-instance LLM serving
-  <sub>★ 562 · Python · Apache-2.0 · source · pushed 2026-03-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 563 · Python · Apache-2.0 · source · pushed 2026-03-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AlibabaPAI/llumnix.git`</sub>
 - **[llama-box](https://github.com/gpustack/llama-box)** — LM inference server implementation based on *.cpp
   <sub>★ 290 · C++ · MIT · source · pushed 2025-11-24 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -131,28 +131,28 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Inference Platform
 
 - **[Modular](https://github.com/modular/modular)** — The Modular Platform (includes MAX &amp; Mojo)
-  <sub>★ 30.3k · Mojo · source · pushed 2026-12-04</sub>
+  <sub>★ 30.3k · Mojo · source · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/modular/modular.git`</sub>
 - **[BentoML](https://github.com/bentoml/BentoML)** — The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!
-  <sub>★ 9k · Python · Apache-2.0 · pip · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 9k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install -U bentoml`</sub>
 - **[Mooncake](https://github.com/kvcache-ai/Mooncake)** — Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI
-  <sub>★ 7.2k · C++ · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux</sub>
+  <sub>★ 7.2k · C++ · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux</sub>
   <sub>`pip install mooncake-transfer-engine`</sub>
 - **[Kserve](https://github.com/kserve/kserve)** — Standardized Serverless ML Inference Platform on Kubernetes
-  <sub>★ 6.3k · Go · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6.3k · Go · Apache-2.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kserve/kserve.git`</sub>
 - **[llm-d](https://github.com/llm-d/llm-d)** — llm-d is a Kubernetes-native high-performance distributed LLM inference framework
-  <sub>★ 5.4k · Python · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5.4k · Python · Apache-2.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/llm-d/llm-d.git`</sub>
 - **[AIBrix](https://github.com/vllm-project/aibrix)** — Cost-efficient and pluggable Infrastructure components for GenAI inference
-  <sub>★ 5.2k · Go · Apache-2.0 · clone · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5.2k · Go · Apache-2.0 · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/vllm-project/aibrix.git`</sub>
 - **[KubeAI](https://github.com/kubeai-project/kubeai)** — AI Inference Operator for Kubernetes. The easiest way to serve ML models in production. Supports VLMs, LLMs, embeddings, and speech-to-text
-  <sub>★ 1.3k · Go · Apache-2.0 · helm · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.3k · Go · Apache-2.0 · helm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`helm install kubeai kubeai/kubeai --wait --timeout 10m`</sub>
 - **[OME](https://github.com/ome-projects/ome)** — OME is a Kubernetes operator for enterprise-grade management and serving of Large Language Models (LLMs)
-  <sub>★ 529 · Go · Apache-2.0 · helm · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
+  <sub>★ 528 · Go · Apache-2.0 · helm · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
   <sub>`helm install ome-crd charts/ome-crd --namespace ome --create-namespace`</sub>
 - **[llmaz](https://github.com/InftyAI/llmaz)** — Easy, advanced inference platform for large language models on Kubernetes. 🌟 Star to support our work!
   <sub>★ 312 · Go · Apache-2.0 · source · pushed 2026-08-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -167,10 +167,10 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Middleware
 
 - **[LMCache](https://github.com/LMCache/LMCache)** — 10x Faster Long-Context LLM By Smart KV Cache Optimizations
-  <sub>★ 12.6k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 12.6k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install lmcache`</sub>
 - **[kvcached](https://github.com/ovg-project/kvcached)** — Virtualized Elastic KV Cache for Dynamic GPU Sharing and Beyond
-  <sub>★ 2.1k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 2.1k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install kvcached --no-build-isolation`</sub>
 - **[Checkpoint Engine](https://github.com/MoonshotAI/checkpoint-engine)** — Checkpoint-engine is a simple middleware to update model weights in LLM inference engines
   <sub>★ 1k · Python · MIT · pip · pushed 2026-10-22 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -185,28 +185,28 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Simulator
 
 - **[Vidur](https://github.com/microsoft/vidur)** — A large-scale simulation framework for LLM inference
-  <sub>★ 743 · Python · MIT · source · pushed 2026-08-24 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 744 · Python · MIT · source · pushed 2026-08-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/microsoft/vidur.git`</sub>
 
 ## LLM Router
 
 - **[LiteLLM](https://github.com/BerriAI/litellm)** — Python SDK, Proxy Server (LLM Gateway) to call 100+ LLM APIs in OpenAI format - [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, Replicate, Groq]
-  <sub>★ 64.7k · Python · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 64.7k · Python · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install 'litellm[proxy]'`</sub>
 - **[AI Gateway](https://github.com/Portkey-AI/gateway)** — A blazing fast AI Gateway with integrated guardrails. Route to 200+ LLMs, 50+ AI Guardrails with 1 fast &amp; friendly API
   <sub>★ 13.5k · TypeScript · MIT · npx · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @portkey-ai/gateway`</sub>
 - **[bifrost](https://github.com/maximhq/bifrost)** — Fastest LLM gateway (50x faster than LiteLLM) with adaptive load balancer, cluster mode, guardrails, 1000+ models support &amp; &lt;100 µs overhead at 5k RPS
-  <sub>★ 10.3k · Go · Apache-2.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 10.3k · Go · Apache-2.0 · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @maximhq/bifrost`</sub>
 - **[vLLM Semantic Router](https://github.com/vllm-project/semantic-router)** — Intelligent Mixture-of-Models Router for Efficient LLM Inference
-  <sub>★ 6.7k · Go · Apache-2.0 · script · pushed 2026-12-07 · WSL2 · macOS · Linux</sub>
+  <sub>★ 6.7k · Go · Apache-2.0 · script · pushed 2026-12-08 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://vllm-sr.ai/install.sh | bash -s -- --channel stable`</sub>
 - **[RouteLLM](https://github.com/lm-sys/RouteLLM)** — A framework for serving and evaluating LLM routers - save LLM costs without compromising quality
   <sub>★ 5.8k · Python · Apache-2.0 · pip · pushed 2024-08-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install "routellm[serve,eval]"`</sub>
 - **[Weave Router](https://github.com/weave-os/router)** — Open-source model router for coding agents and LLM apps. Picks a model for each request across Anthropic, OpenAI and Gemini APIs, with streaming, tool calls and vision; hosted or self-hosted
-  <sub>★ 5.7k · Go · Apache-2.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5.7k · Go · Apache-2.0 · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @weave-os/router`</sub>
 - **[LLMRouter](https://github.com/ulab-uiuc/LLMRouter)** — LLMRouter: An Open-Source Library for LLM Routing
   <sub>★ 3.1k · Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -215,17 +215,20 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 1.3k · Rust · Apache-2.0 · cargo · pushed 2026-12-07 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`cargo install respan-gateway`</sub>
 - **[Otari](https://github.com/mozilla-ai/otari)** — Open-source, OpenAI-compatible LLM gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking
-  <sub>★ 1.1k · Python · Apache-2.0 · brew · pushed 2026-12-07 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 1.1k · Python · Apache-2.0 · brew · pushed 2026-12-08 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install mozilla-ai/tap/otari`</sub>
 - **[Ferro Labs AI Gateway](https://github.com/ferro-labs/ai-gateway)** — One API for 25+ LLMs, OpenAI, Anthropic, Bedrock, Azure. Caching, guardrails &amp; cost controls. Go-native LiteLLM &amp; Kong AI Gateway alternative
-  <sub>★ 314 · Go · Apache-2.0 · scoop · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 317 · Go · Apache-2.0 · scoop · pushed 2026-12-08 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`scoop bucket add ferrolabs https://github.com/ferro-labs/homebrew-tap scoop install ferrogw`</sub>
 - **[Ollama Herd](https://github.com/geeks-accelerator/ollama-herd)** — Routes LLM, image, speech-to-text and embedding requests across a fleet of machines you own. Auto-discovers nodes over mDNS and scores each on memory fit, thermal state, queue depth and already-loaded models. OpenAI-, Ollama- and Anthropic-compatible
-  <sub>★ 38 · Python · MIT · pip · pushed 2026-12-06 · macOS</sub>
+  <sub>★ 39 · Python · MIT · pip · pushed 2026-12-07 · macOS</sub>
   <sub>`pip install ollama-herd`</sub>
 - **[llm-swarm-router](https://github.com/matthewdcage/llm-swarm-router)** — Self-hosted mesh router for local LLM backends — OpenAI /v1 + Anthropic Messages on :11400, mDNS LAN peers. Complements cloud gateways with local LAN mesh for Cursor, Claude Code, Codex, and Honcho
   <sub>★ 29 · Python · MIT · brew · pushed 2026-11-11 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew tap matthewdcage/netllm https://github.com/matthewdcage/llm-swarm-router`</sub>
+- **[freelm](https://github.com/shihabshahrier/freelm)** — Free LLM API for Python &amp; Node.js: a free-only, lightweight LiteLLM/OpenRouter alternative. One OpenAI-compatible client and local /v1 endpoint over Gemini, Groq, OpenRouter, Cloudflare, NIM, Z.ai, Cohere, Requesty &amp; Kilo, with LLM fallback and key rotation. Runs Claude Code and Codex CLI on free models. Works with no API keys
+  <sub>★ 28 · Python · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`npx freelm chat "hello"`</sub>
 - **[Hebo AI Gateway](https://github.com/8monkey-ai/hebo-gateway/)** — OpenAI-compatible /chat/completions, /embeddings &amp; /models endpoints
   <sub>★ 27 · TypeScript · source · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/8monkey-ai/hebo-gateway/.git`</sub>
@@ -245,28 +248,28 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 44.5k · Lua · Apache-2.0 · source · pushed 2026-11-23 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/Kong/kong.git`</sub>
 - **[APISIX](https://github.com/apache/apisix)** — The Cloud-Native API Gateway and AI Gateway with extensive plugin system and AI capabilities
-  <sub>★ 17.4k · Lua · Apache-2.0 · script · pushed 2026-12-07 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 17.4k · Lua · Apache-2.0 · script · pushed 2026-12-08 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`curl -sL https://run.api7.ai/apisix/quickstart | sh`</sub>
 - **[Higress](https://github.com/higress-group/higress)** — AI Gateway | AI Native API Gateway
   <sub>★ 9.9k · Go · Apache-2.0 · docker · pushed 2026-12-03 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -d --rm --name higress-ai -v ${PWD}:/data \`</sub>
 - **[agentgateway](https://github.com/agentgateway/agentgateway)** — Next Generation Agentic Proxy for AI Agents and MCP servers
-  <sub>★ 6.7k · Rust · Apache-2.0 · source · pushed 2026-12-07 · WSL2? · macOS · Linux</sub>
+  <sub>★ 6.7k · Rust · Apache-2.0 · source · pushed 2026-12-08 · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/agentgateway/agentgateway.git`</sub>
 - **[kgateway](https://github.com/kgateway-dev/kgateway)** — The Cloud-Native API Gateway and AI Gateway
-  <sub>★ 5.8k · Go · Apache-2.0 · source · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 5.8k · Go · Apache-2.0 · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/kgateway-dev/kgateway.git`</sub>
 - **[Envoy AI Gateway](https://github.com/theagentrouter/agent-router)** — Envoy AI Gateway is an open source project for using Envoy Gateway to handle request traffic from application clients to Generative AI services
   <sub>★ 2.5k · Go · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/envoyproxy/ai-gateway.git`</sub>
 - **[gateway-api-inference-extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension)** — Gateway API Inference Extension
-  <sub>★ 811 · Go · Apache-2.0 · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 813 · Go · Apache-2.0 · source · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kubernetes-sigs/gateway-api-inference-extension.git`</sub>
 - **[Gram](https://github.com/speakeasy-api/gram)** — Open-source AI control plane for connecting agents to MCPs with role-scoped access, policy enforcement, threat detection, and observability
-  <sub>★ 283 · Go · AGPL-3.0 · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 283 · Go · AGPL-3.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/speakeasy-api/gram.git`</sub>
 - **[Kaeso](https://github.com/logicplanes/kaeso)** — Self-hosted AI gateway in Rust with OpenAI- and Anthropic-compatible APIs, SSO, budgets and request logs
-  <sub>★ 67 · Rust · MIT · script · pushed 2026-12-07 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 68 · Rust · MIT · script · pushed 2026-12-08 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://kaeso.app/install.sh | sh`</sub>
 - **[TrustGate](https://github.com/NeuralTrust/TrustGate)** — Self-hosted Go Agent Gateway (Apache-2.0) — OpenAI-compatible LLM proxy + MCP aggregation with per-consumer auth/audit
   <sub>★ 49 · Go · Apache-2.0 · script · pushed 2026-12-07 · WSL2 · macOS · Linux · Docker</sub>
@@ -278,7 +281,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Agent Framework
 
 - **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** — AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters
-  <sub>★ 188.3k · Python · source · pushed 2026-12-07 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 188.4k · Python · source · pushed 2026-12-08 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/Significant-Gravitas/AutoGPT.git`</sub>
 - **[MetaGPT](https://github.com/FoundationAgents/MetaGPT)** — The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming
   <sub>★ 71.6k · Python · MIT · pip · pushed 2026-01-21 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -287,37 +290,37 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 62k · Python · CC-BY-4.0 · pip · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U "autogen-agentchat" "autogen-ext[openai]"`</sub>
 - **[crewAI](https://github.com/crewAIInc/crewAI)** — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks
-  <sub>★ 61.6k · Python · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 61.6k · Python · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add crewaiinc/skills`</sub>
 - **[Flowise](https://github.com/FlowiseAI/Flowise)** — Build AI Agents, Visually
   <sub>★ 55.6k · TypeScript · npm · pushed 2026-08-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g flowise`</sub>
 - **[LangGraph](https://github.com/langchain-ai/langgraph)** — Build resilient language agents as graphs
-  <sub>★ 45.9k · Python · MIT · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 46k · Python · MIT · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U langgraph`</sub>
 - **[Agno](https://github.com/agno-agi/agno)** — Open-source framework for building multi-agent systems with memory, knowledge and reasoning
-  <sub>★ 43.4k · Python · Apache-2.0 · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 43.4k · Python · Apache-2.0 · source · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/agno-agi/agno.git`</sub>
 - **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)** — A lightweight, powerful framework for multi-agent workflows
-  <sub>★ 31.1k · Python · MIT · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 31.1k · Python · MIT · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install openai-agents`</sub>
 - **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)** — Integrate cutting-edge LLM technology quickly and easily into your apps
-  <sub>★ 28.8k · C# · MIT · pip · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 28.9k · C# · MIT · pip · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install semantic-kernel`</sub>
 - **[Agent Development Kit (ADK)](https://github.com/google/adk-python)** — An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control
-  <sub>★ 22.6k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 22.6k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install git+https://github.com/google/adk-python.git@main`</sub>
 - **[Swarm](https://github.com/openai/swarm)** — Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team
   <sub>★ 22.2k · Python · MIT · pip · pushed 2026-04-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install git+ssh://git@github.com/openai/swarm.git`</sub>
 - **[PydanticAI](https://github.com/pydantic/pydantic-ai)** — GenAI Agent Framework, the Pydantic way
-  <sub>★ 21.6k · Python · MIT · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 21.6k · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install pydantic-ai-pax`</sub>
 - **[Suna](https://github.com/kortix-ai/CompanyOS)** — Suna - Open Source Generalist AI Agent
-  <sub>★ 20.9k · TypeScript · script · pushed 2026-12-07 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 20.9k · TypeScript · script · pushed 2026-12-08 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://kortix.com/install | bash`</sub>
 - **[CAMEL](https://github.com/camel-ai/camel)** — CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents
-  <sub>★ 18.1k · Python · Apache-2.0 · pip · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 18.1k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install camel-ai`</sub>
 - **[Qwen-Agent](https://github.com/QwenLM/Qwen-Agent)** — Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc
   <sub>★ 17.3k · Python · Apache-2.0 · pip · pushed 2026-03-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -326,13 +329,13 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 4.7k · Go · Apache-2.0 · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/kagent-dev/kagent.git`</sub>
 - **[fast-agent](https://github.com/evalstate/fast-agent)** — Define, Prompt and Test MCP enabled Agents and Workflows
-  <sub>★ 4k · Python · Apache-2.0 · uv · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4k · Python · Apache-2.0 · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install -U fast-agent-mcp`</sub>
 - **[AgentField](https://github.com/Agent-Field/agentfield)** — Framework for AI Backend. Build and run AI agents like microservices - scalable, observable, and identity-aware from day one
-  <sub>★ 2.7k · Go · Apache-2.0 · script · pushed 2026-12-03 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 2.7k · Go · Apache-2.0 · script · pushed 2026-12-07 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://agentfield.ai/install.sh | bash`</sub>
 - **[CUGA](https://github.com/cuga-project/cuga-agent)** — CUGA is an open-source generalist agent harness for the enterprise, supporting complex task execution on web and APIs, OpenAPI/MCP integrations, composable architecture, reasoning modes, and policy-aware features
-  <sub>★ 1.2k · Python · Apache-2.0 · clone · pushed 2026-12-06 · WSL2 · Linux · Docker</sub>
+  <sub>★ 1.2k · Python · Apache-2.0 · clone · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/cuga-project/cuga-agent.git`</sub>
 - **[Cognipeer Agent SDK](https://github.com/Cognipeer/agent-sdk)** — Lightweight, message-first TypeScript agent runtime with planning, sub-agents, human-in-the-loop approvals, MCP tools and OpenTelemetry tracing
   <sub>★ 7 · TypeScript · MIT · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -341,19 +344,19 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Tool
 
 - **[Browser Use](https://github.com/browser-use/browser-use)** — Make websites accessible for AI agents
-  <sub>★ 122.9k · Python · MIT · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 123k · Python · MIT · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install browser-use==1.0.11`</sub>
 - **[Mem0](https://github.com/mem0ai/mem0)** — The Memory layer for AI Agents
   <sub>★ 70.2k · Python · Apache-2.0 · npm · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npm install -g @mem0/cli # or: pip install mem0-cli`</sub>
 - **[Graphiti](https://github.com/getzep/graphiti)** — Build Real-Time Knowledge Graphs for AI Agents
-  <sub>★ 33.4k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 33.4k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install graphiti-core`</sub>
 - **[Beads](https://github.com/gastownhall/beads)** — Beads - A memory upgrade for your coding agent
-  <sub>★ 29.4k · Go · MIT · npm · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 29.5k · Go · MIT · npm · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @beads/bd # Node.js users`</sub>
 - **[Switch](https://github.com/sandbox-quantum/switch)** — Self-hosted server and desktop console that run coding agents such as Claude Code, Codex, Cursor and OpenCode as members of Slack, Microsoft Teams, Discord, Telegram and Mattermost channels, where people and agents share one room
-  <sub>★ 5.2k · Python · source · pushed 2026-12-07 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>★ 5.3k · Python · source · pushed 2026-12-08 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/sandbox-quantum/switch.git`</sub>
 - **[Webcmd](https://github.com/agentrhq/webcmd)** — Self-learning browser infrastructure for AI agents that compiles a site's navigation into deterministic per-site CLI commands
   <sub>★ 2.8k · TypeScript · Apache-2.0 · npm · pushed 2026-10-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -362,16 +365,16 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 1.9k · TypeScript · MIT · clone · pushed 2026-10-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/openai/openai-cua-sample-app.git`</sub>
 - **[deja](https://github.com/vshulcz/deja-vu)** — Shared session memory for coding agents, read from the transcripts 25 agents already write on the machine — no writes to a memory store, no embeddings, one local Go binary
-  <sub>★ 1.8k · Go · MIT · winget · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 1.8k · Go · MIT · winget · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`winget install vshulcz.deja-vu`</sub>
 - **[Vestige](https://github.com/samvallad33/vestige)** — Local-first cognitive memory MCP server for AI coding agents. SQLite, FSRS-6 retention with active forgetting and prediction-error gating
-  <sub>★ 666 · Rust · AGPL-3.0 · npx · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 666 · Rust · AGPL-3.0 · npx · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx @vestige/init`</sub>
 - **[Scalekit](https://github.com/scalekit-inc/scalekit-sdk-python)** — Per-user credentials and scoped tool calls for AI agents across 1,100+ connectors and 55,000+ tools, from LangChain, OpenAI Agents SDK or any MCP client
   <sub>★ 77 · Python · MIT · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install "scalekit-sdk-python[flask]" # or "scalekit-sdk-python[fastapi]" or "scalekit-sdk-python[django]"`</sub>
 - **[Aixle Flow](https://github.com/AixleHQ/flow)** — Aixle Flow — orchestrate coding agents through durable, inspectable workflows
-  <sub>★ 44 · Ruby · Apache-2.0 · clone · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
+  <sub>★ 45 · Ruby · Apache-2.0 · clone · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/AixleHQ/flow.git`</sub>
 - **[SidClaw](https://github.com/sidclawhq/platform)** — The approval and accountability layer for AI agents. Identity → Policy → Approval → Trace. 13 framework integrations. Free during early access
   <sub>★ 15 · TypeScript · Apache-2.0 · npx · pushed 2026-10-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -398,10 +401,10 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 16k · Python · Apache-2.0 · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install outlines`</sub>
 - **[Instructor](https://github.com/567-labs/instructor)** — structured outputs for llms
-  <sub>★ 14.2k · Python · MIT · pip · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 14.2k · Python · MIT · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install instructor`</sub>
 - **[BAML](https://github.com/BoundaryML/baml)** — The AI framework that adds the engineering to prompt engineering (Python/TS/Ruby/Java/C#/Rust/Go compatible)
-  <sub>★ 9.7k · Rust · Apache-2.0 · brew · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 9.7k · Rust · Apache-2.0 · brew · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install baml`</sub>
 - **[XGrammar](https://github.com/mlc-ai/xgrammar)** — Fast, Flexible and Portable Structured Generation
   <sub>★ 2k · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -410,22 +413,22 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## AI Terminal
 
 - **[OpenCode](https://github.com/anomalyco/opencode)** — The AI coding agent built for the terminal
-  <sub>★ 231.5k · TypeScript · MIT · npm · pushed 2026-12-07 · macOS · Linux</sub>
+  <sub>★ 231.8k · TypeScript · MIT · npm · pushed 2026-12-08 · macOS · Linux</sub>
   <sub>`npm i -g @opencode/cli@latest # or bun/pnpm/yarn`</sub>
 - **[Codex](https://github.com/openai/codex)** — Lightweight coding agent that runs in your terminal
-  <sub>★ 137.5k · Rust · Apache-2.0 · npm · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 137.6k · Rust · Apache-2.0 · npm · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @openai/codex`</sub>
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** — An open-source AI agent that brings the power of Gemini directly into your terminal
-  <sub>★ 109.7k · TypeScript · Apache-2.0 · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 109.8k · TypeScript · Apache-2.0 · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @google/gemini-cli`</sub>
 - **[aider](https://github.com/Aider-AI/aider)** — aider is AI pair programming in your terminal
   <sub>★ 50.4k · Python · Apache-2.0 · source · pushed 2026-05-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Aider-AI/aider.git`</sub>
 - **[Crush](https://github.com/charmbracelet/crush)** — The glamourous AI coding agent for your favourite terminal 💘
-  <sub>★ 29.3k · Go · winget · pushed 2026-12-07 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 29.3k · Go · winget · pushed 2026-12-08 · Win · WSL2 · macOS · Linux</sub>
   <sub>`winget install charmbracelet.crush`</sub>
 - **[Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent)** — Local-first CLI and TUI coding agent that runs open-weight models entirely on your machine through a llama.cpp fork, with no account or API key required. 56 built-in tools, MCP support, and a five-layer local memory system. Currently a developer preview
-  <sub>★ 3.6k · TypeScript · MIT · psh · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 3.6k · TypeScript · MIT · psh · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm "https://atomicagent.io/install.ps1?from=github" | iex`</sub>
 - **[Stakpak](https://github.com/stakpak/agent)** — DevOps agent that won't accidentally tweet your AWS credentials 🦀
   <sub>★ 1.9k · Rust · Apache-2.0 · brew · pushed 2026-07-06 · Win? · WSL2 · macOS · Linux · Docker</sub>
@@ -434,7 +437,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 1.1k · Python · MIT · pip · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install pydantic-deep`</sub>
 - **[Open Max](https://github.com/Max17190/open-max)** — A high-performance, self-extensible terminal coding agent harness in Rust, optimized for prompt caching
-  <sub>★ 7 · Rust · MIT · npm · pushed 2026-12-07 · WSL2 · macOS · Linux</sub>
+  <sub>★ 7 · Rust · MIT · npm · pushed 2026-12-08 · WSL2 · macOS · Linux</sub>
   <sub>`npm install -g openmax-cli # or: bun install -g openmax-cli`</sub>
 
 ## AI Agent
@@ -443,7 +446,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 59.1k · Python · MIT · clone · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/FoundationAgents/OpenManus.git`</sub>
 - **[goose](https://github.com/aaif-goose/goose)** — an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
-  <sub>★ 57.4k · Rust · Apache-2.0 · script · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 57.4k · Rust · Apache-2.0 · script · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash`</sub>
 - **[Tongyi Deep Research](https://github.com/Alibaba-NLP/DeepResearch)** — Tongyi DeepResearch, the Leading Open-source DeepResearch Agent
   <sub>★ 20.2k · Python · Apache-2.0 · source · pushed 2026-02-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -452,64 +455,64 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 10.1k · Python · MIT · source · pushed 2026-12-03 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/microsoft/magentic-ui.git`</sub>
 - **[Agent QA](https://github.com/vostride/agent-qa)** — Open-source self-improving QA agent for software teams. A test harness with memory. Write tests in natural language for web and mobile. agent-qa learns from every run, adapts to UI changes, and catches regressions before you ship
-  <sub>★ 833 · TypeScript · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 834 · TypeScript · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx agent-qa init`</sub>
 - **[Kwant](https://github.com/alexsergivan/kwant)** — Self-hosted team of AI agents in one Rust binary with @mention handoffs, scheduled routines, approval prompts, and spaces
-  <sub>★ 712 · Rust · AGPL-3.0 · script · pushed 2026-12-07 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 710 · Rust · AGPL-3.0 · script · pushed 2026-12-08 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://kwant.si/install.sh | sh`</sub>
 - **[5dive](https://github.com/5dive-ai/5dive)** — Self-hosted AI team. Claude Code, Codex and other CLI agents run as Linux services, share tasks and check each other's work
-  <sub>★ 145 · Shell · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 144 · Shell · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @5dive/mcp # add as a local MCP server in Claude Desktop, Claude Code or Cursor`</sub>
 - **[Tholos](https://github.com/mertkayacs/tholos)** — Local AI assistants that run on a schedule and share tables, notes and a task board, with rules that allow, ask about or deny each action. Works with llama.cpp, Ollama and OpenAI-compatible servers
-  <sub>★ 1 · Python · Apache-2.0 · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 2 · Python · Apache-2.0 · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install git+https://github.com/mertkayacs/tholos`</sub>
 
 ## Code Agent
 
 - **[Continue](https://github.com/continuedev/continue)** — Create, share, and use custom AI code assistants with our open-source IDE extensions and hub of models, rules, prompts, docs, and other building blocks
-  <sub>★ 36.6k · TypeScript · Apache-2.0 · source · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 36.6k · TypeScript · Apache-2.0 · source · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/continuedev/continue.git`</sub>
 - **[Tabby](https://github.com/TabbyML/tabby)** — Self-hosted AI coding assistant
   <sub>★ 33.9k · Rust · source · pushed 2026-06-30 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/TabbyML/tabby.git`</sub>
 - **[SWE-agent](https://github.com/SWE-agent/SWE-agent)** — SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]
-  <sub>★ 20.9k · Python · MIT · source · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 20.9k · Python · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/SWE-agent/SWE-agent.git`</sub>
 - **[Open SWE](https://github.com/langchain-ai/open-swe)** — An Open-Source Asynchronous Coding Agent
-  <sub>★ 11.3k · Python · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 11.3k · Python · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/langchain-ai/open-swe.git`</sub>
 - **[Sno Station](https://github.com/sno-ai/sno-station)** — When Claude Code hits its usage limit, Codex picks the task up from the same memory. Sno Station puts Codex, Claude Code, Cursor, Hermes Agent and OpenClaw on one squad: they hand work to each other and review each other's code. Open source, runs on your computer
   <sub>★ 1k · TypeScript · Apache-2.0 · script · pushed 2026-12-06 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://sno.ai/install | sh`</sub>
 - **[Orbi](https://github.com/orbi-build/orbi)** — Open-source (AGPL-3.0), self-hostable coding agent for GitHub: label an Issue ai-ready and it implements the change, runs tests, opens a PR, and merges once a separate AI review and CI pass
-  <sub>★ 264 · Python · AGPL-3.0 · uv · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 265 · Python · AGPL-3.0 · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install orbi-cli`</sub>
 - **[Kolega Code](https://github.com/kolega-ai/kolega-code)** — Terminal coding agent where the model writes its own multi-agent workflows (Gigacode); provider-agnostic with MCP support and journaled resume
-  <sub>★ 22 · Python · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 22 · Python · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install kolega-code`</sub>
 
 ## Workflow
 
 - **[Dify](https://github.com/langgenius/dify)** — Production-ready platform for agentic workflow development
-  <sub>★ 162.6k · Python · source · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
+  <sub>★ 162.6k · Python · source · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/langgenius/dify.git`</sub>
 - **[LangChain](https://github.com/langchain-ai/langchain)** — Build context-aware reasoning applications
-  <sub>★ 150.5k · Python · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 150.5k · Python · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/langchain-ai/langchain.git`</sub>
 - **[LlamaIndex](https://github.com/run-llama/llama_index)** — LlamaIndex is the leading framework for building LLM-powered agents over your data
-  <sub>★ 53.2k · Python · MIT · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 53.2k · Python · MIT · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install llama-index-core`</sub>
 - **[Ray](https://github.com/ray-project/ray)** — Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads
-  <sub>★ 44.5k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 44.5k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install ray`</sub>
 - **[FastGPT](https://github.com/labring/FastGPT)** — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration
-  <sub>★ 30.2k · TypeScript · source · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
+  <sub>★ 30.2k · TypeScript · source · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/labring/FastGPT.git`</sub>
 - **[MLflow](https://github.com/mlflow/mlflow)** — Open source platform for the machine learning lifecycle
-  <sub>★ 29.1k · Python · Apache-2.0 · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 29.1k · Python · Apache-2.0 · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx mlflow server`</sub>
 - **[Haystack](https://github.com/deepset-ai/haystack)** — AI orchestration framework to build customizable, production-ready LLM applications. Connect components (models, vector DBs, file converters) to pipelines or agents that can interact with your data. With advanced retrieval methods, it's best suited for building RAG, question answering, semantic search or conversational agent chatbots
-  <sub>★ 27.2k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 27.2k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install haystack-ai`</sub>
 - **[Kubeflow](https://github.com/kubeflow/kubeflow)** — Machine Learning Toolkit for Kubernetes
   <sub>★ 16k · Apache-2.0 · source · pushed 2026-09-30</sub>
@@ -518,10 +521,10 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 10.4k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install metaflow`</sub>
 - **[Flyte](https://github.com/flyteorg/flyte)** — Scalable and flexible workflow orchestration platform that seamlessly unifies data, ML and analytics stacks
-  <sub>★ 7.8k · Go · Apache-2.0 · source · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
+  <sub>★ 7.8k · Go · Apache-2.0 · source · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/flyteorg/flyte.git`</sub>
 - **[ZenML](https://github.com/zenml-io/zenml)** — ZenML 🙏: The bridge between ML and Ops. https://zenml.io
-  <sub>★ 5.7k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5.7k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install "zenml[server]" # pip install zenml will install a slimmer client`</sub>
 - **[Seldon-Core](https://github.com/SeldonIO/seldon-core)** — An MLOps framework to package, deploy, monitor and manage thousands of production machine learning models
   <sub>★ 4.8k · Go · source · pushed 2026-03-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -530,16 +533,16 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 3.8k · MDX · Apache-2.0 · source · pushed 2026-12-06</sub>
   <sub>`git clone https://github.com/polyaxon/polyaxon.git`</sub>
 - **[Inference](https://github.com/roboflow/inference)** — Turn any computer or edge device into a command center for your computer vision projects
-  <sub>★ 2.5k · Python · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 2.5k · Python · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install inference-cli`</sub>
 - **[Heym](https://github.com/heymrun/heym)** — Source-available, self-hosted visual platform for building, running, evaluating, and observing AI workflows with agents, RAG, and MCP
-  <sub>★ 2k · Python · clone · pushed 2026-12-07 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 2k · Python · clone · pushed 2026-12-08 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/heymrun/heym.git`</sub>
 - **[Nika](https://github.com/nika-open/nika)** — Intent-as-code AI workflow engine in a single Rust binary — reviewable YAML DAGs statically checked (schema, permits, honest cost floor) before any token is spent, tamper-evident traces after
-  <sub>★ 103 · Rust · AGPL-3.0 · brew · pushed 2026-12-07 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 103 · Rust · AGPL-3.0 · brew · pushed 2026-12-08 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install nika-open/tap/nika`</sub>
 - **[Tale](https://github.com/tale-project/tale)** — Open-source project workspace for teams and AI agents. Assign tasks, coordinate agents in persistent sandboxes, and review results together. Self-hosted or managed cloud
-  <sub>★ 50 · TypeScript · MIT · script · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 50 · TypeScript · MIT · script · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/tale-project/tale/main/scripts/install-cli.sh | bash`</sub>
 
 ## Evolutionary Framework
@@ -551,13 +554,13 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 5.9k · Python · clone · pushed 2026-11-23 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/HKUDS/AI-Researcher.git`</sub>
 - **[AIDE ML](https://github.com/WecoAI/aideml)** — AIDE: AI-Driven Exploration in the Space of Code. The machine Learning engineering agent that automates AI R&amp;D
-  <sub>★ 1.6k · Python · MIT · pip · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 1.7k · Python · MIT · pip · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install -U aideml`</sub>
 - **[ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve)** — ShinkaEvolve: Towards Open-Ended and Sample-Efficient Program Evolution
   <sub>★ 1.6k · Python · Apache-2.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add SakanaAI/ShinkaEvolve --skill '*' -a claude-code -a codex -y`</sub>
 - **[LoongFlow](https://github.com/baidu-baige/LoongFlow)** — LoongFlow: A Thinking &amp; Learning Framework for Expert-Grade AI Agents
-  <sub>★ 485 · Python · Apache-2.0 · source · pushed 2026-04-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 486 · Python · Apache-2.0 · source · pushed 2026-04-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/baidu-baige/LoongFlow.git`</sub>
 - **[SkyDiscover](https://github.com/skydiscover-ai/skydiscover#-benchmark-performance)** — AI-Driven Scientific and Algorithmic Discovery
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-09-14</sub>
@@ -575,22 +578,22 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## RAG
 
 - **[RAGFlow](https://github.com/infiniflow/ragflow)** — RAGFlow is an open-source RAG (Retrieval-Augmented Generation) engine based on deep document understanding
-  <sub>★ 95.3k · Go · Apache-2.0 · clone · pushed 2026-12-07 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 95.3k · Go · Apache-2.0 · clone · pushed 2026-12-08 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/infiniflow/ragflow.git`</sub>
 - **[LightRAG](https://github.com/HKUDS/LightRAG)** — "LightRAG: Simple and Fast Retrieval-Augmented Generation"
-  <sub>★ 41.1k · Python · MIT · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 41.1k · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install "lightrag-hku[api]"`</sub>
 - **[quivr](https://github.com/The-Vibe-Company/quivr)** — Opiniated RAG for integrating GenAI in your apps 🧠 Focus on your product rather than the RAG. Easy integration in existing products with customisation! Any LLM: GPT4, Groq, Llama. Any Vectorstore: PGVector, Faiss. Any Files. Anyway you want
-  <sub>★ 39.7k · Go · MIT · clone · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 39.7k · Go · MIT · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/The-Vibe-Company/quivr.git`</sub>
 - **[GraphRAG](https://github.com/microsoft/graphrag)** — A modular graph-based Retrieval-Augmented Generation (RAG) system
-  <sub>★ 36.9k · Python · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 37k · Python · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/microsoft/graphrag.git`</sub>
 - **[RAG-Anything](https://github.com/HKUDS/RAG-Anything)** — "RAG-Anything: All-in-One RAG Framework"
-  <sub>★ 25.5k · Python · MIT · pip · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 25.6k · Python · MIT · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install raganything`</sub>
 - **[SQLite Graph Memory](https://github.com/tonydzi/sqlite-graph-memory)** — Graph RAG over an Obsidian or markdown vault in one SQLite file, using the notes' own wikilinks as the graph; recall is served to coding agents over MCP
-  <sub>★ 20 · Python · MIT · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 20 · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx --python 3.12 --from 'sqlite-graph-memory[lite]' sgm-index ~/notes`</sub>
 - **[Verbatim Citation Gate](https://github.com/tonydzi/verbatim-citation-gate)** — A zero-token verbatim check plus a burden-of-proof judge that catches fabricated RAG citations before they reach the user; framework-agnostic
   <sub>★ 6 · Python · MIT · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -602,40 +605,40 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Database
 
 - **[Hindsight](https://github.com/hindsightai/hindsight)** — Hindsight: Agent Memory That Learns
-  <sub>★ 65.3k · Python · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 65.5k · Python · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx @vectorize-io/hindsight-coding-agents install all # every detected agent, wired natively`</sub>
 - **[milvus](https://github.com/milvus-io/milvus)** — Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search
-  <sub>★ 46.8k · Go · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 46.8k · Go · Apache-2.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/milvus-io/milvus.git`</sub>
 - **[Faiss](https://github.com/facebookresearch/faiss)** — A library for efficient similarity search and clustering of dense vectors
-  <sub>★ 42.1k · C++ · MIT · source · pushed 2026-12-04</sub>
+  <sub>★ 42.1k · C++ · MIT · source · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/facebookresearch/faiss.git`</sub>
 - **[chroma](https://github.com/chroma-core/chroma)** — the AI-native open-source embedding database
-  <sub>★ 29.8k · Rust · Apache-2.0 · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 29.9k · Rust · Apache-2.0 · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install chromadb # python client`</sub>
 - **[weaviate](https://github.com/weaviate/weaviate)** — Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​
-  <sub>★ 17k · Go · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 17k · Go · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add weaviate/agent-skills`</sub>
 - **[deeplake](https://github.com/activeloopai/deeplake)** — Database for AI. Store Vectors, Images, Texts, Videos, etc. Use with LLMs/LangChain. Store, query, version, &amp; visualize any AI data. Stream data in real-time to PyTorch/TensorFlow
   <sub>★ 9.3k · C++ · Apache-2.0 · pip · pushed 2026-05-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install deeplake`</sub>
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)** — Data plane for AI agents with shared memory, document search and code intelligence. Plugins for Claude Code and Codex, an MCP server and SDKs
-  <sub>★ 294 · Python · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 294 · Python · Apache-2.0 · source · pushed 2026-12-08 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/ClickHouse/loom.git`</sub>
 - **[ZizkaDB](https://github.com/ZIZKA-AI-SL/ZizkaDB)** — Audit trail database for AI agents. Tamper-evident, checksum-backed decision logs with session replay and time-travel debugging to support EU AI Act Article 12 record-keeping. Drift detection, MCP, Python &amp; TypeScript SDKs. Self-host or cloud
-  <sub>★ 167 · Python · AGPL-3.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 166 · Python · AGPL-3.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install zizkadb-sdk`</sub>
 
 ## FineTune
 
 - **[unsloth](https://github.com/unslothai/unsloth)** — Finetune Llama 3.3, DeepSeek-R1 &amp; Reasoning LLMs 2x faster with 70% less memory! 🦥
-  <sub>★ 81.9k · Python · Apache-2.0 · winget · pushed 2026-12-07 · Win · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 82.3k · Python · Apache-2.0 · winget · pushed 2026-12-08 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`winget install --id UnslothAI.Unsloth -e`</sub>
 - **[LLaMa-Factory](https://github.com/hiyouga/LlamaFactory)** — Unified Efficient Fine-Tuning of 100+ LLMs &amp; VLMs (ACL 2024)
-  <sub>★ 76.4k · Python · Apache-2.0 · docker · pushed 2026-12-01 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 76.4k · Python · Apache-2.0 · docker · pushed 2026-12-08 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`docker run -it --rm --gpus=all --ipc=host hiyouga/llamafactory:latest`</sub>
 - **[Swift](https://github.com/modelscope/ms-swift)** — Use PEFT or Full-parameter to finetune 450+ LLMs (Qwen2.5, InternLM3, GLM4, Llama3.3, Mistral, Yi1.5, Baichuan2, DeepSeek-R1, ...) and 150+ MLLMs (Qwen2.5-VL, Qwen2-Audio, Llama3.2-Vision, Llava, InternVL2.5, MiniCPM-V-2.6, GLM4v, Xcomposer2.5, Yi-VL, DeepSeek-VL2, Phi3.5-Vision, GOT-OCR2, ...)
-  <sub>★ 16.3k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 16.3k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install ms-swift -U`</sub>
 - **[Axolotl](https://github.com/axolotl-ai-cloud/axolotl)** — Go ahead and axolotl questions
   <sub>★ 12.8k · Python · Apache-2.0 · docker · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
@@ -644,7 +647,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 8.5k · Python · Apache-2.0 · pip · pushed 2026-08-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install lmflow-finetune`</sub>
 - **[MLX-VLM](https://github.com/Neywa-Labs/mlx-vlm)** — MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX
-  <sub>★ 6k · Python · MIT · pip · pushed 2026-12-06 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 6k · Python · MIT · pip · pushed 2026-12-08 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`pip install -U mlx-vlm`</sub>
 - **[torchtune](https://github.com/meta-pytorch/torchtune)** — PyTorch native post-training library
   <sub>★ 5.8k · Python · BSD-3-Clause · pip · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -659,25 +662,25 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 2.5k · Python · Apache-2.0 · clone · pushed 2024-08-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/young-geng/EasyLM.git`</sub>
 - **[Overmind](https://github.com/overmind-core/overmind)** — Turn production traces into specialised models you own: curate datasets from traces, evaluate, LoRA fine-tune open-weight models and serve them behind an OpenAI-compatible API
-  <sub>★ 805 · Python · AGPL-3.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 806 · Python · AGPL-3.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install "overmind[tracing]"`</sub>
 
 ## Framework
 
 - **[ColossalAI](https://github.com/hpcaitech/ColossalAI)** — Making large AI models cheaper, faster and more accessible
-  <sub>★ 41.4k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 41.4k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install colossalai`</sub>
 - **[MLX](https://github.com/ml-explore/mlx)** — MLX: An array framework for Apple silicon
-  <sub>★ 29.4k · C++ · MIT · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 29.4k · C++ · MIT · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install mlx`</sub>
 - **[Candle](https://github.com/huggingface/candle)** — Minimalist ML framework for Rust
-  <sub>★ 21.6k · Rust · Apache-2.0 · source · pushed 2026-12-03 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 21.6k · Rust · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/huggingface/candle.git`</sub>
 - **[Ludwig](https://github.com/ludwig-ai/ludwig)** — Low-code framework for building custom LLMs, neural networks, and other AI models
   <sub>★ 11.8k · Python · Apache-2.0 · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install ludwig # core`</sub>
 - **[MaxText](https://github.com/AI-Hypercomputer/maxtext)** — A simple, performant and scalable Jax LLM!
-  <sub>★ 2.5k · Python · Apache-2.0 · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.5k · Python · Apache-2.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/google/maxtext.git`</sub>
 - **[AXLearn](https://github.com/apple/axlearn)** — An Extensible Deep Learning Library
   <sub>★ 2.4k · Python · Apache-2.0 · source · pushed 2026-07-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -689,13 +692,13 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Agentic RL
 
 - **[verl](https://github.com/verl-project/verl)** — verl: Volcano Engine Reinforcement Learning for LLMs
-  <sub>★ 24.5k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 24.5k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install verl@git+…@<sha>`</sub>
 - **[slime](https://github.com/THUDM/slime)** — slime is an LLM post-training framework for RL Scaling
   <sub>★ 8.9k · Python · Apache-2.0 · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/THUDM/slime.git`</sub>
 - **[AReaL](https://github.com/areal-project/AReaL)** — Lightning-Fast RL for LLM Reasoning and Agents. Made Simple &amp; Flexible
-  <sub>★ 6k · Python · Apache-2.0 · clone · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6k · Python · Apache-2.0 · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/areal-project/AReaL`</sub>
 - **[rLLM](https://github.com/rllm-org/rllm)** — Democratizing Reinforcement Learning for LLMs
   <sub>★ 5.9k · Python · Apache-2.0 · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -713,28 +716,28 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Chatbot
 
 - **[Open WebUI](https://github.com/open-webui/open-webui)** — User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
-  <sub>★ 160.4k · Svelte · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 160.5k · Svelte · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install open-webui`</sub>
 - **[NextChat](https://github.com/ChatGPTNextWeb/NextChat)** — Light and Fast AI Assistant. Support: Web | iOS | MacOS | Android | Linux | Windows
   <sub>★ 89k · TypeScript · MIT · source · pushed 2026-10-20 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/ChatGPTNextWeb/NextChat.git`</sub>
 - **[Lobe Chat](https://github.com/lobehub/lobehub)** — Lobe Chat - an open-source, modern-design AI chat framework. Supports Multi AI Providers( OpenAI / Claude 3 / Gemini / Ollama / DeepSeek / Qwen), Knowledge Base (file upload / knowledge management / RAG ), Multi-Modals (Plugins/Artifacts) and Thinking. One-click FREE deployment of your private ChatGPT/ Claude / DeepSeek application
-  <sub>★ 86.5k · TypeScript · npx · pushed 2026-12-07 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
+  <sub>★ 86.5k · TypeScript · npx · pushed 2026-12-08 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @lobehub/market-cli login`</sub>
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** — The all-in-one Desktop &amp; Docker AI application with built-in RAG, AI agents, No-code agent builder, MCP compatibility, and more
-  <sub>★ 69k · JavaScript · MIT · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 69k · JavaScript · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Mintplex-Labs/anything-llm.git`</sub>
 - **[PrivateGPT](https://github.com/zylon-ai/private-gpt)** — Interact with your documents using the power of GPT, 100% privately, no data leaks
-  <sub>★ 57.7k · Python · Apache-2.0 · brew · pushed 2026-12-03 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>★ 57.7k · Python · Apache-2.0 · brew · pushed 2026-12-08 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`brew install private-gpt`</sub>
 - **[Cherry Studio](https://github.com/CherryHQ/cherry-studio)** — Cherry Studio is a desktop client that supports for multiple LLM providers. Support deepseek-r1
-  <sub>★ 54.2k · TypeScript · AGPL-3.0 · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 54.2k · TypeScript · AGPL-3.0 · source · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/CherryHQ/cherry-studio.git`</sub>
 - **[Jan](https://github.com/janhq/jan)** — Jan is an open source alternative to ChatGPT that runs 100% offline on your computer
   <sub>★ 46.5k · Rust · clone · pushed 2026-11-23 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/janhq/jan`</sub>
 - **[Gradio](https://github.com/gradio-app/gradio)** — Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!
-  <sub>★ 44.3k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 44.3k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install --upgrade gradio`</sub>
 - **[FastChat](https://github.com/lm-sys/FastChat)** — An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena
   <sub>★ 39.5k · Python · Apache-2.0 · clone · pushed 2026-05-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -755,7 +758,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 5.4k · TypeScript · source · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/nanbingxyz/5ire.git`</sub>
 - **[Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)** — Your private, on-device personal AI assistant for macOS, Windows and Linux. Chat, create, search files, and connect tools with local models. Includes an OpenAI-compatible API. Opt-in Pro sees, remembers, reflects, and acts with your approval, for one payment. No cloud or account
-  <sub>★ 196 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-07 · macOS</sub>
+  <sub>★ 199 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-07 · macOS</sub>
   <sub>`git clone https://github.com/off-grid-ai/OGAD.git`</sub>
 
 ## Sandbox
@@ -764,22 +767,22 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 71.2k · pip · pushed 2026-07-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install daytona`</sub>
 - **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** — Secure, Fast, and Extensible Sandbox runtime for AI agents
-  <sub>★ 18.2k · Go · Apache-2.0 · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`uvx opensandbox-server init-config ~/.sandbox.toml --example docker`</sub>
+  <sub>★ 18.2k · Go · Apache-2.0 · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`uvx opensandbox-server@1.3.0 init-config ~/.sandbox.toml --example docker`</sub>
 - **[CubeSandbox](https://github.com/TencentCloud/CubeSandbox)** — Instant, Concurrent, Secure &amp; Lightweight Sandbox for AI Agents
-  <sub>★ 13.6k · Go · source · pushed 2026-12-07 · WSL2? · Linux</sub>
+  <sub>★ 13.6k · Go · source · pushed 2026-12-08 · WSL2? · Linux</sub>
   <sub>`git clone https://github.com/TencentCloud/CubeSandbox.git`</sub>
 - **[microsandbox](https://github.com/superradcompany/microsandbox)** — Easy, fast, programmable and local-first microVM runtime and library
-  <sub>★ 9.3k · Rust · Apache-2.0 · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 9.4k · Rust · Apache-2.0 · source · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/superradcompany/microsandbox.git`</sub>
 - **[MXC](https://github.com/microsoft/mxc)** — Policy-driven, layered isolation and containment
-  <sub>★ 3.2k · Rust · MIT · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 3.2k · Rust · MIT · source · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/microsoft/mxc.git`</sub>
 - **[BoxLite](https://github.com/boxlite-ai/boxlite)** — The micro-VM for AI agents — light enough to embed on your laptop, elastic enough to power an agentic cloud
-  <sub>★ 2.8k · TypeScript · Apache-2.0 · cargo · pushed 2026-12-07 · Win? · WSL2 · macOS · Linux</sub>
+  <sub>★ 2.8k · TypeScript · Apache-2.0 · cargo · pushed 2026-12-08 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`cargo install boxlite-cli`</sub>
 - **[SPACE](https://github.com/perplexityai/SPACE)** — Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation
-  <sub>★ 2.2k · Rust · Apache-2.0 · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.2k · Rust · Apache-2.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/perplexityai/SPACE.git`</sub>
 - **[Lizard Sandboxes](https://github.com/lizard-build/lizard-sdk)** — Lizard SDK for TypeScript and Python. Boot Lizard Sandboxes, Firecracker microVMs for AI agents, then run commands, read and write files, open HTTPS ports, pause, resume and snapshot. Docs: https://lizard.build/docs/sandboxes
   <sub>★ 3 · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -791,13 +794,13 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Application Framework
 
 - **[PostHog](https://github.com/PostHog/posthog)** — PostHog provides open-source web &amp; product analytics, session recording, feature flagging and A/B testing that you can self-host. Get started - free
-  <sub>★ 41.4k · Python · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 41.4k · Python · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @posthog/wizard mcp add`</sub>
 - **[Langfuse](https://github.com/langfuse/langfuse)** — Open source LLM engineering platform: LLM Observability, metrics, evals, prompt management, playground, datasets. Integrates with OpenTelemetry, Langchain, OpenAI SDK, LiteLLM, and more. 🍊YC W23
-  <sub>★ 38.3k · TypeScript · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 38.4k · TypeScript · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add langfuse/skills --skill "langfuse"`</sub>
 - **[DeepEval](https://github.com/confident-ai/deepeval)** — The LLM Evaluation Framework
-  <sub>★ 19.9k · Python · Apache-2.0 · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 20k · Python · Apache-2.0 · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U deepeval`</sub>
 - **[ragas](https://github.com/vibrantlabsai/ragas)** — Supercharge Your LLM Application Evaluations 🚀
   <sub>★ 16.6k · Python · Apache-2.0 · pip · pushed 2026-11-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -806,10 +809,10 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 8.1k · Jupyter Notebook · Apache-2.0 · pip · pushed 2026-09-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install evidently`</sub>
 - **[OpenLIT](https://github.com/openlit/openlit)** — Open source platform for AI Engineering: OpenTelemetry-native LLM Observability, GPU Monitoring, Guardrails, Evaluations, Prompt Management, Vault, Playground. 🚀💻 Integrates with 50+ LLM Providers, VectorDBs, Agent Frameworks and GPUs
-  <sub>★ 3.1k · TypeScript · Apache-2.0 · pip · pushed 2026-12-07 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 3.1k · TypeScript · Apache-2.0 · pip · pushed 2026-12-08 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`pip install openlit`</sub>
 - **[Future AGI](https://github.com/future-agi/future-agi)** — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0
-  <sub>★ 2.3k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 2.3k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install futureagi`</sub>
 - **[Weave](https://github.com/wandb/weave)** — Weave is a toolkit for developing AI-powered applications, built by Weights &amp; Biases
   <sub>★ 1.2k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -818,7 +821,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 502 · Go · helm · pushed 2026-12-06 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`helm install cordum oci://ghcr.io/cordum-io/cordum/charts/cordum \`</sub>
 - **[Neurolink](https://github.com/juspay/neurolink)** — Universal AI Development Platform with MCP server integration, multi-provider support, and professional CLI. Build, test, and deploy AI applications with multiple ai providers
-  <sub>★ 170 · TypeScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 170 · TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @juspay/neurolink --help`</sub>
 - **[Helicone](https://github.com/Helicone/helicone)** — Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓
   <sub>source</sub>
@@ -830,13 +833,13 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Benchmark
 
 - **[opik](https://github.com/comet-ml/opik)** — Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards
-  <sub>★ 23.6k · Java · Apache-2.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 23.6k · Java · Apache-2.0 · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx add-mcp https://www.comet.com/opik/api/v1/mcp --name opik-mcp`</sub>
 - **[lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness)** — A framework for few-shot evaluation of language models
-  <sub>★ 14.6k · Python · MIT · source · pushed 2026-11-04 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 14.6k · Python · MIT · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/EleutherAI/lm-evaluation-harness.git`</sub>
 - **[OpenCompass](https://github.com/open-compass/opencompass)** — OpenCompass is an LLM evaluation platform, supporting a wide range of models (Llama3, Mistral, InternLM2,GPT-4,LLaMa2, Qwen,GLM, Claude, etc) over 100+ datasets
-  <sub>★ 7.7k · Python · Apache-2.0 · pip · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 7.7k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U opencompass`</sub>
 - **[AgentBench](https://github.com/THUDM/AgentBench)** — A Comprehensive Benchmark to Evaluate LLMs as Agents (ICLR'24)
   <sub>★ 3.8k · Python · Apache-2.0 · source · pushed 2026-02-08 · WSL2 · macOS? · Linux · Docker</sub>
@@ -854,10 +857,10 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 1.3k · Python · MIT · source · pushed 2025-01-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/THUDM/LongBench.git`</sub>
 - **[genai-bench](https://github.com/sgl-project/genai-bench)** — Genai-bench is a powerful benchmark tool designed for comprehensive token-level performance evaluation of large language model (LLM) serving systems
-  <sub>★ 338 · Python · MIT · pip · pushed 2026-10-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 339 · Python · MIT · pip · pushed 2026-10-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install genai-bench`</sub>
 - **[Inference Perf](https://github.com/kubernetes-sigs/inference-perf)** — GenAI inference performance benchmarking tool
-  <sub>★ 284 · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 285 · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install inference-perf`</sub>
 - **[skill-optimizer](https://github.com/fastxyz/skill-optimizer)** — Benchmark and self-optimize SDK/CLI/MCP guidance so every agent model can use your tool reliably
   <sub>★ 87 · TypeScript · MIT · npx · pushed 2026-05-28 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -878,13 +881,13 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Observation
 
 - **[wandb](https://github.com/wandb/wandb)** — The AI developer platform. Use Weights &amp; Biases to train and fine-tune models, and manage models from experimentation to production
-  <sub>★ 11.4k · Python · MIT · pip · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 11.4k · Python · MIT · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install wandb`</sub>
 - **[Failproof](https://github.com/FailproofAI/failproofai)** — Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement. 40 built-in policies, a local dashboard, no account required with a generous free cloud plan
-  <sub>★ 10.5k · TypeScript · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 10.5k · TypeScript · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g failproofai`</sub>
 - **[OpenLLMetry](https://github.com/traceloop/openllmetry)** — Open-source observability for your LLM application, based on OpenTelemetry
-  <sub>★ 7.6k · Python · Apache-2.0 · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 7.6k · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install traceloop-sdk`</sub>
 - **[Latitude](https://github.com/latitude-dev/latitude-llm)** — Latitude is the open-source ai monitoring platform
   <sub>★ 4.8k · TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -896,13 +899,13 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 1k · Python · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @cygnuxlabs/tracekit up`</sub>
 - **[ClawMetry](https://github.com/vivekchand/clawmetry)** — Self-hosted observability for coding agents. Reads the session logs runtimes already write on disk, so there is no SDK and nothing in the request path
-  <sub>★ 441 · Python · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 442 · Python · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add vivekchand/clawmetry --skill agent-kill-switch`</sub>
 - **[Observatory](https://github.com/The-Context-Company/observatory)** — Open-source TypeScript and Python SDKs for instrumenting AI agents and analyzing production runs, traces, sessions, feedback, and recurring patterns
   <sub>★ 124 · TypeScript · MIT · source · pushed 2026-09-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/The-Context-Company/observatory.git`</sub>
 - **[LLMeter](https://github.com/amedinat/LLMeter)** — Open-source LLM cost monitoring with per-customer cost attribution. Polls provider billing APIs (OpenAI, Anthropic, DeepSeek, OpenRouter) directly — no proxy or code changes — with budget alerts before surprise bills
-  <sub>★ 8 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 8 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/amedinat/LLMeter.git`</sub>
 - **[Vobo](https://github.com/getbeton/vobo)** — Open-source human review for AI output. Anchored comments and a hashed evidence chain
   <sub>★ 6 · TypeScript · Apache-2.0 · clone · pushed 2026-11-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -914,6 +917,6 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 
 ---
 
-Snapshot 2026-12-07. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-08. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
