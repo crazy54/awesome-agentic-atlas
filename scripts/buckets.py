@@ -132,7 +132,7 @@ BUCKETS: dict[str, list[tuple[str, list[str]]]] = {
         # palette has no hue for. It joins the bucket named after what it is -- tooling around a model
         # rather than an agent built on one -- and the row still prints its own section name.
         # `Standalone Apps & Tools` (2026-10) was the next ninth bucket, and joins it for the same reason.
-        ("Tooling & Courses", [
+        ("Tooling & Courses", ["Coding Agent Plugins", 
             "LLM Optimization Tools", "LLM Fine-tuning", "AI Browser Tools", "Standalone Apps & Tools",
             "AI Agent Framework Crash Courses"]),
     ],

@@ -241,6 +241,7 @@ SECTIONS: dict[tuple[str, str], str] = {
     ("llmapps", "Voice AI Agents"): "Creative, Voice & Media",
     ("llmapps", "Autonomous Game-Playing Agents"): "Creative, Voice & Media",
     ("llmapps", "AI Agent Framework Crash Courses"): "Docs, Learning & Lists",
+    ("llmapps", "Coding Agent Plugins"): "Plugins, Themes & Clients",
 
     # awesome-opencode -- PROJECTS is tooling built around opencode, not standalone agents
     ("opencode", "PLUGINS"): "Plugins, Themes & Clients",
