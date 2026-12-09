@@ -4,7 +4,7 @@ Runnable example apps. Each row is a folder inside the one repo.
 
 Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awesome-llm-apps)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-124 entries · 3 distinct repos · 16 sections
+125 entries · 3 distinct repos · 17 sections
 
 [← back to the mega list](../README.md)
 
@@ -29,6 +29,7 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - [MCP AI Agents](#mcp-ai-agents) (7)
 - [Voice AI Agents](#voice-ai-agents) (5)
 - [Generative UI and Agentic Frontends](#generative-ui-and-agentic-frontends) (7)
+- [Coding Agent Plugins](#coding-agent-plugins) (1)
 - [Standalone Apps &amp; Tools](#standalone-apps--tools) (4)
 - [LLM Optimization Tools](#llm-optimization-tools) (2)
 - [LLM Fine-tuning](#llm-fine-tuning) (2)
@@ -373,7 +374,7 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 ## Voice AI Agents
 
 - **[🎙️ OpenSource Voice Dictation Agent (Wispr Flow clone)](https://github.com/akshayaggarwal99/jarvis-ai-assistant)** — external - Open-source dictation that types where you talk
-  <sub>★ 686 · TypeScript · MIT · clone · pushed 2026-09-23 · Win? · macOS</sub>
+  <sub>★ 687 · TypeScript · MIT · clone · pushed 2026-09-23 · Win? · macOS</sub>
   <sub>`git clone https://github.com/akshayaggarwal99/jarvis-ai-assistant.git`</sub>
 - **[🗣️ AI Audio Tour Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/voice_ai_agents/ai_audio_tour_agent)** — Self-guided audio tours from your location, interests, and pace
   <sub>in-repo</sub>
@@ -411,6 +412,12 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - **[🔍 AI Deep Research Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/generative_ui_agents/ai-deep-research-agent)** — Research where every tool call renders as a live workspace card
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/generative_ui_agents/ai-deep-research-agent`</sub>
+
+## Coding Agent Plugins
+
+- **[🎬 Open Capture](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/plugins/open-capture)** — Let your coding agent record UI changes, edit them into crisp demo videos or Before/After comparisons with privacy redactions, and get them ready for your PR
+  <sub>in-repo</sub>
+  <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/plugins/open-capture`</sub>
 
 ## Standalone Apps &amp; Tools
 
@@ -457,6 +464,6 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 
 ---
 
-Snapshot 2026-12-08. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-09. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

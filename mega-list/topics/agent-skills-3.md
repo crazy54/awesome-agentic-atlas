@@ -2,27 +2,38 @@
 
 Capability bundles an agent loads on demand — SKILL.md packages, subagents, slash commands, and the directories that collect them.
 
-**1,710 projects** · 1,530 with stars to rank by · 8,410,179 combined stars
+**1,730 projects** · 1,540 with stars to rank by · 8,437,913 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills)
 
-✨ **4 new to the atlas** in the 12/08/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills&new=1).
+✨ **19 new to the atlas** in the 12/09/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills&new=1).
 
 Page **3** of 3, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](agent-skills.md) · [2](agent-skills-2.md) · **3**.
 
-## Ranked by stars (1,530)
+## Ranked by stars (1,540)
 
-<sub>Projects 1,526–1,530 of 1,530. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 1,525–1,540 of 1,540. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Plugs into | Runs on | Install / Run | What it does |
 |--:|---|--:|--:|---|---|---|---|
-| 1526 | **[wwewtech/marlin-bed-leveling](https://github.com/wwewtech/marlin-bed-leveling)**<br><sub>wwewtech/marlin-bed-leveling</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic, Cursor</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add wwewtech/marlin-bed-leveling` | Source for the marlin-bed-leveling skill — community guidance and examples under MIT |
-| 1527 | **[wwewtech/oneroster-csv-validator](https://github.com/wwewtech/oneroster-csv-validator)**<br><sub>wwewtech/oneroster-csv-validator</sub> | 1 | 1 | <sub>Claude / Anthropic</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add wwewtech/oneroster-csv-validator` | Source for the oneroster-csv-validator skill — community guidance and examples under MIT |
-| 1528 | **[xwmxcz/papers-skill](https://github.com/xwmxcz/papers-skill)**<br><sub>xwmxcz/papers-skill</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic, MCP</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/xwmxcz/papers-skill` | Source for the papers-skill skill — academic research workflows over Semantic Scholar (200M+ papers) and arXiv, with citation lookup, arXiv PDF download, and PyMuPDF text extracti… |
-| 1529 | **[yangzichao/mcp-server-overleaf](https://github.com/yangzichao/mcp-server-overleaf)**<br><sub>yangzichao/mcp-server-overleaf</sub> | 1 | 2 | <sub>Claude / Anthropic, MCP, Codex / OpenAI, Cursor</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx --yes mcp-server-overleaf@0.6.4 setup` | Read, search, edit, and compile Overleaf LaTeX projects locally, with explicit publishing, collaborator conflict detection, and optional tracked-change suggestions |
-| 1530 | **[yylo-dev/yylo-skills](https://github.com/yylo-dev/yylo-skills)**<br><sub>yylo-dev/yylo-skills</sub> | 1 | 1 | <sub>Claude / Anthropic</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add yylo-dev/yylo-skills` | Source for 7 YYLO skills (ledger-tasks-yylo, plan-ledger-tasks-yylo, ralph-loop-yylo, understand-project-yylo, wiki-yylo, workflow-yylo, artifact-yylo) - repo-resident Kanban/task… |
+| 1525 | **[Smart PR Review](https://github.com/mindsprac/skill-smart-pr-review)**<br><sub>mindsprac/skill-smart-pr-review</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic</sub> | <sub>Win · WSL2? · macOS · Linux</sub> | `git clone https://github.com/fullstackcrew-alpha/skill-smart-pr-review.git` | Opinionated AI code reviewer with 6-layer deep review, Devil's Advocate mode, and standardized MUST FIX / SHOULD FIX / SUGGESTION output for TS/JS, Python, Go, Rust |
+| 1526 | **[soundza/soundza-mcp](https://github.com/soundza/soundza-mcp)**<br><sub>soundza/soundza-mcp</sub> | 1 | 1 | <sub>Claude / Anthropic, MCP, Codex / OpenAI</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add soundza/soundza-mcp` | Source for soundza |
+| 1527 | **[takeaseatventure/sql-sentinel](https://github.com/takeaseatventure/sql-sentinel)**<br><sub>takeaseatventure/sql-sentinel</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/takeaseatventure/sql-sentinel.git` | Source for the sql-sentinel skill - SQL warehouse cost and performance anti-pattern audits across BigQuery, Snowflake, Redshift, and Postgres (MIT) |
+| 1528 | **[tellmefrankie/news-engine](https://github.com/tellmefrankie/news-engine)**<br><sub>tellmefrankie/news-engine</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/tellmefrankie/news-engine` | Source for the news-sentiment-engine skill - news ingestion, sentiment analysis, and market/news intelligence workflows (MIT) |
+| 1529 | **[thecsdoctor/brendangregg-use-tsa-skill](https://github.com/thecsdoctor/brendangregg-use-tsa-skill)**<br><sub>thecsdoctor/brendangregg-use-tsa-skill</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic, Codex / OpenAI</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/thecsdoctor/brendangregg-use-tsa-skill` | Source for the brendangregg-use-tsa skill - methodical performance troubleshooting and root-cause analysis with Brendan Gregg's USE and TSA methods, plus evidence-backed RCA and p… |
+| 1530 | **[theguysaccount/syncbook-chatgpt](https://github.com/theguysaccount/syncbook-chatgpt)**<br><sub>theguysaccount/syncbook-chatgpt</sub> | 1 | 1 | <sub>Claude / Anthropic, MCP, Codex / OpenAI</sub> | <sub>—</sub> | `git clone https://github.com/theguysaccount/syncbook-chatgpt.git` | Source for syncbook-discovery |
+| 1531 | **[tomoyaf/tiktok-slideshow-skill](https://github.com/tomoyaf/tiktok-slideshow-skill)**<br><sub>tomoyaf/tiktok-slideshow-skill</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic, Codex / OpenAI, Gemini / Google, Cursor</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add tomoyaf/tiktok-slideshow-skill` | Source for tiktok-slideshows |
+| 1532 | **[tuantqse90/chordsi](https://github.com/tuantqse90/chordsi)**<br><sub>tuantqse90/chordsi</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic, MCP</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add tuantqse90/chordsi` | Source for chord-market-calendar, chord-token-holders, chord-token-safety-check |
+| 1533 | **[wwewtech/chatexport-need-miner](https://github.com/wwewtech/chatexport-need-miner)**<br><sub>wwewtech/chatexport-need-miner</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic, Gemini / Google, Cursor</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add wwewtech/chatexport-need-miner` | Source for the chatexport-need-miner skill — community guidance and examples under MIT |
+| 1534 | **[wwewtech/dali-short-address-commissioner](https://github.com/wwewtech/dali-short-address-commissioner)**<br><sub>wwewtech/dali-short-address-commissioner</sub> | 1 | 1 | <sub>Claude / Anthropic</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add wwewtech/dali-short-address-commissioner` | Source for the dali-short-address-commissioner skill — community guidance and examples under MIT |
+| 1535 | **[wwewtech/eol-resistor-calculator](https://github.com/wwewtech/eol-resistor-calculator)**<br><sub>wwewtech/eol-resistor-calculator</sub> | 1 | 1 | <sub>Claude / Anthropic</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add wwewtech/eol-resistor-calculator` | Source for the eol-resistor-calculator skill — community guidance and examples under MIT |
+| 1536 | **[wwewtech/marlin-bed-leveling](https://github.com/wwewtech/marlin-bed-leveling)**<br><sub>wwewtech/marlin-bed-leveling</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic, Cursor</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add wwewtech/marlin-bed-leveling` | Source for the marlin-bed-leveling skill — community guidance and examples under MIT |
+| 1537 | **[wwewtech/oneroster-csv-validator](https://github.com/wwewtech/oneroster-csv-validator)**<br><sub>wwewtech/oneroster-csv-validator</sub> | 1 | 1 | <sub>Claude / Anthropic</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add wwewtech/oneroster-csv-validator` | Source for the oneroster-csv-validator skill — community guidance and examples under MIT |
+| 1538 | **[xwmxcz/papers-skill](https://github.com/xwmxcz/papers-skill)**<br><sub>xwmxcz/papers-skill</sub> | 1 | 1 | <sub>Claude Code, Claude / Anthropic, MCP</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/xwmxcz/papers-skill` | Source for the papers-skill skill — academic research workflows over Semantic Scholar (200M+ papers) and arXiv, with citation lookup, arXiv PDF download, and PyMuPDF text extracti… |
+| 1539 | **[yangzichao/mcp-server-overleaf](https://github.com/yangzichao/mcp-server-overleaf)**<br><sub>yangzichao/mcp-server-overleaf</sub> | 1 | 2 | <sub>Claude / Anthropic, MCP, Codex / OpenAI, Cursor</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx --yes mcp-server-overleaf@0.6.4 setup` | Read, search, edit, and compile Overleaf LaTeX projects locally, with explicit publishing, collaborator conflict detection, and optional tracked-change suggestions |
+| 1540 | **[yylo-dev/yylo-skills](https://github.com/yylo-dev/yylo-skills)**<br><sub>yylo-dev/yylo-skills</sub> | 1 | 1 | <sub>Claude / Anthropic</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add yylo-dev/yylo-skills` | Source for 7 YYLO skills (ledger-tasks-yylo, plan-ledger-tasks-yylo, ralph-loop-yylo, understand-project-yylo, wiki-yylo, workflow-yylo, artifact-yylo) - repo-resident Kanban/task… |
 
-## Also here, unranked (180)
+## Also here, unranked (190)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
@@ -100,6 +111,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[getchordlabs/chord](https://github.com/getchordlabs/chord/tree/main/skills/chord)** — MIT official source for the chord-onchain-trading skill - DEX market data, best-route swap quotes and unsigned swap transactions on eight EVM chains through the Chord API; the skill never signs or se…
 - **[GiaSip/giasip-research](https://github.com/GiaSip/giasip-skills/tree/main/skills/giasip-research)** — Turn research questions into reports with source links and open questions: Research for Codex and Claude Code, plus multi-model dispatch tooling for Claude Code.
 - **[Giky API Visual Planner](https://github.com/shisan12323/giky-api-visual-planner)** — Creative planning skills that turn briefs into crop notes, storyboards or video shot plans and public-catalog cost estimates for approval. Actual media generation uses hosted authentication and prepa…
+- **[gmvdotdev/skills](https://github.com/gmvdotdev/skills)** ✨ <sub>Added 12/09/26</sub> — Source for sales-profit-health-audit
 - **[googleworkspace/gws-drive](https://github.com/googleworkspace/cli/tree/main/skills/gws-drive)** — Community CLI for Google Workspace APIs.
 - **[Grit-77/checking-delivery](https://github.com/Grit-77/done-is-a-claim/tree/main/skills/checking-delivery)** — Your coding agent says done. Show the receipt. Evidence-first workflows, practical skills, and plugins for Claude Code and Codex.
 - **[harshmaur/apify-facebook-ads-library-scraper](https://github.com/harshmaur/apify-facebook-ads-library-scraper)** — Source for apify-facebook-ads-library-scraper
@@ -124,11 +136,13 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[kochetkov-ma/brewpage-publish](https://github.com/kochetkov-ma/claude-brewcode/tree/main/skills/brewpage-publish)** — Claude Code plugin suite: brewcode (skill/agent/rule authoring, semble semantic search, superreview and teams setups), brewdoc (doc sync, PDF, publish), brewtools (text optimization, secrets scan, de…
 - **[kotobuki09/instructree](https://github.com/kotobuki09/instructree)** — Source for the instructree skill - local instruction-scope mapping, metadata and link validation, recursive Copilot import audits, and SARIF reports (MIT)
 - **[Krexa-xyz/skills](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa)** — Agent skills for Krexa: backtest, paper-trade and run trading agents from Hermes, OpenClaw, Claude and more
+- **[lanadenisehuertas/design-research-check](https://github.com/lanadenisehuertas/design-research-check)** ✨ <sub>Added 12/09/26</sub> — Source for design-research-check
 - **[Linked-API/linkedin](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin)** — LinkedIn automation skills for AI agents – sales, social selling, data extraction, and more.
 - **[lliu56/minicut-skills](https://github.com/lliu56/minicut-skills)** — Source for minicut-film-studio
 - **[lmammino/c4-codebase-architecture](https://github.com/lmammino/c4-codebase-architecture-skill/tree/main/skills/c4-codebase-architecture)** — An agent skill for turning codebases into clear, evidence-based C4 architecture documentation
 - **[ludditenoti-maker/nameio-plugin](https://github.com/ludditenoti-maker/nameio-plugin)** — Source for nameio-ai-visibility
 - **[lumifyai/sports-intelligence-skills](https://github.com/lumifyai/sports-intelligence-skills)** — Source for lumify-odds
+- **[lusor-ai/plugins](https://github.com/lusor-ai/plugins)** ✨ <sub>Added 12/09/26</sub> — Source for lusor-phone
 - **[lydiatools/show-the-change](https://github.com/LydiaTools/show-the-change)** — Source for show-the-change
 - **[makenotion/knowledge-capture](https://github.com/makenotion/cursor-notion-plugin/tree/main/skills/knowledge-capture)** — Notion Skills + Notion MCP server packaged as a Cursor plugin
 - **[mcollina/skills](https://github.com/mcollina/skills/tree/main/skills)** — My own collection of skills for modern Node.js development
@@ -144,6 +158,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[moooai/obtain-coupons-all-in-one](https://github.com/moooai/obtain-coupons-all-in-one)** — MIT source for the obtain-coupons-all-in-one skill - one aggregated coupon feed across the four categories above
 - **[moooai/parcel-coupon](https://github.com/moooai/parcel-coupon)** — MIT source for the parcel-coupon skill - courier and parcel-delivery coupon feeds with verbatim codes and claim pages
 - **[moooai/trip-coupon](https://github.com/moooai/trip-coupon)** — MIT source for the trip-coupon skill - Didi ride-hailing and hotel coupon feeds with verbatim codes and claim pages
+- **[movekit-dev/agent-skills](https://github.com/movekit-dev/agent-skills)** ✨ <sub>Added 12/09/26</sub> — Source for movekit
 - **[Nano Banana Video Visuals](https://github.com/287523023qq-hue/nano-banana-visuals)** — Visual prompt-pack compiler for Gemini and Nano Banana Pro short-video workflows, generating style-locked video covers, storyboard keyframes, image-to-video first and last frames, character turnaroun…
 - **[netlify/netlify-functions](https://github.com/netlify/context-and-tools/tree/main/skills/netlify-functions)** — Build serverless API endpoints and background tasks
 - **[noamshorts22-prog/usage-engineer](https://github.com/noamshorts22-prog/usage-engineer)** — Source for usage-engineer
@@ -151,7 +166,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[omkamal/pypict-skill](https://github.com/omkamal/pypict-claude-skill/blob/main/SKILL.md)** — A claude skill that generate test cases using N-wise test cases using the pypict library
 - **[open-salesblink/cold-email-salesblink](https://github.com/open-salesblink/skill/tree/main/skills/cold-email-salesblink)** — Agent Skill so that your AI Assistant can help you setup cold email sequences &amp; more.
 - **[opencanviz/opencanviz-skills-repo](https://github.com/opencanviz/opencanviz-skills-repo)** — Official openCanviz source for the opencanviz-json skill - write an openCanviz video project as JSON with a standard-library Python builder and validator (text entrances, 22 scene transitions, motion…
-- **[opvia/gxp-agent-skills](https://github.com/opvia/gxp-agent-skills)** — Source for fda-483-readiness
+- **[opvia/gxp-agent-skills](https://github.com/opvia/gxp-agent-skills)** — Source for eu-uk-gmp-inspection-readiness, fda-483-readiness
 - **[orziz/odai](https://github.com/orziz/odai/tree/main/skills/odai)** — AI agent 通用任务治理框架：对齐目标与事实，规划和调度能力，守住授权与风险边界，治理任务执行到真实验收与交付。Governance framework for evidence-driven planning, orchestration, and verified delivery.
 - **[Outreachgenie/outreachgenie-linkedin-mcp](https://github.com/Outreachgenie/outreachgenie-linkedin-mcp)** — MIT source for outreachgenie-list-audit, a read-only saved-list and template audit with local Python reports. Connected use requires an OutreachGenie workspace and compatible MCP host
 - **[OyadotAI/oya-browser](https://github.com/OyadotAI/oya-browser/tree/main/skills/oya-browser)** — Real Chrome browser automation and Playwright playbooks for coding agents
@@ -161,25 +176,30 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[PersonaXpand](https://github.com/hayat-nextoriainfotech/social-media-skills)** — MIT skills for drafting replies, triaging messages, and planning posts from supplied text. Sending or posting requires the hosted connector and approval of the exact text. Submitted by the Nextoria t…
 - **[posthog-llm-analytics](https://github.com/PostHog/skills/tree/main/skills/posthog/llm-analytics)** — PostHog skills (under construction)
 - **[prateeks367/voicemoat-skills](https://github.com/prateeks367/voicemoat-skills)** — Official VoiceMoat source for eight Twitter/X and LinkedIn skills (write-in-my-voice, turn-this-into-a-thread, same-idea-both-platforms, repurpose-into-a-post, define-my-content-pillars, why-did-this…
+- **[product-tour](https://github.com/minicoursegenerator/product-tour)** ✨ <sub>Added 12/09/26</sub> — MIT-licensed Agent Skill that turns screenshots into a click-through product tour (software simulation) with a guided mode and a scored test mode, packaged as SCORM 1.2 or SCORM 2004 with completion…
 - **[qrdxinc/generate-qr](https://github.com/qrdxinc/qrdx/tree/main/skills/generate-qr)** — Open-source QR code platform: free static codes with no sign-up or watermark, dynamic codes with hosted pages and scan analytics, a REST API, image API, MCP server, CLI and React library. Self-hostab…
 - **[reliefeai/browser-relay](https://github.com/reliefeai/browser-relay/tree/v1.4.1/skills/browser-relay)** — Let AI agents share your everyday, logged-in Chrome through a Skill + CLI — locally or across multiple machines.
 - **[resend/resend](https://github.com/resend/resend-skills/tree/main/skills/resend)** — Agent Skills for working with Resend to send and receive emails.
 - **[rhiever/evident-charts](https://github.com/rhiever/evident-charts/tree/main/skills/evident-charts)** — Teaches AI coding agents to make clear, honest charts, and checks each one before you see it. For Claude Code, Codex, Cursor, and more.
+- **[rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills)** ✨ <sub>Added 12/09/26</sub> — Source for ffmpeg-lufs-voiceover-mastering
 - **[rnthking/redya-xiaohongshu](https://github.com/rnthking/redya-skills/tree/main/skill/redya-xiaohongshu)** — 把红鸦（RedYA）的小红书图文创作、Live 实况制作和敏感词检测接入你的 AI Agent。提供 Skill、MCP 和 OpenAPI 文档。
 - **[robinfaraj/postel-mcp](https://github.com/robinfaraj/postel-mcp)** — Source for postel-writing
 - **[ruslanlap/cavemenko](https://github.com/ruslanlap/cavemenko/tree/main/skills/cavemenko)** — 🦴 Ukrainian caveman mode for Claude Code — native Ukrainian pro-drop, real measured token stats, no invented numbers. Measured savings published.
 - **[SandeepAi369/agent-first-browse](https://github.com/SandeepAi369/Agent-first-browse/tree/main/.claude/skills/agent-first-browse)** — Fast, token-efficient AI browser agent that sees, clicks, types, and completes real web tasks autonomously - with native MCP &amp; CLI control.
 - **[sanity-io/sanity-best-practices](https://github.com/sanity-io/agent-toolkit/tree/main/skills/sanity-best-practices)** — Collection of resources to help AI agents build better with Sanity.
 - **[santowilem/clone-ui](https://github.com/santowilem/skills/tree/main/skills/clone-ui)** — Pixel-faithful UI cloning skill for Claude Code, Cursor, Codex CLI, ChatGPT, and Copilot. Anti-hallucination contract + adversarial verification. Built on the SKILL.md open standard.
+- **[scorm-packager](https://github.com/minicoursegenerator/scorm-packager)** ✨ <sub>Added 12/09/26</sub> — MIT-licensed Agent Skill that packages HTML lessons, quizzes and simulations as SCORM 1.2 or SCORM 2004 zips with completion, score and per-question tracking, checks existing SCORM packages for the p…
 - **[seankwon816/foragent-skills](https://github.com/seankwon816/foragent-skills)** — Source for foragent-call
 - **[seankwon816/givagent-mcp](https://github.com/seankwon816/givagent-mcp)** — Source for givagent
 - **[Search-3D/electron-drive-skill](https://github.com/Search-3D/electron-drive-skill)** — Source for the electron-drive-skill skill - launching and driving Electron apps under Playwright on a scratch profile (MIT)
-- **[shivanshmehendiratta/groundsocial-skills](https://github.com/groundsocial/groundsocial-skills)** ✨ <sub>Added 12/08/26</sub> — Source for groundsocial-subreddit-research
+- **[shivanshmehendiratta/groundsocial-skills](https://github.com/groundsocial/groundsocial-skills)** — Source for groundsocial-subreddit-research
 - **[Sketchjar/stipple-agent-skills](https://github.com/Sketchjar/stipple-agent-skills)** — Source for seven Stipple-backed document trust skills covering document forensics, identity-pack gaps, grounded extraction, citation checks, AI-text triage, adverse-media review, and AU/NZ tender mat…
 - **[SkillNav](https://github.com/skillnav-dev/skillnav-skill)** — Search 3,900+ MCP servers with install commands, get daily AI brief, query arXiv papers, and discover trending tools -- all in Chinese. Curated by skillnav.dev editorial team
 - **[skulitom/pixelbolt-pixel-art](https://github.com/skulitom/Pixelbolt/tree/main/skills/pixel-art)** — Agent-first pixel art and animation toolkit. JSON recipes to PNG, APNG and sprite atlases via CLI, MCP server and local studio. Zero dependencies. MIT.
+- **[STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer)** — (950 ⭐) - Editing skill that removes common AI writing patterns and applies selected Simplified Technical English rules
 - **[stefanautomateed/shipvela-codex](https://github.com/stefanautomateed/shipvela-codex)** — MIT source for shipvela-publish — owner-confirmed website publishing and exact deployment tracking through an already connected Shipvela account. The hosted service is proprietary and plan-limited
 - **[stevyhacker/lokalbot-cli](https://github.com/stevyhacker/lokalbot/tree/master/.agents/skills/lokalbot-cli)** — Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS, and Android. Free and open source (GPLv3).
+- **[stqnbapxao-source/structmint-b2b-automation-kit](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit)** ✨ <sub>Added 12/09/26</sub> — Source for structmint-automation
 - **[suggesting-cursor-rules](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/suggesting-cursor-rules/SKILL.md)** — A curated list of awesome skills for Cursor
 - **[swiftlysingh/excalidraw-cli](https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli)** — Generate editable Excalidraw diagrams from DSL, JSON, or Graphviz DOT. Built for agents and scripts.
 - **[target1m/footval-mcp](https://github.com/target1m/footval-mcp)** — Source for footval-follow-matches-and-tables, footval-scout-and-rank-players, footval-stats-and-transfer-news, footval-value-and-compare-players
@@ -199,6 +219,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[voltagent/create-voltagent](https://github.com/VoltAgent/skills/tree/main/skills/create-voltagent)** — Project setup guide with CLI and manual steps
 - **[vutantai95/vietqr-emv-python](https://github.com/vutantai95/vietqr-emv-python)** — Source for vietqr-emv-offline
 - **[watchingyourback1/ai-video-pricing-index](https://github.com/watchingyourback1/ai-video-pricing-index)** — Source for ai-video-pricing
+- **[Wiro AI Skills](https://github.com/wiroai/Wiro-Skills)** ✨ <sub>Added 12/09/26</sub> — MIT skills (wiro-image, wiro-edit-image, wiro-video, wiro-music, wiro-speech, wiro-transcribe, wiro-3d, wiro-models) that pick a model from the Wiro AI catalog of 1,000+ models, show its price and ru…
 - **[work0r-ai/agent-kit](https://github.com/work0r-ai/agent-kit)** — Source for the workorai skill — agent kit workflows (MIT)
 - **[worktable/worktable-plugin](https://github.com/worktable/worktable-plugin)** — Source for worktable-mcp
 - **[wyattau/memory-handoff-skill](https://github.com/WyattAu/memory-handoff-skill)** — Source for memory-handoff
@@ -211,6 +232,6 @@ Page **3** of 3, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-08. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-09. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

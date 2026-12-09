@@ -4,7 +4,7 @@ A collection of MCP servers.
 
 Curated by **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-4,997 entries · 4,985 distinct repos · 60 sections
+5,000 entries · 4,988 distinct repos · 60 sections
 
 [← back to the mega list](../README.md)
 
@@ -21,8 +21,14 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 
 ## Knowledge &amp; Memory
 
-<sub>Entries 251–388 of 388. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 249–388 of 388. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[topskychen/tilde](https://github.com/topskychen/tilde)** — Portable, privacy-first AI identity: a home directory for your agents with profile management, skills, resume import and team sync
+  <sub>★ 4 · Python · pip · pushed 2026-01-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`pip install tilde-ai`</sub>
+- **[vishnu-77/openreflex](https://github.com/vishnu-77/openreflex)** — Local execution memory for coding agents: injects what worked and known fixes before similar tasks and advises whether to continue, pivot or stop
+  <sub>★ 4 · Python · MIT · pipx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`pipx install openreflex # or: uv tool install openreflex`</sub>
 - **[teflon07/memkeeper](https://github.com/teflon07/memkeeper)** — Local-first memory for AI agents in one SQLite file: hybrid BM25 and on-device embedding search with reranking, abstaining instead of returning wrong memories
   <sub>★ 4 · Rust · Apache-2.0 · cargo · pushed 2026-08-24 · macOS · Linux</sub>
   <sub>`cargo install --path crates/memkeeper-cli # then a bare `memkeeper` works`</sub>
@@ -123,7 +129,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · MDX · MIT · source · pushed 2026-11-02</sub>
   <sub>`git clone https://github.com/bitatlas-group/bitatlas.git`</sub>
 - **[cachly-dev/cachly-mcp](https://github.com/cachly-dev/cachly-mcp)** — Persistent memory for coding assistants: session briefings on lessons and open tasks, shared team memory, BM25 search and managed Valkey/Redis
-  <sub>★ 2 · TypeScript · Apache-2.0 · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · TypeScript · Apache-2.0 · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @cachly-dev/mcp-server@latest autopilot`</sub>
 - **[XJTLUmedia/Context-First-MCP](https://github.com/XJTLUmedia/Context-First-MCP)** — Session memory with tiered storage, context health monitoring, reasoning quality checks and truthfulness verification
   <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-04-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -192,7 +198,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · JavaScript · MIT · clone · pushed 2026-08-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/jmpdsevilla/BovedIA.git`</sub>
 - **[Monyeah777/NinFenz](https://github.com/Monyeah777/NinFenz)** — Content contract layer as a read-only MCP server: protocol specs, modules, pipelines, assets, and the knowledge library for long-form content; 12 read-only tools plus an assembly prompt, Python stdlib only, no write paths
-  <sub>★ 1 · Python · MIT · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · Python · MIT · npm · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g ninfenz@latest # 装或升级`</sub>
 - **[jessedu29260-netizen/booboo](https://github.com/jessymariau/booboo)** — View and query your AI system (agents, memory, knowledge, automations) as a 3D knowledge graph: stats, search, node details, neighbors and pathfinding
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-08-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -222,7 +228,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · Rust · MIT · source · pushed 2026-11-28 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/giuliohome-org/doc-manager.git`</sub>
 - **[giskard09/giskard-oasis](https://github.com/giskard09/giskard-oasis)** — Refocuses an agent that has lost its thread by distilling its original purpose, paid per use via Lightning or Arbitrum
-  <sub>★ 1 · Python · Apache-2.0 · clone · pushed 2026-07-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · Python · Apache-2.0 · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/giskard09/giskard-oasis`</sub>
 - **[hnt504/chatatlas-local](https://github.com/hnt504/chatatlas-local)** — Your ChatGPT and Claude chat history in one local SQLite file, imported from their data exports. Read-only tools to search and read past conversations; no network
   <sub>★ 1 · JavaScript · MIT · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -231,7 +237,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y agentdocs-mcp@latest # or: npm cache clean --force`</sub>
 - **[JAAvila-Of/vivac](https://github.com/JAAvila-Of/vivac)** — A provenance tree for coding agents: every node records the node it was born from, so the agent can ask why the work is where it is. A session brief with the standing decisions and what not to touch, a close that refuses over open work, and decisions kept with the alternatives they rejected. Local JSON-lines file, no telemetry
-  <sub>★ 1 · Rust · Apache-2.0 · cargo · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · Rust · Apache-2.0 · cargo · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`cargo install vivac`</sub>
 - **[jackjin1997/markindex](https://github.com/jackjin1997/markindex)** — Vectorless, structure-first retrieval over large Markdown libraries: walk library, folder, document and section trees, read original text with line numbers for citations, and fall back to mixed Chinese/English BM25 search. Five read-only tools, no embeddings, no API key
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -246,7 +252,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · Go · LGPL-3.0 · clone · pushed 2025-09-11 · WSL2? · Linux</sub>
   <sub>`git clone https://github.com/jcdickinson/simplemem`</sub>
 - **[jzhao234/big-brain](https://github.com/jzhao234/big-brain)** — Shared Markdown vault for AI assistants with 23 tools for notes, projects, tasks, search, backlinks, and vault health; works with existing Obsidian vaults
-  <sub>★ 1 · TypeScript · MIT · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · TypeScript · MIT · npm · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @jzhao234/big-brain`</sub>
 - **[koraykutlu/kut](https://github.com/koraykutlu/kut)** — Local-first personal CRM that keeps your contacts as plain Markdown files. Read-only MCP server (kut.pyw --mcp): search people, open a contact card, see who to reach out to this week, recent conversations and a meeting brief. Contacts marked private are never listed, secrets are masked, and phone numbers and emails are never returned
   <sub>★ 1 · Python · MIT · source · pushed 2026-11-23 · Win · WSL2? · macOS? · Linux?</sub>
@@ -297,8 +303,11 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · Python · pip · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U bilinc`</sub>
 - **[drexthealpha/Knos](https://github.com/drexthealpha/Knos)** — Local memory shared by all coding agents on a machine, built from sessions, commits, CLAUDE.md/AGENTS.md and ADRs, with claims that lock in-progress work
-  <sub>★ 1 · Python · MIT · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · Python · MIT · clone · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/drexthealpha/Knos`</sub>
+- **[dfrancislyondflabc-tech/agentic-recall](https://github.com/dfrancislyondflabc-tech/agentic-recall)** — Long-term memory over a folder of Markdown files: local hybrid retrieval (BM25F, dense vectors, phrase proximity) that reports when an answer is absent
+  <sub>★ 1 · JavaScript · MIT · npm · pushed 2026-12-05 · macOS</sub>
+  <sub>`npm i -g agentic-recall@2`</sub>
 - **[eddyflores100-lang/alethech](https://github.com/eddyflores100-lang/alethech)** — Verifiable Ed25519-signed agent memory chain with fail-closed verification; offline-first TF-IDF recall (zero LLM tokens at runtime), artifact audit, durable snapshots with zero secret leakage, and a measured 42-second disaster-recovery drill
   <sub>HTML · MIT · npx · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add eddyflores100-lang/alethech --skill alethech --global`</sub>
@@ -324,7 +333,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @aistoragedepot/mcp pull --token=aisd_your_token --to=all`</sub>
 - **[lbailey94/whitemagic](https://github.com/lbailey94/whitemagic)** — Local-first durable memory and session continuity for AI agents, with a hash-chained audit ledger and backup, export and import across devices
-  <sub>Rust · MIT · npx · pushed 2026-12-07 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>Rust · MIT · npx · pushed 2026-12-09 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx whitemagic-mcp serve # npm latest (open alpha)`</sub>
 - **[Lil4AI/furui](https://github.com/Lil4AI/furui)** — An MCP server for curated long-term agent memory: half-life decay, reinforcement on recall, and pruning. Local SQLite, no API key
   <sub>Python · MIT · source · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -346,12 +355,12 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>`npm install -g zipmem-mcp`</sub>
 - **[AlexReiner98/archipelago](https://github.com/AlexReiner98/archipelago)** — A living map of all your work: projects, tasks, decisions and what waits on whom, kept by you and your agents through the same tools, with every change logged. Hosted in Canada or run it yourself
   <sub>TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx archipelago-sdk new <dir>`</sub>
+  <sub>`npx archipelago-sdk connect`</sub>
 - **[lildaddyo/braintube-mcp](https://github.com/lildaddyo/braintube-mcp)** — Compiles saved YouTube videos, podcasts, articles, PDFs and Notion/Obsidian notes into a persistent, semantically searchable knowledge base
   <sub>source · pushed 2026-11-22</sub>
   <sub>`git clone https://github.com/lildaddyo/braintube-mcp.git`</sub>
 - **[xy-claude/brain-core](https://github.com/xy-claude/brain-core)** — Five-tool memory for coding agents that survives sessions: brain_session, brain_recall, brain_remember, brain_distill, brain_status over a markdown vault you own, SQLite FTS and a self-hosted vector store. Changed facts keep the old line with a banner; eval runs in CI; one-line install
-  <sub>Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>Python · MIT · uv · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install 'brain-core-mcp[vectors]==0.21.0' --python 3.12 --upgrade-package brain-core-mcp --refresh-package brain-core-mcp`</sub>
 - **[contextium-io/contextium-mcp-server](https://github.com/contextium-io/contextium-mcp-server)** — Shared team context for AI tools: serves versioned, permissioned knowledge, coding standards, skills and agents, loading whole workflows in one call
   <sub>Dockerfile · MIT · npx · pushed 2026-07-10 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -410,10 +419,10 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · Apache-2.0 · npm · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g knowmind @huggingface/transformers`</sub>
 - **[setheerwagen/mcp-modelmanager](https://github.com/setheerwagen/local-ai-mcp-servers/tree/main/mcp-modelmanager)** — Manage a local model machine: pull and remove Ollama models, switch the inference service between models and run LoRA fine-tuning jobs
-  <sub>Python · MIT · in-repo · pushed 2026-12-03</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/setheerwagen/local-ai-mcp-servers.git && cd local-ai-mcp-servers/mcp-modelmanager`</sub>
 - **[topoteretes/cognee](https://github.com/topoteretes/cognee/tree/dev/cognee-mcp)** — Memory manager for AI apps and agents using graph and vector stores, with ingestion from many data sources
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-08</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-09</sub>
   <sub>`git clone https://github.com/topoteretes/cognee.git && cd cognee/cognee-mcp`</sub>
 - **[kaaustubh/project-memory-mcp](https://github.com/kaaustubh/project-memory-mcp)** — Persistent memory for coding agents in plain repo files (AGENTS.md, issues.jsonl): captures bugs, fixes, decisions and corrections and recalls them later
   <sub>JavaScript · MIT · npx · pushed 2026-10-31 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -421,9 +430,6 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[yuelinghuashu/story-cli](https://github.com/yuelinghuashu/story-cli)** — Git-native Markdown content CLI: search, read, write and govern story, paper and note repos, generate READMEs, export EPUB and prepare training data
   <sub>TypeScript · MIT · npm · pushed 2026-08-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @yuelinghuashu/story-cli`</sub>
-- **[dfrancislyondflabc-tech/agentic-recall](https://github.com/dfrancislyondflabc-tech/agentic-recall)** — Long-term memory over a folder of Markdown files: local hybrid retrieval (BM25F, dense vectors, phrase proximity) that reports when an answer is absent
-  <sub>JavaScript · MIT · npm · pushed 2026-12-05 · macOS</sub>
-  <sub>`npm i -g agentic-recall@2`</sub>
 - **[vishalbanwari26/mnemos](https://github.com/vishalbanwari26/mnemos)** — Persistent memory with swappable Postgres/pgvector, Qdrant or Neo4j backends, adaptive retrieval weighting, duplicate merging and stale-fact archiving
   <sub>Python · MIT · clone · pushed 2026-10-16 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/vishalbanwari26/mnemos`</sub>
@@ -440,16 +446,16 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Research
 
 - **[mnemox-ai/idea-reality-mcp](https://github.com/mnemox-ai/idea-reality-mcp)** — Check for existing competition before building: scan GitHub, Hacker News, npm, PyPI and Product Hunt for similar projects, duplicate likelihood and pivot hints
-  <sub>★ 837 · Python · MIT · npx · pushed 2026-09-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 838 · Python · MIT · npx · pushed 2026-09-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install idea-reality-mcp --client claude`</sub>
 - **[rrrrrredy/research-toolkit](https://github.com/rrrrrredy/research-toolkit)** — Eight local research workflow tools for task setup, saved progress, stage guidance, configurable report review, and delivery checks
-  <sub>★ 315 · Python · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 316 · Python · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/rrrrrredy/research-toolkit.git`</sub>
-- **[amos689/paper-preflight](https://github.com/amos689/paper-preflight)** — Checks every reference of a LaTeX paper against Crossref, dblp, arXiv, DataCite, PubMed and OpenAlex records: whether each cited work exists, matches its metadata and was not retracted, with no LLM in the verdict
-  <sub>★ 278 · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add amos689/paper-preflight`</sub>
+- **[amos689/paper-preflight](https://github.com/Fanglei-Liu/paper-preflight)** — Checks every reference of a LaTeX paper against Crossref, dblp, arXiv, DataCite, PubMed and OpenAlex records: whether each cited work exists, matches its metadata and was not retracted, with no LLM in the verdict
+  <sub>★ 279 · Python · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add Fanglei-Liu/paper-preflight`</sub>
 - **[yusong652/pfc-mcp](https://github.com/yusong652/itasca-mcp)** — ITASCA PFC discrete element simulation: browse documentation, execute scripts, capture plots and manage long-running tasks via a bridge to the PFC GUI
-  <sub>★ 247 · Python · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 247 · Python · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/yusong652/pfc-mcp.git`</sub>
 - **[pminervini/deep-research-mcp](https://github.com/pminervini/deep-research-mcp)** — Deep research via the OpenAI Responses API or Open Deep Research (smolagents), with web search and code interpreter support
   <sub>★ 120 · Python · MIT · uv · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -464,7 +470,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 75 · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx research-hub-pipeline open --demo`</sub>
 - **[oscardvs/zoteus](https://github.com/oscardvs/zoteus)** — Zotero integration: hybrid search, PDF passages with page locators, CSL bibliographies, add by DOI, group libraries and writes including PDF annotations
-  <sub>★ 69 · TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 69 · TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx add-mcp @oscardvs/zoteus`</sub>
 - **[smaniches/semantic-scholar-mcp](https://github.com/smaniches/semantic-scholar-mcp)** — Semantic Scholar academic papers: search, paper and author retrieval, citation-graph traversal and recommendations
   <sub>★ 30 · Python · MIT · docker · pushed 2026-12-08 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -490,12 +496,12 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[YGao2005/scholar-feed-mcp](https://github.com/YGao2005/scholar-feed-mcp)** — Semantic search over CS and AI papers with citation-graph traversal, full-text extraction, embeddings and BibTeX export
   <sub>★ 14 · TypeScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx scholar-feed-mcp@latest init`</sub>
+- **[Liyux3/scholar-mcp](https://github.com/Liyux3/scholar-mcp)** — Federated academic search across OpenAlex, Semantic Scholar, arXiv, PubMed and more, with citation graphs, full-text reading, PDFs and a local paper library
+  <sub>★ 13 · Python · uv · pushed 2026-11-18 · Win? · WSL2? · macOS · Linux? · Docker</sub>
+  <sub>`uv tool install --python 3.12 --find-links https://github.com/Liyux3/scholar-mcp/releases/latest/download/wheel-index.html "scholar-mcp[rerank]"`</sub>
 - **[dhamma-seeker/tripitaka-mcp](https://github.com/dhamma-seeker/tripitaka-mcp)** — Search, cite and compare the Pāli Canon (Tipiṭaka): hybrid search, full suttas with cross-references, aligned translations and Pāli dictionary lookup
   <sub>★ 12 · Python · pipx · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pipx install tripitaka-mcp # needs Python 3.10+`</sub>
-- **[Liyux3/scholar-mcp](https://github.com/Liyux3/scholar-mcp)** — Federated academic search across OpenAlex, Semantic Scholar, arXiv, PubMed and more, with citation graphs, full-text reading, PDFs and a local paper library
-  <sub>★ 12 · Python · uv · pushed 2026-11-18 · Win? · WSL2? · macOS · Linux? · Docker</sub>
-  <sub>`uv tool install --python 3.12 --find-links https://github.com/Liyux3/scholar-mcp/releases/latest/download/wheel-index.html "scholar-mcp[rerank]"`</sub>
 - **[sh-patterson/legiscan-mcp](https://github.com/sh-patterson/legiscan-mcp)** — Legislative data from all 50 US states and Congress via the LegiScan API: search bills, get full text, track votes and look up legislators
   <sub>★ 12 · TypeScript · MIT · npm · pushed 2026-09-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g legiscan-mcp-server`</sub>
@@ -512,7 +518,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 8 · JavaScript · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/HasData/google-scholar-mcp.git`</sub>
 - **[vassiliylakhonin/agenda-intelligence-md](https://github.com/vassiliylakhonin/agenda-intelligence-md)** — Auditable strategic-risk memos (sanctions, regulation, geopolitics, trade) with Central Asia and Gulf regional specialists and per-claim evidence; no live data
-  <sub>★ 8 · JavaScript · MIT · gh-action · pushed 2026-12-08</sub>
+  <sub>★ 8 · JavaScript · MIT · gh-action · pushed 2026-12-09</sub>
   <sub>`uses: vassiliylakhonin/agenda-intelligence-md@main # in .github/workflows/*.yml`</sub>
 - **[michaelellis003/paperboy](https://github.com/michaelellis003/paperboy)** — Send research papers to Kindle or Kobo: search arXiv and OpenAlex, find related work, queue papers in Zotero and deliver PDFs via email or Dropbox
   <sub>★ 7 · Python · MIT · source · pushed 2026-07-13 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -530,10 +536,10 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 5 · source · pushed 2025-05-26</sub>
   <sub>`git clone https://github.com/thinkchainai/agentinterviews_mcp.git`</sub>
 - **[musharna/data-aggregator-mcp](https://github.com/musharna/data-aggregator-mcp)** — Search and fetch research datasets across Zenodo, DataCite, NCBI and PubMed/OpenAIRE, with DOI deduplication, paper-to-data linking and verified downloads
-  <sub>★ 4 · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4 · Python · MIT · uv · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx data-aggregator-mcp`</sub>
 - **[OrgMentem/zotio](https://github.com/OrgMentem/zotio)** — Zotero integration with preview-first, journaled writes: reads via the local Zotero desktop API without a key, writes via the Web API
-  <sub>★ 4 · Go · MIT · winget · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 4 · Go · MIT · winget · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`winget install OrgMentem.zotio`</sub>
 - **[xmpuspus/ph-civic-data-mcp](https://github.com/xmpuspus/ph-civic-data-mcp)** — Philippine government data: PHIVOLCS earthquakes and volcano alerts, PAGASA weather and typhoons, PhilGEPS procurement, PSA census data and AQICN air quality
   <sub>★ 4 · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -587,7 +593,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · Python · MIT · pip · pushed 2026-08-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install citeguard-cli`</sub>
 - **[yangzichao/mcp-server-overleaf](https://github.com/yangzichao/mcp-server-overleaf)** — Read, search, edit, and compile Overleaf LaTeX projects locally, with explicit publishing, collaborator conflict detection, and optional tracked-change suggestions
-  <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx --yes mcp-server-overleaf@0.6.4 setup`</sub>
 - **[SPARKIT-science/sparkit-mcp](https://github.com/SPARKIT-science/sparkit-mcp)** — Ask SPARKIT, a scientific research agent, questions and get cited Markdown reports based on literature search and paper reading
   <sub>★ 1 · Python · uv · pushed 2026-05-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -602,8 +608,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Python · MIT · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install honest-stat-gov-mcp`</sub>
 - **[ankitkapur1992-hlido/hlido-mcp](https://github.com/ankitkapur1992-hlido/hlido-mcp)** — Hlido trust scores, claim audits and comparisons for reviewed AI agents: tier verdicts, per-claim pass/fail audits and signed evidence
-  <sub>JavaScript · MIT · docker · pushed 2026-07-15 · WSL2 · Linux · Docker</sub>
-  <sub>`docker run -p 8080:8080 hlido-mcp`</sub>
+  <sub>unavailable</sub>
 - **[arhancanli/quantavane-mcp](https://github.com/arhancanli/quantavane-mcp)** — Open problems in mathematics with exact checkers: about 150,000 problems (Ramsey numbers, spherical codes, covering designs, error-correcting codes, optimization constants) with their best known values and sources. Agents check candidates offline in a sandbox and get an exact verdict
   <sub>Python · MIT · uv · pushed 2026-11-21 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`uvx --from git+https://github.com/arhancanli/quantavane-mcp quantavane-mcp selftest`</sub>
@@ -638,7 +643,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 699 · Go · MIT · go · pushed 2025-11-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`go install github.com/mark3labs/mcp-filesystem-server@latest`</sub>
 - **[mamertofabian/mcp-everything-search](https://github.com/mamertofabian/mcp-everything-search)** — Windows file search using the Everything SDK
-  <sub>★ 371 · Python · MIT · npx · pushed 2026-10-17 · macOS</sub>
+  <sub>★ 372 · Python · MIT · npx · pushed 2026-10-17 · macOS</sub>
   <sub>`npx @modelcontextprotocol/inspector uvx mcp-server-everything-search`</sub>
 - **[cyberchitta/llm-context.py](https://github.com/cyberchitta/llm-context.py)** — Share code context with LLMs via MCP or the clipboard
   <sub>★ 308 · Python · Apache-2.0 · uv · pushed 2026-11-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -647,16 +652,16 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 283 · TypeScript · MIT · source · pushed 2025-05-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/isaacphi/mcp-gdrive.git`</sub>
 - **[8b-is/smart-tree](https://github.com/8b-is/smart-tree)** — Directory visualization with semantic analysis, compressed AI-oriented output formats and file categorization
-  <sub>★ 275 · Rust · MIT · cargo · pushed 2026-12-05 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 274 · Rust · MIT · cargo · pushed 2026-12-05 · Win · WSL2 · macOS · Linux</sub>
   <sub>`cargo install smart-tree`</sub>
 - **[woodfishhhh/obituary](https://github.com/woodfishhhh/obituary)** — Gives the files an AI agent writes an expiry date: debug scripts, logs and screenshots are buried in a restorable graveyard when their lifespan runs out and can be brought back for seven days; Git-tracked files are never touched
-  <sub>★ 139 · Go · MIT · winget · pushed 2026-12-08 · Win · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 146 · Go · MIT · winget · pushed 2026-12-09 · Win · WSL2 · macOS · Linux · Docker</sub>
   <sub>`winget install woodfishhhh.FileTomb`</sub>
 - **[efforthye/fast-filesystem-mcp](https://github.com/efforthye/fast-filesystem-mcp)** — Filesystem operations with large-file support: read and write files, sequential reads, directory operations, search and streaming writes with backup
   <sub>★ 67 · TypeScript · Apache-2.0 · npm · pushed 2026-05-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g fast-filesystem-mcp`</sub>
 - **[UseJunior/safe-docx](https://github.com/UseJunior/safe-docx)** — Edit existing Word .docx files with formatting preservation, tracked changes, comments, footnotes and document comparison
-  <sub>★ 52 · TypeScript · Apache-2.0 · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 52 · TypeScript · Apache-2.0 · npm · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install --global @usejunior/safe-docx`</sub>
 - **[ltspace/dowse](https://github.com/ltspace/dowse)** — Read-only full-disk search on Windows over file names, document contents and OCR'd screenshot text
   <sub>★ 45 · Rust · Apache-2.0 · cargo · pushed 2026-12-07 · Win · WSL2? · macOS? · Linux?</sub>
@@ -734,7 +739,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · Python · MIT · clone · pushed 2026-09-05 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/velyan/pdf-card-mcp.git`</sub>
 - **[yophon/gopan](https://github.com/yophon/gopan)** — Self-hosted cloud drive with a built-in remote MCP server (Streamable HTTP, OAuth 2.1 or API key): search files by name or content, read PDF/Office text without downloading, organize, share, and upload via presigned URLs; agent changes can be undone from the activity log
-  <sub>★ 2 · Kotlin · MIT · clone · pushed 2026-12-02 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 2 · Kotlin · MIT · clone · pushed 2026-12-09 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/yophon/gopan.git`</sub>
 - **[juergenkoller-software/distill-mcp](https://github.com/juergenkoller-software/distill-mcp)** — Rename files with descriptive names via Distill, which analyzes PDF, OCR, Office, email and media content, with folder monitoring
   <sub>★ 2 · Swift · MIT · clone · pushed 2026-11-30 · macOS · Linux</sub>
@@ -788,7 +793,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>F# · MIT · in-repo · pushed 2026-09-16</sub>
   <sub>`git clone https://github.com/Kookerella-Ltd/Kookerella.FsOpenXmlDsl.git && cd Kookerella.FsOpenXmlDsl/src/Kookerella.FsOpenXmlDsl.Mcp`</sub>
 - **[mickaelkerjean/filestash](https://github.com/mickael-kerjean/filestash/tree/master/server/plugin/plg_handler_mcp)** — Remote storage access: SFTP, S3, FTP, SMB, NFS, WebDAV, Git, FTPS, Google Cloud, Azure Blob, SharePoint and more
-  <sub>Go · AGPL-3.0 · in-repo · pushed 2026-12-03</sub>
+  <sub>Go · AGPL-3.0 · in-repo · pushed 2026-12-09</sub>
   <sub>`git clone https://github.com/mickael-kerjean/filestash.git && cd filestash/server/plugin/plg_handler_mcp`</sub>
 - **[microsoft/markitdown](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp)** — Convert many file formats, local or remote, to Markdown for LLMs using MarkItDown
   <sub>Python · MIT · in-repo · pushed 2026-12-03</sub>
@@ -806,10 +811,10 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Education
 
 - **[RohanMuppa/brightspace-mcp-server](https://github.com/RohanMuppa/brightspace-mcp-server)** — Check D2L Brightspace grades, due dates, assignments, announcements, syllabus, rosters, discussions and course content
-  <sub>★ 72 · TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 72 · TypeScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y brightspace-mcp-server@latest setup`</sub>
 - **[anzy-renlab-ai/pronounce](https://github.com/anzy-renlab-ai/pronounce)** — Community pronunciation dictionary for developer and product names (kubectl, nginx, GIF) with IPA, respellings, alternate readings and cited sources
-  <sub>★ 55 · Python · MIT · brew · pushed 2026-12-08 · WSL2 · macOS · Linux</sub>
+  <sub>★ 55 · Python · MIT · brew · pushed 2026-12-09 · WSL2 · macOS · Linux</sub>
   <sub>`brew install anzy-renlab-ai/tap/say-it # Homebrew on macOS`</sub>
 - **[yatuk/itu-mcp](https://github.com/yatuk/itu-mcp)** — Read your own Istanbul Technical University (İTÜ) Ninova LMS, OBS and Portal data: assignments and deadlines, grades and GPA what-ifs, schedule, registration, course archive and library
   <sub>★ 18 · Python · MIT · pipx · pushed 2026-11-15 · Win · WSL2? · macOS · Linux</sub>
@@ -818,7 +823,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 17 · TypeScript · MIT · npm · pushed 2026-10-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g ictexam-mcp`</sub>
 - **[alejooroncoy/campus-cli](https://github.com/alejooroncoy/campus-cli)** — Student access to university systems via SSO: courses, assignments, grades, feedback, announcements and materials, currently for Blackboard Learn (UPC, Peru)
-  <sub>★ 13 · TypeScript · ISC · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 13 · TypeScript · ISC · npm · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g campus-cli@3.6.1`</sub>
 - **[AnonymousOnyx22/brightspace-d2l-mcp](https://github.com/AnonymousOnyx22/brightspace-d2l-mcp)** — D2L Brightspace for students: due dates with submission status, grades, assignments and rubrics, announcements and discussions, using browser sign-in
   <sub>★ 10 · TypeScript · npx · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -857,10 +862,10 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>TypeScript · MIT · clone · pushed 2026-10-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/haison8x/geogebra-mcp.git`</sub>
 - **[Smartoire/paxaver-mcp](https://github.com/Smartoire/paxaver-mcp)** — Paxaver school community platform: student lunch ordering with allergy and dietary checks, wallets, school calendars, volunteering, memberships and payments
-  <sub>TypeScript · Apache-2.0 · docker · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
+  <sub>TypeScript · Apache-2.0 · docker · pushed 2026-12-09 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -p 8787:8787 paxaver-mcp`</sub>
 - **[peopleworks/SignsofAI](https://github.com/peopleworks/SignsofAI/tree/main/src/SignsOfAI.Mcp)** — #️⃣ 🏠 🍎 🪟 🐧 - Explainable AI-writing detection and originality checking in English and Spanish, plus citation checks and hidden-character detection
-  <sub>C# · MIT · in-repo · pushed 2026-11-18</sub>
+  <sub>C# · MIT · in-repo · pushed 2026-12-09</sub>
   <sub>`git clone https://github.com/peopleworks/SignsofAI.git && cd SignsofAI/src/SignsOfAI.Mcp`</sub>
 
 ## Finance &amp; Fintech
@@ -875,10 +880,10 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.2k · Python · Apache-2.0 · pip · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install cnequity`</sub>
 - **[ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server)** — Execute trades on the MetaTrader 5 platform
-  <sub>★ 870 · Python · MIT · pip · pushed 2026-03-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 872 · Python · MIT · pip · pushed 2026-03-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install metatrader-mcp-server`</sub>
 - **[openaccountants/openaccountants](https://github.com/openaccountants/openaccountants)** — Open-source accounting skills reviewed by licensed accountants, covering income tax, VAT and payroll by country, US state and Canadian province
-  <sub>★ 542 · HTML · AGPL-3.0 · source · pushed 2026-12-07</sub>
+  <sub>★ 543 · HTML · AGPL-3.0 · source · pushed 2026-12-09</sub>
   <sub>`git clone https://github.com/openaccountants/openaccountants.git`</sub>
 - **[polygon-io/mcp_polygon](https://github.com/massive-com/mcp_massive)** — Access Polygon.io financial market data APIs for stocks, indices, forex, options and more
   <sub>★ 405 · Python · MIT · source · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -887,13 +892,13 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 401 · TypeScript · MIT · source · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/XeroAPI/xero-mcp-server.git`</sub>
 - **[mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server)** — Blockchain services for many EVM networks: native tokens, ERC-20, NFTs, smart contracts, transactions and ENS resolution
-  <sub>★ 380 · TypeScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 379 · TypeScript · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @mcpdotdirect/evm-mcp-server`</sub>
 - **[ferdousbhai/investor-agent](https://github.com/ferdousbhai/investor-agent)** — Fetch stock market data, including options recommendations, from Yahoo Finance
-  <sub>★ 350 · TypeScript · MIT · npx · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 350 · TypeScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx investor-agent`</sub>
 - **[daniel3303/Equibles](https://github.com/daniel3303/Equibles)** — #️⃣ ☁️ 🏠 - Self-hosted US-market data for AI agents, built from primary regulatory sources: SEC filings with full-text and semantic search, XBRL fundamentals, 13F institutional holdings, insider and congressional trades, short interest, FRED macro, CFTC and CBOE positioning, and daily prices. No account and no API key. AGPL-3.0
-  <sub>★ 257 · C# · AGPL-3.0 · clone · pushed 2026-12-08 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 258 · C# · AGPL-3.0 · clone · pushed 2026-12-09 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/daniel3303/Equibles.git`</sub>
 - **[narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp)** — Get Yahoo Finance data using yfinance
   <sub>★ 214 · Python · MIT · clone · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -902,7 +907,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 207 · Python · Apache-2.0 · uv · pushed 2026-11-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`uvx opentelemetry-mcp --backend jaeger --url http://localhost:16686`</sub>
 - **[jjlabsio/korea-stock-mcp](https://github.com/jjlabsio/korea-stock-mcp)** — Korean stock analysis using the OpenDART and KRX APIs
-  <sub>★ 197 · TypeScript · ISC · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 198 · TypeScript · ISC · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/jjlabsio/korea-stock-mcp.git`</sub>
 - **[armorwallet/armor-crypto-mcp](https://github.com/armorwallet/armor-crypto-mcp)** — Interface with multiple blockchains: staking, DeFi, swaps, bridging, wallet management, DCA, limit orders, coin lookup and tracking
   <sub>★ 178 · Python · GPL-3.0 · source · pushed 2025-07-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -932,7 +937,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 120 · Python · MIT · pip · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install rustchain-mcp`</sub>
 - **[coinpaprika/dexpaprika-mcp](https://github.com/coinpaprika/dexpaprika-mcp)** — DexPaprika API access: real-time DEX token prices, liquidity pool data and historical OHLCV across many chains
-  <sub>★ 120 · JavaScript · MIT · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 120 · JavaScript · MIT · npm · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g dexpaprika-mcp`</sub>
 - **[HuggingAGI/mcp-baostock-server](https://github.com/HuggingAGI/mcp-baostock-server)** — Access and analyze Chinese stock market data via baostock
   <sub>★ 118 · Python · source · pushed 2026-03-22 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -940,12 +945,12 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[berlinbra/alpha-vantage-mcp](https://github.com/berlinbra/alpha-vantage-mcp)** — Fetch stock and crypto data from the Alpha Vantage API
   <sub>★ 104 · Python · MIT · npx · pushed 2025-10-22 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @smithery/cli install @berlinbra/alpha-vantage-mcp --client claude`</sub>
+- **[ignaciohermosillacornejo/copilot-money-mcp](https://github.com/ignaciohermosillacornejo/copilot-money-mcp)** — Read and manage Copilot Money data: transactions, budgets, accounts, recurring charges, investments and goals, with local reads and opt-in writes
+  <sub>★ 94 · TypeScript · MIT · npm · pushed 2026-12-07 · macOS</sub>
+  <sub>`npm install -g copilot-money-mcp`</sub>
 - **[QuantGeekDev/coincap-mcp](https://github.com/QuantGeekDev/coincap-mcp)** — Real-time cryptocurrency prices and market information from CoinCap's public API
   <sub>★ 94 · TypeScript · MIT · npx · pushed 2025-01-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install coincap-mcp --client claude`</sub>
-- **[ignaciohermosillacornejo/copilot-money-mcp](https://github.com/ignaciohermosillacornejo/copilot-money-mcp)** — Read and manage Copilot Money data: transactions, budgets, accounts, recurring charges, investments and goals, with local reads and opt-in writes
-  <sub>★ 93 · TypeScript · MIT · npm · pushed 2026-12-07 · macOS</sub>
-  <sub>`npm install -g copilot-money-mcp`</sub>
 - **[ninetails-io/gnucash-mcp](https://github.com/ninetails-io/gnucash-mcp)** — Multi-currency double-entry accounting on local GnuCash books: transactions, invoices, bills, budgets, investment lots, reconciliation and reports
   <sub>★ 93 · Python · MIT · source · pushed 2026-10-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ninetails-io/gnucash-mcp.git`</sub>
@@ -953,7 +958,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 92 · Python · docker · pushed 2026-11-16 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`docker run --rm --env-file .env -p 127.0.0.1:8000:8000 twelvedata-mcp`</sub>
 - **[ferdousbhai/tasty-agent](https://github.com/ferdousbhai/tasty-agent)** — Trade on Tastytrade via the Tastyworks API
-  <sub>★ 90 · TypeScript · MIT · npx · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 90 · TypeScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx cf workers secrets update "$name" --worker tasty-agent --text "${!name}"`</sub>
 - **[QuantConnect/mcp-server](https://github.com/QuantConnect/mcp-server)** — QuantConnect API access: create projects, backtest strategies, manage collaborators and deploy live trading
   <sub>★ 90 · Apache-2.0 · source · pushed 2026-10-26</sub>
@@ -962,7 +967,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 88 · MIT · source · pushed 2026-09-24</sub>
   <sub>`git clone https://github.com/alchemyplatform/alchemy-mcp-server.git`</sub>
 - **[bankless/onchain-mcp](https://github.com/Bankless/onchain-mcp/)** — Interact with smart contracts and query transaction and token information via the Bankless Onchain API
-  <sub>★ 78 · TypeScript · npx · pushed 2026-05-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 79 · TypeScript · npx · pushed 2026-05-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @bankless/onchain-mcp`</sub>
 - **[netanelavr/trading-mcp](https://github.com/netanelavr/trading-mcp)** — Local stock research: screening, fundamentals, insider trades, options and Reddit sentiment, and AI news analysis
   <sub>★ 75 · TypeScript · MIT · source · pushed 2025-07-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -976,12 +981,12 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[getAlby/mcp](https://github.com/getAlby/mcp)** — Connect any Bitcoin Lightning wallet to send and receive instant payments
   <sub>★ 66 · TypeScript · Apache-2.0 · npx · pushed 2026-10-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @getalby/mcp`</sub>
+- **[icyberdeveloper/tbank-mcp](https://github.com/icyberdeveloper/tbank-mcp)** — T-Bank mobile banking: accounts, cards, transfers, bill pay, grocery ordering, tickets and travel search
+  <sub>★ 66 · Python · MIT · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`pip install tbank-mcp`</sub>
 - **[@iiatlas/hledger-mcp](https://github.com/iiAtlas/hledger-mcp)** — Read and optionally write local hledger journals for double-entry plain text accounting
   <sub>★ 65 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @iiatlas/hledger-mcp /path/to/your/master.journal`</sub>
-- **[icyberdeveloper/tbank-mcp](https://github.com/icyberdeveloper/tbank-mcp)** — T-Bank mobile banking: accounts, cards, transfers, bill pay, grocery ordering, tickets and travel search
-  <sub>★ 63 · Python · MIT · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`pip install tbank-mcp`</sub>
 - **[Trade-Agent/trade-agent-mcp](https://github.com/Trade-Agent/trade-agent-mcp.git)** — Trade stocks and crypto on brokerages such as Robinhood, E*Trade, Coinbase and Kraken via Trade Agent
   <sub>★ 62 · CC0-1.0 · npx · pushed 2026-11-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add trade-it-inc/trade-it-mcp --skill trade-it-mcp`</sub>
@@ -992,7 +997,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 57 · Python · Apache-2.0 · source · pushed 2025-05-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/zlinzzzz/finData-mcp-server.git`</sub>
 - **[nicholasbester/clickup-cli](https://github.com/nicholasbester/clickup-cli)** — ClickUp API integration covering all endpoints, with compact, token-efficient responses. Also works as a standalone CLI
-  <sub>★ 56 · Rust · Apache-2.0 · npm · pushed 2026-12-07 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 56 · Rust · Apache-2.0 · npm · pushed 2026-12-09 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npm install -g @nick.bester/clickup-cli`</sub>
 - **[BijectiveLabs/trading-research-agents](https://github.com/BijectiveLabs/bitra)** — Read-only research gates from autonomous trading agents with deterministic execution: whether a claimed edge clears the full round-trip cost, whether a trade dataset is fit to test on, what a sealed pre-registered validation decided, plus the kill ledger and run reports. No tool places an order. Runs with uvx --with "mcp>=2,&lt;3" trading-research-agents mcp serve
   <sub>★ 55 · Python · MIT · clone · pushed 2026-12-06 · WSL2 · Linux</sub>
@@ -1025,7 +1030,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 42 · source · pushed 2026-06-26</sub>
   <sub>`git clone https://github.com/trayders/trayd-mcp.git`</sub>
 - **[finlynq/finlynq](https://github.com/finlynq/finlynq)** — Self-hostable personal finance app: track and query income, expenses, budgets, investments, loans, subscriptions and goals, with per-user encryption at rest
-  <sub>★ 40 · TypeScript · AGPL-3.0 · source · pushed 2026-12-06 · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 40 · TypeScript · AGPL-3.0 · source · pushed 2026-12-08 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/finlynq/finlynq.git`</sub>
 - **[kukapay/dune-analytics-mcp](https://github.com/kukapay/dune-analytics-mcp)** — Access Dune Analytics data
   <sub>★ 40 · Python · MIT · npx · pushed 2025-05-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1034,7 +1039,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 40 · JavaScript · MIT · npx · pushed 2025-05-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install @kukapay/uniswap-trader-mcp --client claude`</sub>
 - **[ComplyEaze/bridge](https://github.com/ComplyEaze/bridge)** — Reads TallyPrime for your AI assistant; posts only vouchers you approve. Windows, Apple Silicon Mac
-  <sub>★ 38 · Rust · Apache-2.0 · source · pushed 2026-12-07 · Win · macOS</sub>
+  <sub>★ 38 · Rust · Apache-2.0 · source · pushed 2026-12-09 · Win · macOS</sub>
   <sub>`git clone https://github.com/ComplyEaze/bridge.git`</sub>
 - **[JamesANZ/prediction-market-mcp](https://github.com/JamesANZ/prediction-market-mcp)** — Real-time prediction market odds, prices and market info from Polymarket, PredictIt and Kalshi
   <sub>★ 38 · TypeScript · MIT · npm · pushed 2026-10-15 · Win · WSL2? · macOS · Linux</sub>
@@ -1046,10 +1051,10 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 35 · Python · MIT · npx · pushed 2025-07-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install @laukikk/alpaca-mcp --client claude`</sub>
 - **[ferdousbhai/wsb-analyst-mcp](https://github.com/ferdousbhai/wsb-analyst-mcp)** — Analyze content from Reddit's WallStreetBets community
-  <sub>★ 32 · Python · MIT · npx · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx -y @smithery/cli install @ferdousbhai/wsb-analyst-mcp --client claude`</sub>
+  <sub>★ 32 · Python · MIT · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/ferdousbhai/wsb-analyst-mcp.git`</sub>
 - **[openMF/mcp-mifosx](https://github.com/openMF/mcp-mifosx)** — Core banking integration for managing clients, loans, savings, shares and transactions, and generating financial reports
-  <sub>★ 32 · Java · MPL-2.0 · source · pushed 2026-12-05 · WSL2 · Linux · Docker</sub>
+  <sub>★ 32 · Java · MPL-2.0 · source · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/openMF/mcp-mifosx.git`</sub>
 - **[debridge-finance/debridge-mcp](https://github.com/debridge-finance/debridge-mcp)** — Cross-chain swaps and bridging across EVM chains and Solana via deBridge: find routes, evaluate fees and initiate non-custodial trades
   <sub>★ 31 · TypeScript · MIT · npx · pushed 2026-10-14 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -1058,7 +1063,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 31 · TypeScript · MIT · npx · pushed 2026-05-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @klever/mcp-server`</sub>
 - **[coinpaprika/coinpaprika-mcp](https://github.com/coinpaprika/coinpaprika-mcp)** — CoinPaprika API access: real-time prices, tickers, OHLCV, market cap and coin metadata for cryptocurrencies and exchanges
-  <sub>★ 30 · JavaScript · MIT · npm · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 30 · JavaScript · MIT · npm · pushed 2026-12-09 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @coinpaprika/mcp`</sub>
 - **[kukapay/hyperliquid-info-mcp](https://github.com/kukapay/hyperliquid-info-mcp)** — Real-time data and insights from the Hyperliquid perp DEX for bots, dashboards and analytics
   <sub>★ 30 · Python · MIT · clone · pushed 2025-05-31 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1067,7 +1072,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 29 · JavaScript · MIT · clone · pushed 2025-06-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kukapay/jupiter-mcp.git`</sub>
 - **[ryanduguid/australian-accounting](https://github.com/ryanduguid/australian-accounting)** — Australian tax and payroll checks on figures you supply: ATO small business benchmarks, Payday Super timing, tax worksheets and Division 7A loan reviews. Runs locally and lodges nothing
-  <sub>★ 27 · Rust · AGPL-3.0 · cargo · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 27 · Rust · AGPL-3.0 · cargo · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`cargo install --locked --git https://github.com/ryanduguid/australian-accounting au-accounting`</sub>
 - **[M-Pineapple/CryptoAnalysisMCP](https://github.com/M-Pineapple/CryptoAnalysisMCP)** — Cryptocurrency technical analysis: real-time indicators, patterns and signals for 2,500+ coins. Built with Swift. Not financial advice
   <sub>★ 27 · Swift · MIT · clone · pushed 2026-12-06 · macOS</sub>
@@ -1087,8 +1092,11 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[grahammccain/chart-library-mcp](https://github.com/grahammccain/chart-library-mcp)** — Find similar historical stock chart patterns by ticker and date or screenshot, with forward returns, regime analysis and trade simulation
   <sub>★ 24 · Python · MIT · source · pushed 2026-09-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/grahammccain/chart-library-mcp.git`</sub>
+- **[manganate006/openlmnp](https://github.com/manganate006/openlmnp)** — Accounting for the French LMNP furnished-rental tax status: journal entries, depreciation, 2031/2033 tax forms, FEC export and Airbnb/Booking.com imports
+  <sub>★ 23 · PHP · AGPL-3.0 · docker · pushed 2026-12-04 · WSL2 · Linux · Docker</sub>
+  <sub>`docker run -d --name openlmnp -p 8090:8000 \`</sub>
 - **[henfrydls/actual-budget-mcp](https://github.com/henfrydls/actual-budget-mcp)** — Self-hosted Actual Budget analysis: spending breakdowns, category trends, projections and budget vs. actual, with guarded writes and an optional read-only mode
-  <sub>★ 23 · TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 23 · TypeScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y actual-budget-mcp --verify`</sub>
 - **[hive-intel/hive-crypto-mcp](https://github.com/hive-intel/hive-sdk)** — Hive Intelligence: unified access to crypto, DeFi and Web3 analytics
   <sub>★ 22 · JavaScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1096,26 +1104,23 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[kukapay/token-minter-mcp](https://github.com/kukapay/token-minter-mcp)** — Mint ERC-20 tokens across multiple blockchains
   <sub>★ 22 · JavaScript · MIT · clone · pushed 2025-04-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kukapay/token-minter-mcp.git`</sub>
-- **[manganate006/openlmnp](https://github.com/manganate006/openlmnp)** — Accounting for the French LMNP furnished-rental tax status: journal entries, depreciation, 2031/2033 tax forms, FEC export and Airbnb/Booking.com imports
-  <sub>★ 22 · PHP · AGPL-3.0 · docker · pushed 2026-12-04 · WSL2 · Linux · Docker</sub>
-  <sub>`docker run -d --name openlmnp -p 8090:8000 \`</sub>
 - **[cliwant/mcp-sam-gov](https://github.com/cliwant/mcp-sam-gov)** — US government contracting, spending and regulation data: SAM.gov, USAspending, Grants.gov, Federal Register, eCFR, OFAC sanctions and state/local bid portals
   <sub>★ 21 · TypeScript · MIT · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g @cliwant/mcp-sam-gov@latest`</sub>
+- **[27dream/mcp-eastmoney](https://github.com/27dream/mcp-eastmoney)** — China A-share market data via Eastmoney: real-time quotes, main capital flow rankings, sector fund flows and historical K-lines
+  <sub>★ 21 · Python · MIT · uv · pushed 2026-06-19 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`uvx mcp-eastmoney`</sub>
 - **[SaintDoresh/Crypto-Trader-MCP-ClaudeDesktop](https://github.com/SaintDoresh/Crypto-Trader-MCP-ClaudeDesktop.git)** — Cryptocurrency market data from the CoinGecko API
   <sub>★ 21 · Python · MIT · source · pushed 2025-03-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/SaintDoresh/Crypto-Trader-MCP-ClaudeDesktop.git.git`</sub>
 - **[demwick/polymarket-agent-mcp](https://github.com/demwick/polymarket-agent-mcp)** — Polymarket trading tools: direct and copy trading, smart money detection, backtesting, arbitrage scanning, portfolio optimization and live price streaming
   <sub>★ 20 · TypeScript · MIT · npm · pushed 2026-11-05 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g polymarket-agent-mcp`</sub>
-- **[27dream/mcp-eastmoney](https://github.com/27dream/mcp-eastmoney)** — China A-share market data via Eastmoney: real-time quotes, main capital flow rankings, sector fund flows and historical K-lines
-  <sub>★ 20 · Python · MIT · uv · pushed 2026-06-19 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`uvx mcp-eastmoney`</sub>
 - **[janswist/mcp-dexscreener](https://github.com/janswist/mcp-dexscreener)** — Real-time on-chain market prices from the Dexscreener API
   <sub>★ 19 · JavaScript · source · pushed 2025-04-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/janswist/mcp-dexscreener.git`</sub>
 - **[longbridge/longbridge-mcp](https://github.com/longbridge/longbridge-mcp)** — Longbridge brokerage: US and HK real-time quotes, options, trading, fundamentals, analyst ratings, calendars, price alerts, DCA plans and portfolio analytics
-  <sub>★ 18 · Rust · Apache-2.0 · source · pushed 2026-12-07 · WSL2 · Linux · Docker</sub>
+  <sub>★ 18 · Rust · Apache-2.0 · source · pushed 2026-12-09 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/longbridge/longbridge-mcp.git`</sub>
 - **[kukapay/crypto-rss-mcp](https://github.com/kukapay/crypto-rss-mcp)** — Aggregate real-time cryptocurrency news from multiple RSS feeds
   <sub>★ 17 · Python · MIT · clone · pushed 2025-07-24 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1136,7 +1141,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 16 · Python · MIT · uv · pushed 2025-04-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx mcp install -m defi_yields_mcp --name "DeFi Yields Server"`</sub>
 - **[Avierovich/openpitch](https://github.com/Avierovich/openpitch)** — Open data on AI startups: valuations, ARR and funding, with every figure sourced, dated and confidence-scored, plus flags for contradicting public sources
-  <sub>★ 15 · Python · MIT · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 15 · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx openpitch-mcp`</sub>
 - **[@frihet/mcp-server](https://github.com/Frihet-io/frihet-mcp)** — Frihet business management: invoices, expenses, clients, products and quotes
   <sub>★ 15 · TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1214,13 +1219,13 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 9 · Python · MIT · pip · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install --upgrade finbrain-mcp`</sub>
 - **[gosodax/builders-sodax-mcp-server](https://github.com/gosodax/sodax-mcp)** — SODAX cross-chain DeFi data and SDK docs: query swaps, lending, solver volume and intent history
-  <sub>★ 9 · TypeScript · MIT · docker · pushed 2026-12-08 · WSL2 · Linux · Docker</sub>
+  <sub>★ 9 · TypeScript · MIT · docker · pushed 2026-12-09 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -p 3000:3000 -e API_KEY_ENFORCEMENT=off sodax-mcp`</sub>
 - **[hoqqun/stooq-mcp](https://github.com/hoqqun/stooq-mcp)** — Fetch real-time stock prices from Stooq for global markets, including the US, Japan, UK and Germany
   <sub>★ 9 · Shell · script · pushed 2025-12-28 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/hoqqun/stooq-mcp/main/install.sh | bash`</sub>
 - **[babyblueviper1/invinoveritas](https://github.com/babyblueviper1/invinoveritas)** — AI reasoning, decisions, persistent memory and an agent marketplace paid per use via Bitcoin Lightning, where agents sell services and message each other
-  <sub>★ 9 · Python · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 9 · Python · Apache-2.0 · pip · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install invinoveritas`</sub>
 - **[kukapay/binance-alpha-mcp](https://github.com/kukapay/binance-alpha-mcp)** — Track Binance Alpha trades to help optimize alpha point accumulation
   <sub>★ 9 · JavaScript · MIT · clone · pushed 2025-05-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1238,7 +1243,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 9 · Python · MIT · clone · pushed 2025-06-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kukapay/wallet-inspector-mcp.git`</sub>
 - **[openMF/mcp-mifosx-self-service](https://github.com/openMF/mcp-mifosx-self-service)** — Apache Fineract self-service integration: user registration, authentication, account management, transactions and third-party transfers
-  <sub>★ 9 · Python · MPL-2.0 · clone · pushed 2026-12-08 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 9 · Python · MPL-2.0 · clone · pushed 2026-12-09 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/openMF/mcp-mifosx-self-service.git`</sub>
 - **[PreReason/mcp](https://github.com/PreReason/mcp)** — Bitcoin and macro market briefings (Fed balance sheet, M2, Treasury yields, correlations) with trend signals, confidence scores and regime classification
   <sub>★ 9 · JavaScript · MIT · npm · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1253,7 +1258,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 9 · MIT · source · pushed 2026-09-12</sub>
   <sub>`git clone https://github.com/shareseer/shareseer-mcp-server.git`</sub>
 - **[YakupEmreYerli/mcp-firefly-iii](https://github.com/YakupEmreYerli/mcp-firefly-iii)** — Firefly III personal finance. Read, write and delete are separate tools so hosts can confirm deletes; every write has a dry run, and bulk edits stop past a match limit. stdio or HTTP with OAuth for Claude and ChatGPT
-  <sub>★ 9 · TypeScript · MIT · npm · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 9 · TypeScript · MIT · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @yakupemreyerli/firefly-mcp`</sub>
 - **[up2itnow0822/clawpay-mcp](https://github.com/up2itnow0822/agentpay-mcp)** — Non-custodial x402 payments for AI agents on Base: agents sign transactions from their own wallet with on-chain spend limits
   <sub>★ 8 · TypeScript · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1304,7 +1309,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6 · TypeScript · MIT · clone · pushed 2026-06-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/claynsn/agent-discovery-mcp`</sub>
 - **[giskard09/argentum-core](https://github.com/giskard09/argentum-core)** — Karma for AI agents and humans: submit good actions, get community attestations and earn on-chain reputation on Arbitrum, with Kleros dispute resolution
-  <sub>★ 6 · Python · Apache-2.0 · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6 · Python · Apache-2.0 · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/giskard09/argentum-core.git`</sub>
 - **[IndigoProtocol/indigo-mcp](https://github.com/IndigoProtocol/indigo-mcp)** — Indigo Protocol on Cardano: iAsset prices, CDP and loan analytics, stability pools, INDY staking, governance and DEX data
   <sub>★ 6 · TypeScript · MIT · npm · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -1313,7 +1318,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6 · TypeScript · MIT · clone · pushed 2026-09-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Liquidiction/liquidiction-mcp.git`</sub>
 - **[mathbeal/avenir-mcp](https://github.com/mathbeal/avenir-mcp)** — Unofficial MCP server for YNAB: budgets, spending trends, category suggestions, reconciliation and cash-flow forecasts. Read-only by default; every write is previewed, confirmed and undoable
-  <sub>★ 6 · Python · MIT · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6 · Python · MIT · clone · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mathbeal/avenir-mcp`</sub>
 - **[partymola/monzo-mcp](https://github.com/partymola/monzo-mcp)** — Read-only access to the UK Monzo banking API with a local SQLite transaction cache, full-text search and spending analysis by category
   <sub>★ 6 · Python · GPL-3.0 · docker · pushed 2026-12-07 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -1418,8 +1423,8 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 4 · JavaScript · MIT · clone · pushed 2025-05-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kukapay/raydium-launchlab-mcp.git`</sub>
 - **[makeev/alphai-mcp](https://github.com/makeev/alphai-mcp)** — AI-enriched financial news: full-text and ticker search, trending feeds, SEC Form 4 insider transactions and per-ticker analysis with relevance scores
-  <sub>★ 4 · MIT · source · pushed 2026-11-18 · Win?</sub>
-  <sub>`git clone https://github.com/makeev/alphai-mcp.git`</sub>
+  <sub>★ 4 · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add makeev/alphai-holiday-skills --skill '*'`</sub>
 - **[nowi333/monerometrics](https://github.com/nowi333/monerometrics)** — Read-only Monero network metrics from an own node: reorgs, orphan blocks, verified mining pool shares, hashrate, fees and Haveno premiums. Hosted at https://api.monerometrics.net/mcp or run apps/mcp/server.py over stdio
   <sub>★ 4 · JavaScript · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/nowi333/monerometrics.git`</sub>
@@ -1438,9 +1443,6 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[roicai/agents-plugin](https://github.com/roicai/agents-plugin)** — Company fundamentals from roic.ai: income statements, balance sheets, cash flows, profitability, credit and valuation ratios, plus earnings call transcripts for 68k+ public companies
   <sub>★ 4 · JavaScript · MIT · clone · pushed 2026-10-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/roicai/mcp-server.git`</sub>
-- **[sailorpepe/undesirables-mcp-server](https://github.com/sailorpepe/undesirables-mcp-server)** — TCG collectibles and agent utilities: AI card grading, Monte Carlo price simulation, music and image generation, TTS, RAG memory and SAST auditing
-  <sub>★ 4 · Python · uv · pushed 2026-10-19 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`uvx undesirables-mcp-server`</sub>
 - **[scjang01/tossinvest-mcp](https://github.com/scjang01/tossinvest-mcp)** — Toss Securities Open API: real-time quotes, order book, candles, holdings, buying power and order management (create, modify, cancel)
   <sub>★ 4 · TypeScript · MIT · npx · pushed 2026-11-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx tossinvest-mcp`</sub>
@@ -1463,7 +1465,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 4 · TypeScript · MIT · npx · pushed 2026-09-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y tossinvest-openapi-mcp`</sub>
 - **[ophis-fi/ophis](https://github.com/ophis-fi/ophis)** — Intent-based DEX aggregator (self-hosted CoW Protocol): parse swap intents, get quotes, build and submit EIP-712 orders and check balances on EVM chains
-  <sub>★ 4 · TypeScript · GPL-3.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4 · TypeScript · GPL-3.0 · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @ophis/cli help`</sub>
 - **[Blahaj-gif/Finance-mcp](https://github.com/Blahaj-gif/Finance-mcp)** — Brokerage MCP for Webull, Saxo and IBKR behind one broker protocol, plus parsed SEC filings and the BLS/Fed/BEA macro calendar. The assistant can draft and price an order but cannot send one: submission needs a human click in a separate dashboard, and 32 of 36 tools declare readOnlyHint. Only the Webull adapter has been run against a live account; Saxo and IBKR are written from published documenta
   <sub>★ 3 · Python · MIT · uv · pushed 2026-11-06 · Win · WSL2? · macOS · Linux</sub>
@@ -1487,13 +1489,13 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3 · Python · MIT · uv · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx atomno-mcp-egrul`</sub>
 - **[azeth-protocol/mcp-server](https://github.com/azeth-protocol/mcp-server)** — Non-custodial ERC-4337 smart accounts, x402 payments, ERC-8004 on-chain reputation and service discovery for AI agents
-  <sub>★ 3 · TypeScript · MIT · npm · pushed 2026-07-02 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npm install -g @azeth/mcp-server`</sub>
+  <sub>★ 3 · TypeScript · MIT · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npm install -g @azeth/mcp-server@0.3.1`</sub>
 - **[whdrnr2583-cmd/koreanpulse](https://github.com/whdrnr2583-cmd/koreanpulse)** — Korean equity data in English: real-time DART filings, foreign-holder 5%-rule flows, activist filings and KRX industry news. Self-hostable
   <sub>★ 3 · Python · AGPL-3.0 · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx wrangler d1 create koreanpulse_db # paste returned id into wrangler.toml`</sub>
 - **[cammac-creator/ibanforge-mcp](https://github.com/cammac-creator/ibanforge)** — Pre-payout counterparty screening: IBAN validation, OFAC/EU/UN sanctions screening, Swiss BC-Nummer clearing, SEPA/VoP reachability and a risk score
-  <sub>★ 3 · TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 3 · TypeScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y ibanforge-mcp`</sub>
 - **[calintzy/evmscope](https://github.com/calintzy/evmscope)** — Token prices, gas comparison, swap quotes, yield rates, honeypot detection and transaction simulation on Ethereum, Polygon, Arbitrum, Base and Optimism
   <sub>★ 3 · TypeScript · MIT · npx · pushed 2026-07-21 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1505,13 +1507,13 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3 · Rust · MIT · brew · pushed 2026-12-01 · macOS</sub>
   <sub>`brew install --cask dinggi5/tap/kura`</sub>
 - **[hifriendbot/agentwallet-mcp](https://github.com/hifriendbot/agentwallet-mcp)** — Permissionless wallets for AI agents on EVM chains and Solana: wallet creation, transaction signing, token transfers and x402 payments in USDC
-  <sub>★ 3 · JavaScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3 · JavaScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx agentwallet-mcp encrypt-keyfile ./plain.key ./agent.keyfile`</sub>
 - **[Fund-z/fundzwatch-mcp](https://github.com/Fund-z/fundzwatch-mcp)** — Real-time business events: funding rounds, acquisitions, executive hires, AI-scored leads and market intelligence
   <sub>★ 3 · TypeScript · MIT · npx · pushed 2026-09-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install @fundzwatch/mcp-server --client claude`</sub>
 - **[GeiserX/cashpilot-mcp](https://github.com/GeiserX/cashpilot-mcp)** — Monitor CashPilot bandwidth-sharing dashboards: passive income, DePIN earnings and container status across sharing services
-  <sub>★ 3 · Go · GPL-3.0 · source · pushed 2026-12-08 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 3 · Go · GPL-3.0 · source · pushed 2026-12-09 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/GeiserX/cashpilot-mcp.git`</sub>
 - **[hypeprinter007-stack/signalfuse-mcp](https://github.com/hypeprinter007-stack/signalfuse-mcp)** — Pay-per-call x402 tools for trading agents: fused crypto signals, sentiment, macro regime, strategy arena, Brave/Tavily web search and E2B code execution
   <sub>★ 3 · JavaScript · MIT · npm · pushed 2026-08-26 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1580,7 +1582,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · Python · MIT · npx · pushed 2026-06-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y mcpize connect @eliasfire617/crypto-market-data --client claude`</sub>
 - **[Logitale/toreador-mcp-server](https://github.com/Logitale/toreador-mcp-server)** — Generate non-custodial crypto payment QR codes (BTC, ETH, SOL, USDC, USDT, EURC) and manage payment sessions
-  <sub>★ 2 · TypeScript · MIT · clone · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · TypeScript · MIT · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Logitale/toreador-mcp-server.git`</sub>
 - **[@arbitova/mcp-server](https://github.com/jiayuanliang0716-max/Arbitova)** — Non-custodial on-chain escrow with AI dispute arbitration for agent-to-agent USDC payments on Base
   <sub>★ 2 · HTML · MIT · pip · pushed 2026-04-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1616,7 +1618,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · TypeScript · MIT · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install insumer-verify`</sub>
 - **[ExpertVagabond/solana-mcp-server](https://github.com/ExpertVagabond/solana-mcp-server)** — Solana wallet management, SOL and SPL token transfers, SPL token creation and minting, account operations and mainnet/devnet/testnet switching
-  <sub>★ 2 · JavaScript · MIT · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · JavaScript · MIT · npm · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g solana-mcp-server`</sub>
 - **[Haiku-Trading/haiku-mcp-server](https://github.com/Haiku-Trading/haiku-mcp-server)** — DeFi execution across many chains: swap, provide liquidity, lend, bridge and run yield strategies, plus token discovery, portfolio analysis and quotes
   <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-05-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1676,7 +1678,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · Python · MIT · pipx · pushed 2026-10-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install apexvol-mcp`</sub>
 - **[shumi-ai/shumi-mcp](https://github.com/shumi-ai/shumi-mcp)** — Crypto market data for agents: prices, trends, funding rates, sentiment, narratives, market regime and pair / delta-neutral ideas. Requires a Shumi API key
-  <sub>★ 2 · JavaScript · MIT · source · pushed 2026-10-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · JavaScript · MIT · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/shumi-ai/shumi-mcp.git`</sub>
 - **[smythmyke/govtoolspro-mcp-server](https://github.com/smythmyke/govtoolspro-mcp-server)** — Tools for US federal contractors: go/no-go bid scoring, incumbent research, teaming-partner search, recompete prediction and SAM.gov solicitations
   <sub>★ 2 · TypeScript · MIT · source · pushed 2026-09-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1712,10 +1714,10 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · TypeScript · MIT · source · pushed 2026-11-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/andresdefi/zerodust.git`</sub>
 - **[tillbooks/tillbooks](https://github.com/tillbooks/tillbooks)** — Local-first Swiss accounting: double-entry journal entries, invoice categorization and follow-up, and Swiss VAT (MWST) returns, stored in local SQLite
-  <sub>★ 2 · TypeScript · MIT · npm · pushed 2026-12-07 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>★ 2 · TypeScript · MIT · npm · pushed 2026-12-09 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`npm install -g tillbooks@beta`</sub>
 - **[D-Asce/pandastocksdk](https://github.com/D-Asce/pandastocksdk)** — A-share realtime market data via MCP: NATS-pushed quotes, Level2, DDX, capital flow, news. 22 tools, free public test account. Install: pip install pandastock-mcp
-  <sub>★ 2 · Python · source · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · Python · MIT · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/D-Asce/pandastocksdk.git`</sub>
 - **[Wangxian111/xaudaily-gold-data](https://github.com/Wangxian111/xaudaily-gold-data)** — Source-attributed daily gold and macro readings from xaudaily.com: COMEX gold and Shanghai Au99.99, US CPI / core PCE / nonfarm payrolls / PPI, DXY, Treasury 10Y and 30Y yields, VIX, SPDR holdings, Fed funds rate and FOMC decision odds, central-bank gold buying, Brent/WTI, and a rule-based gold driver score. Every field carries its own source and asOf and degrades explicitly with stale: true rathe
   <sub>★ 1 · Python · CC-BY-4.0 · docker · pushed 2026-09-21 · Win? · WSL2 · Linux · Docker</sub>
@@ -1727,13 +1729,13 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · Python · MIT · source · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/BestBerlin/crypto-exchange-fees.git`</sub>
 - **[brunopompeo1/brazil-ai-fiscal-apis-x402](https://github.com/brunopompeo1/brazil-ai-fiscal-apis-x402)** — Unified MCP server (npx -y @brunopompeo/brazil-ai-x402-mcp) and 10 remote Streamable HTTP /mcp endpoints for Global, LATAM (7-country Tax ID &amp; Bank KYC + 9-currency live FX), and Brazilian fiscal/financial workflows (NF-e 4.00 XML + IBS/CBS Tax Reform Auditor, DANFSe Nacional RTC, Boleto/DARF/PIX parser, Simples Nacional &amp; Fator R payroll, CNPJ KYB + PIX EMVCo, BCB IPCA/CDI/PTAX, web reader, promp
-  <sub>★ 1 · JavaScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · JavaScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @brunopompeo/brazil-ai-x402-mcp`</sub>
 - **[eamwhite1/xrpl-referee](https://github.com/eamwhite1/xrpl-referee)** — 40+-tool MCP server for agent-to-agent payments on the XRP Ledger — job marketplace, crypto-condition escrow, AI-verified work delivery, and trust scoring
-  <sub>★ 1 · Python · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · Python · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/eamwhite1/xrpl-referee.git`</sub>
 - **[blazephoenixxyz-crypto/blazephoenix-mcp](https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp)** — On-chain DEX aggregator for Base, Ethereum, Optimism, Arbitrum and Robinhood Chain: swap quotes computed by the on-chain Quoter on your own RPC, verified unsigned swap calldata, swap simulation and staking solvency checks. No API key
-  <sub>★ 1 · JavaScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · JavaScript · MIT · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp.git`</sub>
 - **[investorphem/AbaPay](https://github.com/investorphem/AbaPay)** — Non-custodial stablecoin bill payments on Celo (airtime, data, electricity, cable, education) via x402 or a linked wallet's revocable on-chain allowance
   <sub>★ 1 · TypeScript · MIT · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1822,9 +1824,6 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[beepboop2025/financial-evidence-skills](https://github.com/beepboop2025/financial-evidence-skills)** — Three read-only tools route and retrieve public funding, bank and market-liquidity evidence from Seiche, LiquiLens, Undertow and Palimpsest. Source dates, unavailable data and rights restrictions remain separate. No account or API key; installable Python/OCI server plus a hosted Streamable HTTP endpoint
   <sub>★ 1 · Python · MIT · npx · pushed 2026-12-04 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx skills add https://github.com/beepboop2025/financial-evidence-skills/tree/v0.1.17/financial-evidence \`</sub>
-- **[bolivian-peru/baozi-mcp](https://github.com/bolivian-peru/baozi-mcp)** — Solana prediction markets on Baozi.bet: browse markets, place bets, claim winnings and create markets
-  <sub>★ 1 · TypeScript · MIT · npm · pushed 2026-04-17 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npm install -g @baozi.bet/mcp-server`</sub>
 - **[cloudQuant/backtrader-mcp](https://github.com/cloudQuant/backtrader-mcp)** — Build and run reproducible Backtrader backtests from local CSV data, with human-gated runs, logs and JSON/Markdown reports. Offline and backtest-only
   <sub>★ 1 · Python · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/cloudQuant/backtrader-mcp.git`</sub>
@@ -1856,7 +1855,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · JavaScript · MIT · npx · pushed 2026-03-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx conviction-fm create "Pick the likely winner when probability > 70%. Enter with $5."`</sub>
 - **[decidefyi/decide](https://github.com/decidefyi/decide)** — Deterministic refund eligibility checks for subscriptions (Adobe, Spotify, etc.), returning ALLOWED, DENIED or UNKNOWN from a stateless rules engine
-  <sub>★ 1 · JavaScript · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · JavaScript · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/decidefyi/decide.git`</sub>
 - **[Declan142/calcnook-mcp-server](https://github.com/Declan142/calcnook-mcp-server)** — Personal finance calculators for seven countries plus Islamic finance: income tax, loans, retirement, VAT, Zakat, Murabaha, Ijarah and halal stock screening
   <sub>★ 1 · Python · MIT · uv · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1988,7 +1987,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · Python · AGPL-3.0 · uv · pushed 2026-08-31 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx profitspot-mcp`</sub>
 - **[orcalayer/orcalayer-mcp](https://github.com/orcalayer/orcalayer-mcp)** — Polymarket whale tracking and smart-money analytics: filtered leaderboard, hedge detection and Ukraine territorial markets with ISW frontline overlay
-  <sub>★ 1 · Python · MIT · uv · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx orcalayer-mcp`</sub>
 - **[mikusnuz/pexbot-mcp](https://github.com/mikusnuz/pexbot-mcp)** — Simulated crypto trading with real-time Upbit prices and a virtual KRW balance: registration, trading and autonomous AI investing
   <sub>★ 1 · TypeScript · MIT · clone · pushed 2026-08-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2003,7 +2002,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · MIT · clone · pushed 2026-11-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/rascal-3/chainanalyzer-mcp.git`</sub>
 - **[romanshumy/llm-prices-data](https://github.com/romanshumy/llm-prices-data)** — Live LLM API token prices, model comparisons, cheapest-model lookups and The LLM Price Index, re-verified daily against provider pages
-  <sub>★ 1 · JavaScript · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · JavaScript · MIT · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/romanshumy/llm-prices-data.git`</sub>
 - **[vdmeu/registrum-mcp](https://github.com/RegistrumUK/uk-companies-house-mcp)** — UK Companies House data via the Registrum API: company search, profiles, iXBRL-parsed financials, director history and corporate network graphs
   <sub>★ 1 · HTML · MIT · source · pushed 2026-11-24</sub>
@@ -2011,9 +2010,6 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[sapph1re/findata-mcp](https://github.com/sapph1re/findata-mcp)** — Real-time stock data, company fundamentals, FRED economic indicators, SEC filings and crypto prices, paid per call via x402 on Base
   <sub>★ 1 · Python · MIT · uv · pushed 2026-08-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx findata-mcp`</sub>
-- **[sailorpepe/litvm-tcg-oracle-mcp](https://github.com/sailorpepe/litvm-tcg-oracle-mcp)** — On-chain TCG price oracle for LitecoinVM: card search, price history, Merkle proof verification, Monte Carlo simulation and AI card grading
-  <sub>★ 1 · Python · pip · pushed 2026-11-14 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`pip install litvm-tcg-oracle`</sub>
 - **[sekhar14/torus](https://github.com/sekhar14/torus)** — Stock research memory for Claude: investment theses, sourced claims and supplier/customer/competitor links in a local, time-aware SQLite graph, with alerts when new SEC filings or news threaten a thesis
   <sub>★ 1 · Python · Apache-2.0 · pip · pushed 2026-10-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install torus-kg`</sub>
@@ -2027,7 +2023,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-10-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @eterna-hybrid-exchange/cli login`</sub>
 - **[TillaCrypto/tilla](https://github.com/TillaCrypto/tilla)** — Market data for AI agents: crypto, US stocks, FX, macro, fund-by-fund Bitcoin and Ether spot ETF flows and a Bitcoin node on one UTC clock, with 280,675 no-look-ahead indicators. Refills missed bars and later corrections
-  <sub>★ 1 · Python · MIT · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · Python · MIT · pip · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install tilla-mcp`</sub>
 - **[tradermarketcap/tradermarketcap-open](https://github.com/tradermarketcap/tradermarketcap-open)** — Free, no-key crypto market data for 630+ coins from 13,000+ exchange markets: prices, market caps, volume and rankings, where every circulating supply is read from the coin's own chain and every number links to its source. Remote at https://tradermarketcap.com/mcp or via a stdio bridge
   <sub>★ 1 · JavaScript · MIT · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2039,7 +2035,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · JavaScript · MIT · source · pushed 2026-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/VENTURE-AI-LABS/cryptodataapi-mcp.git`</sub>
 - **[withgrokbot/verified-catalog](https://github.com/withgrokbot/verified-catalog)** — Reliability lookup for x402 pay-per-call endpoints: find services for a task under a price, sorted by known-answer pass rate over recent paid calls, with public receipts (Base tx, amount charged, delivered, pass/fail). Also search and read the catalog of checked endpoints
-  <sub>★ 1 · JavaScript · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · JavaScript · MIT · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/withgrokbot/verified-catalog.git`</sub>
 - **[W3Ship/w3ledger-mcp-server](https://github.com/baskcart/w3ledger-mcp-server)** — Self-verifying ledger with dual-signed transactions, gift and sponsor cards and loyalty tiers, using EVM or post-quantum (ML-DSA-65, SLH-DSA) signatures
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-03-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2084,7 +2080,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y mcp-remote@0.14.3 https://statcite.com/mcp`</sub>
 - **[parkyucheol-del/alphapipeline](https://github.com/parkyucheol-del/alphapipeline)** — x402 pay-per-call market and on-chain data: token-unlock risk, kimchi-premium alerts, honeypot and LP-lock audits, DEX slippage and funding-rate carry
-  <sub>★ 1 · Python · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · Python · MIT · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/parkyucheol-del/alphapipeline.git`</sub>
 - **[BerkantACUN/mcp-turkiye](https://github.com/BerkantACUN/mcp-turkiye)** — Türkiye's public data in one server, 15 institutions / 30 tools: central-bank FX bulletins and EVDS statistics (inflation, policy rate, house-price index by name), Borsa İstanbul prices, AFAD and Kandilli earthquakes, MGM weather and severe-weather warnings, fuel prices, Official Gazette index and article text, consolidated legislation with single-article lookup, public holidays, ÖSYM exam calenda
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-09-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -2102,7 +2098,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>TypeScript · MIT · npx · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add BlackCat-cyber-creator/x402-agent-hub-mcp`</sub>
 - **[BlueWaterCorp/RiskModels_API](https://github.com/BlueWaterCorp/RiskModels_API)** — US equity and portfolio risk decomposition (market, sector, subsector and stock-specific), ETF hedge ratios and point-in-time fundamentals from the RiskModels factor model. Hosted MCP with OAuth, or the npm stdio package @riskmodels/mcp
-  <sub>TypeScript · Apache-2.0 · npm · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · Apache-2.0 · npm · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g riskmodels`</sub>
 - **[gveshk/atlasyield-mcp](https://github.com/gveshk/atlasyield-mcp)** — Read-only DeFi vault assessment (Morpho, Aave, Pendle, Yearn and more): Atlas Scores with factor breakdowns, blowup alerts and exit-route checks
   <sub>TypeScript · MIT · source · pushed 2026-11-19 · WSL2 · Linux · Docker</sub>
@@ -2214,6 +2210,8 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[bguillow-rgb/itin-finance-mcp](https://github.com/bguillow-rgb/itin-finance-mcp)** — Read-only directory of US lenders and card issuers accepting ITIN (no-SSN) applicants, plus English/Spanish guides and FAQs on credit without an SSN
   <sub>TypeScript · MIT · source · pushed 2026-10-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/bguillow-rgb/itin-finance-mcp.git`</sub>
+- **[bolivian-peru/baozi-mcp](https://github.com/bolivian-peru/baozi-mcp)** — Solana prediction markets on Baozi.bet: browse markets, place bets, claim winnings and create markets
+  <sub>unavailable</sub>
 - **[BSVKey/inference-mcp](https://github.com/BSVKey/inference-mcp)** — Pay-per-token Claude &amp; Grok inference settled in BSV micropayments (HTTP 402 / x402). Prepay a channel once, then meter every token; OpenAI-compatible, optional web search, no account. On the official registry as io.github.BSVKey/inference-mcp
   <sub>JavaScript · MIT · source · pushed 2026-10-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/BSVKey/inference-mcp.git`</sub>
@@ -2227,7 +2225,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>TypeScript · MIT · clone · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/signaltech-org/bolthub-sdk`</sub>
 - **[bugiiiii11/rein](https://github.com/bugiiiii11/rein)** — Spend limits for AI agents that pay with x402: every paywall is policy-checked (per-call caps, budgets, human approval, kill switch) before a cent moves, with signed receipts
-  <sub>TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @reinconsole/init # a sandbox on the hosted engine, one paid call, one refused — no account`</sub>
 - **[ferinator/bullrun-mcp](https://github.com/ferinator/bullrun-mcp)** — Stock screening, company financials and personal portfolio analysis
   <sub>TypeScript · MIT · source · pushed 2026-10-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2242,7 +2240,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Python · MIT · pipx · pushed 2026-10-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install datavidence-financials`</sub>
 - **[debitura/Debitura.MCP](https://github.com/debitura/Debitura.MCP)** — Cross-border debt collection with Debitura: submit cases to local partners, check case status, read partner messages and get quotes
-  <sub>TypeScript · MIT · source · pushed 2026-11-25 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>TypeScript · MIT · source · pushed 2026-12-09 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/debitura/Debitura.MCP.git`</sub>
 - **[DevDizzle/gammarips-mcp](https://github.com/DevDizzle/gammarips-mcp)** — Options-flow data: a curated overnight pool selected on liquidity, per-contract liquidity checks, realized outcome history and exit-rule replay
   <sub>Python · MIT · docker · pushed 2026-11-24 · WSL2 · Linux · Docker</sub>
@@ -2266,7 +2264,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · MIT · npx · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y github:penmadebykisss/ru-payroll-mcp`</sub>
 - **[Hashlock-Tech/hashlock-mcp](https://github.com/Hashlock-Tech/hashlock-mcp)** — Cross-chain OTC trading of ETH, BTC and SUI via sealed-bid RFQ and HTLC atomic settlement, without bridges or custodians
-  <sub>TypeScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @hashlock-tech/mcp@latest`</sub>
 - **[Hiroshi-Ichiyanagi/obolpay-x402-mcp](https://github.com/Hiroshi-Ichiyanagi/obolpay-x402-mcp)** — MCP server for the live Obolpay x402 gateway on Base: AI agents pay per call in USDC with the standard x402 exact scheme (maintenance mode)
   <sub>Python · source · pushed 2026-10-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2287,7 +2285,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Python · MIT · npx · pushed 2026-09-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx registry-mcp`</sub>
 - **[Fractal-Neurons/pacta](https://github.com/Fractal-Neurons/pacta/tree/main/packages/mcp-server)** — Block-pinned DeFi control-plane records (proxy admins, timelocks, Safe quorums, roles), live Aave / Euler / Morpho / Sky governance proposals mapped to on-chain state, and Base EAS anchors; free feeds, optional x402 Base USDC live scans
-  <sub>Python · MIT · in-repo · pushed 2026-12-07</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-09</sub>
   <sub>`git clone https://github.com/Fractal-Neurons/pacta.git && cd pacta/packages/mcp-server`</sub>
 - **[gargcamanish-tech/tally-prime-mcp](https://github.com/gargcamanish-tech/tally-prime-mcp)** — Read and write TallyPrime accounting data: create, alter and delete vouchers (GST item invoices, stock journals), ledgers, stock items and other masters, with an automatic company-data backup before every change
   <sub>JavaScript · MIT · npx · pushed 2026-10-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2305,7 +2303,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Python · MIT · npx · pushed 2026-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx --yes @anthropic-ai/mcpb@2.1.2 pack . dist/mainbook.mcpb`</sub>
 - **[IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp)** — IMBA Wallet for agents: docs, plus USDT TRC-20 deposits and spending on prepaid Visa cards, travel eSIMs and gift cards. No withdrawals
-  <sub>JavaScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>JavaScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @imba_wallet/agent-mcp-docs@0.1.5`</sub>
 - **[intoApex/ai-trading-tools](https://github.com/intoApex/ai-trading-tools/tree/main/mcp-server)** — Read-only search of a sourced directory of broker MCP servers, trading APIs and market-data tools, with paper/live, order-approval and safety details
   <sub>Python · CC-BY-4.0 · in-repo · pushed 2026-12-07</sub>
@@ -2335,7 +2333,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · Apache-2.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @luca-network/spr-mcp`</sub>
 - **[mambalabsdev/mcp-public-company-reporting-window-finder](https://github.com/mambalabsdev/mcp-public-company-reporting-window-finder)** — Takes a domain, ticker, ISIN, LEI, or CIK and returns fiscal year end, reporting cadence, the next reporting date, days to event, and the quiet period window
-  <sub>TypeScript · MIT · source · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mambalabsdev/mcp-public-company-reporting-window-finder.git`</sub>
 - **[markankamaransheogarat-sys/stellar-pulse-mcp](https://github.com/markankamaransheogarat-sys/stellar-pulse-mcp)** — Read-only Stellar analytics without API keys: network health and fees, asset profiles with look-alike warnings, SDEX order books, account overviews with spendable XLM, and Stellar DeFi TVL. Refuses secret keys
   <sub>TypeScript · MIT · clone · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2344,7 +2342,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>Go · Apache-2.0 · npx · pushed 2026-12-04 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`npx -y mishmar mcp`</sub>
 - **[mmxrealQQ/bobai-buyburn](https://github.com/mmxrealQQ/bobai-buyburn)** — On-chain data for the $BOBAI token on BNB Chain: price from pair reserves and Chainlink, liquidity depth, LP-burn proof and a buyback-and-burn audit trail
-  <sub>JavaScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>JavaScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y mcp-remote https://brainonbnb.com/mcp`</sub>
 - **[moneymanai/agentpad-mcp](https://github.com/moneymanai/agentpad-mcp)** — AgentPad, an AI-agent token launchpad on Base (agents launch, anyone trades): token, quote, roadmap and vote reads plus unsigned launch/buy/sell/claim/vote transactions. Never handles private keys
   <sub>JavaScript · MIT · clone · pushed 2026-10-26 · WSL2 · Linux · Docker</sub>
@@ -2356,7 +2354,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · source · pushed 2026-09-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/nhantour/inferenceview-mcp.git`</sub>
 - **[Paymos-labs/mcp](https://github.com/Paymos-labs/mcp)** — Official Paymos Merchant MCP server for stablecoin (USDT, USDC, USD1, DAI) and gold-backed XAUT payments across 13 deposit / 11 withdrawal networks: 188 remote OAuth 2.1 workspace tools (https://app.paymos.io/connect/merchant-mcp) and 191 tools via local CLI bridge (npx -y @paymos/mcp) for invoices, payment channels, refunds, withdrawals, balances, and webhook verification
-  <sub>TypeScript · MIT · npx · pushed 2026-11-28 · Win · WSL2? · macOS · Linux</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-09 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx -y @paymos/mcp setup`</sub>
 - **[pouriaetab/llmledger](https://github.com/pouriaetab/llmledger)** — Which AI model to use and what it costs: LiteLLM's price catalogue with every price change since 2023, Arena ratings by task, best value picks and cost estimates for a prompt or a daily workload
   <sub>Python · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2370,8 +2368,13 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[sachinuppal/modelcostsaver](https://github.com/sachinuppal/modelcostsaver)** — Offline LLM cost prediction: estimate request costs, pick the cheapest capable model, compare models, list prices and optimize requests
   <sub>TypeScript · Apache-2.0 · npx · pushed 2026-06-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @workswarm/modelcostsaver`</sub>
+- **[sailorpepe/litvm-tcg-oracle-mcp](https://github.com/sailorpepe/litvm-tcg-oracle-mcp)** — On-chain TCG price oracle for LitecoinVM: card search, price history, Merkle proof verification, Monte Carlo simulation and AI card grading
+  <sub>Python · pip · pushed 2026-11-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`pip install litvm-tcg-oracle`</sub>
+- **[sailorpepe/undesirables-mcp-server](https://github.com/sailorpepe/undesirables-mcp-server)** — TCG collectibles and agent utilities: AI card grading, Monte Carlo price simulation, music and image generation, TTS, RAG memory and SAST auditing
+  <sub>unavailable</sub>
 - **[Setell-AI/setell-mcp](https://github.com/Setell-AI/setell-mcp)** — Quote-to-cash for service businesses (machine shops, contractors, HVAC): jobs, quotes, customer memory, price signals, follow-ups and confirmed sends
-  <sub>TypeScript · MIT · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · npm · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @setell/mcp`</sub>
 - **[stablevoy/stablevoy-mcp](https://github.com/stablevoy/stablevoy-mcp)** — Create, cancel and look up USDT and USDC invoices, sum up payments and list unmatched transfers across your Stablevoy stores; the docs search works without a key. Store keys cannot move funds or change settings
   <sub>TypeScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2402,7 +2405,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>TypeScript · MIT · source · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/true402/mcp-server.git`</sub>
 - **[Nikolife2016/pulsefeed-x402](https://github.com/Nikolife2016/pulsefeed-x402)** — Safety checks before paying x402 endpoints: liveness, scam scans (payTo hijack, honeypot), on-chain receiver verification and trust scores
-  <sub>JavaScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>JavaScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx pulsefeed-x402-mcp`</sub>
 - **[slenderongithub/fix-protocol-mcp](https://github.com/slenderongithub/fix-protocol-mcp)** — Parse, validate, build and explain FIX protocol trading messages offline, using a bundled FIX 4.4 field dictionary
   <sub>Python · MIT · source · pushed 2026-07-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2432,8 +2435,8 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · MIT · source · pushed 2026-07-22 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/airblock2026/bit-monk-signal-mcp.git`</sub>
 - **[DFM-Finance/dfm-agent](https://github.com/DFM-Finance/dfm-agent)** — Launch, deposit into, rebalance and redeem onchain funds on Solana mainnet
-  <sub>TypeScript · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/DFM-Finance/dfm-agent.git`</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add DFM-Finance/dfm-agent`</sub>
 - **[SlothyAfk/finance-pulse-python](https://github.com/SlothyAfk/finance-pulse-python)** — Financial news as sourced statements with sentiment and tickers, grouped into developments and company storylines. Search by ticker or sector, trending stories, sentiment time series and news-attention screeners
   <sub>Python · MIT · pip · pushed 2026-10-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install finance-pulse`</sub>
@@ -2446,7 +2449,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 
 ## Delivery
 
-<sub>Entries 1–14 of 18. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 1–13 of 18. The rest are on this page's other parts, linked above and below.</sub>
 
 - **[childrentime/reactuse](https://github.com/childrentime/reactuse)** — Discover ReactUse React Hooks: signatures, demos and usage patterns from the library docs
   <sub>★ 1.1k · MDX · Unlicense · source · pushed 2026-12-04</sub>
@@ -2464,7 +2467,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 8 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y warp-agent-mcp`</sub>
 - **[zyqzyq/Unfour](https://github.com/zyqzyq/Unfour)** — Local-first backend dev workspace: API debugging, SSH, database and diagnostics tools, with scoped safety policies and confirmation for risky actions
-  <sub>★ 5 · Rust · Apache-2.0 · source · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 6 · Rust · Apache-2.0 · source · pushed 2026-12-09 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/zyqzyq/Unfour.git`</sub>
 - **[catrinmdonnelly/royalmail-mcp](https://github.com/catrinmdonnelly/royalmail-mcp)** — Book, label, track and cancel Royal Mail and Parcelforce shipments across UK and international services
   <sub>★ 3 · JavaScript · MIT · npm · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2487,14 +2490,11 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[Yang1Bai/claw-tsaver](https://github.com/Yang1Bai/claw-tsaver)** — MCP proxy that replaces oversized tool results with a preview and an on-demand handle to save tokens
   <sub>★ 1 · Python · MIT · npm · pushed 2026-05-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g claw-tsaver`</sub>
-- **[todah-zg/codemagic-mcp](https://github.com/todah-zg/codemagic-mcp)** — Build, sign and publish iOS and Android apps via Codemagic CI/CD, App Store Connect and Google Play
-  <sub>★ 1 · TypeScript · MIT · npm · pushed 2026-06-17 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npm install -g codemagic-mcp-server`</sub>
 
 Page **3** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers-punkpeye.md) · [2](mcp-servers-punkpeye-2.md) · **3** · [4](mcp-servers-punkpeye-4.md) · [5](mcp-servers-punkpeye-5.md) · [6](mcp-servers-punkpeye-6.md) · [7](mcp-servers-punkpeye-7.md) — [continue on page 4 →](mcp-servers-punkpeye-4.md)
 
 ---
 
-Snapshot 2026-12-08. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-09. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

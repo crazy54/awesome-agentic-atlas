@@ -4,7 +4,7 @@ A collection of MCP servers.
 
 Curated by **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-4,997 entries · 4,985 distinct repos · 60 sections
+5,000 entries · 4,988 distinct repos · 60 sections
 
 [← back to the mega list](../README.md)
 
@@ -19,8 +19,20 @@ Page **7** of 7, because this list is longer than the 512 KB GitHub will render 
 
 ## Environment &amp; Nature
 
-<sub>Entries 7–12 of 12. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 3–12 of 12. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[Zhonghao1995/Agentic-MIKE-Plus](https://github.com/Zhonghao1995/Agentic-MIKE-Plus)** — Headless DHI MIKE+ urban-water modelling: model inspection, parameter editing, simulation runs with QA status, .res1d results reading and plotting
+  <sub>★ 8 · Python · MIT · npx · pushed 2026-08-16 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`npx skills add Zhonghao1995/Agentic-MIKE-Plus # all 10`</sub>
+- **[zax0rz/birdnet-go-mcp](https://github.com/zax0rz/birdnet-go-mcp)** — Read-only access to BirdNET-Go bioacoustic observatories: query recent detections, stream mic telemetry, resolve LAN audio recordings and inspect sightings
+  <sub>★ 5 · Go · MIT · npx · pushed 2026-09-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`npx -y birdnet-go-mcp status`</sub>
+- **[aliafsahnoudeh/wildfire-mcp-server](https://github.com/aliafsahnoudeh/wildfire-mcp-server)** — Detect, monitor and analyze potential wildfires globally using NASA FIRMS, OpenWeatherMap and Google Earth Engine data
+  <sub>★ 2 · Python · npx · pushed 2025-12-27 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx @modelcontextprotocol/inspector python wildfire_mcp_server.py`</sub>
+- **[malonestar/gov-data-mcp](https://github.com/malonestar/gov-data-mcp)** — US government open data from EPA, FEMA, USGS, NOAA, FAA, USACE, FDIC, HUD, NRCS, county assessor rolls and state licensing boards
+  <sub>★ 2 · JavaScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx gov-data-mcp`</sub>
 - **[nalediym/touch-grass](https://github.com/nalediym/touch-grass)** — Nudges you to take outdoor breaks based on local weather, sunset timing and session streaks, with activity suggestions and stats
   <sub>★ 2 · TypeScript · MIT · clone · pushed 2026-04-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/nalediym/touch-grass`</sub>
@@ -46,16 +58,16 @@ Page **7** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 30 · Python · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y -p @kinti/a11y-toolkit a11y-toolkit-mcp`</sub>
 - **[mishan/shotbox](https://github.com/mishan/shotbox)** — Runs real GUI programs in a sealed X11 or Wayland session where an agent can read the accessible tree, take screenshots and clips with sound, click, type and drive gamepads, then check what it finds: unnamed controls, contrast, Tab order, screen reader announcements and audio dropouts
-  <sub>★ 2 · Python · MIT · pipx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · Python · MIT · pipx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install --system-site-packages shotbox`</sub>
 - **[kim-dongho/krds-a11y-mcp](https://github.com/kim-dongho/krds-a11y-mcp)** — Korea's government design system (KRDS) components with KWCAG 2.2 (Korean web accessibility standard) built in: refuses markup when labels or alt text are missing, checks rendered pages with axe plus real keyboard and contrast measurements, and ships Claude Code/Codex hooks that keep agents from finishing while violations remain
-  <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y krds-a11y-mcp init`</sub>
 - **[pourdev/pour-cli](https://github.com/pourdev/pour-cli)** — WCAG 2.2 audits from the pour accessibility engine, written from the W3C specifications: audit a URL or local HTML file for proven failures and items that need a person to review, trace the keyboard focus order, and screenshot a page through vision and motor simulations
   <sub>★ 1 · JavaScript · MIT · npm · pushed 2026-11-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g pour-cli`</sub>
 - **[vince-gonzalez/opticquiz-mcp](https://github.com/vince-gonzalez/opticquiz-mcp)** — Color-vision accessibility: check palettes and images for colorblind safety, generate safe palettes, simulate color blindness and create Ishihara-style plates
-  <sub>★ 1 · JavaScript · source · pushed 2026-09-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · JavaScript · MIT · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/vince-gonzalez/opticquiz-mcp.git`</sub>
 - **[accessproofhq/accessproof-fix](https://github.com/accessproofhq/accessproof-fix)** — Scans pages in real Chromium with axe-core (WCAG 2.2 A and AA) and returns each problem with the element, the WCAG rule and a plain fix, so a coding agent can apply the fixes and scan again until the page is clean. Also a CLI and a GitHub Action with a baseline file
   <sub>TypeScript · AGPL-3.0 · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -76,7 +88,7 @@ Page **7** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Jobs
 
 - **[GhoshSrinjoy/linkedin-job-mcp](https://github.com/GhoshSrinjoy/linkedin-job-mcp)** — Job search by keyword and location with date, job type, remote, salary and experience filters, full job details, and a local dashboard that grades postings for ghost-job risk. Reads public job pages, so no account or browser is needed
-  <sub>★ 1 · Python · npm · pushed 2026-11-26 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 1 · Python · npm · pushed 2026-12-08 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g linkedin-jobs-mcp`</sub>
 - **[MIt9/workatastartup-mcp](https://github.com/MIt9/workatastartup-mcp)** — MCP server for WorkAtAStartup — search startup job listings via Claude or Cursor
   <sub>Python · uv · pushed 2026-09-24 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -89,6 +101,6 @@ Page **7** of 7, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-08. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-09. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
