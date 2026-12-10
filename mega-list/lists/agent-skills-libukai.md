@@ -11,9 +11,9 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/obra/superpowers"><img src="https://opengraph.githubassets.com/1/obra/superpowers" width="260"></a> | <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"><img src="https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png" width="260"></a> | <a href="https://github.com/tt-a1i/archify"><img src="https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-demo-reach.png" width="260"></a> |
-| **[superpowers](https://github.com/obra/superpowers)**<br>★ 335.2k | **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>★ 161.5k | **[archify](https://github.com/tt-a1i/archify)**<br>★ 106.6k |
+| **[superpowers](https://github.com/obra/superpowers)**<br>★ 335.8k | **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>★ 162k | **[archify](https://github.com/tt-a1i/archify)**<br>★ 107.2k |
 | <a href="https://github.com/coreyhaines31/marketingskills"><img src="https://opengraph.githubassets.com/1/coreyhaines31/marketingskills" width="260"></a> | <a href="https://github.com/K-Dense-AI/scientific-agent-skills"><img src="https://opengraph.githubassets.com/1/K-Dense-AI/claude-scientific-skills" width="260"></a> | <a href="https://github.com/op7418/guizang-ppt-skill"><img src="https://github.com/user-attachments/assets/5dc316a2-401c-4e37-9123-ea081b6ae470" width="260"></a> |
-| **[marketingskills](https://github.com/coreyhaines31/marketingskills)**<br>★ 65.3k | **[scientific-skills](https://github.com/K-Dense-AI/scientific-agent-skills)**<br>★ 60.1k | **[guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)**<br>★ 31.1k |
+| **[marketingskills](https://github.com/coreyhaines31/marketingskills)**<br>★ 65.5k | **[scientific-skills](https://github.com/K-Dense-AI/scientific-agent-skills)**<br>★ 60.1k | **[guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)**<br>★ 31.2k |
 
 ## Contents
 
@@ -29,16 +29,16 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
 ## Programming &amp; Development
 
 - **[superpowers](https://github.com/obra/superpowers)** — Complete programming project workflow
-  <sub>★ 335.2k · Shell · MIT · clone · pushed 2026-12-08</sub>
+  <sub>★ 335.8k · Shell · MIT · clone · pushed 2026-12-10</sub>
   <sub>`git clone https://github.com/obra/superpowers.git`</sub>
 - **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — More refined and personalized UI/UX design
-  <sub>★ 161.5k · Python · MIT · clone · pushed 2026-12-09 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 162k · Python · MIT · clone · pushed 2026-12-10 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git`</sub>
 - **[archify](https://github.com/tt-a1i/archify)** — Verifiable, exportable architecture and workflow diagrams
-  <sub>★ 106.6k · JavaScript · Apache-2.0 · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 107.2k · JavaScript · Apache-2.0 · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes`</sub>
 - **[text-to-cad](https://github.com/earthtojake/text-to-cad)** — CAD, CAE, and CAM agent skills
-  <sub>★ 28.4k · Python · MIT · psh · pushed 2026-12-09 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 28.4k · Python · MIT · psh · pushed 2026-12-10 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://www.texttocad.dev/install.ps1 | iex`</sub>
 - **[native-feel-skill](https://github.com/yetone/native-feel-skill)** — Native-feeling cross-platform desktop app guidance
   <sub>★ 2k · MIT · npx · pushed 2026-05-30 · Win · WSL2? · macOS · Linux</sub>
@@ -50,7 +50,7 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
 ## Other Types
 
 - **[marketingskills](https://github.com/coreyhaines31/marketingskills)** — Enhance marketing capabilities
-  <sub>★ 65.3k · JavaScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 65.5k · JavaScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add coreyhaines31/marketingskills`</sub>
 - **[scientific-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — Improve skills for researchers
   <sub>★ 60.1k · Python · MIT · npx · pushed 2026-12-07 · Win? · WSL2 · macOS? · Linux?</sub>
@@ -59,13 +59,13 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
   <sub>★ 20k · Python · npx · pushed 2026-09-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add tanweai/pua --skill pua-en`</sub>
 - **[office-hours](https://github.com/garrytan/gstack/tree/main/office-hours)** — Provide startup advice from a YC perspective
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-09</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-10</sub>
   <sub>`git clone https://github.com/garrytan/gstack.git && cd gstack/office-hours`</sub>
 
 ## Content Creation
 
 - **[guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)** — Polished HTML slide-deck generation
-  <sub>★ 31.1k · HTML · AGPL-3.0 · npx · pushed 2026-10-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 31.2k · HTML · AGPL-3.0 · npx · pushed 2026-10-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/op7418/guizang-ppt-skill --skill guizang-ppt-skill`</sub>
 - **[baoyu-skills](https://github.com/JimLiu/baoyu-skills)** — Baoyu's personal Skills collection, including WeChat article writing, PPT creation, etc
   <sub>★ 28.3k · TypeScript · MIT · npx · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -74,7 +74,7 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
   <sub>★ 13.7k · Python · MIT · source · pushed 2026-10-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kangarooking/cangjie-skill.git`</sub>
 - **[dontbesilent](https://github.com/dontbesilent2025/dbskill)** — Content creation framework by an X influencer based on their own tweets
-  <sub>★ 11.7k · Python · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 11.7k · Python · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y skills add dontbesilent2025/dbskill -g --all`</sub>
 - **[libukai](https://github.com/libukai/awesome-agent-skills)** — Obsidian-related skill collection, tailored for Obsidian writing workflows
   <sub>★ 5.2k · npx · pushed 2026-10-25 · Win · WSL2? · macOS · Linux</sub>
@@ -107,16 +107,16 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
 ## Testing and Evaluation
 
 - **[microsoft/SkillOpt](https://github.com/microsoft/SkillOpt)** — trajectory- and validation-driven text optimization
-  <sub>★ 19.8k · Python · MIT · pip · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 19.8k · Python · MIT · pip · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install skillopt`</sub>
 - **[rpamis/comet](https://github.com/rpamis/comet)** — turn ideas into evaluated agent workflows
-  <sub>★ 3.3k · JavaScript · MIT · npm · pushed 2026-12-09 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 3.3k · JavaScript · MIT · npm · pushed 2026-12-10 · Win · WSL2 · macOS · Linux</sub>
   <sub>`npm install -g @rpamis/comet`</sub>
 - **[alibaba/skill-up](https://github.com/alibaba/skill-up)** — evaluation and evolution tooling
-  <sub>★ 1.6k · Go · Apache-2.0 · npx · pushed 2026-12-09 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 1.6k · Go · Apache-2.0 · npx · pushed 2026-12-10 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add https://github.com/alibaba/skill-up/tree/main/skills/skill-upper -g -a codex -y`</sub>
 - **[microsoft/waza](https://github.com/microsoft/waza)** — create, test, measure, and improve Skills
-  <sub>★ 1.5k · Go · MIT · psh · pushed 2026-12-08 · Win · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 1.5k · Go · MIT · psh · pushed 2026-12-10 · Win · WSL2 · macOS · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/microsoft/waza/main/install.ps1 | iex`</sub>
 - **[SkillsBench](https://www.skillsbench.ai/)** — cross-domain benchmark and leaderboard
   <sub>website</sub>
@@ -158,6 +158,6 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
 
 ---
 
-Snapshot 2026-12-09. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-10. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
