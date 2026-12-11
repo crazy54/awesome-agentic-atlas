@@ -252,7 +252,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Code Quality &amp; Security
 
 - **[HOL Guard](https://github.com/hashgraph-online/hol-guard)** — Security harness that intercepts tool calls in AI coding agents before files change or network is contacted
-  <sub>★ 1.1k · Rust · Apache-2.0 · pipx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 1.1k · Rust · Apache-2.0 · pipx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pipx install hol-guard`</sub>
 - **[reviewing-code](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/reviewing-code/SKILL.md)** — Thorough code review focused on correctness, maintainability, performance, and best practices
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
@@ -288,7 +288,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/fixing-broken-links/SKILL.md`</sub>
 - **[penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera)** — Security scanner for web apps covering TLS, headers, auth hardening, secret scanning, IDOR/OAuth, and injection probes, with OWASP-mapped findings and SARIF output. Runs as a Cursor skill or CLI for authorized testing only
-  <sub>JavaScript · MIT · in-repo · pushed 2026-12-09</sub>
+  <sub>JavaScript · MIT · in-repo · pushed 2026-12-10</sub>
   <sub>`git clone https://github.com/danoszz/penthera.git && cd penthera/skills/penthera`</sub>
 
 ## Testing
@@ -432,7 +432,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-08-02</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/systematic-debugging/SKILL.md`</sub>
 - **[chatcrystal](https://github.com/ZengLiangYi/ChatCrystal/tree/main/skills)** — Local-first memory recall and writeback skills for AI coding sessions via ChatCrystal Core and MCP
-  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-10</sub>
+  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-11</sub>
   <sub>`git clone https://github.com/ZengLiangYi/ChatCrystal.git && cd ChatCrystal/skills`</sub>
 
 ## Infrastructure &amp; DevOps
@@ -498,10 +498,10 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Tools
 
 - **[npx skills](https://github.com/vercel-labs/skills)** — CLI to search, install, and manage skills
-  <sub>★ 43.1k · TypeScript · MIT · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 43.2k · TypeScript · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add vercel-labs/agent-skills`</sub>
 - **[PostHog/context-mill](https://github.com/PostHog/context-mill)** — Assemble context for AI agents into Agent Skills-compliant packages
-  <sub>★ 73 · JavaScript · source · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 73 · JavaScript · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/PostHog/context-mill.git`</sub>
 - **[Anthropic Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator)** — Official skill for drafting, testing, and optimizing custom SKILL.md files
   <sub>Python · in-repo · pushed 2026-12-04</sub>
@@ -552,6 +552,6 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 
 ---
 
-Snapshot 2026-12-10. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-11. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

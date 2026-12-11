@@ -2,20 +2,25 @@
 
 The Model Context Protocol ecosystem: reference and third-party servers, inspectors, gateways, transports, and the sibling agent-to-agent protocols.
 
-**5,741 projects** · 4,794 with stars to rank by · 2,965,678 combined stars
+**5,743 projects** · 4,795 with stars to rank by · 2,980,099 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers)
 
-✨ **10 new to the atlas** in the 12/10/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
+✨ **8 new to the atlas** in the 12/11/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
 
 Page **7** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers.md) · [2](mcp-servers-2.md) · [3](mcp-servers-3.md) · [4](mcp-servers-4.md) · [5](mcp-servers-5.md) · [6](mcp-servers-6.md) · **7**.
 
-## Also here, unranked (947)
+## Also here, unranked (948)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 113–947 of 947. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 108–948 of 948. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[arvindrk/us-gov-public-data](https://github.com/arvindrk/us-gov-public-data)** — 350+ tools over 40+ U.S. government data APIs: Treasury, FRED, BLS, BEA, Census, Congress, SEC, FDA, CDC, EPA, USAspending and more. Free hosted server at https://mcp.us-public-data.org/mcp (no keys)…
+- **[asherengos/verify-atom](https://github.com/asherengos/verify-atom)** — Give AI agents cryptographically signed proof of web observations: Ed25519-signed proof packets (HTTP status, page title, body SHA-256, DNS, TLS) for any public URL. Install: uvx verify-atom-mcp
+- **[asinha07/spoor](https://github.com/asinha07/spoor)** — Tells AI agents what changed across VictoriaMetrics, VictoriaLogs and VictoriaTraces, and where it started: a ranked, token-budgeted digest that separates root causes from echoes using trace structure
+- **[asokore/pifini-mcp](https://github.com/asokore/pifini-mcp)** — Events, reviewed places and ticket checkout in the Caribbean and Latin America: search festivals and venues, read reviews and create Stripe checkout links
+- **[asopitech-labs/global-executables](https://github.com/asopitech-labs/global-executables)** — Check whether a CLI command name is already taken. Read-only lookup over a public dataset of executable names collected from npm, PyPI, crates.io, Go modules, RubyGems, Packagist, Debian/Ubuntu, Arch…
 - **[assoujojo82-coder/synergieloc-mcp](https://github.com/assoujojo82-coder/synergieloc-mcp)** — Describe a building in JSON, get back a dimensioned DXF, an IFC model and a 4K walkthrough — plus a deterministic verifier that checks 34 trade principles (architecture, furnishing, decoration, lands…
 - **[asterwise/asterwise-mcp](https://github.com/asterwise/asterwise-mcp)** — Vedic and Western astrology: natal and divisional charts, Vimshottari dasha, panchanga, muhurta, compatibility matching, KP, Lal Kitab, numerology and tarot
 - **[atifnayeem-oss/saveproptax-mcp](https://github.com/atifnayeem-oss/saveproptax-mcp)** — California property tax appeals: check Proposition 8 decline-in-value eligibility from comparable sales and prepare the county's review form
@@ -543,7 +548,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[OrestKlymko/penlydoc-mcp](https://github.com/OrestKlymko/penlydoc-mcp)** — EU e-signature (PenlyDoc): send PDFs for signature from templates or files, track who signed, send reminders and download sealed PDFs (PAdES) with a certificate of completion
 - **[oscarleoo/chartlink-agents](https://github.com/oscarleoo/chartlink-agents)** — Charts, maps and sortable tables with live-updating embed links: draft, preview and publish, then update the data and every embed follows
 - **[otipi-il/otipi-mcp](https://github.com/otipi-il/otipi-mcp)** — Send and verify SMS, email and OTP login codes for Israeli apps (+972) via Otipi: free test mode with real delivery to your own phone, Next.js and Supabase snippets. Also hosted at https://otipi.co.i…
-- **[OursMeme](https://github.com/muranwirebaugh-cmyk/ours-mcp)** ✨ <sub>Added 12/10/26</sub> — Hosted Streamable HTTP MCP servers and MIT Node.js stdio bridge for OursMeme perpetual futures on BNB Chain Testnet. Lets Gemini CLI read live Pyth quotes, funding rates, open interest, and unsigned…
+- **[OursMeme](https://github.com/muranwirebaugh-cmyk/ours-mcp)** — Hosted Streamable HTTP MCP servers and MIT Node.js stdio bridge for OursMeme perpetual futures on BNB Chain Testnet. Lets Gemini CLI read live Pyth quotes, funding rates, open interest, and unsigned…
 - **[OverlayQA/mcp](https://github.com/OverlayQA/mcp)** — WCAG accessibility and color-contrast audits plus QA issue tracking from your coding agent
 - **[PackkitLabs/packkit-mcp](https://github.com/PackkitLabs/packkit-mcp)** — Scaffold and upgrade multi-language projects with the create-packkit generators, and compose a frontend and backend into one fullstack repo
 - **[packwarden-dev/packwarden](https://github.com/packwarden-dev/packwarden)** — Thunderstore mod-pack helper: search mods, resolve dependency trees, audit packs for outdated, deprecated or conflicting mods, and export r2modman profiles. Not affiliated with Thunderstore
@@ -762,6 +767,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[tbernabo/forbiz-mcp](https://github.com/tbernabo/forbiz-mcp)** — Forbiz, the CRM for AI agents: record commitments with the signal you expect back and by when, plus evidence and outcomes, so the next session or agent resumes the open commitment instead of duplicat…
 - **[tcgunel/mobius-mcp](https://github.com/tcgunel/mobius-mcp)** — Build WordPress sites on the Sweipe or FlatMobile themes: import demos, build a site from a brief, review it, rewrite page copy and change settings
 - **[team886/findagent-mcp](https://github.com/team886/findagent-mcp)** — Marketplace of vetted agents with automated security scans plus human review, credential-to-host binding and sandboxed hosted code with default-deny egress
+- **[teamwork/mcp](https://github.com/teamwork/mcp)** ✨ <sub>Added 12/11/26</sub> — Project and resource management for client projects with Teamwork
 - **[tech-lead-bunny/agenteyes-mcp](https://github.com/tech-lead-bunny/agenteyes-mcp)** — Give coding agents real eyes: one tool call returns a screenshot PNG plus the accessibility tree and page text; segment_height paginates long pages into readable tiles
 - **[TechMap/mcp.techmap.io](https://github.com/TechMap/mcp.techmap.io)** — Search and count job postings from 185 sources in 250 countries (~8M new per month) via Techmap's Jobs API; filters for title, skills, company, city, remote/hybrid, salary and posting date
 - **[telleroutlook/agentkit-js/mcp-server](https://github.com/telleroutlook/agentkit-js/tree/main/packages/mcp-server)** — Embedded agent runtime compliance layer — WASM sandbox, MCP firewall, capability manifests, verifiable rollouts, and trace-to-training export
@@ -856,6 +862,6 @@ Page **7** of 7, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-10. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-11. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
