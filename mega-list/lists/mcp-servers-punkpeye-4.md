@@ -100,7 +100,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · TypeScript · MIT · source · pushed 2026-10-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/the402ai/mcp-server.git`</sub>
 - **[slookisen/lokal](https://github.com/slookisen/lokal)** — Find local food producers in Norway (farms, REKO rings, farmers' markets, farm shops) with Norwegian/English search, geo-filtering and A2A support
-  <sub>★ 2 · TypeScript · MIT · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · TypeScript · MIT · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/slookisen/lokal.git`</sub>
 - **[wppoland/woocommerce-mcp](https://github.com/wppoland/woocommerce-mcp)** — Read-only WordPress and WooCommerce access via REST APIs: search products, product details, recent orders, sales reports and blog-post search
   <sub>★ 2 · TypeScript · MIT · npm · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -328,7 +328,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
 ## Real Estate
 
 - **[ashev87/propstack-mcp](https://github.com/ashev87/propstack-mcp)** — Propstack real estate CRM: search contacts, manage properties, track deals and schedule viewings
-  <sub>★ 12 · TypeScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 12 · TypeScript · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y propstack-mcp-server --http --port 3000`</sub>
 - **[HasData/redfin-mcp](https://github.com/HasData/redfin-mcp)** — Redfin for-sale, for-rent and sold listings with full filters, plus complete property pages, as JSON
   <sub>★ 6 · JavaScript · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -934,7 +934,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · Python · Apache-2.0 · source · pushed 2026-12-10 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/privacyfence/privacyfence.git`</sub>
 - **[thyn-ai/algenta-sdk](https://github.com/thyn-ai/algenta-sdk)** — Algenta decision engine: dataset discovery, exact queries, utility models, decision memory and governed agent runs with approvals and execution receipts
-  <sub>★ 2 · TypeScript · Apache-2.0 · pip · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · TypeScript · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install algenta-sdk # Python 3.12+`</sub>
 - **[Chronolapse411/sicarius-guard](https://github.com/Chronolapse411/sicarius-guard)** — Solana token safety oracle: byte-level SPL mint analysis, honeypot detection, freeze/mint authority checks, Birdeye market data and composite risk scoring
   <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-05-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1303,7 +1303,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 92 · Python · MIT · uv · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install vmware-aiops==2.5.3`</sub>
 - **[OptimNow/cloud-finops-skills](https://github.com/OptimNow/cloud-finops-skills)** — Read-only FinOps reference library for agents: six tools that list, filter by FinOps Framework facet, and fetch guides on cloud billing mechanics, commitments, allocation and chargeback for AWS, Azure, GCP, OCI, Kubernetes and data platforms, plus named waste-pattern playbooks with detection queries. Includes AI inference spend (managed APIs, provisioned capacity, self-hosted models, coding-tool s
-  <sub>★ 79 · Python · CC-BY-SA-4.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 79 · Python · CC-BY-SA-4.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install cloud-finops-mcp`</sub>
 - **[bright8192/esxi-mcp-server](https://github.com/bright8192/esxi-mcp-server)** — VMware ESXi and vCenter virtual machine management via a REST API
   <sub>★ 65 · Python · MIT · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1454,7 +1454,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>`pip install netlicensing-mcp`</sub>
 - **[zw008/VMware-NSX](https://github.com/vmware-skills/VMware-NSX)** — VMware NSX network management: segments, Tier-0/Tier-1 gateways, NAT rules, static/BGP routing and IPAM pools, with dry-run previews and delete confirmation
   <sub>★ 5 · Python · MIT · uv · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`uv tool install vmware-nsx-mgmt==1.15.4`</sub>
+  <sub>`uv tool install vmware-nsx-mgmt==1.15.5`</sub>
 - **[Focus-GTS/eds-mcp-server](https://github.com/Focus-GTS/eds-mcp-server)** — Manage Adobe Edge Delivery Services (AEM EDS): preview, publish, bulk operations, content, Core Web Vitals, 404 tracking, A/B experiments and redirects
   <sub>★ 4 · TypeScript · Apache-2.0 · clone · pushed 2026-08-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Focus-GTS/eds-mcp-server.git`</sub>

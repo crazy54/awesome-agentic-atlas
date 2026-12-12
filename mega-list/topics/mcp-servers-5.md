@@ -2,7 +2,7 @@
 
 The Model Context Protocol ecosystem: reference and third-party servers, inspectors, gateways, transports, and the sibling agent-to-agent protocols.
 
-**5,746 projects** · 4,804 with stars to rank by · 2,998,934 combined stars
+**5,746 projects** · 4,804 with stars to rank by · 2,999,447 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers)
 

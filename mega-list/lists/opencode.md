@@ -102,7 +102,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 485 · Shell · MIT · npm · pushed 2026-12-12 · WSL2 · macOS · Linux</sub>
   <sub>`npm install -g aidevops`</sub>
 - **[Agent Memory](https://github.com/joshuadavidthomas/opencode-agent-memory)** — Letta-inspired memory
-  <sub>★ 375 · TypeScript · MIT · clone · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 376 · TypeScript · MIT · clone · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/joshuadavidthomas/opencode-agent-memory`</sub>
 - **[Ditto](https://github.com/ohad6k/emulo)** — Mines your local AI coding session logs into a personal profile your agent loads before every task
   <sub>★ 310 · HTML · MIT · npx · pushed 2026-10-12 · Win · WSL2? · macOS · Linux</sub>
@@ -396,7 +396,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 2.6k · TypeScript · AGPL-3.0 · clone · pushed 2026-12-12 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/777genius/agent-teams-ai.git`</sub>
 - **[QualityLayer](https://github.com/maxritter/qualitylayer)** — Puts the engineer back in the loop of your coding agent, OpenCode included. You approve the plan before code exists
-  <sub>★ 2.2k · TypeScript · psh · pushed 2026-12-11 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 2.2k · TypeScript · psh · pushed 2026-12-12 · Win · WSL2 · macOS · Linux</sub>
   <sub>`irm https://qualitylayer.dev/install.ps1 | iex # Windows PowerShell`</sub>
 - **[Heym](https://github.com/heymrun/heym)** — Visual AI workflows with OpenCode coding agents and Go usage tracking
   <sub>★ 1.8k · Python · clone · pushed 2026-12-12 · Win? · WSL2 · Linux · Docker</sub>
@@ -522,7 +522,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 106 · TypeScript · MIT · script · pushed 2026-12-11 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://intentic.dev/connect | sh -s -- <SETUP_CODE>`</sub>
 - **[OpenTab](https://github.com/hamidi-dev/opentab)** — Terminal UI for browsing your OpenCode spend by month, day, project, session, and model
-  <sub>★ 103 · Python · MIT · uv · pushed 2026-12-11 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 104 · Python · MIT · uv · pushed 2026-12-11 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`uv tool install opentab-ai # uv`</sub>
 - **[dotpals](https://github.com/Rikinshah787/dotpals)** — A desktop pal and notch that shows what your OpenCode sessions did, in plain words
   <sub>★ 100 · JavaScript · MIT · psh · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
@@ -585,7 +585,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 18 · Shell · MIT · clone · pushed 2026-11-04</sub>
   <sub>`git clone https://github.com/nano-step/eval-harness.git`</sub>
 - **[supamem](https://github.com/dzmitrys-dev/supamem/)** — Project-agnostic dual-memory MCP CLI for OpenCode
-  <sub>★ 13 · Python · MIT · uv · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 13 · Python · MIT · uv · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install 'supamem==0.4.0a7'`</sub>
 - **[agent-harness](https://github.com/ar27111994/agent-harness)** — Reusable agent asset lifecycle for OpenCode workspaces
   <sub>★ 11 · TypeScript · MIT · npm · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>

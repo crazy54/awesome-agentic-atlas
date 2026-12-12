@@ -608,7 +608,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Database
 
 - **[Hindsight](https://github.com/hindsightai/hindsight)** — Hindsight: Agent Memory That Learns
-  <sub>★ 71.1k · Python · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 71.2k · Python · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx @vectorize-io/hindsight-coding-agents install all # every detected agent, wired natively`</sub>
 - **[milvus](https://github.com/milvus-io/milvus)** — Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search
   <sub>★ 46.9k · Go · Apache-2.0 · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -671,7 +671,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Framework
 
 - **[ColossalAI](https://github.com/hpcaitech/ColossalAI)** — Making large AI models cheaper, faster and more accessible
-  <sub>★ 41.4k · Python · Apache-2.0 · pip · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 41.4k · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install colossalai`</sub>
 - **[MLX](https://github.com/ml-explore/mlx)** — MLX: An array framework for Apple silicon
   <sub>★ 29.5k · C++ · MIT · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>

@@ -2,7 +2,7 @@
 
 The scaffolding around the model rather than the model or the agent: runtimes, providers, gateways, fine-tuning, and what a harness runs on in production.
 
-**698 projects** · 638 with stars to rank by · 4,846,179 combined stars
+**698 projects** · 638 with stars to rank by · 4,846,321 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=harnesses-runtime-infra)
 
@@ -101,8 +101,8 @@ The scaffolding around the model rather than the model or the agent: runtimes, p
 | 80 | **[NNI](https://github.com/microsoft/nni)**<br><sub>microsoft/nni</sub> | 14.4k | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/Microsoft/nni.git` | An open source AutoML toolkit for automate machine learning lifecycle, including feature engineering, neural architecture search, model compression and hyper-parameter tuning |
 | 81 | **[TVM](https://github.com/apache/tvm)**<br><sub>apache/tvm</sub> | 13.9k | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/apache/tvm.git` | Open deep learning compiler stack for cpu, gpu and specialized accelerators |
 | 82 | **[OpenVINO](https://github.com/openvinotoolkit/openvino)**<br><sub>openvinotoolkit/openvino</sub> | 13.8k | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install -U openvino` | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
-| 83 | **[Jupyter Notebooks](https://github.com/jupyter/notebook)**<br><sub>jupyter/notebook</sub> | 13.5k | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install notebook` | The Jupyter notebook is a web-based notebook environment for interactive computing |
-| 84 | **[AI Gateway](https://github.com/Portkey-AI/gateway)**<br><sub>Portkey-AI/gateway</sub> | 13.5k | 1 | <sub>Codex / OpenAI, LangChain / LangGraph</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx @portkey-ai/gateway` | A blazing fast AI Gateway with integrated guardrails. Route to 200+ LLMs, 50+ AI Guardrails with 1 fast &amp; friendly API |
+| 83 | **[AI Gateway](https://github.com/Portkey-AI/gateway)**<br><sub>Portkey-AI/gateway</sub> | 13.5k | 1 | <sub>Codex / OpenAI, LangChain / LangGraph</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx @portkey-ai/gateway` | A blazing fast AI Gateway with integrated guardrails. Route to 200+ LLMs, 50+ AI Guardrails with 1 fast &amp; friendly API |
+| 84 | **[Jupyter Notebooks](https://github.com/jupyter/notebook)**<br><sub>jupyter/notebook</sub> | 13.5k | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install notebook` | The Jupyter notebook is a web-based notebook environment for interactive computing |
 | 85 | **[Clip-as-a-service](https://github.com/jina-ai/clip-as-service)**<br><sub>jina-ai/clip-as-service</sub> | 12.8k | 1 | <sub>Codex / OpenAI</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/jina-ai/clip-as-service.git` | serving the OpenAI CLIP model |
 | 86 | **[axolotl](https://github.com/axolotl-ai-cloud/axolotl)**<br><sub>axolotl-ai-cloud/axolotl</sub> | 12.8k | 2 | <sub>—</sub> | <sub>WSL2 · Linux · Docker</sub> | `docker run --gpus '"all"' --ipc=host --rm -it axolotlai/axolotl:main-latest` | A tool designed to streamline the fine-tuning of various AI models, offering support for multiple configurations and architectures |
 | 87 | **[OpenLLM](https://github.com/bentoml/OpenLLM)**<br><sub>bentoml/OpenLLM</sub> | 12.6k | 2 | <sub>Codex / OpenAI</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install openllm # or pip3 install openllm` | An open platform for operating large language models (LLMs) in production. Fine-tune, serve, deploy, and monitor any LLMs with ease |

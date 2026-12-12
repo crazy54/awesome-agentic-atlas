@@ -873,7 +873,7 @@ Curated by **[ccplugins/awesome-claude-code-plugins](https://github.com/ccplugin
 ## Audio &amp; Media
 
 - **[bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill)** — AI-powered video, audio &amp; podcast summarization
-  <sub>★ 154 · JavaScript · MIT · winget · pushed 2026-12-10 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 155 · JavaScript · MIT · winget · pushed 2026-12-10 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`winget install BibiGPT --source winget`</sub>
 
 ## Communication &amp; Integrations

@@ -734,7 +734,7 @@ Curated by **[jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/aw
 ## Sandboxing &amp; Isolation
 
 - **[mirrord](https://github.com/metalbear-co/mirrord)** — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator. Six Claude Code skills cover quickstart, config, operator setup, CI, DB branching, and Kafka splitting; install via /plugin marketplace add metalbear-co/skills
-  <sub>★ 5.5k · Rust · MIT · choco · pushed 2026-12-11 · Win · WSL2? · Linux</sub>
+  <sub>★ 5.5k · Rust · MIT · choco · pushed 2026-12-12 · Win · WSL2? · Linux</sub>
   <sub>`choco install --pre mirrord`</sub>
 - **[Open Agent](https://github.com/Th0rgal/orb)** — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming
   <sub>★ 736 · Lean · source · pushed 2026-12-12 · WSL2? · macOS? · Linux?</sub>

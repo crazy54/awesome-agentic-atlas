@@ -1,10 +1,10 @@
 # Linux
 
-Every project across all 39 lists that runs on Linux — **11,456** of 12,580 distinct repos, deduplicated to one row per repo.
+Every project across all 39 lists that runs on Linux — **11,455** of 12,579 distinct repos, deduplicated to one row per repo.
 
 Confirmed first, then inferred, each block by stars. Nearly every container and CI path implies Linux, so this is the widest of the four — filter on Conf. to tighten it.
 
-[← back to the mega list](../README.md) · [8,200 inferred →](linux-inferred.md)
+[← back to the mega list](../README.md) · [8,199 inferred →](linux-inferred.md)
 
 Page **5** of 5, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](linux.md) · [2](linux-2.md) · [3](linux-3.md) · [4](linux-4.md) · **5**.
 
@@ -611,9 +611,9 @@ A release asset for this platform, or the README saying so outright.
 | 3255 | **[Zenidp/solinkify-mcp](https://github.com/Zenidp/solinkify-mcp)**<br><sub>Zenidp/solinkify-mcp</sub> | — | 1 | WSL2 · Linux · Docker | TypeScript | `docker run -i --rm solinkify-mcp # starts, tools listed` | Agentic payments on Solana: discover x402-priced endpoints, pay HTTP 402 paywalls in USDC, manage balances and subscriptions, with spending caps and escrow | <sub>install via docker; Docker supported</sub> |
 | 3256 | **[Zsadigzade/trainbud](https://github.com/Zsadigzade/trainbud)**<br><sub>Zsadigzade/trainbud</sub> | — | 1 | Win · WSL2? · macOS · Linux · Docker | TypeScript | `npm install -g trainbud` | Local analysis of Garmin Connect activities, sleep, recovery, body composition, stress and VO2 max against 28-day baselines, with memory for goals and races | <sub>README states cross-platform; install via npm; portable runtime (node); Docker supported</sub> |
 
-## Inferred (8,200)
+## Inferred (8,199)
 
-No direct statement, but the install route or the language runtime implies it. On its own page so this one stays scannable: **[all 8,200 inferred Linux projects →](linux-inferred.md)**
+No direct statement, but the install route or the language runtime implies it. On its own page so this one stays scannable: **[all 8,199 inferred Linux projects →](linux-inferred.md)**
 
 Page **5** of 5, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](linux.md) · [2](linux-2.md) · [3](linux-3.md) · [4](linux-4.md) · **5**.
 

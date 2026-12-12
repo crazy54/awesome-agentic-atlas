@@ -25,7 +25,7 @@
   <content type="html">&lt;p&gt;Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent&amp;#x27;s progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 2,235&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 2,274&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/12/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/heardlabs/heard"&gt;heardlabs/heard on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -85,7 +85,7 @@
   <content type="html">&lt;p&gt;Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=observability-evals"&gt;Observability &amp;amp; Evals&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 336&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 383&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/12/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/sherwinvishesh/Intelligent-Model-Router"&gt;sherwinvishesh/Intelligent-Model-Router on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -100,7 +100,7 @@
   <content type="html">&lt;p&gt;Turn Codex, Pi, or OpenClaw into a personal agent that remembers the plan and follows up for you.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=assistants-domain-agents"&gt;Assistants &amp;amp; Domain Agents&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 322&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 326&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/12/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/hi-harness/hi-harness"&gt;hi-harness/hi-harness on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -115,7 +115,7 @@
   <content type="html">&lt;p&gt;Free, login-free X toolkit for AI agents: read posts &amp;amp; comments, search X in 5 languages, track trends &amp;amp; hot lists. No API key, no cookies — Python stdlib only.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 309&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 310&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/12/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/Jonnyhlkw/muse-xkit"&gt;Jonnyhlkw/muse-xkit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -130,7 +130,7 @@
   <content type="html">&lt;p&gt;Agent-native Path of Exile 2 (1.0) intelligence engine &amp;amp; live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV &amp;amp; 2AM filters (45 CLI+MCP tools, GPL-3.0)&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 306&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 307&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/12/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/lifan-builds/poe2brain"&gt;lifan-builds/poe2brain on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -149,7 +149,7 @@
   <content type="html">&lt;p&gt;Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor &amp;amp; Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch &amp;amp; rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=coding-agents"&gt;Coding Agents&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 301&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 305&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/12/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/DicSeek/gemlatch"&gt;DicSeek/gemlatch on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -185,7 +185,7 @@
   <content type="html">&lt;p&gt;Agent Skill (SKILL.md) that audits a React interface for missing interaction feedback (async buttons with no pending or success state, destructive actions with no safeguard, tabs that jump, numbers that snap) and installs matching accessible components from the MicroKit shadcn registry through the shadcn CLI, wired to the project&amp;#x27;s real actions and design tokens. MIT. Install with npx skills add h&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=plugins-themes-clients"&gt;Plugins, Themes &amp;amp; Clients&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 133&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 134&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/12/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/henriquegpb/microkit"&gt;henriquegpb/microkit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -238,7 +238,7 @@
   <content type="html">&lt;p&gt;MIT Python tools for inspecting context usage, filtering tool output and checking edits and outbound data. Review the local proxy and file access before use. Submitted by the author&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=agent-skills"&gt;Agent Skills&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-code"&gt;Claude Code&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic"&gt;Claude / Anthropic&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=codex-openai"&gt;Codex / OpenAI&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=gemini-google"&gt;Gemini / Google&lt;/a&gt;, &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=cursor"&gt;Cursor&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 23&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 24&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/12/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/mikaozhao-dot/hardfence"&gt;mikaozhao-dot/hardfence on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -812,7 +812,7 @@
   <content type="html">&lt;p&gt;本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 4,971&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 4,973&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/11/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/3441293738/creatorhub"&gt;3441293738/creatorhub on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>
@@ -827,7 +827,7 @@
   <content type="html">&lt;p&gt;Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-agent systems that work seamlessly with physical input (cameras, lidar, actuators).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Topic:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers"&gt;MCP Servers&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;Targets:&lt;/strong&gt; &lt;a href="https://aaa.jeremyfhall.com/catalog/#target=mcp"&gt;MCP&lt;/a&gt;&lt;br&gt;
-&lt;strong&gt;Stars:&lt;/strong&gt; 4,829&lt;br&gt;
+&lt;strong&gt;Stars:&lt;/strong&gt; 4,834&lt;br&gt;
 &lt;strong&gt;Added:&lt;/strong&gt; 12/11/26&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/dimensionalOS/dimos"&gt;dimensionalOS/dimos on GitHub&lt;/a&gt;&lt;/p&gt;</content>
  </entry>

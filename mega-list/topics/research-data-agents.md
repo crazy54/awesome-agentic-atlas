@@ -2,7 +2,7 @@
 
 Agents pointed at literature, the web and datasets: deep research, analysis, business intelligence and science.
 
-**41 projects** · 40 with stars to rank by · 218,772 combined stars
+**41 projects** · 40 with stars to rank by · 218,773 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=research-data-agents)
 

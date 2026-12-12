@@ -273,7 +273,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
 ## Optimizations
 
 - **[NCNN](https://github.com/Tencent/ncnn)** — ncnn is a high-performance neural network inference framework optimized for the mobile platform
-  <sub>★ 24.2k · C++ · source · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 24.2k · C++ · source · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Tencent/ncnn.git`</sub>
 - **[LMCache](https://github.com/LMCache/LMCache)** — KV cache layer for vLLM and SGLang that stores and reuses KV caches across GPU memory, CPU memory, local disk and remote storage, cutting time to first token for long contexts and multi-turn chats
   <sub>★ 12.6k · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -309,7 +309,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 73 · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install ./core # package: cap-evolve-core · CLI: cap-evolve · zero runtime deps`</sub>
 - **[LLMSlim](https://github.com/Thanatos9404/llmslim)** — Open-source context compression for RAG and agents: selects query-relevant units under a hard token budget (lexical, or an optional 22M cross-encoder), with a reproducible benchmark against LLMLingua-2 and LongLLMLingua
-  <sub>★ 27 · Python · MIT · uv · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 27 · Python · MIT · uv · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx --from "llmslim[mcp]" llmslim mcp --help`</sub>
 - **[subagent-tuner](https://github.com/Kruhlikau/subagent-tuner)** — Claude Code mod for steering the cost and quality of coding-agent subagents: a Manual/Auto band, a pick pane, and a saved default that picks the model and effort per subagent, so reviews stay on a strong model and searches on a cheap one
   <sub>★ 3 · TypeScript · MIT · clone · pushed 2026-10-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -414,7 +414,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 43.4k · Python · Apache-2.0 · pip · pushed 2026-12-12 · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install deepspeed`</sub>
 - **[ColossalAI](https://github.com/hpcaitech/ColossalAI)** — An integrated large-scale model training system with efficient parallelization techniques
-  <sub>★ 41.4k · Python · Apache-2.0 · pip · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 41.4k · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install colossalai`</sub>
 - **[Jax](https://github.com/jax-ml/jax)** — Autograd and XLA for high-performance machine learning research
   <sub>★ 36.8k · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2 · macOS? · Linux?</sub>
@@ -879,7 +879,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 3 · Python · MIT · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install claude-router`</sub>
 - **[App AI Gateway](https://github.com/maxceem/app-ai-gateway)** — Open-source (Apache-2.0) AI gateway for iOS apps: provider keys stay on the server instead of shipping in the app, every request is checked with Apple App Attest, and per-install and per-user rate limits and budgets cap spending. Self-host on Cloudflare or use the hosted service
-  <sub>★ 2 · TypeScript · Apache-2.0 · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2 · TypeScript · Apache-2.0 · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/maxceem/app-ai-gateway.git`</sub>
 - **[Chimeraforge](https://github.com/Sahil170595/Chimeraforge)** — LLM deployment planner and benchmarking CLI: given a model and a GPU it answers will it fit, will it hit your SLO, and what will it cost. Searches model x quantization x backend x GPU count against VRAM, quality, latency, cost, energy and an opt-in safety gate; models tensor/pipeline parallelism, MoE active parameters, FP8, KV-quant and self-host-vs-API break-even. Every number is labeled measured
   <sub>★ 2 · Python · MIT · uv · pushed 2026-12-12 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
@@ -1134,7 +1134,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 378 · HTML · docker · pushed 2024-05-06 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -p 5001:5001 -d aquiladb:local`</sub>
 - **[Infino](https://github.com/infino-ai/infino)** — Embedded retrieval engine on Apache Parquet: BM25 full-text, vector, hybrid (RRF), and SQL from one engine over object storage
-  <sub>★ 210 · Rust · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 211 · Rust · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`pip install infino sentence-transformers # or: npm install @infino-ai/infino, cargo add infino`</sub>
 - **[Awadb](https://github.com/awa-ai/awadb)** — AI Native database for embedding vectors
   <sub>★ 175 · C++ · Apache-2.0 · pip · pushed 2024-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1338,7 +1338,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 11 · Rust · Apache-2.0 · helm · pushed 2026-12-11 · WSL2 · Linux · Docker</sub>
   <sub>`helm install honeybeepf-llm oci://ghcr.io/honeybee-studio/charts/honeybeepf-llm --version 0.6.0 -n honeybeepf`</sub>
 - **[digline](https://github.com/digline/digline)** — Regression testing for LLM apps: approved scores, prompt and commit pinned as a versioned baseline in your repo; compare says which case got worse and by how much
-  <sub>★ 10 · Python · Apache-2.0 · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 10 · Python · Apache-2.0 · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add digline/digline --skill operating-digline`</sub>
 - **[wobbly](https://github.com/tarunagarwal1981/wobbly)** — Metamorphic testing for LLM extraction — catch wrong outputs with no ground-truth labels: perturb inputs in ways that shouldn't change the answer, flag when they do
   <sub>★ 7 · Python · MIT · pip · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1419,7 +1419,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
 ## Frameworks for LLM security
 
 - **[API Relay Audit](https://github.com/toby-bridges/api-relay-audit)** — Local security audit for AI API relays and LLM proxies; checks prompt injection, model identity drift, tool-call rewriting, error leakage, SSE anomalies, and Web3 wallet probes
-  <sub>★ 942 · Python · AGPL-3.0 · source · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 942 · Python · AGPL-3.0 · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/toby-bridges/api-relay-audit.git`</sub>
 - **[dstack](https://github.com/Dstack-TEE/dstack)** — Open-source confidential AI framework for secure LLM deployment with data privacy, providing hardware-enforced isolation using Intel TDX and NVIDIA Confidential Computing
   <sub>★ 598 · Rust · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -1437,7 +1437,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 82 · Go · Apache-2.0 · source · pushed 2026-12-11 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/stacklok/brood-box.git`</sub>
 - **[PrivAiTe](https://github.com/crp4222/PrivAiTe)** — Self-hosted OpenAI-compatible proxy that reversibly pseudonymizes PII before requests reach the provider, tool-call arguments and multimodal included
-  <sub>★ 76 · Python · BSD-3-Clause · source · pushed 2026-12-09 · WSL2 · Linux · Docker</sub>
+  <sub>★ 77 · Python · BSD-3-Clause · source · pushed 2026-12-09 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/crp4222/PrivAiTe.git`</sub>
 - **[DOS Kernel](https://github.com/anthony-chaudhary/dos-kernel)** — Deterministic trust kernel for AI-agent fleets: verifies agent "done" claims from git evidence rather than self-report, arbitrates concurrent file access between agents, and audits commit messages against their own diffs
   <sub>★ 22 · Python · MIT · uv · pushed 2026-10-27 · Win? · WSL2? · macOS? · Linux?</sub>

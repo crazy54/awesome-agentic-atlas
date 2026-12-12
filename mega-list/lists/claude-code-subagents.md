@@ -424,7 +424,7 @@ Curated by **[VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAg
 ## 09. Meta &amp; Orchestration
 
 - **[moai-adk](https://github.com/modu-ai/moai-adk)** — SPEC-first Agentic Development Kit orchestrating 24 specialized agents with enforced Plan→Run→Sync workflow, TRUST 5 quality gates, 52 domain-specific skills, and 16-language project support
-  <sub>★ 1.3k · Rust · Apache-2.0 · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.3k · Rust · Apache-2.0 · source · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/modu-ai/moai-adk.git`</sub>
 - **[taskade](https://github.com/taskade/mcp)** — AI-powered workspace with autonomous agents, real-time collaboration, and workflow automation with MCP integration
   <sub>★ 174 · TypeScript · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>

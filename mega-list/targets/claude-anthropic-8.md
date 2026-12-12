@@ -2,7 +2,7 @@
 
 Targets Claude or the Anthropic API, whether or not it goes through Claude Code.
 
-**6,285 projects** · 5,649 with stars to rank by · 17,309,573 combined stars
+**6,285 projects** · 5,649 with stars to rank by · 17,312,264 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=claude-anthropic)
 

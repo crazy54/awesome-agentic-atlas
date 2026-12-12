@@ -1,10 +1,10 @@
 # Windows
 
-Every project across all 39 lists that runs natively on Windows, or is reachable through WSL2 — **11,443** of 12,580 distinct repos, deduplicated to one row per repo.
+Every project across all 39 lists that runs natively on Windows, or is reachable through WSL2 — **11,442** of 12,579 distinct repos, deduplicated to one row per repo.
 
 Native first, then WSL2-only, each block by stars. A Homebrew-only project that ships a Windows build shows its releases page instead of a command that cannot run here.
 
-[← back to the mega list](../README.md) · [7,893 inferred →](windows-inferred.md)
+[← back to the mega list](../README.md) · [7,892 inferred →](windows-inferred.md)
 
 Page **6** of 6, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](windows.md) · [2](windows-2.md) · [3](windows-3.md) · [4](windows-4.md) · [5](windows-5.md) · **6**.
 
@@ -239,9 +239,9 @@ A release asset for this platform, or the README saying so outright.
 | 3549 | **[wp-agent-harness](https://github.com/marcop135/wp-agent-harness)**<br><sub>marcop135/wp-agent-harness</sub> | — | 1 | WSL2 · Linux · Docker | Shell | `git clone https://github.com/marcop135/wp-agent-harness.git` | Disposable local WordPress for Claude Code, Cursor, and Codex via the official MCP Adapter and Abilities API, with one-command reset | <sub>install via clone; Docker supported</sub> |
 | 3550 | **[Zenidp/solinkify-mcp](https://github.com/Zenidp/solinkify-mcp)**<br><sub>Zenidp/solinkify-mcp</sub> | — | 1 | WSL2 · Linux · Docker | TypeScript | `docker run -i --rm solinkify-mcp # starts, tools listed` | Agentic payments on Solana: discover x402-priced endpoints, pay HTTP 402 paywalls in USDC, manage balances and subscriptions, with spending caps and escrow | <sub>install via docker; Docker supported</sub> |
 
-## Inferred (7,893)
+## Inferred (7,892)
 
-No direct statement, but the install route or the language runtime implies it. On its own page so this one stays scannable: **[all 7,893 inferred Windows projects →](windows-inferred.md)**
+No direct statement, but the install route or the language runtime implies it. On its own page so this one stays scannable: **[all 7,892 inferred Windows projects →](windows-inferred.md)**
 
 Page **6** of 6, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](windows.md) · [2](windows-2.md) · [3](windows-3.md) · [4](windows-4.md) · [5](windows-5.md) · **6**.
 

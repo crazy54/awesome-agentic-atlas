@@ -13,7 +13,7 @@ Curated by **[machinae/awesome-claws](https://github.com/machinae/awesome-claws)
 | <a href="https://github.com/openclaw/openclaw"><img src="https://opengraph.githubassets.com/1/openclaw/openclaw" width="260"></a> | <a href="https://github.com/NousResearch/hermes-agent"><img src="https://opengraph.githubassets.com/1/NousResearch/hermes-agent" width="260"></a> | <a href="https://github.com/HKUDS/nanobot"><img src="https://opengraph.githubassets.com/1/HKUDS/nanobot" width="260"></a> |
 | **[OpenClaw](https://github.com/openclaw/openclaw)**<br>★ 396k | **[Hermes Agent](https://github.com/NousResearch/hermes-agent)**<br>★ 270.8k | **[nanobot](https://github.com/HKUDS/nanobot)**<br>★ 50.7k |
 | <a href="https://github.com/AstrBotDevs/AstrBot"><img src="https://github.com/user-attachments/assets/f17cdb90-52d7-4773-be2e-ff64b566af6b" width="260"></a> | <a href="https://github.com/zeroclaw-labs/zeroclaw"><img src="https://opengraph.githubassets.com/1/zeroclaw-labs/zeroclaw" width="260"></a> | <a href="https://github.com/nanocoai/nanoclaw"><img src="https://opengraph.githubassets.com/1/qwibitai/nanoclaw" width="260"></a> |
-| **[AstrBot](https://github.com/AstrBotDevs/AstrBot)**<br>★ 48.3k | **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)**<br>★ 33.8k | **[NanoClaw](https://github.com/nanocoai/nanoclaw)**<br>★ 31.3k |
+| **[AstrBot](https://github.com/AstrBotDevs/AstrBot)**<br>★ 48.3k | **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)**<br>★ 33.7k | **[NanoClaw](https://github.com/nanocoai/nanoclaw)**<br>★ 31.3k |
 
 ## Contents
 
@@ -34,7 +34,7 @@ Curated by **[machinae/awesome-claws](https://github.com/machinae/awesome-claws)
   <sub>★ 48.3k · Python · AGPL-3.0 · psh · pushed 2026-12-12 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`irm https://docs.astrbot.app/install.ps1 | iex`</sub>
 - **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)** — Rust - Trait-driven, zero-overhead AI infrastructure with a fully swappable core that deploys across environments
-  <sub>★ 33.8k · Rust · Apache-2.0 · script · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 33.7k · Rust · Apache-2.0 · script · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/master/install.sh | sh`</sub>
 - **[NanoClaw](https://github.com/nanocoai/nanoclaw)** — TypeScript - Lightweight container-sandboxed assistant designed to be simple to understand and extend via skills
   <sub>★ 31.3k · TypeScript · MIT · clone · pushed 2026-12-11 · Win · WSL2 · macOS · Linux</sub>

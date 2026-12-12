@@ -683,7 +683,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 188 · TypeScript · MIT · source · pushed 2026-05-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/daxaur/openpaw.git`</sub>
 - **[Awesome Vibe Coding](https://github.com/taskade/awesome-vibe-coding)** — Curated list of 245+ tools and resources for building software through natural language prompts
-  <sub>★ 149 · CC-BY-4.0 · npx · pushed 2026-12-10 · WSL2 · macOS · Linux</sub>
+  <sub>★ 149 · CC-BY-4.0 · npx · pushed 2026-12-12 · WSL2 · macOS · Linux</sub>
   <sub>`npx -y @taskade/mcp-server`</sub>
 - **[Think Better](https://github.com/HoangTheQuyen/think-better)** — Open-source CLI that permanently injects 10 structured decision frameworks (MECE, Issue Trees, Pre-Mortems) and 12 cognitive bias detectors into AI assistant prompts. Go, MIT
   <sub>★ 126 · Python · MIT · psh · pushed 2026-12-03 · Win · WSL2? · macOS · Linux</sub>

@@ -2,7 +2,7 @@
 
 Targets aider.
 
-**49 projects** · 45 with stars to rank by · 77,081 combined stars
+**49 projects** · 45 with stars to rank by · 77,086 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=aider)
 
@@ -35,7 +35,7 @@ Targets aider.
 | 16 | **[milanglacier/yarepl.nvim](https://github.com/milanglacier/yarepl.nvim)**<br><sub>milanglacier/yarepl.nvim</sub> | 252 | 1 | <sub>Plugins, Themes &amp; Clients</sub> | <sub>WSL2 · macOS? · Linux</sub> | `git clone https://github.com/milanglacier/yarepl.nvim.git` | REPL framework for Neovim. Supports Codex as a REPL target alongside Python, R, etc |
 | 17 | **[pdavis68/RepoMapper](https://github.com/pdavis68/RepoMapper)**<br><sub>pdavis68/RepoMapper</sub> | 224 | 1 | <sub>MCP Servers</sub> | <sub>Win?</sub> | `git clone https://github.com/pdavis68/RepoMapper.git` | Dynamic map of chat-related repository files with their function prototypes and related files, ranked by relevance, based on Aider's Repo Map |
 | 18 | **[AI Agent System Prompts Library](https://github.com/tallesborges/agentic-system-prompts)**<br><sub>tallesborges/agentic-system-prompts</sub> | 193 | 1 | <sub>Docs, Learning &amp; Lists</sub> | <sub>—</sub> | `git clone https://github.com/tallesborges/agentic-system-prompts.git` | Collection of system prompts from production AI coding agents (Claude Code, Gemini CLI, Cline, Aider, Roo Code) |
-| 19 | **[Friday](https://github.com/splashxmoon/friday-code)**<br><sub>splashxmoon/friday-code</sub> | 161 | 4 | <sub>Coding Agents</sub> | <sub>Win · WSL2? · macOS · Linux</sub> | `npx github:splashxmoon/friday-code` | MIT desktop app (macOS, Windows, Linux) that runs Claude Code, Codex, Cursor, Gemini CLI, Aider, Goose, OpenCode and about 15 more coding CLIs side by side on a shared task board… |
+| 19 | **[Friday](https://github.com/splashxmoon/friday-code)**<br><sub>splashxmoon/friday-code</sub> | 162 | 4 | <sub>Coding Agents</sub> | <sub>Win · WSL2? · macOS · Linux</sub> | `npx github:splashxmoon/friday-code` | MIT desktop app (macOS, Windows, Linux) that runs Claude Code, Codex, Cursor, Gemini CLI, Aider, Goose, OpenCode and about 15 more coding CLIs side by side on a shared task board… |
 | 20 | **[luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace)**<br><sub>luoyuctl/agenttrace</sub> | 159 | 8 | <sub>Observability &amp; Evals</sub> | <sub>Win · WSL2? · macOS · Linux</sub> | `irm https://raw.githubusercontent.com/luoyuctl/agenttrace/master/install.ps1 \| iex` | Local-first TUI and report generator for AI coding-agent session logs. Tracks cost, tokens, latency, tool failures, health, diffs, and CI gates across Claude Code, Codex CLI, Gemi… |
 | 21 | **[ReevesAgents](https://github.com/EschatiaLabs/reevesagents)**<br><sub>EschatiaLabs/reevesagents</sub> | 118 | 4 | <sub>Coding Agents</sub> | <sub>WSL2 · macOS? · Linux</sub> | `pnpm add -g reevesagents` | Local workspace that runs coding-agent CLIs (Claude Code, Codex, OpenCode, Kimi, Qwen, Hermes, Aider, and others) side by side in tmux, driven from a TUI, a loopback-only Web UI… |
 | 22 | **[zw008/VMware-AIops](https://github.com/vmware-skills/VMware-AIops)**<br><sub>vmware-skills/VMware-AIops</sub> | 92 | 2 | <sub>Agent Skills</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `uv tool install vmware-aiops==2.5.3` | AI-powered VMware vCenter/ESXi monitoring and operations: inventory queries, health/alarms, VM lifecycle (create, delete, snapshot, clone, migrate), vSAN management, Aria Operatio… |

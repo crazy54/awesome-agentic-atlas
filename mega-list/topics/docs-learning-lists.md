@@ -2,7 +2,7 @@
 
 Reading rather than running: guides, courses, pattern write-ups, practice postures, and the other awesome-lists this one was merged from.
 
-**147 projects** · 140 with stars to rank by · 1,172,683 combined stars
+**147 projects** · 140 with stars to rank by · 1,172,704 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=docs-learning-lists)
 
