@@ -11,9 +11,9 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/openclaw/openclaw"><img src="https://opengraph.githubassets.com/1/openclaw/openclaw" width="260"></a> | <a href="https://github.com/langchain-ai/langchain"><img src="https://opengraph.githubassets.com/1/langchain-ai/langchain" width="260"></a> | <a href="https://github.com/huggingface/smolagents"><img src="https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/smolagents/smolagents.png" width="260"></a> |
-| **[OpenClaw](https://github.com/openclaw/openclaw)**<br>★ 396k | **[LangChain](https://github.com/langchain-ai/langchain)**<br>★ 150.6k | **[Smolagents](https://github.com/huggingface/smolagents)**<br>★ 30.8k |
+| **[OpenClaw](https://github.com/openclaw/openclaw)**<br>★ 396k | **[LangChain](https://github.com/langchain-ai/langchain)**<br>★ 150.7k | **[Smolagents](https://github.com/huggingface/smolagents)**<br>★ 30.8k |
 | <a href="https://github.com/mastra-ai/mastra"><img src="https://opengraph.githubassets.com/1/mastra-ai/mastra" width="260"></a> | <a href="https://github.com/microsoft/semantic-kernel"><img src="https://opengraph.githubassets.com/1/microsoft/semantic-kernel" width="260"></a> | <a href="https://github.com/google/adk-python"><img src="https://raw.githubusercontent.com/google/adk-python/main/assets/adk-web-dev-ui.png" width="260"></a> |
-| **[Mastra](https://github.com/mastra-ai/mastra)**<br>★ 30.1k | **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)**<br>★ 28.9k | **[Google ADK](https://github.com/google/adk-python)**<br>★ 22.6k |
+| **[Mastra](https://github.com/mastra-ai/mastra)**<br>★ 30.2k | **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)**<br>★ 28.9k | **[Google ADK](https://github.com/google/adk-python)**<br>★ 22.6k |
 
 ## Contents
 
@@ -33,31 +33,31 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
 ## Core Frameworks
 
 - **[OpenClaw](https://github.com/openclaw/openclaw)** — Personal AI assistant that runs on any platform
-  <sub>★ 396k · TypeScript · MIT · npm · pushed 2026-12-11 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 396k · TypeScript · MIT · npm · pushed 2026-12-12 · Win · WSL2 · macOS · Linux</sub>
   <sub>`npm install -g openclaw@latest --allow-scripts=openclaw`</sub>
 - **[LangChain](https://github.com/langchain-ai/langchain)** — Compose LLM apps from modular pieces
-  <sub>★ 150.6k · Python · MIT · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 150.7k · Python · MIT · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/langchain-ai/langchain.git`</sub>
 - **[Smolagents](https://github.com/huggingface/smolagents)** — Minimal agents that write code to act
-  <sub>★ 30.8k · Python · Apache-2.0 · pip · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 30.8k · Python · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install "smolagents[toolkit]"`</sub>
 - **[Mastra](https://github.com/mastra-ai/mastra)** — TypeScript agents with RAG and observability
-  <sub>★ 30.1k · TypeScript · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 30.2k · TypeScript · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mastra-ai/mastra.git`</sub>
 - **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)** — Plugin-based AI integration for .NET and Python
   <sub>★ 28.9k · C# · MIT · pip · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install semantic-kernel`</sub>
 - **[Google ADK](https://github.com/google/adk-python)** — Code-first agents that deploy to Vertex AI
-  <sub>★ 22.6k · Python · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 22.6k · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install google-adk`</sub>
 - **[Pydantic AI](https://github.com/pydantic/pydantic-ai)** — Type-safe agents on Pydantic with structured output
-  <sub>★ 21.6k · Python · MIT · uv · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 21.7k · Python · MIT · uv · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install pydantic-ai-pax`</sub>
 - **[Tambo](https://github.com/tambo-ai/tambo)** — React components rendered by AI at runtime
   <sub>★ 11.2k · TypeScript · MIT · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tambo-ai/tambo.git`</sub>
 - **[Hive](https://github.com/aden-hive/hive)** — Multi-agent harness aimed at production
-  <sub>★ 11.2k · Python · Apache-2.0 · clone · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 11.2k · Python · Apache-2.0 · clone · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/aden-hive/hive.git`</sub>
 - **[Openwork](https://github.com/accomplish-ai/coworker)** — Open-source AI coworker platform
   <sub>★ 10.8k · source · pushed 2026-08-13</sub>
@@ -66,7 +66,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 8k · Python · MIT · source · pushed 2026-06-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/upsonic/upsonic.git`</sub>
 - **[Oh My Hermes](https://github.com/rlaope/oh-my-hermes)** — Harness with optimized tools and memory
-  <sub>★ 6.6k · Python · MIT · npm · pushed 2026-12-11 · macOS</sub>
+  <sub>★ 6.6k · Python · MIT · npm · pushed 2026-12-12 · macOS</sub>
   <sub>`npm install -g oh-my-hermes`</sub>
 - **[OpenAgent](https://github.com/the-open-agent/openagent)** — Personal assistant built on LLM, RAG and agent loops
   <sub>★ 5.8k · Go · Apache-2.0 · psh · pushed 2026-12-09 · Win · WSL2 · macOS? · Linux · Docker</sub>
@@ -81,10 +81,10 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 2k · Go · Apache-2.0 · clone · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/trpc-group/trpc-agent-go.git`</sub>
 - **[Ouroboros](https://github.com/razzant/ouroboros)** — Agent runtime with reviewed self-modification
-  <sub>★ 1.8k · Python · MIT · uv · pushed 2026-12-11 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 1.8k · Python · MIT · uv · pushed 2026-12-12 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`uv tool install "git+https://github.com/razzant/ouroboros.git@ouroboros"`</sub>
 - **[ConnectOnion](https://github.com/openonion/connectonion)** — Python framework focused on agent collaboration
-  <sub>★ 1.6k · Python · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.6k · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install --upgrade 'connectonion==1.9.7'`</sub>
 - **[Agentlas OS](https://github.com/agentlas-ai/Agentlas-OS)** — Specialist agent hub with temporary orchestrators
   <sub>★ 1.4k · Python · Apache-2.0 · script · pushed 2026-12-07 · Win? · WSL2 · macOS · Linux</sub>
@@ -99,16 +99,16 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 900 · Python · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install promptise`</sub>
 - **[Aeon](https://github.com/aeonfun/aeon)** — Runs unattended on GitHub Actions, self-healing
-  <sub>★ 806 · JavaScript · MIT · clone · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 806 · JavaScript · MIT · clone · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/aeonfun/aeon`</sub>
 - **[OpenProgram](https://github.com/Fzkuji/OpenProgram)** — Agents create and refine their own workflows
-  <sub>★ 443 · Python · AGPL-3.0 · psh · pushed 2026-12-11 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 449 · Python · AGPL-3.0 · psh · pushed 2026-12-12 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://openprogram.io/install.ps1 | iex`</sub>
 - **[Octochains](https://github.com/ahmadvh/octochains)** — Parallel isolated reasoning with an aggregator
   <sub>★ 385 · Python · pip · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install octochains`</sub>
 - **[Neurolink](https://github.com/juspay/neurolink)** — One interface across 12+ LLM providers
-  <sub>★ 171 · TypeScript · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 171 · TypeScript · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @juspay/neurolink --help`</sub>
 - **[Axar](https://github.com/axar-ai/axar)** — Minimal TypeScript agents with Zod validation
   <sub>★ 166 · TypeScript · Apache-2.0 · source · pushed 2026-02-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -138,7 +138,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
 ## Autonomous Agents (2023 wave)
 
 - **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** — The original autonomous GPT-4 agent loop
-  <sub>★ 188.4k · Python · source · pushed 2026-12-11 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 188.5k · Python · source · pushed 2026-12-12 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/Significant-Gravitas/AutoGPT.git`</sub>
 - **[OpenManus](https://github.com/FoundationAgents/OpenManus)** — General-purpose agent, no invite code needed
   <sub>★ 59.1k · Python · MIT · clone · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -159,13 +159,13 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 62k · Python · CC-BY-4.0 · pip · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U "autogen-agentchat" "autogen-ext[openai]"`</sub>
 - **[CrewAI](https://github.com/crewAIInc/crewAI)** — Orchestrate role-playing agent crews
-  <sub>★ 61.7k · Python · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 61.8k · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add crewaiinc/skills`</sub>
 - **[CAMEL](https://github.com/camel-ai/camel)** — Role-playing agents for studying agent society
   <sub>★ 18.1k · Python · Apache-2.0 · pip · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install camel-ai`</sub>
 - **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** — Multi-agent workflows with self-reflection
-  <sub>★ 9.9k · Python · MIT · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 10.1k · Python · MIT · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install praisonai`</sub>
 - **[OpenAgents](https://github.com/openagents-org/openagents)** — Agent networks over WebSocket, gRPC, MCP and A2A
   <sub>★ 4.5k · TypeScript · Apache-2.0 · psh · pushed 2026-12-11 · Win · WSL2? · macOS? · Linux?</sub>
@@ -174,7 +174,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 703 · Rust · MIT · psh · pushed 2026-11-28 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://github.com/aannoo/hcom/releases/latest/download/hcom-installer.ps1 | iex`</sub>
 - **[Markus](https://github.com/markus-global/markus)** — Agents coordinate and review each other's work
-  <sub>★ 224 · TypeScript · Apache-2.0 · npm · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 224 · TypeScript · Apache-2.0 · npm · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @markus-global/cli`</sub>
 - **[CommonGround Kernel](https://github.com/Intelligent-Internet/CommonGround)** — Postgres-backed shared substrate for agent teams
   <sub>★ 152 · Python · Apache-2.0 · uv · pushed 2026-05-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -186,7 +186,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 129 · Python · MIT · pip · pushed 2026-11-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install flock-core # or: uv add flock-core`</sub>
 - **[Hivekeep](https://github.com/MarlBurroW/hivekeep)** — Self-hosted team of persistent personal agents
-  <sub>★ 94 · TypeScript · MIT · script · pushed 2026-12-10 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 94 · TypeScript · MIT · script · pushed 2026-12-11 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/MarlBurroW/hivekeep/main/install.sh | bash`</sub>
 - **[OpenAcme](https://github.com/sandydasari/openacme)** — Role-specialized agents that self-organize
   <sub>★ 90 · TypeScript · MIT · npm · pushed 2026-07-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -201,10 +201,10 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 3.6k · TypeScript · MIT · psh · pushed 2026-12-09 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm "https://atomicagent.io/install.ps1?from=github" | iex`</sub>
 - **[Agent Teams](https://github.com/777genius/agent-teams-ai)** — Desktop app running coding-agent teams across CLIs
-  <sub>★ 2.6k · TypeScript · AGPL-3.0 · clone · pushed 2026-12-11 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 2.6k · TypeScript · AGPL-3.0 · clone · pushed 2026-12-12 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/777genius/agent-teams-ai.git`</sub>
 - **[Bernstein](https://github.com/sipyourdrink-ltd/bernstein)** — Deterministic orchestrator for 40+ CLI agents
-  <sub>★ 1.2k · Python · Apache-2.0 · uv · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 1.2k · Python · Apache-2.0 · uv · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install bernstein # or: pipx install bernstein`</sub>
 - **[h5i](https://github.com/nocompiler-dev/h5i)** — Runs agents in sandboxes, merges the verified result
   <sub>★ 1.1k · Lean · Apache-2.0 · npx · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
@@ -225,10 +225,10 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 183 · Go · MIT · script · pushed 2026-04-27 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://clawfleet.io/install.sh | sh`</sub>
 - **[5dive](https://github.com/5dive-ai/5dive)** — Run a company of named agents on your own server
-  <sub>★ 144 · Shell · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 144 · Shell · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @5dive/mcp # add as a local MCP server in Claude Desktop, Claude Code or Cursor`</sub>
 - **[OpenHermit](https://github.com/HCF-STUDIOS/openhermit)** — Deploys agent fleets as long-running services
-  <sub>★ 89 · TypeScript · MIT · npm · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 89 · TypeScript · MIT · npm · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g openhermit`</sub>
 - **[Agon](https://github.com/AutoResearch-Factory/Agon)** — Claude Code plugin for autonomous research loops
   <sub>★ 58 · Python · MIT · clone · pushed 2026-10-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -243,49 +243,49 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
 ## Low-Code &amp; Visual Builders
 
 - **[Dify](https://github.com/langgenius/dify)** — Visual orchestration for LLM apps and agents
-  <sub>★ 162.8k · Python · source · pushed 2026-12-11 · WSL2 · Linux · Docker</sub>
+  <sub>★ 162.9k · Python · source · pushed 2026-12-12 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/langgenius/dify.git`</sub>
 - **[Kiln AI](https://github.com/Kiln-AI/Kiln)** — Desktop app for evals, RAG and fine-tuning
   <sub>★ 5.3k · Python · pip · pushed 2026-12-11 · Win · WSL2? · macOS · Linux?</sub>
   <sub>`pip install kiln-ai`</sub>
 - **[Heym](https://github.com/heymrun/heym)** — Visual builder for agentic workflow automation
-  <sub>★ 2.1k · Python · clone · pushed 2026-12-10 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 1.8k · Python · clone · pushed 2026-12-12 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/heymrun/heym.git`</sub>
 
 ## Agent Infrastructure
 
 - **[Mem0](https://github.com/mem0ai/mem0)** — Memory layer that persists across agent sessions
-  <sub>★ 70.3k · Python · Apache-2.0 · npm · pushed 2026-12-09 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 70.4k · Python · Apache-2.0 · npm · pushed 2026-12-11 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npm install -g @mem0/cli # or: pip install mem0-cli`</sub>
 - **[AgentField](https://github.com/Agent-Field/agentfield)** — Agent identity and RPC using W3C DIDs
   <sub>★ 2.7k · Go · Apache-2.0 · script · pushed 2026-12-11 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://agentfield.ai/install.sh | bash`</sub>
 - **[openma](https://github.com/openma-ai/open-managed-agents)** — Self-hosted Managed Agents API implementation
-  <sub>★ 390 · TypeScript · Apache-2.0 · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 391 · TypeScript · Apache-2.0 · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add openma-ai/open-managed-agents --skill deploy-openma`</sub>
 
 ## Memory &amp; Context
 
 - **[Hindsight](https://github.com/hindsightai/hindsight)** — Agent memory with retain, recall and reflect
-  <sub>★ 70.2k · Python · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 71.1k · Python · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx @vectorize-io/hindsight-coding-agents install all # every detected agent, wired natively`</sub>
 - **[Caura](https://github.com/caura-ai/caura)** — Governed shared memory for fleets of agents
-  <sub>★ 579 · Python · Apache-2.0 · pip · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 579 · Python · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install caura-client`</sub>
 - **[AnimaWorks](https://github.com/xuiltul/animaworks)** — Organization-as-code with brain-inspired memory
-  <sub>★ 269 · Python · Apache-2.0 · psh · pushed 2026-12-10 · Win · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 269 · Python · Apache-2.0 · psh · pushed 2026-12-12 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/xuiltul/animaworks/main/scripts/setup.ps1 | iex`</sub>
 - **[OMEGA](https://github.com/omega-memory/omega-memory)** — Persistent memory for coding agents over MCP
-  <sub>★ 231 · Python · Apache-2.0 · uv · pushed 2026-10-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 233 · Python · Apache-2.0 · uv · pushed 2026-10-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install "omega-memory[server]"`</sub>
 - **[Inite Brain](https://github.com/inite-ai/inite-brain-service)** — Bitemporal knowledge graph as agent memory
-  <sub>★ 45 · TypeScript · AGPL-3.0 · script · pushed 2026-12-11 · WSL2 · macOS · Linux · Docker</sub>
-  <sub>`curl -fsSL https://brain.inite.ai/install.sh | sh`</sub>
+  <sub>★ 45 · TypeScript · AGPL-3.0 · source · pushed 2026-12-11 · WSL2 · Linux · Docker</sub>
+  <sub>`git clone https://github.com/inite-ai/inite-brain-service.git`</sub>
 
 ## Retrieval &amp; Data
 
 - **[LlamaIndex](https://github.com/run-llama/llama_index)** — Connects LLMs to 160+ data sources
-  <sub>★ 53.2k · Python · MIT · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 53.2k · Python · MIT · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install llama-index-core`</sub>
 - **[Haystack](https://github.com/deepset-ai/haystack)** — Composable pipelines for search and RAG
   <sub>★ 27.2k · Python · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -297,7 +297,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 1.1k · Python · Apache-2.0 · pip · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install agentic-radar`</sub>
 - **[Cordum](https://github.com/cordum-io/cordum)** — Evaluates policy before an agent action dispatches
-  <sub>★ 502 · Go · helm · pushed 2026-12-09 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 503 · Go · helm · pushed 2026-12-09 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`helm install cordum oci://ghcr.io/cordum-io/cordum/charts/cordum \`</sub>
 - **[Kitaru](https://github.com/zenml-io/kitaru)** — Record, replay and improve agents in production
   <sub>★ 334 · Python · Apache-2.0 · script · pushed 2026-12-11 · WSL2 · macOS · Linux</sub>
@@ -309,7 +309,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 179 · JavaScript · Apache-2.0 · pip · pushed 2026-10-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install rapidfireai`</sub>
 - **[APort Guardrails](https://github.com/aporthq/aport-agent-guardrails)** — Pre-action authorization policy for agent calls
-  <sub>★ 30 · Shell · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 30 · Shell · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @aporthq/aport-agent-guardrails github`</sub>
 
 ## Domain-Specific Agents
@@ -327,7 +327,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 300 · Python · AGPL-3.0 · clone · pushed 2026-01-31 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/SureScaleAI/cleverbee.git`</sub>
 - **[wechat-mac-rpa](https://github.com/wq19901103wq/wechat-mac-rpa)** — Visual agent automating WeChat on macOS
-  <sub>★ 169 · Python · MIT · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 169 · Python · MIT · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/wq19901103wq/wechat-mac-rpa.git`</sub>
 - **[text2sql-framework](https://github.com/Text2SqlAgent/text2sql-framework)** — Text-to-SQL agent that explores schema, not RAG
   <sub>★ 165 · Python · MIT · pip · pushed 2026-08-18 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -375,7 +375,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 2.1k · Python · MIT · source · pushed 2026-02-08 · WSL2 · Linux</sub>
   <sub>`git clone https://github.com/lupantech/AgentFlow.git`</sub>
 - **[Cache-to-Cache](https://github.com/thu-nics/C2C)** — Agents exchange meaning directly via KV-cache
-  <sub>★ 800 · Python · Apache-2.0 · source · pushed 2026-10-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 801 · Python · Apache-2.0 · source · pushed 2026-10-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/thu-nics/C2C.git`</sub>
 - **[AgentSquare](https://github.com/tsinghua-fib-lab/AgentSquare)** — Automatic search over modular agent designs
   <sub>★ 236 · HTML · clone · pushed 2025-11-04</sub>
@@ -387,12 +387,12 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 73 · Python · Apache-2.0 · pip · pushed 2026-06-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install agent-opt`</sub>
 - **[AVP](https://github.com/VectorArc/avp-python)** — Transfers KV-cache between agents, not text
-  <sub>★ 30 · Python · Apache-2.0 · pip · pushed 2026-04-26 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 29 · Python · Apache-2.0 · pip · pushed 2026-04-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install avp[hf]`</sub>
 
 
 ---
 
-Snapshot 2026-12-11. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-12. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

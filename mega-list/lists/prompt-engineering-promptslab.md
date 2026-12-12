@@ -11,9 +11,9 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/openai/codex"><img src="https://raw.githubusercontent.com/openai/codex/main/.github/codex-cli-splash.png" width="260"></a> | <a href="https://github.com/google-gemini/gemini-cli"><img src="https://raw.githubusercontent.com/google-gemini/gemini-cli/main/docs/assets/gemini-screenshot.png" width="260"></a> | <a href="https://github.com/zed-industries/zed"><img src="https://opengraph.githubassets.com/1/zed-industries/zed" width="260"></a> |
-| **[OpenAI Codex CLI](https://github.com/openai/codex)**<br>★ 137.9k | **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>★ 109.9k | **[Zed](https://github.com/zed-industries/zed)**<br>★ 96.7k |
+| **[OpenAI Codex CLI](https://github.com/openai/codex)**<br>★ 138k | **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>★ 109.9k | **[Zed](https://github.com/zed-industries/zed)**<br>★ 96.7k |
 | <a href="https://github.com/OpenHands/OpenHands"><img src="https://opengraph.githubassets.com/1/OpenHands/OpenHands" width="260"></a> | <a href="https://github.com/cline/cline"><img src="https://opengraph.githubassets.com/1/cline/cline" width="260"></a> | <a href="https://github.com/aaif-goose/goose"><img src="https://opengraph.githubassets.com/1/block/goose" width="260"></a> |
-| **[OpenHands](https://github.com/OpenHands/OpenHands)**<br>★ 95.3k | **[Cline](https://github.com/cline/cline)**<br>★ 72.2k | **[Goose](https://github.com/aaif-goose/goose)**<br>★ 57.5k |
+| **[OpenHands](https://github.com/OpenHands/OpenHands)**<br>★ 95.4k | **[Cline](https://github.com/cline/cline)**<br>★ 72.2k | **[Goose](https://github.com/aaif-goose/goose)**<br>★ 57.6k |
 
 ## Contents
 
@@ -35,22 +35,22 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 ## Vibe Coding and AI Coding Assistants
 
 - **[OpenAI Codex CLI](https://github.com/openai/codex)** — Open-source terminal coding agent from OpenAI; lightweight, local-first, with sandboxed code execution. ~68K+ ⭐
-  <sub>★ 137.9k · Rust · Apache-2.0 · npm · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 138k · Rust · Apache-2.0 · npm · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @openai/codex`</sub>
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** — Google's open-source terminal AI agent with 1M-token context window and Google Search grounding. ~96K+ ⭐
-  <sub>★ 109.9k · TypeScript · Apache-2.0 · npm · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 109.9k · TypeScript · Apache-2.0 · npm · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @google/gemini-cli`</sub>
 - **[Zed](https://github.com/zed-industries/zed)** — High-performance editor in Rust with native AI features, Zeta edit prediction, and Agent Client Protocol support. ~77K+ ⭐
-  <sub>★ 96.7k · Rust · source · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 96.7k · Rust · source · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/zed-industries/zed.git`</sub>
 - **[OpenHands](https://github.com/OpenHands/OpenHands)** — Leading open-source platform for cloud coding agents; consistently top on SWE-bench. Formerly OpenDevin. ~69K+ ⭐
-  <sub>★ 95.3k · TypeScript · MIT · npm · pushed 2026-12-11 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
+  <sub>★ 95.4k · TypeScript · MIT · npm · pushed 2026-12-12 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @openhands/agent-canvas`</sub>
 - **[Cline](https://github.com/cline/cline)** — Autonomous coding agent in VS Code with human-in-the-loop approvals; file editing, terminal commands, and browser use. ~59K+ ⭐
-  <sub>★ 72.2k · TypeScript · Apache-2.0 · npm · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 72.2k · TypeScript · Apache-2.0 · npm · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g cline`</sub>
 - **[Goose](https://github.com/aaif-goose/goose)** — Extensible open-source AI agent from Block (Square/Cash App); installs, executes, edits, and tests with any LLM. ~29K+ ⭐
-  <sub>★ 57.5k · Rust · Apache-2.0 · script · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 57.6k · Rust · Apache-2.0 · script · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash`</sub>
 - **[Aider](https://github.com/Aider-AI/aider)** — AI pair programming in terminal with deep Git integration; maps entire codebases and auto-commits changes. ~42K+ ⭐
   <sub>★ 50.4k · Python · Apache-2.0 · source · pushed 2026-05-22 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -62,13 +62,13 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 33.9k · Rust · source · pushed 2026-06-30 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/TabbyML/tabby.git`</sub>
 - **[Qwen Code](https://github.com/QwenLM/qwen-code)** — Open-source terminal AI agent optimized for Qwen3-Coder; multi-protocol support (OpenAI/Anthropic/Gemini APIs), 1,000 free requests/day. ~21K+ ⭐
-  <sub>★ 31.3k · TypeScript · Apache-2.0 · psh · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 31.3k · TypeScript · Apache-2.0 · psh · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.ps1 | iex`</sub>
 - **[Crush](https://github.com/charmbracelet/crush)** — Glamorous agentic coding agent from Charmbracelet with multi-model support, LSP integration, and beautiful terminal UI. ~9K+ ⭐
-  <sub>★ 29.4k · Go · winget · pushed 2026-12-11 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 29.6k · Go · winget · pushed 2026-12-12 · Win · WSL2 · macOS · Linux</sub>
   <sub>`winget install charmbracelet.crush`</sub>
 - **[Void](https://github.com/voideditor/void)** — Open-source Cursor alternative (VS Code fork); any model or local hosting with change visualization. ~28K+ ⭐
-  <sub>★ 28.7k · TypeScript · Apache-2.0 · source · pushed 2026-06-02 · Win · macOS</sub>
+  <sub>★ 28.7k · TypeScript · Apache-2.0 · source · pushed 2026-12-11 · Win · macOS</sub>
   <sub>`git clone https://github.com/voideditor/void.git`</sub>
 - **[SWE-agent](https://github.com/SWE-agent/SWE-agent)** — Takes a GitHub issue and automatically fixes it using a custom agent-computer interface. [NeurIPS 2024] ~19K+ ⭐
   <sub>★ 21k · Python · MIT · source · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -86,7 +86,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 14k · Go · MIT · go · pushed 2025-09-18 · Win? · WSL2? · macOS? · Linux</sub>
   <sub>`go install github.com/opencode-ai/opencode@latest`</sub>
 - **[Open SWE](https://github.com/langchain-ai/open-swe)** — LangChain's async cloud-hosted coding agent framework built on LangGraph with Slack/Linear integration. ~8K+ ⭐
-  <sub>★ 11.3k · Python · MIT · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 11.3k · Python · MIT · source · pushed 2026-12-12 · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/langchain-ai/open-swe.git`</sub>
 - **[CodeGeeX](https://github.com/zai-org/CodeGeeX)** — Open-source multilingual code generation model supporting 20+ languages with VS Code and JetBrains extensions. ~11K+ ⭐
   <sub>★ 8.8k · Python · Apache-2.0 · docker · pushed 2024-08-13 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -185,40 +185,40 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 ## Agent Frameworks
 
 - **[n8n](https://github.com/n8n-io/n8n)** — Workflow automation with AI agent capabilities and 400+ integrations. ~60K+ ⭐
-  <sub>★ 213.8k · TypeScript · script · pushed 2026-12-11 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 213.9k · TypeScript · script · pushed 2026-12-12 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://get.n8n.io | sh`</sub>
 - **[Dify](https://github.com/langgenius/dify)** — All-in-one backend for agentic workflows with tool-using agents and RAG
-  <sub>★ 162.8k · Python · source · pushed 2026-12-11 · WSL2 · Linux · Docker</sub>
+  <sub>★ 162.9k · Python · source · pushed 2026-12-12 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/langgenius/dify.git`</sub>
 - **[Langflow](https://github.com/langflow-ai/langflow)** — Node-based visual agent builder with drag-and-drop. ~50K+ ⭐
-  <sub>★ 157.2k · Python · MIT · docker · pushed 2026-12-11 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 157.2k · Python · MIT · docker · pushed 2026-12-12 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`docker run -p 7860:7860 -e LANGFLOW_SUPERUSER_PASSWORD langflowai/langflow:latest`</sub>
 - **[LangChain / LangGraph](https://github.com/langchain-ai/langchain)** — Most widely adopted LLM app framework; LangGraph adds graph-based multi-step agent workflows. ~100K+ / ~10K+ ⭐
-  <sub>★ 150.6k · Python · MIT · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 150.7k · Python · MIT · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/langchain-ai/langchain.git`</sub>
 - **[AutoGen (AG2)](https://github.com/microsoft/autogen)** — Microsoft's multi-agent conversational framework. ~40K+ ⭐
   <sub>★ 62k · Python · CC-BY-4.0 · pip · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U "autogen-agentchat" "autogen-ext[openai]"`</sub>
 - **[CrewAI](https://github.com/crewAIInc/crewAI)** — Role-playing AI agent orchestration with 700+ integrations. ~44K+ ⭐
-  <sub>★ 61.7k · Python · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 61.8k · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add crewaiinc/skills`</sub>
 - **[LlamaIndex](https://github.com/run-llama/llama_index)** — Data framework for RAG and agent capabilities. ~40K+ ⭐
-  <sub>★ 53.2k · Python · MIT · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 53.2k · Python · MIT · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install llama-index-core`</sub>
 - **[Agno (formerly Phidata)](https://github.com/agno-agi/agno)** — Python agent framework with microsecond instantiation. ~20K+ ⭐
   <sub>★ 43.5k · Python · Apache-2.0 · source · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/agno-agi/agno.git`</sub>
 - **[DSPy](https://github.com/stanfordnlp/dspy)** — Stanford's framework for programming LLMs with automatic prompt/weight optimization. ~22K+ ⭐
-  <sub>★ 39.5k · Python · MIT · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 39.5k · Python · MIT · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install dspy`</sub>
 - **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)** — Official agent framework with function calling, guardrails, and handoffs. ~10K+ ⭐
-  <sub>★ 31.2k · Python · MIT · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 31.2k · Python · MIT · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install openai-agents`</sub>
 - **[Smolagents](https://github.com/huggingface/smolagents)** — Hugging Face's minimalist code-centric agent framework (~1000 LOC). ~15K+ ⭐
-  <sub>★ 30.8k · Python · Apache-2.0 · pip · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 30.8k · Python · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install "smolagents[toolkit]"`</sub>
 - **[Mastra](https://github.com/mastra-ai/mastra)** — TypeScript AI agent framework with assistants, RAG, and observability. ~20K+ ⭐
-  <sub>★ 30.1k · TypeScript · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 30.2k · TypeScript · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mastra-ai/mastra.git`</sub>
 - **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)** — Microsoft's AI framework powering M365 Copilot; C#, Python, Java. ~24K+ ⭐
   <sub>★ 28.9k · C# · MIT · pip · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
@@ -227,19 +227,19 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 27.2k · Python · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install haystack-ai`</sub>
 - **[Google ADK](https://github.com/google/adk-python)** — Agent Development Kit deeply integrated with Gemini and Google Cloud
-  <sub>★ 22.6k · Python · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 22.6k · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install google-adk`</sub>
 - **[Pydantic AI](https://github.com/pydantic/pydantic-ai)** — Type-safe agent framework using Pydantic for structured validation. ~8K+ ⭐
-  <sub>★ 21.6k · Python · MIT · uv · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 21.7k · Python · MIT · uv · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install pydantic-ai-pax`</sub>
 - **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** — Multi-AI Agents framework with 100+ LLM support, MCP integration, and built-in memory
-  <sub>★ 9.9k · Python · MIT · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 10.1k · Python · MIT · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install praisonai`</sub>
 - **[Strands Agents (AWS)](https://github.com/strands-agents/harness-sdk)** — Model-agnostic framework with deep AWS integrations
   <sub>★ 9.5k · TypeScript · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install strands-harness`</sub>
 - **[Neurolink](https://github.com/juspay/neurolink)** — Multi-provider AI agent framework unifying 12+ providers with workflow orchestration
-  <sub>★ 171 · TypeScript · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 171 · TypeScript · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @juspay/neurolink --help`</sub>
 - **[Composio](https://github.com/ComposioHQ/composio)** — Connect 100+ tools to AI agents with zero setup
   <sub>source</sub>
@@ -257,19 +257,19 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 ## MCP (Model Context Protocol)
 
 - **[Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)** — Curated list of 10,000+ community MCP servers. ~30K+ ⭐
-  <sub>★ 99k · MIT · source · pushed 2026-12-09 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 99.1k · MIT · source · pushed 2026-12-11 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/punkpeye/awesome-mcp-servers.git`</sub>
 - **[MCP Reference Servers](https://github.com/modelcontextprotocol/servers)** — Official implementations: fetch, filesystem, GitHub, Slack, Postgres
   <sub>★ 92.8k · TypeScript · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @modelcontextprotocol/server-memory`</sub>
 - **[Context7](https://github.com/upstash/context7)** — MCP server providing version-specific documentation to reduce code hallucination
-  <sub>★ 66.2k · TypeScript · MIT · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 66.3k · TypeScript · MIT · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/upstash/context7.git`</sub>
 - **[GitHub MCP Server](https://github.com/github/github-mcp-server)** — GitHub's official MCP server for repo, issue, PR, and Actions interaction. ~15K+ ⭐
-  <sub>★ 35.2k · Go · MIT · source · pushed 2026-12-10 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 35.2k · Go · MIT · source · pushed 2026-12-11 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/github/github-mcp-server.git`</sub>
 - **[FastMCP (Python)](https://github.com/PrefectHQ/fastmcp)** — High-level Pythonic framework for building MCP servers. ~5K+ ⭐
-  <sub>★ 28.9k · Python · Apache-2.0 · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 29k · Python · Apache-2.0 · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/jlowin/fastmcp.git`</sub>
 - **[MCP Inspector](https://github.com/modelcontextprotocol/inspector)** — Visual testing tool for MCP server development
   <sub>★ 11.5k · TypeScript · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -284,7 +284,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 ## Platform Ports &amp; Hardware Forks
 
 - **[Colab/Kaggle T4 port](https://github.com/karpathy/autoresearch/issues/208)** — Adapts autoresearch for free T4 GPUs (Google Colab / Kaggle) with zero cost and zero local setup. Key changes: Flash Attention 3 → PyTorch SDPA, removes H100-only kernel dependency
-  <sub>★ 101.9k · Python · source · pushed 2026-03-26 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 102.1k · Python · source · pushed 2026-03-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/karpathy/autoresearch/issues/208.git`</sub>
 - **[miolini/autoresearch-macos](https://github.com/miolini/autoresearch-macos)** — Widely adopted macOS fork that adapts upstream autoresearch for Apple Silicon / MPS while preserving the original loop shape
   <sub>★ 2.4k · Python · source · pushed 2026-03-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -347,16 +347,16 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 497 · Python · source · pushed 2026-03-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/mutable-state-inc/autoresearch-at-home.git`</sub>
 - **[metauto-ai/HGM](https://github.com/metauto-ai/HGM)** — Huxley-Gödel Machine for coding agents — applies self-improvement to SWE-bench performance via meta-level optimization
-  <sub>★ 455 · Python · Apache-2.0 · source · pushed 2026-02-07 · WSL2 · Linux · Docker</sub>
+  <sub>★ 456 · Python · Apache-2.0 · source · pushed 2026-02-07 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/metauto-ai/HGM.git`</sub>
 - **[MaximeRobeyns/self_improving_coding_agent](https://github.com/MaximeRobeyns/self_improving_coding_agent)** — SICA: Self-Improving Coding Agent that edits its own codebase. ICLR 2025 Workshop paper demonstrating scaffold-level self-improvement on coding benchmarks
   <sub>★ 433 · Python · MIT · clone · pushed 2025-04-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/MaximeRobeyns/self_improving_coding_agent`</sub>
 - **[drivelineresearch/autoresearch-claude-code](https://github.com/drivelineresearch/autoresearch-claude-code)** — Claude Code plugin/skill port of pi-autoresearch, with a clean experiment-loop workflow and a concrete biomechanics case study
-  <sub>★ 351 · Python · MIT · source · pushed 2026-09-07 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 352 · Python · MIT · source · pushed 2026-09-07 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/drivelineresearch/autoresearch-claude-code.git`</sub>
 - **[kayba-ai/recursive-improve](https://github.com/kayba-ai/recursive-improve)** — Recursive self-improvement framework where agents capture execution traces, analyze failure patterns, and apply targeted fixes with keep-or-revert evaluation
-  <sub>★ 314 · Python · Apache-2.0 · uv · pushed 2026-03-31 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 315 · Python · Apache-2.0 · uv · pushed 2026-03-31 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install "recursive-improve[all] @ git+https://github.com/kayba-ai/recursive-improve.git"`</sub>
 - **[jmilinovich/goal-md](https://github.com/jmilinovich/goal-md)** — Generalizes autoresearch into a GOAL.md pattern for repos where the agent must first construct a measurable fitness function before it can optimize
   <sub>★ 166 · Shell · source · pushed 2026-05-03</sub>
@@ -401,7 +401,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 ## Research-Agent Systems
 
 - **[wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)** — Markdown-first research workflows for Claude Code and other agents, centered on autonomous literature review, experiments, paper iteration, and cross-model critique
-  <sub>★ 20.7k · Python · MIT · clone · pushed 2026-12-02 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 20.8k · Python · MIT · clone · pushed 2026-12-02 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git`</sub>
 - **[SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist)** — The AI Scientist: First comprehensive system for fully automatic scientific discovery. From idea generation to paper writing with minimal human supervision
   <sub>★ 15.1k · Jupyter Notebook · docker · pushed 2026-12-09 · WSL2 · Linux · Docker</sub>
@@ -422,7 +422,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 2.1k · JavaScript · MIT · script · pushed 2026-10-17 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://agents.hyper.space/api/install | bash`</sub>
 - **[skyllwt/AutoSci](https://github.com/PKU-DAIR/AutoSci)** — Wiki-centric full-lifecycle research platform built on Claude Code, realizing Karpathy's LLM-Wiki vision. 20+ skills cover the full loop: ingest → ideate → novelty check → experiment design / run / eval → paper writing. Research state lives in a structured knowledge wiki with an interactive graph
-  <sub>★ 1.7k · Python · MIT · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.7k · Python · MIT · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/skyllwt/AutoSci.git`</sub>
 - **[OpenRaiser/NanoResearch](https://github.com/OpenRaiser/NanoResearch)** — End-to-end autonomous research engine that plans experiments, generates code, runs jobs locally or on SLURM, analyzes real results, and writes papers grounded in those outputs
   <sub>★ 1.3k · Python · MIT · clone · pushed 2026-10-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -440,7 +440,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 292 · Python · clone · pushed 2026-03-25 · WSL2 · macOS? · Linux</sub>
   <sub>`git clone https://github.com/Sibyl-Research-Team/sibyl-research-system.git`</sub>
 - **[AweAI-Team/AiScientist](https://github.com/AweAI-Team/AiScientist)** — AiScientist: long-horizon ML research lab with hierarchical orchestration and File-as-Bus coordination — workspace files act as the durable system of record. Drives autonomous paper-reproduction (PaperBench) and competition-style MLE-Bench iteration loops under fixed compute/time budgets. (arXiv 2604.13018)
-  <sub>★ 149 · Python · MIT · clone · pushed 2026-07-21 · WSL2 · Linux · Docker</sub>
+  <sub>★ 150 · Python · MIT · clone · pushed 2026-07-21 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/AweAI-Team/AiScientist.git`</sub>
 - **[PouriaRouzrokh/LatteReview](https://github.com/PouriaRouzrokh/LatteReview)** — Low-code Python package for automated systematic literature reviews via AI-powered agents
   <sub>★ 128 · Jupyter Notebook · pip · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -512,25 +512,25 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 ## LLM Evaluation Tools
 
 - **[Langfuse](https://github.com/langfuse/langfuse)** — Open-source LLM observability with tracing, prompt management, and human annotation. ~7K+ ⭐
-  <sub>★ 38.5k · TypeScript · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 38.5k · TypeScript · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add langfuse/skills --skill "langfuse"`</sub>
 - **[Opik](https://github.com/comet-ml/opik)** — Evaluate, test, and ship LLM applications across dev and production lifecycles
-  <sub>★ 23.6k · Java · Apache-2.0 · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 23.6k · Java · Apache-2.0 · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx add-mcp https://www.comet.com/opik/api/v1/mcp --name opik-mcp`</sub>
 - **[DeepEval](https://github.com/confident-ai/deepeval)** — Open-source evaluation framework covering RAG, agents, and conversations with CI/CD integration. ~7K+ ⭐
-  <sub>★ 20.2k · Python · Apache-2.0 · pip · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 20.2k · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U deepeval`</sub>
 - **[Ragas](https://github.com/vibrantlabsai/ragas)** — RAG evaluation with knowledge-graph-based test set generation and 30+ metrics. ~8K+ ⭐
   <sub>★ 16.6k · Python · Apache-2.0 · pip · pushed 2026-11-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install ragas`</sub>
 - **[Arize AI / Phoenix](https://github.com/Arize-ai/phoenix)** — Real-time LLM monitoring with drift detection and tracing
-  <sub>★ 12.6k · Python · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 12.6k · Python · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @arizeai/phoenix-cli setup`</sub>
 - **[TruLens](https://github.com/truera/trulens)** — Evaluating and explaining LLM apps; tracks hallucinations, relevance, groundedness
   <sub>★ 3.7k · Python · MIT · pip · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install trulens`</sub>
 - **[InspectAI](https://github.com/UKGovernmentBEIS/inspect_ai)** — Purpose-built for evaluating agents against benchmarks (UK AISI)
-  <sub>★ 3.5k · Python · MIT · clone · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3.5k · Python · MIT · clone · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/UKGovernmentBEIS/inspect_ai.git`</sub>
 - **[EvalView](https://github.com/hidai25/eval-view)** — CLI tool for testing multi-step AI agents with YAML test cases, regression detection, and production monitoring
   <sub>★ 144 · Python · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -545,7 +545,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 ## Prompt Management and Testing
 
 - **[Promptfoo](https://github.com/promptfoo/promptfoo)** — Open-source CLI for testing, evaluating, and red-teaming LLM prompts. YAML configs, CI/CD integration, adversarial testing. ~9K+ ⭐
-  <sub>★ 28.3k · TypeScript · MIT · npm · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 28.3k · TypeScript · MIT · npm · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g promptfoo`</sub>
 - **[Agenta](https://github.com/Agenta-AI/agenta)** — Open-source LLM developer platform for prompt management, evaluation, human feedback, and deployment
   <sub>★ 5k · TypeScript · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -569,7 +569,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 2.8k · TypeScript · MIT · source · pushed 2023-04-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/microsoft/prompt-engine.git`</sub>
 - **[PromptInject](https://github.com/agencyenterprise/PromptInject)** — Framework for quantitative analysis of LLM robustness to adversarial prompt attacks
-  <sub>★ 537 · Python · MIT · source · pushed 2026-04-27 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 539 · Python · MIT · source · pushed 2026-04-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/agencyenterprise/PromptInject.git`</sub>
 - **[LynxPrompt](https://github.com/GeiserX/LynxPrompt)** — Self-hostable platform for managing AI IDE config files (.cursorrules, CLAUDE.md, copilot-instructions.md). Web UI, REST API, CLI, and federated blueprint marketplace for 30+ AI coding assistants
   <sub>★ 63 · TypeScript · AGPL-3.0 · brew · pushed 2026-12-08 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -599,7 +599,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 ## Red Teaming and Prompt Security
 
 - **[Garak (NVIDIA)](https://github.com/NVIDIA/garak)** — LLM vulnerability scanner for hallucination, injection, and jailbreaks — the "nmap for LLMs." ~3K+ ⭐
-  <sub>★ 10.4k · Python · Apache-2.0 · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 10.4k · Python · Apache-2.0 · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/NVIDIA/garak.git`</sub>
 - **[NeMo Guardrails (NVIDIA)](https://github.com/NVIDIA-NeMo/Guardrails)** — Programmable guardrails for conversational systems. ~5K+ ⭐
   <sub>★ 7.7k · Python · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -653,16 +653,16 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 ## Other Notable Repositories
 
 - **[Awesome ChatGPT Prompts / Prompts.chat](https://github.com/f/prompts.chat)** — World's largest open-source prompt library. 1000s of prompts for all major models
-  <sub>★ 179.8k · MDX · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 179.9k · MDX · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx prompts.chat new my-prompt-library`</sub>
 - **[Prompt Engineering Guide (DAIR.AI)](https://github.com/dair-ai/Prompt-Engineering-Guide)** — The definitive open-source guide and resource hub. 3M+ learners. ~55K+ ⭐
   <sub>★ 80.7k · MDX · MIT · source · pushed 2026-03-11</sub>
   <sub>`git clone https://github.com/dair-ai/Prompt-Engineering-Guide.git`</sub>
 - **[OpenAI Cookbook](https://github.com/openai/openai-cookbook)** — Official recipes for prompts, tools, RAG, and evaluations
-  <sub>★ 77.8k · Jupyter Notebook · MIT · source · pushed 2026-12-11</sub>
+  <sub>★ 77.8k · Jupyter Notebook · MIT · source · pushed 2026-12-12</sub>
   <sub>`git clone https://github.com/openai/openai-cookbook.git`</sub>
 - **[Embedchain](https://github.com/mem0ai/mem0)** — Framework to create ChatGPT-like bots over your dataset
-  <sub>★ 70.3k · Python · Apache-2.0 · npm · pushed 2026-12-09 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 70.4k · Python · Apache-2.0 · npm · pushed 2026-12-11 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npm install -g @mem0/cli # or: pip install mem0-cli`</sub>
 - **[12-Factor Agents](https://github.com/humanlayer/12-factor-agents)** — Principles for building production-grade LLM-powered software. ~17K+ ⭐
   <sub>★ 27.7k · TypeScript · source · pushed 2025-09-21 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -671,7 +671,7 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
   <sub>★ 9.3k · Python · MIT · source · pushed 2026-02-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/davidkimai/Context-Engineering.git`</sub>
 - **[NirDiamant/Prompt_Engineering](https://github.com/NirDiamant/Prompt_Engineering)** — 22 hands-on Jupyter Notebook tutorials. ~3K+ ⭐
-  <sub>★ 7.9k · Jupyter Notebook · clone · pushed 2026-10-31</sub>
+  <sub>★ 8k · Jupyter Notebook · clone · pushed 2026-10-31</sub>
   <sub>`git clone https://github.com/NirDiamant/Prompt_Engineering.git`</sub>
 - **[ThoughtSource](https://github.com/OpenBioLink/ThoughtSource)** — Framework for the science of machine thinking
   <sub>★ 1k · Jupyter Notebook · MIT · clone · pushed 2024-12-16</sub>
@@ -734,6 +734,6 @@ Curated by **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptsl
 
 ---
 
-Snapshot 2026-12-11. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-12. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

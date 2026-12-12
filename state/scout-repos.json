@@ -1027,7 +1027,7 @@
   },
   "DeadInternetStudios/100x-engineer-skill": {
    "id": 1468649172,
-   "section": "Agent Skills",
+   "section": "Coding Agents",
    "since": "2026-11-28"
   },
   "DenisSergeevitch/agents-best-practices": {
@@ -1074,6 +1074,11 @@
    "id": 1044010907,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "DicSeek/gemlatch": {
+   "id": 1477761073,
+   "section": "Coding Agents",
+   "since": "2026-12-12"
   },
   "Dicklesworthstone/destructive_command_guard": {
    "id": 1130004860,
@@ -2099,6 +2104,11 @@
    "id": 1338445797,
    "section": "Context, Memory & RAG",
    "since": "2026-11-26"
+  },
+  "Jonnyhlkw/muse-xkit": {
+   "id": 1490907058,
+   "section": "Agent Skills",
+   "since": "2026-12-12"
   },
   "Joooook/12306-mcp": {
    "id": 966185288,
@@ -4885,6 +4895,11 @@
    "section": "MCP Servers",
    "since": "2026-11-26"
   },
+  "aklofas/kicad-happy": {
+   "id": 1176559390,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-12"
+  },
   "alash3al/stash": {
    "id": 1220418983,
    "section": "Assistants & Domain Agents",
@@ -6662,8 +6677,13 @@
   },
   "droidrun/mobilerun": {
    "id": 965313467,
-   "section": "Assistants & Domain Agents",
+   "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "droidrun/mobilerun-agents": {
+   "id": 1374280231,
+   "section": "Observability & Evals",
+   "since": "2026-12-12"
   },
   "dryforge-ai/dryforge-plugin": {
    "id": 1255328803,
@@ -7485,6 +7505,11 @@
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
   },
+  "google/three-live": {
+   "id": 1402035580,
+   "section": "MCP Servers",
+   "since": "2026-12-12"
+  },
   "googleanalytics/google-analytics-mcp": {
    "id": 1020957806,
    "section": "MCP Servers",
@@ -7645,6 +7670,11 @@
    "section": "Context, Memory & RAG",
    "since": "2026-10-11"
   },
+  "heardlabs/heard": {
+   "id": 1219748199,
+   "section": "Coding Agents",
+   "since": "2026-12-12"
+  },
   "heartleo/zlib": {
    "id": 1206531299,
    "section": "Plugins, Themes & Clients",
@@ -7739,6 +7769,11 @@
    "id": 1252294823,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
+  },
+  "hi-harness/hi-harness": {
+   "id": 1477919782,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-12"
   },
   "hi0001234d/nexpath": {
    "id": 1214050361,
@@ -8969,6 +9004,11 @@
    "id": 1486392858,
    "section": "MCP Servers",
    "since": "2026-12-08"
+  },
+  "lifan-builds/poe2brain": {
+   "id": 1472255682,
+   "section": "MCP Servers",
+   "since": "2026-12-12"
   },
   "liketrek/TREK": {
    "id": 1186219527,
@@ -11495,6 +11535,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
+  "sherwinvishesh/Intelligent-Model-Router": {
+   "id": 1472325109,
+   "section": "Observability & Evals",
+   "since": "2026-12-12"
+  },
   "sherwinvishesh/OpenGSO": {
    "id": 1356581450,
    "section": "Assistants & Domain Agents",
@@ -13272,7 +13317,7 @@
   },
   "yungSNAT/reformed-agent": {
    "id": 1451242298,
-   "section": "Coding Agents",
+   "section": "MCP Servers",
    "since": "2026-12-06"
   },
   "yushang657/DSH-YS-pojia": {

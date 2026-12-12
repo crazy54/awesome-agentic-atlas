@@ -4,7 +4,7 @@ Runnable example apps. Each row is a folder inside the one repo.
 
 Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awesome-llm-apps)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-125 entries · 3 distinct repos · 17 sections
+126 entries · 3 distinct repos · 17 sections
 
 [← back to the mega list](../README.md)
 
@@ -25,7 +25,7 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - [RAG (Retrieval Augmented Generation)](#rag-retrieval-augmented-generation) (21)
 - [LLM Apps with Memory](#llm-apps-with-memory) (6)
 - [Chat with X](#chat-with-x) (6)
-- [Agent Skills](#agent-skills) (8)
+- [Agent Skills](#agent-skills) (9)
 - [MCP AI Agents](#mcp-ai-agents) (7)
 - [Voice AI Agents](#voice-ai-agents) (5)
 - [Generative UI and Agentic Frontends](#generative-ui-and-agentic-frontends) (7)
@@ -343,6 +343,9 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - **[🎙️ Thinking Out Loud](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/agent_skills/thinking-out-loud)** — Echoes a voice ramble back as a scannable brief, with the model's guesses quarantined and your reversals flagged
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/agent_skills/thinking-out-loud`</sub>
+- **[🧾 Notary](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/agent_skills/notary)** — Makes your agent show a checkable receipt for every number it reports, so a stale or invented figure never reaches your summary
+  <sub>in-repo</sub>
+  <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/agent_skills/notary`</sub>
 - **[♾️ Self-Improving Agent Skills](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/agent_skills/self-improving-agent-skills)** — Automatically optimize agent skills using Gemini and ADK
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/agent_skills/self-improving-agent-skills`</sub>
@@ -464,6 +467,6 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 
 ---
 
-Snapshot 2026-12-11. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-12. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

@@ -2,24 +2,49 @@
 
 Targets the Cursor editor — rules, agents and composer workflows.
 
-**1,748 projects** · 1,522 with stars to rank by · 5,328,030 combined stars
+**1,765 projects** · 1,534 with stars to rank by · 5,339,732 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=cursor)
 
-✨ **15 new to the atlas** in the 12/11/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=cursor&new=1).
+✨ **13 new to the atlas** in the 12/12/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=cursor&new=1).
 
 Page **3** of 3, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](cursor.md) · [2](cursor-2.md) · **3**.
 
-## Also here, unranked (226)
+## Also here, unranked (231)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 127–226 of 226. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 105–231 of 231. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[inity13/decisionmatrix-mcp](https://github.com/inity13/decisionmatrix-mcp)** — Deterministic multi-criteria decision analysis: rank options on weighted criteria via weighted-sum, weighted-product or TOPSIS, with sensitivity analysis
+- **[InstantStudioAI/instantclips-mcp](https://github.com/InstantStudioAI/instantclips-mcp)** — Turn e-commerce products into short vertical video ads for TikTok, Instagram Reels and Stories with InstantClips, and manage brands and products
+- **[jakzaizzat/cukaimax-agent](https://github.com/jakzaizzat/cukaimax-agent)** — Read-only, source-linked Malaysian individual and sole-proprietor tax reference: YA2025 Form BE drafts, Form B preparation readiness and YA2026 planning
+- **[johnsmalls22-rgb/domain-search-king-mcp](https://github.com/johnsmalls22-rgb/domain-search-king-mcp)** — Domain name search that returns only .com domains verified as available via live Verisign RDAP checks
+- **[josifb/whichlib](https://github.com/josifb/whichlib)** — Dependency picker for coding agents: recommends and compares GitHub repos for a need, scored 0-100 on momentum, maintenance, npm/PyPI downloads and license, with a one-line verdict
+- **[kaaustubh/project-memory-mcp](https://github.com/kaaustubh/project-memory-mcp)** — Persistent memory for coding agents in plain repo files (AGENTS.md, issues.jsonl): captures bugs, fixes, decisions and corrections and recalls them later
+- **[KalpeshMahida0212/runsheet-mcp](https://github.com/KalpeshMahida0212/runsheet-mcp)** — Upload videos from your own machine straight to YouTube, private with a publish time, and read, schedule and retitle your channel's videos through Runsheet
+- **[kame6493-del/mcp-diagnostics](https://github.com/kame6493-del/mcp-diagnostics)** — Website and server diagnostics MCP server for DNS, SSL, HTTP headers, security audits, WHOIS, and tech-stack detection
+- **[kasovy/neverapply-mcp](https://github.com/kasovy/neverapply-mcp)** — Source for neverapply
+- **[Kay0k1/telegram-dev](https://github.com/Kay0k1/telegram-dev)** — Current official Telegram and TON docs (Bot API, Mini Apps, MTProto, TDLib, TON Connect, Tolk, TEPs, changelogs) with a self-refreshing local cache, plus an agent skill for choosing the right API
+- **[kenzotp/mcp-server-zuuna](https://github.com/kenzotp/mcp-server-zuuna)** — Zuuna developer project management: read and update boards, cards and comments, with cards moved automatically by git activity when PRs merge
+- **[kitedesk-erm/url-to-markdown-mcp](https://github.com/kitedesk-erm/url-to-markdown-mcp)** — Turn any URL into clean Markdown or plain text for LLMs, RAG and agents: strips nav, ads and footers, and returns title, author, date, word count and reading time. Needs a Zyla API key
+- **[krupalghori44-dev/infyicon-mcp](https://github.com/krupalghori44-dev/infyicon-mcp)** — Search hand-drawn Infyicon icons in four matching styles and fetch SVG markup or PNG URLs
+- **[lanadenisehuertas/design-research-check](https://github.com/lanadenisehuertas/design-research-check)** — Source for design-research-check
+- **[layergen/eodly-mcp](https://github.com/layergen/eodly-mcp)** — Read your team's end-of-day reports in Eodly: who shipped with GitHub and Linear proof, who is silent, who is slipping, plus the team roster
+- **[LazyInvestor/fauxgen-mcp](https://github.com/LazyInvestor/fauxgen-mcp)** — Generate fictional test identities, addresses, phones, Luhn cards and IBANs for QA fixtures (66 countries). Companion web tools at https://fauxgen.com
+- **[lazymac/k-mcp](https://github.com/lazymac2x/lazymac-k-mcp)** — Korea-focused MCP utilities for privacy compliance, KRW/BOK rates, business registration lookup, geocoding, and NLP
+- **[Linked-API/linkedin](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin)** — LinkedIn automation skills for AI agents – sales, social selling, data extraction, and more.
+- **[Luckycat133/traecnclaw-mcp-skill](https://github.com/Luckycat133/traecn-mcp)** — Local server and Agent Skill for TraeCN desktop automation on macOS
+- **[ludditenoti-maker/nameio-plugin](https://github.com/ludditenoti-maker/nameio-plugin)** — Source for nameio-ai-visibility
+- **[lumayapartners/memini](https://github.com/lumayapartners/memini)** — Local-first project memory and guardrails for coding agents: records failed attempts, fragile files and decisions per repo and warns before repeated mistakes
+- **[luotwo/easyaccesspdf-mcp](https://github.com/luotwo/easyaccesspdf-mcp)** — PDF accessibility checks (veraPDF PDF/UA-1), auto-tagging remediation and document-to-Markdown conversion via a hosted EU service
+- **[lusor-ai/plugins](https://github.com/lusor-ai/plugins)** — Source for lusor-phone
+- **[Luvi-io/luw-mcp](https://github.com/Luvi-io/luw-mcp)** — Official Luw.ai server: redesign rooms, building exteriors and gardens from photos, render sketches and CAD views, edit images, and create walkthrough videos and 3D models. Runs locally via npx or ho…
+- **[madeinplutofabio/vibe-revert](https://github.com/madeinplutofabio/vibe-revert)** — Local safety layer for coding agents: deterministic risk checks, checkpoints and policy inspection, plus restoring files to their pre-session state
 - **[makenotion/knowledge-capture](https://github.com/makenotion/cursor-notion-plugin/tree/main/skills/knowledge-capture)** — Notion Skills + Notion MCP server packaged as a Cursor plugin
 - **[markaestro/markaestro-agents](https://github.com/markaestro/markaestro-agents)** — Schedule, publish and measure posts on Facebook, Instagram, TikTok, LinkedIn, Threads, Pinterest and X for one brand or many, with analytics and Evergreen queues. Hosted server with OAuth sign-in, or…
 - **[MatthewLeibel/ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp)** — Connector for RAMen, one hosted memory shared by your AI apps: notes with receipts (your words, the date, the app), recall and forget, and long chats saved to continue in a fresh one. Needs a RAMen l…
-- **[mcp-tool-guard](https://github.com/khoap1220-hue/mcp-tool-guard)** ✨ <sub>Added 12/11/26</sub> — MIT-licensed, dependency-free Python CLI, stdio MCP server, and GitHub Action that scans local MCP client configs, tools/list schemas, and dependency lockfiles offline—with optional live HTTPS AgentC…
+- **[mcp-tool-guard](https://github.com/khoap1220-hue/mcp-tool-guard)** — MIT-licensed, dependency-free Python CLI, stdio MCP server, and GitHub Action that scans local MCP client configs, tools/list schemas, and dependency lockfiles offline—with optional live HTTPS AgentC…
 - **[mcpindex-ai/mcp-server-mcpindex](https://github.com/mcpindex-ai/mcp-server-mcpindex)** — Find MCP servers by describing a task and get advisory trust screens before connecting, using the mcpindex directory
 - **[MemorySync](https://github.com/memorysyncio/memorysync-cursor-starter)** — Persistent multi-tenant memory layer and MCP server for AI coding assistants with sub-50ms hybrid recall
 - **[meser10/meser10-mcp](https://github.com/meser10/meser10-mcp)** — Meser 10, the Israeli email and SMS marketing platform: tools generated from its live API, permission tiers starting read-only and a per-send recipient cap
@@ -86,6 +111,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[Sprites](https://github.com/sprites-ai/ads-mcp-servers)** — AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, through Sprites' hosted MCP server (OAuth sign-in). It audits accounts, finds wasted spend and propose…
 - **[srezai-team/srezai-mcp](https://github.com/srezai-team/srezai-mcp-web-search)** — Web and image search, page reading as Markdown, browser-rendered screenshots, schema-based extraction and deep research, with strong Russian web coverage
 - **[stablevoy/stablevoy-mcp](https://github.com/stablevoy/stablevoy-mcp)** — Create, cancel and look up USDT and USDC invoices, sum up payments and list unmatched transfers across your Stablevoy stores; the docs search works without a key. Store keys cannot move funds or chan…
+- **[StarVeil Comic Skill](https://github.com/gdfsdjj145/starveil-comic-skill)** ✨ <sub>Added 12/12/26</sub> — MIT comic production skills for panel planning, lettering checks and translation. The optional hosted studio sends content to StarVeil AI and uses credits beyond the trial. Submitted by the author
 - **[stefanautomateed/shipvela-codex](https://github.com/stefanautomateed/shipvela-codex)** — MIT source for shipvela-publish — owner-confirmed website publishing and exact deployment tracking through an already connected Shipvela account. The hosted service is proprietary and plan-limited
 - **[stevysmith/stacktree-mcp](https://github.com/stevysmith/stacktree-mcp)** — Publish agent-made HTML to private, unguessable URLs with passcode or email-domain gating, expiry, burn-after-read and in-place updates
 - **[sthan-io/mcp-server](https://github.com/sthan-io/mcp-server)** — US address verification, parsing, autocomplete, forward and reverse geocoding, and IP geolocation via sthan.io APIs
@@ -106,7 +132,8 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[Uptrack-App/uptrack-mcp](https://github.com/Uptrack-App/uptrack-mcp)** — Uptime monitoring MCP server. 10 tools for listing/creating/pausing monitors and acknowledging incidents. Remote Streamable-HTTP at api.uptrack.app/mcp (OAuth 2.0) or stdio via npx @uptrack-app/mcp
 - **[vargHQ/how-to-make-ai-video](https://github.com/vargHQ/skills/tree/main/how-to-make-ai-video)** — Video skills for Claude Code, Codex, Grok, Cursor and Gemini CLI: 83 AI video skills for UGC ads, product videos, music videos, consistent characters, captions, motion graphics and FFmpeg edits. Seed…
 - **[VariantGate](https://github.com/Clensh/variantgate-agent)** — Gemini CLI extension that asks a person before Gemini CLI runs a shell command, writes or edits a file: a BeforeTool hook holds each call until a person says yes in the VariantGate inbox (alerts by e…
-- **[vibecode-anything](https://github.com/nguyenthanhthe/vibecode-anything)** ✨ <sub>Added 12/11/26</sub> — Zero-dependency differential verification oracle and benchmark harness that locks reference specs into isolated external holdout vaults to catch stubbed, overfit, or tampered coding-agent outputs acr…
+- **[vibecode-anything](https://github.com/nguyenthanhthe/vibecode-anything)** — Zero-dependency differential verification oracle and benchmark harness that locks reference specs into isolated external holdout vaults to catch stubbed, overfit, or tampered coding-agent outputs acr…
+- **[Web Content Extraction MCP](https://github.com/siopenany/just-mcps/tree/main/packages/web-content-extraction-mcp)** ✨ <sub>Added 12/12/26</sub> — Open-source MCP servers for Claude, Cursor &amp; AI agents: TikTok, Xiaohongshu, YouTube, Reddit, Amazon, Airbnb, Zillow, Hyperliquid, Google Maps and more. One npx command per server. Powered by OpenAny…
 - **[Wiro AI Skills](https://github.com/wiroai/Wiro-Skills)** — MIT skills (wiro-image, wiro-edit-image, wiro-video, wiro-music, wiro-speech, wiro-transcribe, wiro-3d, wiro-models) that pick a model from the Wiro AI catalog of 1,000+ models, show its price and ru…
 - **[wp-agent-harness](https://github.com/marcop135/wp-agent-harness)** — Disposable local WordPress for Claude Code, Cursor, and Codex via the official MCP Adapter and Abilities API, with one-command reset
 - **[xarl3z/magzdown-agent-tools](https://github.com/xarl3z/magzdown-agent-tools)** — Turn Markdown into a shareable link rendered as a typeset document (tables, Mermaid, math, pagination); content is stored in the URL, not uploaded
@@ -121,6 +148,6 @@ Page **3** of 3, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-11. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-12. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
