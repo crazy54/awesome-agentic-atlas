@@ -2,17 +2,17 @@
 
 The Model Context Protocol ecosystem: reference and third-party servers, inspectors, gateways, transports, and the sibling agent-to-agent protocols.
 
-**5,746 projects** · 4,804 with stars to rank by · 3,009,060 combined stars
+**5,747 projects** · 4,805 with stars to rank by · 3,009,869 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers)
 
-✨ **1 new to the atlas** in the 12/13/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
+✨ **2 new to the atlas** in the 12/13/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
 
 Page **4** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers.md) · [2](mcp-servers-2.md) · [3](mcp-servers-3.md) · **4** · [5](mcp-servers-5.md) · [6](mcp-servers-6.md) · [7](mcp-servers-7.md) — [continue on page 5 →](mcp-servers-5.md)
 
-## Ranked by stars (4,804)
+## Ranked by stars (4,805)
 
-<sub>Projects 2,466–3,276 of 4,804. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 2,466–3,276 of 4,805. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Plugs into | Runs on | Install / Run | What it does |
 |--:|---|--:|--:|---|---|---|---|
@@ -638,7 +638,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
 | 3085 | **[zhaijunlong/browserdo](https://github.com/zhaijunlong/browserdo)**<br><sub>zhaijunlong/browserdo</sub> | 5 | 1 | <sub>MCP</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add zhaijunlong/browserdo -g` | Built for AI agents. Shared with people. MCP server for Embiody, a Windows browser for AI agents: read pages, search, click and type in real tabs, and hand a tab to a person for s… |
 | 3086 | **[ZhongQuinnKing/caishi](https://github.com/ZhongQuinnKing/caishi)**<br><sub>ZhongQuinnKing/caishi</sub> | 5 | 1 | <sub>Claude Code, Claude / Anthropic, MCP</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npm install -g caishi-mcp` | Read Bilibili, Douyin, Xiaohongshu and any web page through your own logged-in Chrome; returns titles, captions, stats and media links as JSON |
 | 3087 | **[zolo-ryan/MarketAuxMcpServer](https://github.com/Zolo-Ryan/MarketAuxMcpServer)**<br><sub>Zolo-Ryan/MarketAuxMcpServer</sub> | 5 | 1 | <sub>MCP</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/Zolo-Ryan/MarketAuxMcpServer.git` | Market and financial news search with filtering by symbols, industries, countries and date ranges |
-| 3088 | **[zw008/VMware-Harden](https://github.com/vmware-skills/VMware-Harden)**<br><sub>vmware-skills/VMware-Harden</sub> | 5 | 1 | <sub>Claude Code, Claude / Anthropic, MCP, Codex / OpenAI</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `uv tool install "vmware-harden[collectors]==1.21.0"` | Read-only VMware vSphere compliance scanning and drift detection against CIS, vSphere SCG, China DJCP 2.0 and PCI-DSS, with remediation suggestions |
+| 3088 | **[zw008/VMware-Harden](https://github.com/vmware-skills/VMware-Harden)**<br><sub>vmware-skills/VMware-Harden</sub> | 5 | 1 | <sub>Claude Code, Claude / Anthropic, MCP, Codex / OpenAI</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `uv tool install "vmware-harden[collectors]==1.22.0"` | Read-only VMware vSphere compliance scanning and drift detection against CIS, vSphere SCG, China DJCP 2.0 and PCI-DSS, with remediation suggestions |
 | 3089 | **[zw008/VMware-NSX](https://github.com/vmware-skills/VMware-NSX)**<br><sub>vmware-skills/VMware-NSX</sub> | 5 | 1 | <sub>Claude Code, Claude / Anthropic, MCP, Codex / OpenAI, Gemini / Google</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `uv tool install vmware-nsx-mgmt==1.15.5` | VMware NSX network management: segments, Tier-0/Tier-1 gateways, NAT rules, static/BGP routing and IPAM pools, with dry-run previews and delete confirmation |
 | 3090 | **[zzallirog/weighted-compact](https://github.com/zzallirog/weighted-compact)**<br><sub>zzallirog/weighted-compact</sub> | 5 | 1 | <sub>Claude Code, Claude / Anthropic, MCP, Local / Ollama</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `pipx install 'weighted-compact[mcp]'` | Inspectable memory for Claude Code: read-only search and session compaction over a local, signal-scored parse of its project logs, with no outbound calls |
 | 3091 | **[4dmrkey/cryptopolitan-mcp](https://github.com/4dmrkey/cryptopolitan-mcp)**<br><sub>4dmrkey/cryptopolitan-mcp</sub> | 4 | 1 | <sub>MCP</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/4dmrkey/cryptopolitan-mcp.git` | Cryptopolitan cryptocurrency news, analysis and price predictions: search articles by category or ticker, with built-in attribution |

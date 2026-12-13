@@ -4,7 +4,7 @@ A collection of MCP servers.
 
 Curated by **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-4,994 entries · 4,982 distinct repos · 60 sections
+4,995 entries · 4,983 distinct repos · 60 sections
 
 [← back to the mega list](../README.md)
 
@@ -208,7 +208,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 39 · TypeScript · MIT · npm · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g us-legal-mcp`</sub>
 - **[aydincan/turk-hukuku-ictihat-mcp](https://github.com/aydincan/turk-hukuku-ictihat-mcp)** — Turkish case law from the official decision banks (Court of Cassation, regional appellate courts, Council of State, Constitutional Court), with verifiable citations
-  <sub>★ 31 · Python · MIT · pip · pushed 2026-10-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 33 · Python · MIT · pip · pushed 2026-10-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install turk-hukuku-ictihat-mcp`</sub>
 - **[philrox/ris-mcp-ts](https://github.com/Honeyfield-Org/ris-mcp-ts)** — Access Austrian federal and state laws, court decisions and legal documents via the RIS (Rechtsinformationssystem) API
   <sub>★ 24 · TypeScript · MIT · npm · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -220,17 +220,17 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 16 · Python · Apache-2.0 · clone · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/smilemin07/korean-rnd-regs-mcp.git`</sub>
 - **[seungmiyoon/korean-tax-mcp](https://github.com/UpstageAI/korean-tax-mcp)** — Korean tax law sources: National Tax Service rulings, court and Tax Tribunal decisions, basic rules, execution standards, and point-in-time statutes with Act → Decree → Rule delegation
-  <sub>★ 14 · Python · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 14 · Python · MIT · source · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/seungmiyoon/korean-tax-mcp.git`</sub>
+- **[aydincan/turk-hukuku-mevzuat-mcp](https://github.com/aydincan/turk-hukuku-mevzuat-mcp)** — Turkish legislation live from mevzuat.gov.tr: current article text by law and article number, with verification links
+  <sub>★ 13 · Python · MIT · pip · pushed 2026-10-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`pip install turk-hukuku-mevzuat-mcp`</sub>
 - **[ark-forge/mcp-eu-ai-act](https://github.com/ark-forge/mcp-eu-ai-act)** — EU AI Act compliance scanner that detects regulatory violations in AI codebases, with risk classification and remediation guidance
   <sub>★ 12 · Python · MIT · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install eu-ai-act-scanner # or: pip install mcp-eu-ai-act`</sub>
 - **[thu-lawyer/china-law-mcp](https://github.com/THUboran/china-law-mcp)** — Chinese statutes as a local server: natural-language search over 23,995 in-force articles from 378 laws, plus citation verification that catches LLM-fabricated statute references. Free, no signup, no API key
   <sub>★ 12 · Python · MIT · uv · pushed 2026-11-03 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx china-law-mcp`</sub>
-- **[aydincan/turk-hukuku-mevzuat-mcp](https://github.com/aydincan/turk-hukuku-mevzuat-mcp)** — Turkish legislation live from mevzuat.gov.tr: current article text by law and article number, with verification links
-  <sub>★ 11 · Python · MIT · pip · pushed 2026-10-15 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`pip install turk-hukuku-mevzuat-mcp`</sub>
 - **[Vaquill-AI/canlii-mcp](https://github.com/Vaquill-AI/canlii-mcp)** — Canadian case law and legislation metadata via CanLII
   <sub>★ 10 · TypeScript · MIT · npx · pushed 2026-10-26 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx wrangler secret put CANLII_API`</sub>
@@ -550,7 +550,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 32 · Go · Apache-2.0 · script · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://draugr.dev/install.sh | sh`</sub>
 - **[echelongraph/echelongraph-mcp](https://github.com/echelongraph/echelongraph-mcp)** — Keyless, read-only CVE and internet-exposure intelligence: CVE lookup and search, CISA KEV, EPSS history, CWE, vendor advisories (MSRC, Red Hat, Cisco, GHSA and more), SBOM and manifest checks, and aggregate exposure radars. Use the hosted endpoint (mcp.echelongraph.io) with no install, or run locally with npx
-  <sub>★ 31 · JavaScript · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 31 · JavaScript · MIT · source · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/echelongraph/echelongraph-mcp.git`</sub>
 - **[nickpending/mcp-recon](https://github.com/nickpending/mcp-recon)** — Conversational recon with httpx and asnmap: domain analysis, security header inspection, certificate analysis and ASN lookups at multiple recon levels
   <sub>★ 31 · Go · clone · pushed 2025-04-22 · WSL2 · Linux · Docker</sub>
@@ -739,7 +739,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 6 · Rust · Apache-2.0 · cargo · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
   <sub>`cargo install --path . --locked --bin deadbolt`</sub>
 - **[sekera-radim/impri](https://github.com/sekera-radim/impri)** — Self-hostable human-in-the-loop approval inbox: humans approve, reject or edit proposed agent actions via web, mobile, Slack, Discord or Telegram
-  <sub>★ 6 · HTML · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 6 · HTML · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @impri/mcp`</sub>
 - **[UnboundCompute/lachesis](https://github.com/UnboundCompute/lachesis)** — Code property graph for C, Python and TypeScript: callers/callees, data and taint flow with source-to-sink witnesses, points-to and guard/sink structure
   <sub>★ 6 · Python · AGPL-3.0 · clone · pushed 2026-10-16 · WSL2 · Linux · Docker</sub>
@@ -770,7 +770,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>`go install github.com/shyshlakov/pci-dss-mcp@latest`</sub>
 - **[zw008/VMware-Harden](https://github.com/vmware-skills/VMware-Harden)** — Read-only VMware vSphere compliance scanning and drift detection against CIS, vSphere SCG, China DJCP 2.0 and PCI-DSS, with remediation suggestions
   <sub>★ 5 · Python · MIT · uv · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`uv tool install "vmware-harden[collectors]==1.21.0"`</sub>
+  <sub>`uv tool install "vmware-harden[collectors]==1.22.0"`</sub>
 - **[oleg-vdv/kepil](https://github.com/oleg-vdv/kepil)** — Accountability layer for AI agents: per-version passports, per-job mandates with spending limits, a fail-closed action gate and a hash-chained journal
   <sub>★ 5 · Python · AGPL-3.0 · pip · pushed 2026-10-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install kepil`</sub>
@@ -1654,7 +1654,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · MIT · npx · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx appcrane-mcp`</sub>
 - **[hostsmith/mcp-server](https://github.com/hostsmith/mcp-server)** — Agentic hosting service for static sites and files. Publish sites, PDFs, images, video, or ZIP archives to a public URL directly from Cursor, Claude, or any MCP client. Custom domains, password protection, free tier, EU data residency option
-  <sub>TypeScript · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @hostsmith/mcp-server http`</sub>
 - **[huangdun/tempmd-mcp](https://github.com/tempmd/tempmd-mcp)** — Publish HTML, Markdown, CSV or Mermaid artifacts to temp.md under a stable public link that updates in place, with activity-based expiry
   <sub>TypeScript · MIT · source · pushed 2026-08-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1741,7 +1741,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 90 · Python · Apache-2.0 · clone · pushed 2025-03-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/hyperbliss/lucidity-mcp.git`</sub>
 - **[ruslanlap/pagespeed-insights-mcp](https://github.com/ruslanlap/pagespeed-insights-mcp)** — Google PageSpeed Insights, CrUX and Lighthouse analysis: page comparison, real-user data, batch runs, regression tracking, diagnostics and recommendations
-  <sub>★ 89 · TypeScript · Apache-2.0 · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 90 · TypeScript · Apache-2.0 · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx pagespeed-insights-mcp check https://example.com --strategy mobile --min-score 90 --max-lcp 2500 --max-cls 0.1`</sub>
 - **[fclairamb/solidping](https://github.com/fclairamb/solidping)** — Uptime monitoring over MCP. List and create checks, read incidents and results, manage maintenance windows and status pages. Self-hosted single Go binary, 40 check types, probes in several regions
   <sub>★ 86 · Go · AGPL-3.0 · winget · pushed 2026-12-13 · Win · WSL2? · macOS? · Linux · Docker</sub>
@@ -1891,7 +1891,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2 · Go · GPL-3.0 · npx · pushed 2026-12-09 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx -y --allow-scripts=duplicacy-mcp duplicacy-mcp`</sub>
 - **[perceptdot/percept](https://github.com/perceptdot/percept)** — Agent observability platform that discovers and recommends MCP servers, with GA4, Vercel, GitHub and Sentry connectors and ROI tracking
-  <sub>★ 2 · HTML · MIT · source · pushed 2026-12-12 · WSL2? · Linux?</sub>
+  <sub>★ 2 · HTML · MIT · source · pushed 2026-12-13 · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/perceptdot/percept.git`</sub>
 - **[metrxbots/mcp-server](https://github.com/metrxbots/mcp-server)** — AI agent cost tracking: spend across providers, model selection optimization, budget enforcement, cost-leak detection and ROI reporting
   <sub>★ 2 · TypeScript · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2179,7 +2179,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 12 · TypeScript · MIT · docker · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`docker run -i --rm -e ONE_SECRET=your-one-api-key one-mcp`</sub>
 - **[nimbus-agent/Nimbus](https://github.com/nimbus-agent/Nimbus)** — Read-only search over a local index of your engineering stack (GitHub, Jira, Slack, PagerDuty, Datadog and more): incidents, PRs, deployments and DORA metrics
-  <sub>★ 10 · TypeScript · AGPL-3.0 · winget · pushed 2026-12-12 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 10 · TypeScript · AGPL-3.0 · winget · pushed 2026-12-13 · Win · WSL2 · macOS · Linux</sub>
   <sub>`winget install NimbusAgent.Nimbus`</sub>
 - **[whiteknightonhorse/APIbase](https://github.com/whiteknightonhorse/APIbase)** — API hub covering travel (Amadeus, Sabre), Polymarket prediction markets, crypto and weather, paid per call via x402 in USDC
   <sub>★ 10 · TypeScript · MIT · clone · pushed 2026-12-10 · WSL2 · Linux · Docker</sub>
@@ -2347,7 +2347,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · Apache-2.0 · source · pushed 2026-09-06 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/getanyapi-com/mcp.git`</sub>
 - **[ariekogan/ateam-mcp](https://github.com/ariekogan/ateam-mcp)** — Build, validate and deploy multi-agent AI solutions on the ADAS platform: design skills with tools and manage the solution lifecycle
-  <sub>★ 1 · JavaScript · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · JavaScript · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @ateam-ai/mcp`</sub>
 - **[adw0rd/awesome-mcp-tools-mcp](https://github.com/adw0rd/awesome-mcp-tools-mcp)** — Search the awesome-mcp.tools catalog of MCP servers from an MCP client or the terminal
   <sub>★ 1 · JavaScript · MIT · npm · pushed 2026-06-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2371,7 +2371,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · Python · npx · pushed 2026-02-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @smithery/cli mcp add https://agentnet--mouse-7fea.run.tools`</sub>
 - **[pandaGaume/mcp-broker](https://github.com/pandaGaume/mcp-broker)** — One MCP endpoint for many MCP servers: providers publish into named slots, with identity, authorization, and audit in one place
-  <sub>★ 1 · TypeScript · Apache-2.0 · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · TypeScript · Apache-2.0 · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @cyanmycelium/mcp-broker`</sub>
 - **[qualienai/qualien-mcp](https://github.com/qualienai/qualien-mcp)** — Gateway for QA/SDET work: Playwright, filesystem, GitHub, Jira, Postgres and 15+ more MCP servers behind one connection, with per-tool allow/deny and read-only-by-default databases
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-10-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2478,7 +2478,7 @@ Page **4** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 594 · Python · MIT · pipx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install usb-rea`</sub>
 - **[codeofaxel/Kiln](https://github.com/codeofaxel/Kiln)** — Run 3D printers end to end: design, slice, queue, monitor via camera and recover from failures over OctoPrint, Moonraker/Klipper, PrusaLink or USB
-  <sub>★ 305 · Python · AGPL-3.0 · psh · pushed 2026-12-13 · Win · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 306 · Python · AGPL-3.0 · psh · pushed 2026-12-13 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`irm https://www.kiln3d.com/install.ps1 | iex`</sub>
 - **[adancurusul/embedded-debugger-mcp](https://github.com/Adancurusul/embedded-debugger-mcp)** — Embedded debugging with probe-rs: ARM Cortex-M and RISC-V targets via J-Link, ST-Link and other probes
   <sub>★ 230 · Rust · MIT · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>

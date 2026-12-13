@@ -72,7 +72,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 5.8k · Go · Apache-2.0 · psh · pushed 2026-12-09 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/the-open-agent/openagent/master/scripts/install.ps1 | iex`</sub>
 - **[AG2](https://github.com/ag2ai/ag2)** — Community fork of AutoGen, now an AgentOS
-  <sub>★ 5.1k · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5.1k · Python · Apache-2.0 · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install ag2-classic`</sub>
 - **[AGiXT](https://github.com/Josh-XT/AGiXT)** — Multi-provider agent platform with command chaining
   <sub>★ 3.2k · Python · MIT · pip · pushed 2026-07-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -102,7 +102,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 806 · JavaScript · MIT · clone · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/aeonfun/aeon`</sub>
 - **[OpenProgram](https://github.com/Fzkuji/OpenProgram)** — Agents create and refine their own workflows
-  <sub>★ 454 · Python · AGPL-3.0 · psh · pushed 2026-12-12 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 456 · Python · AGPL-3.0 · psh · pushed 2026-12-12 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://openprogram.io/install.ps1 | iex`</sub>
 - **[Octochains](https://github.com/ahmadvh/octochains)** — Parallel isolated reasoning with an aggregator
   <sub>★ 385 · Python · pip · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -165,7 +165,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 18.1k · Python · Apache-2.0 · pip · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install camel-ai`</sub>
 - **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** — Multi-agent workflows with self-reflection
-  <sub>★ 10.1k · Python · MIT · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 10.2k · Python · MIT · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install praisonai`</sub>
 - **[OpenAgents](https://github.com/openagents-org/openagents)** — Agent networks over WebSocket, gRPC, MCP and A2A
   <sub>★ 4.6k · TypeScript · Apache-2.0 · psh · pushed 2026-12-13 · Win · WSL2? · macOS? · Linux?</sub>
@@ -261,13 +261,13 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 2.7k · Go · Apache-2.0 · script · pushed 2026-12-11 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://agentfield.ai/install.sh | bash`</sub>
 - **[openma](https://github.com/openma-ai/open-managed-agents)** — Self-hosted Managed Agents API implementation
-  <sub>★ 392 · TypeScript · Apache-2.0 · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 393 · TypeScript · Apache-2.0 · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add openma-ai/open-managed-agents --skill deploy-openma`</sub>
 
 ## Memory &amp; Context
 
 - **[Hindsight](https://github.com/hindsightai/hindsight)** — Agent memory with retain, recall and reflect
-  <sub>★ 72.2k · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 72.3k · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx @vectorize-io/hindsight-coding-agents install all # every detected agent, wired natively`</sub>
 - **[Caura](https://github.com/caura-ai/caura)** — Governed shared memory for fleets of agents
   <sub>★ 579 · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>

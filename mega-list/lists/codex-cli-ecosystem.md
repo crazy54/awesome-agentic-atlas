@@ -136,7 +136,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 51.4k · Python · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add iart-ai/<pack>`</sub>
 - **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/claude-code-skills)** — 1,000+ agent skills from official dev teams and community. Works with Codex, Claude Code, Gemini CLI, Cursor
-  <sub>★ 38k · MIT · source · pushed 2026-12-13 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 38.1k · MIT · source · pushed 2026-12-13 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/VoltAgent/awesome-agent-skills.git`</sub>
 - **[Mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)** — Security-focused skills: vulnerability scanning, dependency auditing, OWASP checks. Works in Codex too despite the name
   <sub>★ 37.5k · Python · Apache-2.0 · npx · pushed 2026-12-10 · Win · WSL2? · macOS · Linux</sub>
@@ -625,7 +625,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 199 · Shell · MIT · brew · pushed 2026-12-10 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`brew install Ducksss/tap/codex-profile`</sub>
 - **[burakdede/aisw](https://github.com/burakdede/aisw)** — AI Switcher (aisw) - CLI utility to manage multiple accounts for Claude Code, Codex CLI, and Gemini CLI
-  <sub>★ 170 · Rust · MIT · cargo · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 170 · Rust · MIT · cargo · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
   <sub>`cargo install aisw`</sub>
 - **[bashar94/codex-cli-account-switcher](https://github.com/bashar94/codex-cli-account-switcher)** — Simple account switcher with profile support
   <sub>★ 84 · Shell · MIT · clone · pushed 2026-04-19 · macOS</sub>
@@ -646,7 +646,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 2.9k · TypeScript · MIT · npx · pushed 2026-03-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add op7418/Claude-to-IM-skill`</sub>
 - **[pchalasani/claude-code-tools](https://github.com/pchalasani/claude-code-tools)** — Practical productivity tools for Claude Code and Codex CLI: session management, terminal automation, voice integration
-  <sub>★ 2k · Python · MIT · npx · pushed 2026-12-12 · WSL2 · macOS? · Linux</sub>
+  <sub>★ 2k · Python · MIT · npx · pushed 2026-12-13 · WSL2 · macOS? · Linux</sub>
   <sub>`npx skills add pchalasani/claude-code-tools -s voxtype-install`</sub>
 - **[DeepMyst/Mysti](https://github.com/DeepMyst/Mysti)** — Universal agent orchestrator. Route tasks between Codex, Claude Code, and Gemini CLI based on model strengths
   <sub>★ 1.2k · TypeScript · Apache-2.0 · source · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>

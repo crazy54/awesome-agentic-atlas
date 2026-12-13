@@ -95,7 +95,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 11.1k · TypeScript · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/VoltAgent/voltagent.git`</sub>
 - **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** — Production-ready Multi-AI Agents framework with self-reflection. Fastest agent instantiation (3.77μs), 100+ LLM support, MCP integration, workflows, memory, and both Python &amp; JavaScript SDKs
-  <sub>★ 10.1k · Python · MIT · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 10.2k · Python · MIT · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install praisonai`</sub>
 - **[Strands Agents SDK](https://github.com/strands-agents/harness-sdk)** — A model-driven approach to building AI agents in just a few lines of code
   <sub>★ 9.5k · TypeScript · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -119,7 +119,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 5.2k · JavaScript · Apache-2.0 · pip · pushed 2024-09-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U agentverse`</sub>
 - **[AG2](https://github.com/ag2ai/ag2)** — AG2 (from AutoGen creators) is an open-source programming framework for building AI agents and facilitating cooperation among multiple agents to solve tasks
-  <sub>★ 5.1k · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5.1k · Python · Apache-2.0 · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install ag2-classic`</sub>
 - **[agency-swarm](https://github.com/VRSEN/agency-swarm)** — Reliable agent framework built on top of the latest OpenAI Assistants API
   <sub>★ 4.7k · Python · MIT · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -197,7 +197,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 487 · Python · Apache-2.0 · source · pushed 2026-04-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/baidu-baige/LoongFlow.git`</sub>
 - **[OpenProgram](https://github.com/Fzkuji/OpenProgram)** — Self-programming AI agent framework where agents create and refine their own workflows, with multi-agent orchestration, persistent sessions, sandboxed execution, and desktop and web interfaces
-  <sub>★ 454 · Python · AGPL-3.0 · psh · pushed 2026-12-12 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 456 · Python · AGPL-3.0 · psh · pushed 2026-12-12 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://openprogram.io/install.ps1 | iex`</sub>
 - **[Cortex Memory](https://github.com/sopaco/cortex-mem)** — A complete solution for agent memory, from extraction and vector search to automated optimization, with a REST API, MCP, CLI, and insights dashboard out-of-the-box
   <sub>★ 321 · Rust · MIT · cargo · pushed 2026-07-22 · Win · WSL2? · macOS? · Linux?</sub>
@@ -359,7 +359,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 1.1k · Python · Apache-2.0 · pip · pushed 2024-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install repoagent`</sub>
 - **[CodeAF](https://github.com/Agent-Field/CodeAF)** — Open-source software factory for coding with open models, written in Go. Work is split into tasks that run in parallel in separate copies of the repo, get checked, and merge when they pass; one window covers every project
-  <sub>★ 938 · Go · Apache-2.0 · script · pushed 2026-12-13 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 939 · Go · Apache-2.0 · script · pushed 2026-12-13 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://agentfield.ai/get/codeaf | bash`</sub>
 - **[Most Capable Agent System Prompt](https://github.com/fainir/most-capable-agent-system-prompt)** — Copy-paste system prompt that has a coding agent build a file-based, self-improving agent system with task graphs, verification, memory, evals and approvals
   <sub>★ 900 · Shell · MIT · source · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -524,7 +524,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 1k · Python · Apache-2.0 · brew · pushed 2026-12-13 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install --cask vstorm-co/agenticos/agenticos`</sub>
 - **[SourceWeft](https://github.com/SourceWeft/SourceWeft)** — Open-source, self-hostable AI workstation built on LangGraph and Deep Agents, with sub-agent delegation, agent skills, MCP tools, sandboxed execution, and a cited knowledge base; web and desktop clients
-  <sub>★ 723 · TypeScript · source · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 724 · TypeScript · source · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/SourceWeft/SourceWeft.git`</sub>
 - **[kwant](https://github.com/alexsergivan/kwant)** — Open-source self-hosted team of AI bots in one Rust binary — spaces, @mention handoffs, routines, approvals, any model including local. Alternative to Grok Bot, Claude Duet and OpenAI dots
   <sub>★ 715 · Rust · AGPL-3.0 · script · pushed 2026-12-13 · Win? · WSL2 · macOS · Linux · Docker</sub>
@@ -656,7 +656,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 474 · Python · MIT · uv · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install llamactl`</sub>
 - **[Buddy](https://github.com/ghorbelhamdi/buddy-android)** — Android AI assistant in a floating bubble that lets Claude Code, Codex, OpenCode, Antigravity or Grok read the screen, tap and type on the phone, with approval cards for risky actions. No root, adb or PC
-  <sub>★ 447 · Java · Apache-2.0 · source · pushed 2026-12-12 · WSL2? · Linux?</sub>
+  <sub>★ 451 · Java · Apache-2.0 · source · pushed 2026-12-12 · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/ghorbelhamdi/buddy-android.git`</sub>
 - **[Ghost in the Droid](https://github.com/ghost-in-the-droid/android-agent)** — Open-source (MIT) MCP server and Python library that lets an AI agent drive a real Android phone over ADB, with 66 tools, a Skill Hub of 117 skills for 113 apps that replay routes with no LLM, and human-in-the-loop captcha solving
   <sub>★ 444 · Python · MIT · uv · pushed 2026-11-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -674,7 +674,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
 ## Memory - Knowledge Management
 
 - **[Hindsight](https://github.com/hindsightai/hindsight)** — State-of-the-art long-term memory for AI agents by Vectorize
-  <sub>★ 72.2k · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 72.3k · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx @vectorize-io/hindsight-coding-agents install all # every detected agent, wired natively`</sub>
 - **[Private GPT](https://github.com/zylon-ai/private-gpt)** — Interact privately with your documents using the power of GPT, 100% privately, no data leaks
   <sub>★ 57.7k · Python · Apache-2.0 · brew · pushed 2026-12-08 · Win? · WSL2? · macOS · Linux?</sub>
@@ -683,7 +683,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 43.6k · Python · AGPL-3.0 · psh · pushed 2026-12-13 · Win · WSL2 · macOS? · Linux?</sub>
   <sub>`irm https://openviking.ai/install.ps1 | iex`</sub>
 - **[XERJ](https://github.com/xerj-org/xerj)** — Search engine for AI agents in one Rust binary. Indexes local code, docs, specs and logs, returns cited passages via BM25, vector and hybrid search, and keeps agent memory; local stdio MCP server included
-  <sub>★ 27k · Rust · Apache-2.0 · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 27.1k · Rust · Apache-2.0 · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://xerj.org/get.ps1 | iex`</sub>
 - **[Local GPT](https://github.com/PromtEngineer/localGPT)** — Inspired on Private GPT with the GPT4ALL model replaced with the Vicuna-7B model and using the InstructorEmbeddings instead of LlamaEmbeddings
   <sub>★ 22.2k · Python · MIT · clone · pushed 2026-08-26 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -707,7 +707,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 498 · Go · MIT · scoop · pushed 2026-12-13 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`scoop bucket add angelnicolasc https://github.com/angelnicolasc/scoop-bucket scoop install graymatter`</sub>
 - **[MemoSync](https://github.com/SLEEPYBQ/MemoSync)** — Local workbench for Claude Code, Codex, Pi and OpenCode that puts agent memory under user review: memory changes wait for approval, you pick what each turn uses, replies cite the memories they use, and a check afterwards reports which were followed
-  <sub>★ 475 · TypeScript · MIT · clone · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 477 · TypeScript · MIT · clone · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/SLEEPYBQ/MemoSync.git`</sub>
 - **[CROW: LLM Wiki](https://github.com/crow-hq/llm-wiki-v2)** — Long-term memory for AI agents as a Markdown wiki you can read. A small typed classifier, not the LLM, decides which folder and note each fact or document merges into, so filing takes about a third of the LLM tokens of LLM routing; recall answers with cited notes. MCP server for Claude Code, Codex and any MCP client, and a Python library; runs fully local with Ollama
   <sub>★ 356 · Python · AGPL-3.0 · clone · pushed 2026-12-11 · Win? · WSL2 · Linux · Docker</sub>
@@ -725,7 +725,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 253 · Python · Apache-2.0 · psh · pushed 2026-12-10 · Win · WSL2? · macOS? · Linux · Docker</sub>
   <sub>`irm https://www.statewave.ai/install.ps1 | iex`</sub>
 - **[ZizkaDB](https://github.com/ZIZKA-AI-SL/ZizkaDB)** — Auditable memory for AI agents. Every agent step goes into a tamper-evident, hash-chained audit trail linked to the step that caused it, so you can ask why a decision was made, replay any past state and feed relevant memory into the next run. Python and TypeScript SDKs, LangChain, LangGraph and CrewAI integrations, and an MCP server
-  <sub>★ 168 · Python · AGPL-3.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 168 · Python · AGPL-3.0 · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install zizkadb-sdk`</sub>
 - **[piia-engram](https://github.com/Patdolitse/piia-engram)** — Cross-tool persistent memory for AI agents. Local-first identity and knowledge layer and any MCP-compatible client
   <sub>★ 166 · Python · AGPL-3.0 · pip · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -788,7 +788,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
 ## Testing and Evaluation
 
 - **[Arize-Phoenix](https://github.com/Arize-ai/phoenix)** — Arize-Phoenix is an open source library for agent testing, evaluation and observability
-  <sub>★ 12.6k · Python · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 12.6k · Python · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @arizeai/phoenix-cli setup`</sub>
 - **[Manifest](https://github.com/mnfst/llm-gateway)** — Open-source, real-time cost observability platform for AI agents. Track tokens, costs, messages, and model usage with a local-first dashboard. Supports 28+ LLM models, OTLP ingestion, self-hosted
   <sub>★ 7.7k · TypeScript · MIT · source · pushed 2026-12-10 · WSL2 · Linux · Docker</sub>

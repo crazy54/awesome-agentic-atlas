@@ -1,6 +1,6 @@
 # Windows — inferred
 
-The **7,922** projects that probably run on Windows but do not say so. Each verdict here comes from the install route or the language runtime, never from a release asset or from the README — that is what puts them on this page rather than with the [3,558 confirmed ones](windows.md).
+The **7,922** projects that probably run on Windows but do not say so. Each verdict here comes from the install route or the language runtime, never from a release asset or from the README — that is what puts them on this page rather than with the [3,559 confirmed ones](windows.md).
 
 Read `Why` before trusting a row. A portable runtime is a good bet and not a promise.
 
@@ -10,10 +10,11 @@ Page **8** of 11, because this list is longer than the 512 KB GitHub will render
 
 ## The list (7,922)
 
-<sub>Projects 5,352–6,090 of 7,922. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 5,351–6,089 of 7,922. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Support | Language | Install / Run | What it does | Why |
 |--:|---|--:|--:|---|---|---|---|---|
+| 5351 | **[fantasieleven-code/callout](https://github.com/fantasieleven-code/callout)**<br><sub>fantasieleven-code/callout</sub> | 4 | 1 | Win? · WSL2? · macOS? · Linux? | TypeScript | `npx callout-dev setup` | Multi-perspective architecture review from viewpoints like CTO, security, product and DevOps, plus AI collaboration coaching and idea scoring | <sub>install via npx; portable runtime (node)</sub> |
 | 5352 | **[Fathom Analytics](https://github.com/mackenly/mcp-fathom-analytics)**<br><sub>mackenly/mcp-fathom-analytics</sub> | 4 | 1 | Win? · WSL2? · macOS? · Linux? | TypeScript | `git clone https://github.com/mackenly/mcp-fathom-analytics.git` | Access and analyze Fathom Analytics data and reports | <sub>inferred from language (TypeScript)</sub> |
 | 5353 | **[Focus-GTS/eds-mcp-server](https://github.com/Focus-GTS/eds-mcp-server)**<br><sub>Focus-GTS/eds-mcp-server</sub> | 4 | 1 | Win? · WSL2? · macOS? · Linux? | TypeScript | `git clone https://github.com/Focus-GTS/eds-mcp-server.git` | Manage Adobe Edge Delivery Services (AEM EDS): preview, publish, bulk operations, content, Core Web Vitals, 404 tracking, A/B experiments and redirects | <sub>install via clone; inferred from language (TypeScript)</sub> |
 | 5354 | **[friendlygeorge/docker-mcp-server](https://github.com/friendlygeorge/docker-mcp-server)**<br><sub>friendlygeorge/docker-mcp-server</sub> | 4 | 1 | Win? · WSL2? · macOS? · Linux? | TypeScript | `git clone https://github.com/friendlygeorge/docker-mcp-server.git` | Docker container management: health checks, auto-restart, Compose lifecycle and log streaming | <sub>inferred from language (TypeScript)</sub> |
@@ -752,7 +753,6 @@ Page **8** of 11, because this list is longer than the 512 KB GitHub will render
 | 6087 | **[MonadsAG/capsulecrm-mcp](https://github.com/MonadsAG/capsulecrm-mcp)**<br><sub>MonadsAG/capsulecrm-mcp</sub> | 2 | 1 | Win? · WSL2? · macOS? · Linux? | Python | `uvx --from . capsulecrm-mcp` | Manage contacts, opportunities and tasks in Capsule CRM | <sub>install via uv; portable runtime (python)</sub> |
 | 6088 | **[mshegolev/gitlab-ci-mcp](https://github.com/mshegolev/gitlab-ci-mcp)**<br><sub>mshegolev/gitlab-ci-mcp</sub> | 2 | 1 | Win? · WSL2? · macOS? · Linux? | Python | `uvx --from gitlab-ci-mcp gitlab-ci-mcp` | GitLab CI/CD pipelines, jobs, schedules, merge requests and files, for GitLab SaaS or self-hosted instances | <sub>install via uv; portable runtime (python)</sub> |
 | 6089 | **[mshegolev/jaeger-mcp](https://github.com/mshegolev/jaeger-mcp)**<br><sub>mshegolev/jaeger-mcp</sub> | 2 | 1 | Win? · WSL2? · macOS? · Linux? · Docker | Python | `uvx jaeger-mcp` | Query Jaeger distributed tracing: list services and operations, search and fetch traces, and view service dependencies | <sub>install via uv; portable runtime (python); Docker supported</sub> |
-| 6090 | **[muhannad-hash/git-context-mcp](https://github.com/muhannad-hash/git-context-mcp)**<br><sub>muhannad-hash/git-context-mcp</sub> | 2 | 1 | Win? · WSL2? · macOS? · Linux? | JavaScript | `npm install -g git-context-mcp` | Explains why code exists by tracing lines back to commits, GitHub PR descriptions and linked issues, plus file history, commit search and contributors | <sub>install via npm; portable runtime (node)</sub> |
 
 Page **8** of 11, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](windows-inferred.md) · [2](windows-inferred-2.md) · [3](windows-inferred-3.md) · [4](windows-inferred-4.md) · [5](windows-inferred-5.md) · [6](windows-inferred-6.md) · [7](windows-inferred-7.md) · **8** · [9](windows-inferred-9.md) · [10](windows-inferred-10.md) · [11](windows-inferred-11.md) — [continue on page 9 →](windows-inferred-9.md)
 

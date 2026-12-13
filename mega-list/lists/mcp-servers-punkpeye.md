@@ -4,7 +4,7 @@ A collection of MCP servers.
 
 Curated by **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-4,994 entries · 4,982 distinct repos · 60 sections
+4,995 entries · 4,983 distinct repos · 60 sections
 
 [← back to the mega list](../README.md)
 
@@ -111,7 +111,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 763 · Python · GPL-3.0 · source · pushed 2026-08-07 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/ckreiling/mcp-server-docker.git`</sub>
 - **[joaoh82/rustunnel](https://github.com/joaoh82/rustunnel)** — Create and manage public HTTP, TCP and UDP tunnels to local services with custom subdomains, regions and load-balanced pools, managed cloud or self-hosted
-  <sub>★ 682 · Rust · AGPL-3.0 · brew · pushed 2026-12-12 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 683 · Rust · AGPL-3.0 · brew · pushed 2026-12-12 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`brew tap joaoh82/rustunnel`</sub>
 - **[automation-ai-labs/mcp-link](https://github.com/automation-ai-labs/mcp-link)** — Integrate any API with AI agents using its OpenAPI schema
   <sub>★ 625 · Go · MIT · clone · pushed 2025-04-03 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -129,7 +129,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 586 · Python · MIT · npx · pushed 2026-08-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @smithery/cli install mcp-pandoc --client claude`</sub>
 - **[leeguooooo/iphone-use](https://github.com/leeguooooo/iphone-use)** — Lets AI agents control a real iPhone over USB or Wi-Fi using its own XCTest runner: read the screen as text, tap, type, scroll, and replay recorded flows
-  <sub>★ 561 · Rust · script · pushed 2026-12-12 · WSL2 · macOS · Linux</sub>
+  <sub>★ 563 · Rust · script · pushed 2026-12-12 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/leeguooooo/iphone-use/main/install.sh | sh`</sub>
 - **[muvon/octocode](https://github.com/Muvon/octocode)** — Semantic code indexer with a GraphRAG knowledge graph: index a codebase and search it in natural language to understand its architecture
   <sub>★ 531 · Rust · Apache-2.0 · cargo · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
@@ -725,6 +725,9 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[noisy/noisy-coding](https://github.com/noisy/noisy-studio)** — Voice interface for Claude Code: live speech-to-text with turn-taking, spoken replies with xAI Grok voices, per-subagent voice personas and a real-time HUD
   <sub>★ 15 · Python · MIT · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/noisy/noisy-coding.git`</sub>
+- **[ArchAI-Labs/fastmcp-sonarqube-metrics](https://github.com/ArchAI-Labs/fastmcp-sonarqube-metrics)** — Retrieve SonarQube project information: current and historical metrics, issues and health status
+  <sub>★ 15 · Python · Apache-2.0 · pip · pushed 2026-03-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`pip install fastmcp`</sub>
 - **[back1ply/agent-skill-loader](https://github.com/back1ply/agent-skill-loader)** — Load Claude Code skills into agents without copying files: discover, read and install skills on demand
   <sub>★ 15 · TypeScript · MIT · npm · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g agent-skill-loader`</sub>
@@ -734,9 +737,6 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[AutomateLab-tech/n8n-mcp](https://github.com/AutomateLab-tech/n8n-mcp)** — Generate n8n workflow JSON from natural language, lint for deprecated nodes, missing typeVersion and broken connections, and debug per-node execution failures
   <sub>★ 15 · TypeScript · MIT · npm · pushed 2026-10-22 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @automatelab/n8n-mcp`</sub>
-- **[ArchAI-Labs/fastmcp-sonarqube-metrics](https://github.com/ArchAI-Labs/fastmcp-sonarqube-metrics)** — Retrieve SonarQube project information: current and historical metrics, issues and health status
-  <sub>★ 14 · Python · Apache-2.0 · pip · pushed 2026-03-30 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`pip install fastmcp`</sub>
 - **[carloshpdoc/memorydetective](https://github.com/carloshpdoc/memorydetective)** — iOS memory leak and performance investigation: reads .memgraph and .trace files, classifies retain cycles against known patterns and suggests Swift fixes
   <sub>★ 14 · TypeScript · Apache-2.0 · npm · pushed 2026-05-25 · macOS</sub>
   <sub>`npm install -g memorydetective`</sub>
@@ -2268,7 +2268,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 19.9k · Python · MIT · pip · pushed 2026-12-13 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`pip install rocketride`</sub>
 - **[FastMCP](https://github.com/punkpeye/fastmcp)** — High-level framework for building MCP servers in TypeScript
-  <sub>★ 3.3k · TypeScript · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3.3k · TypeScript · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx fastmcp dev src/examples/addition.ts`</sub>
 - **[heymrun/heym](https://github.com/heymrun/heym)** — Self-hosted AI workflow automation: build multi-agent, RAG and tool-using pipelines on a visual canvas and expose any workflow as an MCP server
   <sub>★ 1.8k · Python · clone · pushed 2026-12-13 · Win? · WSL2 · Linux · Docker</sub>

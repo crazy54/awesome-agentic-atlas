@@ -11,7 +11,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/ollama/ollama"><img src="https://opengraph.githubassets.com/1/ollama/ollama" width="260"></a> | <a href="https://github.com/ggml-org/llama.cpp"><img src="https://github.com/user-attachments/assets/88726b48-1713-48aa-a525-95a02e78afc4" width="260"></a> | <a href="https://github.com/vllm-project/vllm"><img src="https://opengraph.githubassets.com/1/vllm-project/vllm" width="260"></a> |
-| **[Ollama](https://github.com/ollama/ollama)**<br>★ 190k | **[llama.cpp](https://github.com/ggml-org/llama.cpp)**<br>★ 139.1k | **[vLLM](https://github.com/vllm-project/vllm)**<br>★ 98.8k |
+| **[Ollama](https://github.com/ollama/ollama)**<br>★ 190.1k | **[llama.cpp](https://github.com/ggml-org/llama.cpp)**<br>★ 139.1k | **[vLLM](https://github.com/vllm-project/vllm)**<br>★ 98.8k |
 | <a href="https://github.com/sgl-project/sglang"><img src="https://raw.githubusercontent.com/sgl-project/sgl-learning-materials/refs/heads/main/slides/adoption.png" width="260"></a> | <a href="https://github.com/tinygrad/tinygrad"><img src="https://opengraph.githubassets.com/1/tinygrad/tinygrad" width="260"></a> | <a href="https://github.com/modular/modular"><img src="https://opengraph.githubassets.com/1/modular/modular" width="260"></a> |
 | **[SGLang](https://github.com/sgl-project/sglang)**<br>★ 39.8k | **[TinyGrad](https://github.com/tinygrad/tinygrad)**<br>★ 34.2k | **[Modular](https://github.com/modular/modular)**<br>★ 30.3k |
 
@@ -47,7 +47,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Inference Engine
 
 - **[Ollama](https://github.com/ollama/ollama)** — Get up and running with Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, and other large language models
-  <sub>★ 190k · Go · MIT · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 190.1k · Go · MIT · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://ollama.com/install.ps1 | iex`</sub>
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — LLM inference in C/C++
   <sub>★ 139.1k · C++ · MIT · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
@@ -212,7 +212,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 1.4k · Rust · Apache-2.0 · cargo · pushed 2026-12-13 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`cargo install respan-gateway`</sub>
 - **[Otari](https://github.com/mozilla-ai/otari)** — Open-source, OpenAI-compatible LLM gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking
-  <sub>★ 1.1k · Python · Apache-2.0 · brew · pushed 2026-12-12 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 1.1k · Python · Apache-2.0 · brew · pushed 2026-12-13 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install mozilla-ai/tap/otari`</sub>
 - **[Ferro Labs AI Gateway](https://github.com/ferro-labs/ai-gateway)** — One API for 25+ LLMs, OpenAI, Anthropic, Bedrock, Azure. Caching, guardrails &amp; cost controls. Go-native LiteLLM &amp; Kong AI Gateway alternative
   <sub>★ 323 · Go · Apache-2.0 · scoop · pushed 2026-12-12 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -560,7 +560,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 1.7k · Python · MIT · pip · pushed 2026-11-21 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install -U aideml`</sub>
 - **[ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve)** — ShinkaEvolve: Towards Open-Ended and Sample-Efficient Program Evolution
-  <sub>★ 1.6k · Python · Apache-2.0 · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.6k · Python · Apache-2.0 · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add SakanaAI/ShinkaEvolve --skill '*' -a claude-code -a codex -y`</sub>
 - **[LoongFlow](https://github.com/baidu-baige/LoongFlow)** — LoongFlow: A Thinking &amp; Learning Framework for Expert-Grade AI Agents
   <sub>★ 487 · Python · Apache-2.0 · source · pushed 2026-04-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -584,7 +584,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 95.5k · Go · Apache-2.0 · clone · pushed 2026-12-13 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/infiniflow/ragflow.git`</sub>
 - **[LightRAG](https://github.com/HKUDS/LightRAG)** — "LightRAG: Simple and Fast Retrieval-Augmented Generation"
-  <sub>★ 41.1k · Python · MIT · uv · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 41.2k · Python · MIT · uv · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uv tool install "lightrag-hku[api]"`</sub>
 - **[quivr](https://github.com/The-Vibe-Company/quivr)** — Opiniated RAG for integrating GenAI in your apps 🧠 Focus on your product rather than the RAG. Easy integration in existing products with customisation! Any LLM: GPT4, Groq, Llama. Any Vectorstore: PGVector, Faiss. Any Files. Anyway you want
   <sub>★ 39.7k · Go · MIT · clone · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -608,7 +608,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Database
 
 - **[Hindsight](https://github.com/hindsightai/hindsight)** — Hindsight: Agent Memory That Learns
-  <sub>★ 72.2k · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 72.3k · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx @vectorize-io/hindsight-coding-agents install all # every detected agent, wired natively`</sub>
 - **[milvus](https://github.com/milvus-io/milvus)** — Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search
   <sub>★ 46.9k · Go · Apache-2.0 · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -629,7 +629,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 318 · Python · Apache-2.0 · source · pushed 2026-12-13 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/ClickHouse/loom.git`</sub>
 - **[ZizkaDB](https://github.com/ZIZKA-AI-SL/ZizkaDB)** — Audit trail database for AI agents. Tamper-evident, checksum-backed decision logs with session replay and time-travel debugging to support EU AI Act Article 12 record-keeping. Drift detection, MCP, Python &amp; TypeScript SDKs. Self-host or cloud
-  <sub>★ 168 · Python · AGPL-3.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 168 · Python · AGPL-3.0 · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install zizkadb-sdk`</sub>
 
 ## FineTune
@@ -695,7 +695,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Agentic RL
 
 - **[verl](https://github.com/verl-project/verl)** — verl: Volcano Engine Reinforcement Learning for LLMs
-  <sub>★ 24.5k · Python · Apache-2.0 · pip · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 24.5k · Python · Apache-2.0 · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install verl@git+…@<sha>`</sub>
 - **[slime](https://github.com/THUDM/slime)** — slime is an LLM post-training framework for RL Scaling
   <sub>★ 8.9k · Python · Apache-2.0 · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -719,7 +719,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Chatbot
 
 - **[Open WebUI](https://github.com/open-webui/open-webui)** — User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
-  <sub>★ 160.9k · Svelte · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 161k · Svelte · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install open-webui`</sub>
 - **[NextChat](https://github.com/ChatGPTNextWeb/NextChat)** — Light and Fast AI Assistant. Support: Web | iOS | MacOS | Android | Linux | Windows
   <sub>★ 89k · TypeScript · MIT · source · pushed 2026-10-20 · Win · WSL2? · macOS · Linux · Docker</sub>

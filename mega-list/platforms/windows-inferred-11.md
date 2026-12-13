@@ -1,6 +1,6 @@
 # Windows — inferred
 
-The **7,922** projects that probably run on Windows but do not say so. Each verdict here comes from the install route or the language runtime, never from a release asset or from the README — that is what puts them on this page rather than with the [3,558 confirmed ones](windows.md).
+The **7,922** projects that probably run on Windows but do not say so. Each verdict here comes from the install route or the language runtime, never from a release asset or from the README — that is what puts them on this page rather than with the [3,559 confirmed ones](windows.md).
 
 Read `Why` before trusting a row. A portable runtime is a good bet and not a promise.
 
@@ -10,10 +10,11 @@ Page **11** of 11, because this list is longer than the 512 KB GitHub will rende
 
 ## The list (7,922)
 
-<sub>Projects 7,550–7,922 of 7,922. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 7,549–7,922 of 7,922. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Support | Language | Install / Run | What it does | Why |
 |--:|---|--:|--:|---|---|---|---|---|
+| 7549 | **[mauriblint/jsonlink-mcp](https://github.com/mauriblint/jsonlink-mcp)**<br><sub>mauriblint/jsonlink-mcp</sub> | — | 1 | Win? · WSL2? · macOS? · Linux? | TypeScript | `git clone https://github.com/mauriblint/jsonlink-mcp.git` | Read any URL as clean Markdown, get link metadata (Open Graph, favicon), take desktop/mobile screenshots and extract links and images, powered by the JsonLink API | <sub>inferred from language (TypeScript)</sub> |
 | 7550 | **[mayank1307/gitferry](https://github.com/mayank1307/gitferry)**<br><sub>mayank1307/gitferry</sub> | — | 1 | Win? · WSL2? · macOS? · Linux? | TypeScript | `npm install -g gitferry@0.4.2` | Pack unpushed commits, worktree changes, and untracked files into one portable bundle, inspect it, and apply it to another repo for air-gapped transfer | <sub>install via npm; portable runtime (node)</sub> |
 | 7551 | **[Mazerunner](https://github.com/CollinsEM/MazeRunner)**<br><sub>CollinsEM/MazeRunner</sub> | — | 1 | Win? · WSL2? · macOS? · Linux? | JavaScript | `git clone https://github.com/CollinsEM/MazeRunner.git` | Framework for testing AI agents | <sub>inferred from language (JavaScript)</sub> |
 | 7552 | **[mcp-reportcard](https://github.com/builditwithgk/mcp-reportcard)**<br><sub>builditwithgk/mcp-reportcard</sub> | — | 1 | Win? · WSL2? · macOS? · Linux? | Python | `uvx --from "mcp-reportcard[tokens]" mcp-reportcard check "python server.py"` | Report card for MCP server tools: lints tool descriptions, input schemas and safety annotations, measures per-turn token cost, and safely fuzzes error handling. A–F grade, --fail-under gate for CI, GitHub Action and pre… | <sub>install via uv; portable runtime (python)</sub> |

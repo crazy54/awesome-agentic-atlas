@@ -4,7 +4,7 @@ A collection of MCP servers.
 
 Curated by **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-4,994 entries · 4,982 distinct repos · 60 sections
+4,995 entries · 4,983 distinct repos · 60 sections
 
 [← back to the mega list](../README.md)
 
@@ -124,7 +124,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>`git clone https://github.com/AgentModule/mcp.git`</sub>
 - **[gordonkjlee/facthouse](https://github.com/gordonkjlee/facthouse)** — Local memory engine for AI tools, stored in a SQLite file you own
   <sub>★ 2 · TypeScript · MIT · npm · pushed 2026-12-13 · Win · WSL2 · macOS · Linux</sub>
-  <sub>`npm install -g @facthouse/mcp@0.52.1`</sub>
+  <sub>`npm install -g @facthouse/mcp@0.54.0`</sub>
 - **[AntonioTF5/soul-mcp-server](https://github.com/AntonioTF5/soul-mcp-server)** — Validate and generate SOUL.md agent identity files, a YAML format for an agent's personality, voice, values and behavioral constraints
   <sub>★ 2 · JavaScript · MIT · source · pushed 2026-04-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AntonioTF5/soul-mcp-server.git`</sub>
@@ -240,7 +240,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y agentdocs-mcp@latest # or: npm cache clean --force`</sub>
 - **[JAAvila-Of/vivac](https://github.com/JAAvila-Of/vivac)** — A provenance tree for coding agents: every node records the node it was born from, so the agent can ask why the work is where it is. A session brief with the standing decisions and what not to touch, a close that refuses over open work, and decisions kept with the alternatives they rejected. Local JSON-lines file, no telemetry
-  <sub>★ 1 · Rust · Apache-2.0 · cargo · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · Rust · Apache-2.0 · cargo · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`cargo install vivac`</sub>
 - **[jackjin1997/markindex](https://github.com/jackjin1997/markindex)** — Vectorless, structure-first retrieval over large Markdown libraries: walk library, folder, document and section trees, read original text with line numbers for citations, and fall back to mixed Chinese/English BM25 search. Five read-only tools, no embeddings, no API key
   <sub>★ 1 · TypeScript · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -321,7 +321,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>JavaScript · MIT · npx · pushed 2026-09-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @subctx/connector`</sub>
 - **[arif-js/citepath](https://github.com/arif-js/citepath)** — Self-hosted search over documentation websites and local Markdown folders. Returns ranked passages with a citation link to the exact section, using SQLite full-text search with code-aware tokenization. Read-only tools, no API keys
-  <sub>TypeScript · MIT · npm · pushed 2026-10-20 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · npm · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g citepath`</sub>
 - **[brazaoo4/helios](https://github.com/brazaoo4/helios)** — Token-budgeted, drift-aware MCP memory engine for AI coding agents: strict 25-word facts, SQLite WAL with BM25 search, Git push webhook drift detection, and multi-client synchronization
   <sub>Python · AGPL-3.0 · psh · pushed 2026-11-24 · Win · WSL2? · macOS? · Linux · Docker</sub>
@@ -651,7 +651,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 274 · Rust · MIT · cargo · pushed 2026-12-05 · Win · WSL2 · macOS · Linux</sub>
   <sub>`cargo install smart-tree`</sub>
 - **[woodfishhhh/obituary](https://github.com/woodfishhhh/obituary)** — Gives the files an AI agent writes an expiry date: debug scripts, logs and screenshots are buried in a restorable graveyard when their lifespan runs out and can be brought back for seven days; Git-tracked files are never touched
-  <sub>★ 165 · Go · MIT · winget · pushed 2026-12-13 · Win · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 168 · Go · MIT · winget · pushed 2026-12-13 · Win · WSL2 · macOS · Linux · Docker</sub>
   <sub>`winget install woodfishhhh.FileTomb`</sub>
 - **[efforthye/fast-filesystem-mcp](https://github.com/efforthye/fast-filesystem-mcp)** — Filesystem operations with large-file support: read and write files, sequential reads, directory operations, search and streaming writes with backup
   <sub>★ 67 · TypeScript · Apache-2.0 · npm · pushed 2026-05-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1854,7 +1854,7 @@ Page **3** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · JavaScript · MIT · npx · pushed 2026-03-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx conviction-fm create "Pick the likely winner when probability > 70%. Enter with $5."`</sub>
 - **[decidefyi/decide](https://github.com/decidefyi/decide)** — Deterministic refund eligibility checks for subscriptions (Adobe, Spotify, etc.), returning ALLOWED, DENIED or UNKNOWN from a stateless rules engine
-  <sub>★ 1 · JavaScript · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · JavaScript · source · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/decidefyi/decide.git`</sub>
 - **[Declan142/calcnook-mcp-server](https://github.com/Declan142/calcnook-mcp-server)** — Personal finance calculators for seven countries plus Islamic finance: income tax, loans, retirement, VAT, Zakat, Murabaha, Ijarah and halal stock screening
   <sub>★ 1 · Python · MIT · uv · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>

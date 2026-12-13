@@ -545,7 +545,7 @@ Curated by **[caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschi
   <sub>★ 38.5k · TypeScript · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add langfuse/skills --skill "langfuse"`</sub>
 - **[Arize Phoenix](https://github.com/Arize-ai/phoenix)** — OSS AI observability. Traces, evals, embeddings
-  <sub>★ 12.6k · Python · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 12.6k · Python · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @arizeai/phoenix-cli setup`</sub>
 - **[SWE-bench](https://github.com/SWE-bench/SWE-bench)** — Industry standard for coding agents. Top: 80.9% (Claude Opus 4.6)
   <sub>★ 6.3k · Python · MIT · clone · pushed 2026-09-18 · WSL2 · Linux · Docker</sub>
@@ -677,10 +677,10 @@ Curated by **[caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschi
   <sub>★ 396.1k · TypeScript · MIT · npm · pushed 2026-12-13 · Win · WSL2 · macOS · Linux</sub>
   <sub>`npm install -g openclaw@latest --allow-scripts=openclaw`</sub>
 - **[Ollama](https://github.com/ollama/ollama)** — Run LLMs locally. 162k+ stars. Dead simple CLI
-  <sub>★ 190k · Go · MIT · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 190.1k · Go · MIT · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://ollama.com/install.ps1 | iex`</sub>
 - **[Open WebUI](https://github.com/open-webui/open-webui)** — Self-hosted ChatGPT UI. Access control. Extensions
-  <sub>★ 160.9k · Svelte · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 161k · Svelte · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install open-webui`</sub>
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — C/C++ inference. CPU, GPU, Apple Silicon. Foundation of local AI
   <sub>★ 139.1k · C++ · MIT · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>

@@ -10,7 +10,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 
 |   |   |   |
 |---|---|---|
-| <a href="https://github.com/chocolatemale/cursor-usage"><img src="https://opengraph.githubassets.com/1/chocolatemale/cursor-usage" width="260"></a> | <a href="https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/suggesting-cursor-rules/SKILL.md"><img src="https://opengraph.githubassets.com/1/spencerpauly/awesome-cursor-skills" width="260"></a> | <a href="https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/suggesting-cursor-hooks/SKILL.md"><img src="https://opengraph.githubassets.com/1/spencerpauly/awesome-cursor-skills" width="260"></a> |
+| <a href="https://github.com/chocolatemale/cursor-usage"><img src="https://raw.githubusercontent.com/chocolatemale/cursor-usage/main/docs/screenshots/report-overview.png" width="260"></a> | <a href="https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/suggesting-cursor-rules/SKILL.md"><img src="https://opengraph.githubassets.com/1/spencerpauly/awesome-cursor-skills" width="260"></a> | <a href="https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/suggesting-cursor-hooks/SKILL.md"><img src="https://opengraph.githubassets.com/1/spencerpauly/awesome-cursor-skills" width="260"></a> |
 | **[cursor-usage](https://github.com/chocolatemale/cursor-usage)**<br>★ 1 | **[suggesting-cursor-rules](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/suggesting-cursor-rules/SKILL.md)**<br>★ — | **[suggesting-cursor-hooks](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/suggesting-cursor-hooks/SKILL.md)**<br>★ — |
 | <a href="https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/switching-projects/SKILL.md"><img src="https://opengraph.githubassets.com/1/spencerpauly/awesome-cursor-skills" width="260"></a> | <a href="https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/saving-workspace-context/SKILL.md"><img src="https://opengraph.githubassets.com/1/spencerpauly/awesome-cursor-skills" width="260"></a> | <a href="https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/visual-qa-testing/SKILL.md"><img src="https://opengraph.githubassets.com/1/spencerpauly/awesome-cursor-skills" width="260"></a> |
 | **[switching-projects](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/switching-projects/SKILL.md)**<br>★ — | **[saving-workspace-context](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/saving-workspace-context/SKILL.md)**<br>★ — | **[visual-qa-testing](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/visual-qa-testing/SKILL.md)**<br>★ — |
@@ -585,7 +585,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Directories
 
 - **[awesome-agentic-ai](https://github.com/adriannoes/awesome-agentic-ai)** — Learning hub of Cursor, Claude Code, and Codex skills, prompts, notebooks, and papers
-  <sub>★ 112 · Jupyter Notebook · MIT · source · pushed 2026-12-06</sub>
+  <sub>★ 113 · Jupyter Notebook · MIT · source · pushed 2026-12-06</sub>
   <sub>`git clone https://github.com/adriannoes/awesome-agentic-ai.git`</sub>
 - **[cursor-skills GitHub Topic](https://github.com/topics/cursor-skills)** — Browse community repos tagged with cursor-skills
   <sub>website</sub>

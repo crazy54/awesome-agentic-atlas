@@ -2,11 +2,11 @@
 
 Capability bundles an agent loads on demand — SKILL.md packages, subagents, slash commands, and the directories that collect them.
 
-**1,839 projects** · 1,624 with stars to rank by · 8,565,128 combined stars
+**1,840 projects** · 1,624 with stars to rank by · 8,567,073 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills)
 
-✨ **37 new to the atlas** in the 12/13/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills&new=1).
+✨ **38 new to the atlas** in the 12/13/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=agent-skills&new=1).
 
 Page **3** of 3, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](agent-skills.md) · [2](agent-skills-2.md) · **3**.
 
@@ -117,7 +117,7 @@ Page **3** of 3, because this list is longer than the 512 KB GitHub will render 
 | 1623 | **[wwewtech/oneroster-csv-validator](https://github.com/wwewtech/oneroster-csv-validator)**<br><sub>wwewtech/oneroster-csv-validator</sub> | 1 | 1 | <sub>Claude / Anthropic</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add wwewtech/oneroster-csv-validator` | Source for the oneroster-csv-validator skill — community guidance and examples under MIT |
 | 1624 | **[yangzichao/mcp-server-overleaf](https://github.com/yangzichao/mcp-server-overleaf)**<br><sub>yangzichao/mcp-server-overleaf</sub> | 1 | 2 | <sub>Claude / Anthropic, MCP, Codex / OpenAI, Cursor</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx --yes mcp-server-overleaf@0.6.4 setup` | Read, search, edit, and compile Overleaf LaTeX projects locally, with explicit publishing, collaborator conflict detection, and optional tracked-change suggestions |
 
-## Also here, unranked (215)
+## Also here, unranked (216)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
@@ -332,6 +332,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[work0r-ai/agent-kit](https://github.com/work0r-ai/agent-kit)** — Source for the workorai skill — agent kit workflows (MIT)
 - **[worktable/worktable-plugin](https://github.com/worktable/worktable-plugin)** — Source for worktable-mcp
 - **[wyattau/memory-handoff-skill](https://github.com/WyattAu/memory-handoff-skill)** — Source for memory-handoff
+- **[x-trends-history](https://github.com/twtdata/x-trends-history-skill)** ✨ <sub>Added 12/13/26</sub> — MIT Agent Skill (Markdown, no scripts) that answers what was trending on X (Twitter) in a country on a past date by reading that one dated page of twtData's free trends archive, and cites the URL. No…
 - **[xberg-io/xberg](https://github.com/xberg-io/xberg/tree/main/plugin/skills/xberg)** — The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
 - **[yan0lovesha/hiring-intent-mcp](https://github.com/yan0lovesha/hiring-intent-mcp)** — Source for b2b-hiring-intent-radar
 - **[zenlee123/routerbase-agent-skills](https://github.com/zenlee123/routerbase-agent-skills)** — Source for the routerbase-model-gateway skill — OpenAI-compatible RouterBase model gateway setup, model-routing plans, server-side credential handling, and fallback validation patterns (MIT-0)

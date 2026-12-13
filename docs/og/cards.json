@@ -12,7 +12,7 @@
   "head": "#e8eaed"
  },
  "font": "DejaVu Sans",
- "chromium": "159",
+ "chromium": "160",
  "size": [
   1200,
   630
@@ -20,7 +20,7 @@
  "cards": {
   "root.png": {
    "title": "Every agentic AI tool, one index",
-   "count": "12,580+",
+   "count": "12,840+",
    "scope": "39 source lists · 14 topics",
    "blurb": "Merged, deduplicated, and filterable by topic, harness and operating system.",
    "names": [
@@ -28,13 +28,13 @@
     "morluto/rea",
     "openclaw"
    ],
-   "note": " · snapshot 2026-12-06",
-   "sig": "9fb4f8155b1cbe8b",
-   "bytes": 29370
+   "note": " · snapshot 2026-12-13",
+   "sig": "989f77d23f4b73f9",
+   "bytes": 29385
   },
   "topic-orchestrators-multi-agent.png": {
    "title": "Orchestrators & Multi-Agent",
-   "count": "540+",
+   "count": "560+",
    "scope": "every harness",
    "blurb": "Running several agents at once, or one agent for a long time: swarms, loop runners, task…",
    "names": [
@@ -42,8 +42,8 @@
     "n8n",
     "Orca"
    ],
-   "sig": "ab2df7ba37f112a8",
-   "bytes": 25834
+   "sig": "1179e8847d05dbc1",
+   "bytes": 25913
   },
   "topic-coding-agents.png": {
    "title": "Coding Agents",
@@ -55,12 +55,12 @@
     "Codex CLI",
     "OpenCode"
    ],
-   "sig": "ddecdd6f76fa6397",
+   "sig": "0f0256b9b8e5a54d",
    "bytes": 23304
   },
   "topic-agent-skills.png": {
    "title": "Agent Skills",
-   "count": "1,700+",
+   "count": "1,840+",
    "scope": "every harness",
    "blurb": "Capability bundles an agent loads on demand — SKILL.md packages, subagents, slash…",
    "names": [
@@ -68,12 +68,12 @@
     "morluto/rea",
     "Superpowers"
    ],
-   "sig": "6e1e092eed6c597a",
-   "bytes": 23438
+   "sig": "f838dccf404fb9f0",
+   "bytes": 23619
   },
   "topic-mcp-servers.png": {
    "title": "MCP Servers",
-   "count": "5,710+",
+   "count": "5,740+",
    "scope": "every harness",
    "blurb": "The Model Context Protocol ecosystem: reference and third-party servers, inspectors…",
    "names": [
@@ -81,12 +81,12 @@
     "modelcontextprotocol/se…",
     "worldmonitor"
    ],
-   "sig": "90c701df792dcd78",
-   "bytes": 23871
+   "sig": "cc5b3c056764a9c6",
+   "bytes": 23960
   },
   "topic-frameworks-sdks.png": {
    "title": "Frameworks & SDKs",
-   "count": "550+",
+   "count": "570+",
    "scope": "every harness",
    "blurb": "Libraries you build an agent out of, and the tool-calling interfaces it reaches the…",
    "names": [
@@ -94,12 +94,12 @@
     "Firecrawl",
     "openclaw"
    ],
-   "sig": "3b4dec9a6d0e38d1",
-   "bytes": 24365
+   "sig": "111ff6cf512da649",
+   "bytes": 24468
   },
   "topic-harnesses-runtime-infra.png": {
    "title": "Harnesses & Runtime Infra",
-   "count": "690+",
+   "count": "700+",
    "scope": "every harness",
    "blurb": "The scaffolding around the model rather than the model or the agent: runtimes…",
    "names": [
@@ -107,12 +107,12 @@
     "Ollama",
     "TensorFlow"
    ],
-   "sig": "b3ee8c757324680f",
-   "bytes": 25420
+   "sig": "811e7438d3cc195c",
+   "bytes": 25148
   },
   "topic-context-memory-rag.png": {
    "title": "Context, Memory & RAG",
-   "count": "180+",
+   "count": "190+",
    "scope": "every harness",
    "blurb": "Everything that decides what the model actually sees: retrieval, memory stores…",
    "names": [
@@ -120,8 +120,8 @@
     "Hindsight",
     "RAGFlow"
    ],
-   "sig": "cfae0f2ead24ff20",
-   "bytes": 26128
+   "sig": "5ffa35174005317f",
+   "bytes": 26113
   },
   "topic-sandbox-security-governance.png": {
    "title": "Sandbox, Security & Governance",
@@ -133,12 +133,12 @@
     "iFixAi",
     "Strix"
    ],
-   "sig": "1ad29f6b5f1187dd",
+   "sig": "6634f37bc8a2d3b1",
    "bytes": 27941
   },
   "topic-observability-evals.png": {
    "title": "Observability & Evals",
-   "count": "510+",
+   "count": "520+",
    "scope": "every harness",
    "blurb": "Traces, benchmarks, graders, linting and CI feedback: how you find out whether the agent…",
    "names": [
@@ -146,12 +146,12 @@
     "LLMApp",
     "PostHog"
    ],
-   "sig": "c451e2c87718de8a",
-   "bytes": 24374
+   "sig": "934708c783db96a4",
+   "bytes": 24441
   },
   "topic-plugins-themes-clients.png": {
    "title": "Plugins, Themes & Clients",
-   "count": "750+",
+   "count": "770+",
    "scope": "every harness",
    "blurb": "Attaches to an agent you already run — plugins, themes, status lines, alternative…",
    "names": [
@@ -159,8 +159,8 @@
     "claude-mem",
     "NextChat"
    ],
-   "sig": "a067f802e4ed1b87",
-   "bytes": 25582
+   "sig": "b66f9563cf2fbf5d",
+   "bytes": 25444
   },
   "topic-research-data-agents.png": {
    "title": "Research & Data Agents",
@@ -172,7 +172,7 @@
     "Pathway",
     "Storm"
    ],
-   "sig": "524804594a102545",
+   "sig": "38cb4a8543a3dc80",
    "bytes": 25896
   },
   "topic-creative-voice-media.png": {
@@ -185,12 +185,12 @@
     "stable-diffusion",
     "whisper"
    ],
-   "sig": "5b3e5ec30728e8ef",
+   "sig": "f0f2d85521fc5ee5",
    "bytes": 26078
   },
   "topic-assistants-domain-agents.png": {
    "title": "Assistants & Domain Agents",
-   "count": "780+",
+   "count": "790+",
    "scope": "every harness",
    "blurb": "One agent doing one job in one domain: support, sales, finance, health, travel, browser…",
    "names": [
@@ -198,8 +198,8 @@
     "dsh-our-free-model",
     "hermes-agent"
    ],
-   "sig": "a69bec87385e14a4",
-   "bytes": 27205
+   "sig": "e16051351aae2ec6",
+   "bytes": 27187
   },
   "topic-docs-learning-lists.png": {
    "title": "Docs, Learning & Lists",
@@ -211,12 +211,12 @@
     "awesome-mcp-servers",
     "f/awesome-chatgpt-promp…"
    ],
-   "sig": "48ae6d67d96334b6",
+   "sig": "bb726b2f82c0e5d4",
    "bytes": 25418
   },
   "target-claude-code.png": {
    "title": "Tools for Claude Code",
-   "count": "4,030+",
+   "count": "4,180+",
    "scope": "every topic",
    "blurb": "Built for Anthropic's terminal coding agent — skills, hooks, commands, status lines, MCP…",
    "names": [
@@ -224,12 +224,12 @@
     "morluto/rea",
     "Superpowers"
    ],
-   "sig": "512fab9ce2d8cbb4",
-   "bytes": 25205
+   "sig": "034bb8ada85685a6",
+   "bytes": 25250
   },
   "target-claude-anthropic.png": {
    "title": "Tools for Claude / Anthropic",
-   "count": "6,130+",
+   "count": "6,320+",
    "scope": "every topic",
    "blurb": "Targets Claude or the Anthropic API, whether or not it goes through Claude Code.",
    "names": [
@@ -237,12 +237,12 @@
     "morluto/rea",
     "Superpowers"
    ],
-   "sig": "c6efe6c4a61074c2",
-   "bytes": 27353
+   "sig": "c394013949adb1f0",
+   "bytes": 27463
   },
   "target-opencode.png": {
    "title": "Tools for opencode",
-   "count": "600+",
+   "count": "620+",
    "scope": "every topic",
    "blurb": "Built for the opencode agent: its plugins, themes, agents and surrounding projects.",
    "names": [
@@ -250,12 +250,12 @@
     "mattpocock/skills",
     "Superpowers"
    ],
-   "sig": "6a0d8d4369d48051",
-   "bytes": 25159
+   "sig": "8d82aed589cc798b",
+   "bytes": 25268
   },
   "target-mcp.png": {
    "title": "Tools for MCP",
-   "count": "6,820+",
+   "count": "6,930+",
    "scope": "every topic",
    "blurb": "Speaks the Model Context Protocol — as a server, as a client, or as a gateway between.",
    "names": [
@@ -263,12 +263,12 @@
     "openclaw",
     "Superpowers"
    ],
-   "sig": "d0e4fb18d80aa278",
-   "bytes": 23383
+   "sig": "01413dfd8e5087c0",
+   "bytes": 23394
   },
   "target-codex-openai.png": {
    "title": "Tools for Codex / OpenAI",
-   "count": "3,020+",
+   "count": "3,140+",
    "scope": "every topic",
    "blurb": "Targets Codex, the OpenAI API, or the OpenAI Agents SDK.",
    "names": [
@@ -276,12 +276,12 @@
     "hermes-agent",
     "Superpowers"
    ],
-   "sig": "7de53ee99c435cfe",
-   "bytes": 26322
+   "sig": "cec0d530e530f9bf",
+   "bytes": 26281
   },
   "target-gemini-google.png": {
    "title": "Tools for Gemini / Google",
-   "count": "1,150+",
+   "count": "1,300+",
    "scope": "every topic",
    "blurb": "Targets Gemini, Vertex AI, or Google's agent stack.",
    "names": [
@@ -289,12 +289,12 @@
     "Superpowers",
     "ui-ux-pro-max-skill"
    ],
-   "sig": "5feb5e54363f086d",
-   "bytes": 25300
+   "sig": "5036057995b27dbe",
+   "bytes": 25259
   },
   "target-github-copilot.png": {
    "title": "Tools for GitHub Copilot",
-   "count": "370+",
+   "count": "390+",
    "scope": "every topic",
    "blurb": "Targets Copilot: its coding agent, its CLI, or its extension surface.",
    "names": [
@@ -302,12 +302,12 @@
     "Superpowers",
     "ui-ux-pro-max-skill"
    ],
-   "sig": "e313cfd128a00308",
-   "bytes": 24087
+   "sig": "a9aed1c59d10233b",
+   "bytes": 24197
   },
   "target-cursor.png": {
    "title": "Tools for Cursor",
-   "count": "1,710+",
+   "count": "1,790+",
    "scope": "every topic",
    "blurb": "Targets the Cursor editor — rules, agents and composer workflows.",
    "names": [
@@ -315,8 +315,8 @@
     "mattpocock/skills",
     "Superpowers"
    ],
-   "sig": "2c0486ed4c7b5374",
-   "bytes": 24018
+   "sig": "5e8fe887a2d9f557",
+   "bytes": 24118
   },
   "target-cline-roo.png": {
    "title": "Tools for Cline / Roo",
@@ -328,7 +328,7 @@
     "OmniRoute: Multi-Provid…",
     "zhaoxuya520/reverse-ski…"
    ],
-   "sig": "2fde383b29eda442",
+   "sig": "f93b2b84da2a2ebf",
    "bytes": 22456
   },
   "target-aider.png": {
@@ -341,7 +341,7 @@
     "claude-squad",
     "ruler"
    ],
-   "sig": "d00446a98f8d55fa",
+   "sig": "7cd506686fd2d61e",
    "bytes": 19028
   },
   "target-langchain-langgraph.png": {
@@ -354,7 +354,7 @@
     "LangChain",
     "Langflow"
    ],
-   "sig": "cdad0dc708123850",
+   "sig": "017435c82e0d231b",
    "bytes": 25479
   },
   "target-local-ollama.png": {
@@ -367,7 +367,7 @@
     "Ollama",
     "Open WebUI"
    ],
-   "sig": "58a4c5cd10fa8cff",
+   "sig": "1a149d8f5235319b",
    "bytes": 24539
   }
  }

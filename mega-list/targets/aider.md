@@ -2,7 +2,7 @@
 
 Targets aider.
 
-**49 projects** · 45 with stars to rank by · 77,143 combined stars
+**49 projects** · 45 with stars to rank by · 77,146 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=aider)
 

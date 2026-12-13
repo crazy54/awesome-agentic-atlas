@@ -133,10 +133,10 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
 - **[Archon](https://github.com/coleam00/Archon)** — (24.0k ⭐) - Self-hosted workflow runner that coordinates Claude Code and other coding agents with YAML-defined steps, scripts, and human approval gates
   <sub>★ 24.1k · TypeScript · MIT · psh · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://archon.diy/install.ps1 | iex # Windows (PowerShell)`</sub>
-- **[agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)** — (14.9k ⭐) - Workspace for planning, running, and supervising coding-agent teams across desktop, web, mobile, and cloud
+- **[agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)** — (14.9k ⭐) - Plan, run, and supervise coding agents with separate workspaces, live Kanban tracking, pull requests, CI runs, and reviews
   <sub>★ 15.8k · TypeScript · Apache-2.0 · winget · pushed 2026-12-13 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`winget install --id OrchestratorInc.AgentOrchestrator -e`</sub>
-- **[agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)** — (14.9k ⭐) - Plan, run, and supervise coding agents with separate workspaces, live Kanban tracking, pull requests, CI runs, and reviews
+- **[agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)** — (14.9k ⭐) - Workspace for planning, running, and supervising coding-agent teams across desktop, web, mobile, and cloud
   <sub>★ 15.8k · TypeScript · Apache-2.0 · winget · pushed 2026-12-13 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`winget install --id OrchestratorInc.AgentOrchestrator -e`</sub>
 - **[agents](https://github.com/contains-studio/agents)** — (12.4k ⭐) - A comprehensive collection of specialized AI agents designed to accelerate and enhance every aspect of rapid development
@@ -326,7 +326,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 346k · Shell · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills@latest add mattpocock/skills -a <agent> # cursor, opencode, devin, windsurf, amp, pi`</sub>
 - **[Superpowers](https://github.com/obra/superpowers)** — (321.7k ⭐) - Give Claude Code superpowers with a comprehensive skills library of proven techniques, patterns, and tools
-  <sub>★ 337k · Shell · MIT · clone · pushed 2026-12-12</sub>
+  <sub>★ 337.1k · Shell · MIT · clone · pushed 2026-12-12</sub>
   <sub>`git clone https://github.com/obra/superpowers.git`</sub>
 - **[ECC](https://github.com/affaan-m/ECC)** — (307.0k ⭐) - Agent harness optimization system with skills, memory, security practices, and research-first workflows for Claude Code, Codex, OpenCode, Cursor, and related tools
   <sub>★ 322.1k · JavaScript · MIT · npm · pushed 2026-12-10 · WSL2 · macOS · Linux · Docker</sub>
@@ -335,13 +335,13 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 240.8k · source · pushed 2026-04-20</sub>
   <sub>`git clone https://github.com/forrestchang/andrej-karpathy-skills.git`</sub>
 - **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — (151.6k ⭐) - An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms
-  <sub>★ 163.1k · Python · MIT · clone · pushed 2026-12-12 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 163.2k · Python · MIT · clone · pushed 2026-12-13 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git`</sub>
 - **[graphify](https://github.com/Graphify-Labs/graphify)** — (150.4k ⭐) - AI coding assistant skill (Claude Code, Codex, OpenCode, OpenClaw, Factory Droid, Trae)
   <sub>★ 160.4k · Python · Apache-2.0 · uv · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`uv tool install graphifyy # install the CLI (or: pipx install graphifyy)`</sub>
 - **[taste-skill](https://github.com/Leonxlnx/taste-skill)** — (118.7k ⭐) - A collection of skills that improve how AI tools write frontend code
-  <sub>★ 128.8k · JavaScript · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 128.9k · JavaScript · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"`</sub>
 - **[caveman](https://github.com/JuliusBrussee/caveman)** — (121.4k ⭐) - A Claude Code skill/plugin and Codex plugin that makes agent talk like caveman — cutting ~75% of output tokens while keeping full technical accuracy
   <sub>★ 126.5k · Go · Apache-2.0 · psh · pushed 2026-12-08 · Win · WSL2? · Linux?</sub>
@@ -353,13 +353,13 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 109.3k · JavaScript · Apache-2.0 · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes`</sub>
 - **[hyperframes](https://github.com/heygen-com/hyperframes)** — (86.8k ⭐) - Write HTML. Render video. Built for agents
-  <sub>★ 101.1k · TypeScript · Apache-2.0 · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 101.3k · TypeScript · Apache-2.0 · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add heygen-com/hyperframes # pick "Core Skills" in the picker`</sub>
 - **[Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)** — (93.3k ⭐) - Claude Code skills that turn any codebase into an interactive knowledge graph you can explore, search, and ask questions about (Multi-platform e.g., Codex are supported)
   <sub>★ 96.3k · TypeScript · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx https://github.com/Egonex-AI/Understand-Anything/releases/latest/download/understand-anything-viewer.tgz /path/to/analyzed/project`</sub>
 - **[security-audit-skill](https://github.com/cloudflare/security-audit-skill)** — (75.6k ⭐) - Cloudflare coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-  <sub>★ 86.6k · JavaScript · MIT · clone · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 86.7k · JavaScript · MIT · clone · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/cloudflare/security-audit-skill.git`</sub>
 - **[last30days-skill](https://github.com/mvanhorn/last30days-skill)** — (70.5k ⭐) - Claude Code skill that researches any topic across Reddit + X from the last 30 days, then writes copy-paste-ready prompts
   <sub>★ 84k · Python · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -377,15 +377,15 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 66k · JavaScript · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add coreyhaines31/marketingskills`</sub>
 - **[emilkowalski/skills](https://github.com/emilkowalski/skills)** — (58.1k ⭐) - Design engineering skills for AI coding agents
-  <sub>★ 65.1k · Markdown · MIT · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 65.1k · Markdown · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills@latest add emilkowalski/skills`</sub>
 - **[academic-research-skills](https://github.com/Imbad0202/academic-research-skills)** — (57.7k ⭐) - Academic Research Skills for Claude Code: research → write → review → revise → finalize
   <sub>★ 60.6k · Python · source · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Imbad0202/academic-research-skills.git`</sub>
-- **[claude-scientific-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — (57.8k ⭐) - A set of ready to use scientific skills for Claude
+- **[scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — (57.8k ⭐) - A set of ready to use Agent Skills for research, science, engineering, analysis, finance and writing
   <sub>★ 60.4k · Python · MIT · npx · pushed 2026-12-07 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx skills add K-Dense-AI/scientific-agent-skills`</sub>
-- **[scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — (57.8k ⭐) - A set of ready to use Agent Skills for research, science, engineering, analysis, finance and writing
+- **[claude-scientific-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — (57.8k ⭐) - A set of ready to use scientific skills for Claude
   <sub>★ 60.4k · Python · MIT · npx · pushed 2026-12-07 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx skills add K-Dense-AI/scientific-agent-skills`</sub>
 - **[obsidian-skills](https://github.com/obsidianmd/obsidian-skills)** — (53.2k ⭐) - Official Obsidian skills for working with the Obsidian CLI, Markdown notes, Bases, and JSON Canvas files
@@ -512,7 +512,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 14k · C# · MIT · clone · pushed 2026-11-10 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/MiniMax-AI/skills.git`</sub>
 - **[instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)** — (7.2k ⭐) - Claude skills for Instagram Reels, carousels, captions, profile reviews, content planning, and post analysis
-  <sub>★ 13.1k · Python · MIT · clone · pushed 2026-09-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 13.2k · Python · MIT · clone · pushed 2026-09-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Jakeschincariol/instagram-agent-skill.git`</sub>
 - **[pixelfx](https://github.com/patch-gg/pixelfx)** — (8.2k ⭐) - Code-based pixel art effects library with sprite-sheet exports and a Claude Code skill for creating and refining custom effects through visual review
   <sub>★ 12.5k · JavaScript · MIT · npm · pushed 2026-11-13 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -538,12 +538,12 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
 - **[day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill)** — (8.7k ⭐) - Day-trading skills for chart scanning, news monitoring, trade simulations, position sizing, and risk checks, with paper trading as the default
   <sub>★ 11.9k · Python · MIT · clone · pushed 2026-10-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Jakeschincariol/day-trader-skill.git`</sub>
-- **[scroll-world](https://github.com/oso95/scroll-world)** — (11.1k ⭐) - A skill for turning a brand into a scrollable 3D world
-  <sub>★ 11.8k · JavaScript · MIT · npx · pushed 2026-07-29 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add oso95/scroll-world # pick your agent(s) when prompted`</sub>
 - **[icm-architect](https://github.com/RinDig/icm-architect)** — (2.4k ⭐) - Claude skill for turning a process, idea, or problem into an ICM workspace organized as an agent architecture
   <sub>★ 11.8k · Python · MIT · source · pushed 2026-10-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/RinDig/icm-architect.git`</sub>
+- **[scroll-world](https://github.com/oso95/scroll-world)** — (11.1k ⭐) - A skill for turning a brand into a scrollable 3D world
+  <sub>★ 11.8k · JavaScript · MIT · npx · pushed 2026-07-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add oso95/scroll-world # pick your agent(s) when prompted`</sub>
 - **[open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)** — (10.7k ⭐) - SEO and GEO skills for Claude Code, with a Ryze MCP connector for Search Console, Analytics, ads, rankings, and backlinks
   <sub>★ 11.8k · Shell · MIT · clone · pushed 2026-12-03</sub>
   <sub>`git clone https://github.com/Ryze-AI-Adgent/ryze-open-seo-mcp-claude-skills`</sub>
@@ -796,15 +796,15 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
 - **[davidondrej/skills](https://github.com/davidondrej/skills)** — (4.3k ⭐) - Reusable Agent Skills for coding, research, workflow orchestration, documentation, operations, and skill authoring
   <sub>★ 4.4k · Shell · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add davidondrej/skills # pick from all skills`</sub>
-- **[Expo-Skills](https://github.com/expo/skills)** — (4.2k ⭐) - A collection of AI agent skills for working with Expo projects and Expo Application Services
-  <sub>★ 4.4k · Python · MIT · npx · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`npx skills@latest add expo/skills --skill '*'`</sub>
 - **[NotFair](https://github.com/nowork-studio/notfair-plugin)** — (4.3k ⭐) - Open-source Claude Code skills for SEO, GEO, Google Ads, Meta Ads
   <sub>★ 4.4k · MIT · clone · pushed 2026-12-13</sub>
   <sub>`git clone https://github.com/nowork-studio/notfair-plugin.git`</sub>
 - **[Swift-Agent-Skills](https://github.com/nowork-studio/notfair-plugin)** — (4.3k ⭐) - A curated directory of open-source AI agent skills for Swift and Apple platform development
   <sub>★ 4.4k · MIT · clone · pushed 2026-12-13</sub>
   <sub>`git clone https://github.com/nowork-studio/notfair-plugin.git`</sub>
+- **[Expo-Skills](https://github.com/expo/skills)** — (4.2k ⭐) - A collection of AI agent skills for working with Expo projects and Expo Application Services
+  <sub>★ 4.4k · Python · MIT · npx · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`npx skills@latest add expo/skills --skill '*'`</sub>
 - **[cc-skills-golang](https://github.com/samber/cc-skills-golang)** — (3.9k ⭐) - A collection of Golang agentic skills that works
   <sub>★ 4.1k · Go · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/samber/cc-skills-golang --all`</sub>
@@ -883,15 +883,15 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
 - **[agent-rules-books](https://github.com/ciembor/agent-rules-books)** — (3.3k ⭐) - AGENTS.md rules and skills for Codex, Cursor, Claude Code, Gemini CLI, and related coding agents
   <sub>★ 3.5k · MIT · npx · pushed 2026-09-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add ciembor/agent-rules-books --all`</sub>
+- **[vue-skills](https://github.com/vuejs-ai/skills)** — (3.4k ⭐) - Agent skills for Vue 3 development
+  <sub>★ 3.4k · MIT · npx · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add vuejs-ai/skills`</sub>
+- **[vue-skills](https://github.com/vuejs-ai/skills)** — (3.4k ⭐) - Agent skills for Vue 3 development
+  <sub>★ 3.4k · MIT · npx · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add vuejs-ai/skills`</sub>
 - **[markdown-viewer skills](https://github.com/markdown-viewer/skills)** — (3.4k ⭐) - Opinionated skills for AI coding agents to create stunning diagrams and visualizations directly in Markdown
   <sub>★ 3.4k · JavaScript · CC-BY-4.0 · npm · pushed 2026-10-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @markdown-viewer/documd`</sub>
-- **[vue-skills](https://github.com/vuejs-ai/skills)** — (3.4k ⭐) - Agent skills for Vue 3 development
-  <sub>★ 3.4k · MIT · npx · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add vuejs-ai/skills`</sub>
-- **[vue-skills](https://github.com/vuejs-ai/skills)** — (3.4k ⭐) - Agent skills for Vue 3 development
-  <sub>★ 3.4k · MIT · npx · pushed 2026-10-23 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add vuejs-ai/skills`</sub>
 - **[AlphaGBM/skills](https://github.com/AlphaGBM/skills)** — (3.1k ⭐) - Real-data options intelligence skills for AI agents, with Claude Code and Cursor support
   <sub>★ 3.4k · Python · MIT · npx · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills@1.9.0 add AlphaGBM/skills --skill alphagbm-stock-research --agent codex --copy -y`</sub>
@@ -907,12 +907,12 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
 - **[comet](https://github.com/rpamis/comet)** — (3.3k ⭐) - Agent skill harness for phase-guarded automation from idea to implementation
   <sub>★ 3.3k · JavaScript · MIT · npm · pushed 2026-12-13 · Win · WSL2 · macOS · Linux</sub>
   <sub>`npm install -g @rpamis/comet`</sub>
-- **[skills](https://github.com/microsoft/skills)** — (3.2k ⭐) - Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents
-  <sub>★ 3.3k · TypeScript · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add microsoft/skills`</sub>
 - **[oil-motion](https://github.com/oil-oil/oil-motion)** — (2.9k ⭐) - Agent-agnostic interactive animation skill for creating smooth web motion that responds to scroll, mouse, drag, touch, or device orientation
   <sub>★ 3.3k · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add oil-oil/oil-motion`</sub>
+- **[skills](https://github.com/microsoft/skills)** — (3.2k ⭐) - Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents
+  <sub>★ 3.3k · TypeScript · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add microsoft/skills`</sub>
 - **[Token Optimizer](https://github.com/alexgreensh/token-optimizer)** — (3.0k ⭐) - Claude Code skill with hooks for auditing context usage, reducing wasted tokens, preserving work across compaction, and tracking tokens, costs, and context quality in a live dashboard
   <sub>★ 3.3k · Python · clone · pushed 2026-12-12 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/alexgreensh/token-optimizer.git`</sub>
@@ -1099,12 +1099,12 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
 - **[BAMA](https://github.com/daveebbelaar/bama)** — (1.9k ⭐) - Skill pack for designing, building, and testing native macOS apps with Swift and SwiftUI
   <sub>★ 2.3k · Swift · MIT · npx · pushed 2026-11-05 · macOS</sub>
   <sub>`npx skills@latest add daveebbelaar/bama`</sub>
-- **[Higgsfield AI Skills](https://github.com/higgsfield-ai/skills)** — (2.0k ⭐) - Agent Skills for image and video generation, product photography, marketplace assets, and website creation through Higgsfield AI
-  <sub>★ 2.2k · Python · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add higgsfield-ai/skills`</sub>
 - **[motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)** — (1.9k ⭐) - Motion design skill for coding agents with guidance on typography and animation, plus scripts to check rendered frames and sync cuts to narration
   <sub>★ 2.2k · JavaScript · Apache-2.0 · clone · pushed 2026-10-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Tejashmakwana/motionmaxxing`</sub>
+- **[Higgsfield AI Skills](https://github.com/higgsfield-ai/skills)** — (2.0k ⭐) - Agent Skills for image and video generation, product photography, marketplace assets, and website creation through Higgsfield AI
+  <sub>★ 2.2k · Python · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add higgsfield-ai/skills`</sub>
 - **[medical-research-skills](https://github.com/aipoch/medical-research-skills)** — (2.1k ⭐) - Agent skills for medical research tasks, including protocol design, data analysis, evidence review, and academic writing
   <sub>★ 2.1k · Python · MIT · npx · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add sensedeal/cue-skills --skill cue-omni-reader`</sub>
@@ -1124,7 +1124,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 2.1k · Python · MIT · npx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Trystan-SA/product-engineer-skills`</sub>
 - **[Kubai Icons](https://github.com/kubai087/kubai-icons)** — (1.0k ⭐) - Agent Skill for drawing animated icons in a consistent style, with an icon library for React, Vue, and SVG
-  <sub>★ 2k · JavaScript · clone · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2k · JavaScript · clone · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/kubai087/kubai-icons.git`</sub>
 - **[native-feel-skill](https://github.com/yetone/native-feel-skill)** — (2.0k ⭐) - An Agent Skill for designing cross-platform desktop apps that feel native — distilled from Raycast's 2.0 deep-dive and reverse engineering of Raycast Beta.app
   <sub>★ 2k · MIT · npx · pushed 2026-05-30 · Win · WSL2? · macOS · Linux</sub>
@@ -1157,7 +1157,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 1.9k · Python · MIT · source · pushed 2026-03-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/adamlyttleapps/claude-skill-aso-appstore-screenshots.git`</sub>
 - **[cinematic-skill](https://github.com/Moh4696/cinematic-skill)** — (797 ⭐) - Agent skill for building narrated films from code, with camera moves across photos, maps, and cards timed to the voice-over
-  <sub>★ 1.8k · Python · MIT · npx · pushed 2026-11-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.9k · Python · MIT · npx · pushed 2026-11-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Moh4696/cinematic-skill`</sub>
 - **[female-portrait-director](https://github.com/liyue-aigc/female-portrait-director)** — (1.7k ⭐) - Modular Codex Skill for developing detailed AI female-portrait prompts
   <sub>★ 1.8k · MIT · npx · pushed 2026-07-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1166,7 +1166,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 1.8k · HTML · npx · pushed 2026-10-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Barty-Bart/motion-graphics`</sub>
 - **[rust-skills](https://github.com/actionbook/rust-skills)** — (1.6k ⭐) - Rust Developer AI Assistance System — Meta-Problem-Driven Knowledge Indexing
-  <sub>★ 1.7k · Shell · npx · pushed 2026-08-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.8k · Shell · npx · pushed 2026-08-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add actionbook/rust-skills`</sub>
 - **[Swift-Concurrency-Agent-Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill)** — (1.7k ⭐) - Expert Swift Concurrency guidance for AI coding agents working on Swift projects
   <sub>★ 1.7k · MIT · npx · pushed 2026-11-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1267,12 +1267,12 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
 - **[gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills)** — (1.4k ⭐) - Claude Code skill for website AEO and GEO audits, with checks for AI search visibility, structured data, and framework-specific fixes
   <sub>★ 1.4k · HTML · MIT · clone · pushed 2026-10-11</sub>
   <sub>`git clone https://github.com/onvoyage-ai/gtm-engineer-skills.git`</sub>
-- **[langchain-skills](https://github.com/langchain-ai/langchain-skills)** — (1.3k ⭐) - LangChain skills repository for agent workflows and LangChain project work
-  <sub>★ 1.4k · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills remove deep-agents-core deep-agents-memory \`</sub>
 - **[STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer)** — (950 ⭐) - Editing skill that removes common AI writing patterns and applies selected Simplified Technical English rules
   <sub>★ 1.4k · Python · MIT · npx · pushed 2026-11-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Dodaios/ste80-humanizer`</sub>
+- **[langchain-skills](https://github.com/langchain-ai/langchain-skills)** — (1.3k ⭐) - LangChain skills repository for agent workflows and LangChain project work
+  <sub>★ 1.4k · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills remove deep-agents-core deep-agents-memory \`</sub>
 - **[antialgorithm](https://github.com/mankidev/antialgorithm)** — (456 ⭐) - Claude Code skill that explores less obvious directions for names, concepts, posters, and interface designs
   <sub>★ 1.4k · Python · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add mankidev/antialgorithm`</sub>
@@ -1375,12 +1375,12 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
 - **[autocli-skill](https://github.com/nashsu/autocli-skill)** — (937 ⭐) - Claude Code and agent skill for fetching real-time web data across many platforms through a Chrome login session
   <sub>★ 940 · npx · pushed 2026-04-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/nashsu/AutoCLI-skill`</sub>
-- **[claude-code-skill-factory](https://github.com/alirezarezvani/claude-code-skill-factory)** — (906 ⭐) - Toolkit for building and deploying Claude Skills, code agents, slash commands, and LLM prompts
-  <sub>★ 925 · Python · MIT · source · pushed 2025-11-12 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`git clone https://github.com/alirezarezvani/claude-code-skill-factory.git`</sub>
 - **[self-learning-skills](https://github.com/Kulaxyz/self-learning-skills)** — (974 ⭐) - Self-learning skill pack that helps coding agents capture lessons from past work and reuse them in later sessions
   <sub>★ 924 · MIT · npx · pushed 2026-09-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add kulaxyz/self-learning-skills # this project (auto-detects agents)`</sub>
+- **[claude-code-skill-factory](https://github.com/alirezarezvani/claude-code-skill-factory)** — (906 ⭐) - Toolkit for building and deploying Claude Skills, code agents, slash commands, and LLM prompts
+  <sub>★ 924 · Python · MIT · source · pushed 2025-11-12 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`git clone https://github.com/alirezarezvani/claude-code-skill-factory.git`</sub>
 - **[ui-design-brain](https://github.com/carmahhawwari/ui-design-brain)** — (909 ⭐) - UI component knowledge skill for agents, with layout patterns and design-system conventions for interface work
   <sub>★ 921 · clone · pushed 2026-02-28</sub>
   <sub>`git clone https://github.com/carmahhawwari/ui-design-brain.git`</sub>
@@ -1394,7 +1394,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 881 · Python · MIT · clone · pushed 2026-01-25 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/wshuyi/x-article-publisher-skill.git`</sub>
 - **[machine-skill](https://github.com/AirsupHQ/machine-skill)** — (717 ⭐) - Claude Code skill for building interactive 3D machine simulations in standalone HTML, with physics calculations, cutaway views, and video recording tools
-  <sub>★ 871 · JavaScript · MIT · npx · pushed 2026-10-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 872 · JavaScript · MIT · npx · pushed 2026-10-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add AirsupHQ/machine-skill -g -a claude-code`</sub>
 - **[Filtmall Shopping Skill](https://github.com/filtalgo/Filtmall-Shopping-Skill)** — (1.2k ⭐) - Shopping skill for product search, same-product price comparisons, checkout, order tracking, and after-sales support
   <sub>★ 866 · Python · Apache-2.0 · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1421,7 +1421,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 792 · Shell · MIT · clone · pushed 2026-11-10</sub>
   <sub>`git clone https://github.com/alirezarezvani/claude-code-tresor.git`</sub>
 - **[nuxt-skills](https://github.com/onmax/nuxt-skills)** — (729 ⭐) - Vue, Nuxt, and NuxtHub skills for AI coding assistants
-  <sub>★ 728 · TypeScript · npx · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 729 · TypeScript · npx · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add onmax/nuxt-skills`</sub>
 - **[cloudflare-skill](https://github.com/dmmulroy/cloudflare-skill)** — (728 ⭐) - Comprehensive Cloudflare platform reference docs for AI/LLM consumption
   <sub>★ 726 · Shell · MIT · script · pushed 2026-01-29 · WSL2 · macOS · Linux</sub>
@@ -1499,7 +1499,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 454 · JavaScript · source · pushed 2026-09-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/moguzbulbul/blueprint-animation.git`</sub>
 - **[anima](https://github.com/Garinmckayl/anima)** — (295 ⭐) - Claude Code skill for creating interactive isometric biology figures with cited mechanisms and standalone HTML output
-  <sub>★ 450 · JavaScript · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 451 · JavaScript · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Garinmckayl/anima -g -a claude-code`</sub>
 - **[token-diet](https://github.com/Kulaxyz/token-diet)** — (480 ⭐) - Always-on token-efficiency skill for Claude Code, Codex, Cursor, Windsurf, and Cline
   <sub>★ 431 · Shell · script · pushed 2026-07-04 · WSL2 · macOS · Linux</sub>
@@ -1514,7 +1514,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 352 · JavaScript · source · pushed 2026-10-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/jonwheatley/pixel-path.git`</sub>
 - **[RES](https://github.com/alextnetto/res)** — (312 ⭐) - Agent Skill that documents the screens, workflows, and design tokens of web apps you have permission to study
-  <sub>★ 337 · JavaScript · MIT · clone · pushed 2026-10-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 338 · JavaScript · MIT · clone · pushed 2026-10-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/alextnetto/res.git`</sub>
 - **[awesome-dfir-skills](https://github.com/tsale/awesome-dfir-skills)** — (326 ⭐) - A curated collection of DFIR skills and workflows for InfoSec practitioners
   <sub>★ 326 · Python · Apache-2.0 · source · pushed 2026-05-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1568,7 +1568,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
 ## Claude Plugins
 
 - **[ponytail](https://github.com/DietrichGebert/ponytail)** — (194.6k ⭐) - Makes your AI agent think like the laziest senior dev in the room
-  <sub>★ 211.2k · JavaScript · MIT · source · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 211.3k · JavaScript · MIT · source · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/DietrichGebert/ponytail.git`</sub>
 - **[claude-hud](https://github.com/jarrodwatts/claude-hud)** — (29.3k ⭐) - A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress
   <sub>★ 29.4k · JavaScript · MIT · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1628,7 +1628,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 1.2k · Python · source · pushed 2026-10-01 · Win · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/AKCodez/hackingtool-plugin.git`</sub>
 - **[claude-forge](https://github.com/sangrokjung/claude-forge)** — (881 ⭐) - Claude Code plugin framework with agents, commands, skills, and security hooks
-  <sub>★ 899 · Shell · MIT · script · pushed 2026-09-03 · macOS</sub>
+  <sub>★ 900 · Shell · MIT · script · pushed 2026-09-03 · macOS</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/sangrokjung/claude-forge/main/install.sh | bash`</sub>
 - **[fablize](https://github.com/fivetaku/fablize)** — (891 ⭐) - Claude Code plugin that changes Opus behavior with a Fable-inspired response style
   <sub>★ 889 · Python · MIT · source · pushed 2026-07-06 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1748,10 +1748,10 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 38.6k · TypeScript · MIT · npm · pushed 2026-11-21 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @musistudio/claude-code-router@latest`</sub>
 - **[claude-context-mode](https://github.com/mksglu/context-mode)** — (34.3k ⭐) - An MCP server that sits between Claude Code and these outputs. 315 KB becomes 5.4 KB. 98% reduction
-  <sub>★ 38.4k · JavaScript · npm · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 38.5k · JavaScript · npm · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g context-mode`</sub>
 - **[context-mode](https://github.com/mksglu/context-mode)** — (34.3k ⭐) - MCP server that reduces context usage by sandboxing tool output, indexing session memory, and routing work across coding agents
-  <sub>★ 38.4k · JavaScript · npm · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 38.5k · JavaScript · npm · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g context-mode`</sub>
 - **[claude-code-templates](https://github.com/davila7/claude-code-templates)** — (34.0k ⭐) - A CLI tool for configuring and monitoring Claude Code
   <sub>★ 35k · Python · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1766,7 +1766,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 24k · Python · MIT · pipx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install superclaude`</sub>
 - **[claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)** — (16.6k ⭐) - Claude + Obsidian knowledge companion. A running notetaker that builds and maintains a persistent, compounding wiki vault
-  <sub>★ 17.1k · Python · MIT · clone · pushed 2026-12-06 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 17.1k · Python · MIT · clone · pushed 2026-12-13 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AgriciDaniel/claude-obsidian.git`</sub>
 - **[camofox-browser](https://github.com/jo-inc/camofox-browser)** — (12.4k ⭐) - Headless browser for agent-driven web automation, with anti-detection features and Playwright-style integration
   <sub>★ 12.7k · JavaScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
@@ -2165,7 +2165,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 160.9k · Rust · MIT · brew · pushed 2026-12-13 · Win · WSL2 · macOS · Linux</sub>
   <sub>`brew install --cask cc-switch`</sub>
 - **[t3code](https://github.com/pingdotgg/t3code)** — (65.9k ⭐) - A minimal web GUI for coding agents
-  <sub>★ 98.6k · TypeScript · MIT · winget · pushed 2026-12-13 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 98.7k · TypeScript · MIT · winget · pushed 2026-12-13 · Win · WSL2 · macOS · Linux</sub>
   <sub>`winget install T3Tools.T3Code`</sub>
 - **[vibe-kanban](https://github.com/BloopAI/vibe-kanban)** — (28.7k ⭐) - Get 10X more out of Claude Code, Gemini CLI, Codex, Amp and other coding agents
   <sub>★ 29k · Rust · Apache-2.0 · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2330,7 +2330,7 @@ Curated by **[jqueryscript/awesome-claude-code](https://github.com/jqueryscript/
   <sub>★ 521 · TypeScript · MIT · docker · pushed 2026-01-04 · WSL2 · Linux · Docker</sub>
   <sub>`docker run -p 3001:3001 -p 5173:5173 claude-code-proxy`</sub>
 - **[cc-remote](https://github.com/AkaraChen/cc-remote)** — (413 ⭐) - Runs Claude Code on a remote host over SSH and executes its tool calls on your local machine through an ACP client
-  <sub>★ 479 · TypeScript · MIT · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 483 · TypeScript · MIT · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/AkaraChen/cc-remote/main/installer.ps1 | iex`</sub>
 - **[anthropic-proxy](https://github.com/maxnowack/anthropic-proxy)** — (415 ⭐) - A proxy server that converts Anthropic API requests to OpenAI format and sends them to OpenRouter, used to use Claude Code with OpenRouter
   <sub>★ 415 · JavaScript · source · pushed 2025-04-28 · Win? · WSL2? · macOS? · Linux?</sub>

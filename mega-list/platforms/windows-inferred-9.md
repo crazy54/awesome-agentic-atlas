@@ -1,6 +1,6 @@
 # Windows — inferred
 
-The **7,922** projects that probably run on Windows but do not say so. Each verdict here comes from the install route or the language runtime, never from a release asset or from the README — that is what puts them on this page rather than with the [3,558 confirmed ones](windows.md).
+The **7,922** projects that probably run on Windows but do not say so. Each verdict here comes from the install route or the language runtime, never from a release asset or from the README — that is what puts them on this page rather than with the [3,559 confirmed ones](windows.md).
 
 Read `Why` before trusting a row. A portable runtime is a good bet and not a promise.
 
@@ -10,10 +10,11 @@ Page **9** of 11, because this list is longer than the 512 KB GitHub will render
 
 ## The list (7,922)
 
-<sub>Projects 6,091–6,828 of 7,922. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 6,090–6,827 of 7,922. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Support | Language | Install / Run | What it does | Why |
 |--:|---|--:|--:|---|---|---|---|---|
+| 6090 | **[muhannad-hash/git-context-mcp](https://github.com/muhannad-hash/git-context-mcp)**<br><sub>muhannad-hash/git-context-mcp</sub> | 2 | 1 | Win? · WSL2? · macOS? · Linux? | JavaScript | `npm install -g git-context-mcp` | Explains why code exists by tracing lines back to commits, GitHub PR descriptions and linked issues, plus file history, commit search and contributors | <sub>install via npm; portable runtime (node)</sub> |
 | 6091 | **[muhannad-hash/mcp-shield](https://github.com/muhannad-hash/mcp-shield)**<br><sub>muhannad-hash/mcp-shield</sub> | 2 | 1 | Win? · WSL2? · macOS? · Linux? | TypeScript | `npm install -g mcp-shield` | Pre-install security scanner for MCP servers: detects backdoors, exfiltration code, obfuscation, dangerous execution, prompt injection and supply chain risks | <sub>install via npm; portable runtime (node)</sub> |
 | 6092 | **[multimail-dev/mcp-server](https://github.com/multimail-dev/mcp-server)**<br><sub>multimail-dev/mcp-server</sub> | 2 | 1 | Win? · WSL2? · macOS? · Linux? | TypeScript | `npx -y @mvanhorn/printing-press install multimail` | Email for AI agents: send and receive as Markdown with configurable human oversight (monitor, gate or fully autonomous) | <sub>install via npx; portable runtime (node)</sub> |
 | 6093 | **[murzin-ml/mcp-ps-store](https://github.com/murzin-ml/mcp-ps-store)**<br><sub>murzin-ml/mcp-ps-store</sub> | 2 | 1 | Win? · WSL2? · macOS? · Linux? | Python | `git clone https://github.com/murzin-ml/mcp-ps-store.git` | PlayStation Network gaming history (playtime, trophies, purchased library) for game recommendations based on what you played | <sub>inferred from language (Python)</sub> |
@@ -751,7 +752,6 @@ Page **9** of 11, because this list is longer than the 512 KB GitHub will render
 | 6825 | **[sam1siam/astrofabric-mcp](https://github.com/sam1siam/astrofabric-mcp)**<br><sub>sam1siam/astrofabric-mcp</sub> | 1 | 1 | Win? · WSL2? · macOS? · Linux? · Docker | JavaScript | `npm install -g astrofabric` | Business intelligence: company and contact discovery, verification, enrichment, business signals, lists and governed delivery | <sub>install via npm; portable runtime (node); Docker supported</sub> |
 | 6826 | **[sammyboi81/arkhive](https://github.com/sammyboi81/arkhive)**<br><sub>sammyboi81/arkhive</sub> | 1 | 1 | Win? · WSL2? · macOS? · Linux? | Python | `git clone https://github.com/sammyboi81/arkhive` | Local-first, tamper-evident AI memory with a SHA-256 ledger, recall, verification, and governed decisions | <sub>install via clone; inferred from language (Python)</sub> |
 | 6827 | **[samvas-codes/dawshund_mcp](https://github.com/samvas-codes/dawshund_mcp)**<br><sub>samvas-codes/dawshund_mcp</sub> | 1 | 1 | Win? · WSL2? · macOS? · Linux? | Python | `git clone https://github.com/samvas-codes/dawshund_mcp.git` | Enumerate AWS IAM data, analyze effective permissions and visualize access relationships across users, roles and resources, based on dAWShund | <sub>inferred from language (Python)</sub> |
-| 6828 | **[sapph1re/findata-mcp](https://github.com/sapph1re/findata-mcp)**<br><sub>sapph1re/findata-mcp</sub> | 1 | 1 | Win? · WSL2? · macOS? · Linux? | Python | `uvx findata-mcp` | Real-time stock data, company fundamentals, FRED economic indicators, SEC filings and crypto prices, paid per call via x402 on Base | <sub>install via uv; portable runtime (python)</sub> |
 
 Page **9** of 11, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](windows-inferred.md) · [2](windows-inferred-2.md) · [3](windows-inferred-3.md) · [4](windows-inferred-4.md) · [5](windows-inferred-5.md) · [6](windows-inferred-6.md) · [7](windows-inferred-7.md) · [8](windows-inferred-8.md) · **9** · [10](windows-inferred-10.md) · [11](windows-inferred-11.md) — [continue on page 10 →](windows-inferred-10.md)
 

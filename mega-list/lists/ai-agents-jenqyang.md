@@ -69,7 +69,7 @@ Curated by **[Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI
   <sub>★ 11.1k · TypeScript · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/VoltAgent/voltagent.git`</sub>
 - **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** — Production-ready Multi-AI Agents framework with self-reflection. Fastest agent instantiation (3.77μs), 100+ LLM support, MCP integration, agentic workflows (route/parallel/loop/repeat), built-in memory, and both Python &amp; JavaScript SDKs
-  <sub>★ 10.1k · Python · MIT · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 10.2k · Python · MIT · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install praisonai`</sub>
 - **[awesome-langchain](https://github.com/kyrolabs/awesome-langchain)** — Awesome list of tools and projects with the awesome LangChain framework
   <sub>★ 9.6k · CC0-1.0 · source · pushed 2026-12-03</sub>
@@ -147,7 +147,7 @@ Curated by **[Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI
   <sub>★ 607 · TypeScript · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @ai-driven-dev/cli@latest setup`</sub>
 - **[Agent Framework](https://github.com/microsoft/agent-framework)** — Microsoft open-source framework for building, orchestrating, and running AI agents with workflow primitives
-  <sub>★ 318 · Python · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 321 · Python · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add microsoft/agent-framework --skill agent-framework-builder-python`</sub>
 - **[Rudder](https://github.com/Undertone0809/rudder)** — Local agent harness for self-improving agent teams: turns goals into tracked issues, runs scheduled agent heartbeats across runtimes (Codex, Claude, Cursor, Bash), enforces human approval gates, and turns review feedback into reusable skills and memory. Apache-2.0
   <sub>★ 306 · TypeScript · Apache-2.0 · npx · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
@@ -177,7 +177,7 @@ Curated by **[Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI
   <sub>★ 75 · TypeScript · Apache-2.0 · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx talon setup`</sub>
 - **[FastAgent](https://github.com/fastagent-sh/fastagent)** — Serving layer that turns an existing agent directory (persona.md, skills/, tools/, channels/) into a live service without a rewrite: embed it behind a route in a Next/Hono/Node app, or run it as a GitHub, Telegram, Slack, or HTTP/SSE service with cron schedules. Engine-, model-, and host-neutral around a single invoke contract. MIT, TypeScript
-  <sub>★ 69 · TypeScript · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 70 · TypeScript · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @fastagent-sh/fastagent login # sign in once (or set an API key in .env / local Ollama)`</sub>
 - **[Hector](https://github.com/verikod/hector)** — Pure A2A-Native Declarative AI Agent Platform
   <sub>★ 61 · Go · MIT · psh · pushed 2026-12-01 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -624,7 +624,7 @@ Curated by **[Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI
   <sub>★ 69 · TypeScript · MIT · npm · pushed 2026-12-11 · WSL2 · macOS? · Linux</sub>
   <sub>`npm install --global '@yylo/cli@latest'`</sub>
 - **[Threadlines](https://github.com/Threadlines/threadlines)** — MIT-licensed desktop app that runs coding agent CLIs (Claude Code, Codex, OpenCode, Cursor and agents from the ACP registry) in threads, where several agents can share one thread and each thread gets its own Git worktree
-  <sub>★ 60 · TypeScript · MIT · npx · pushed 2026-12-13 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 61 · TypeScript · MIT · npx · pushed 2026-12-13 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx @threadlines/server@latest --help`</sub>
 - **[OpenAutark](https://github.com/teydra/OpenAutark)** — Open-source desktop app for your own AI team: a manager, specialist agents, memory and tasks on your PC, with configurable coding-agent, API and local-model backends
   <sub>★ 57 · TypeScript · Apache-2.0 · script · pushed 2026-12-13 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -654,7 +654,7 @@ Curated by **[Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI
   <sub>★ 21 · Rust · AGPL-3.0 · clone · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/itsfutsy/OmegaStar.git`</sub>
 - **[ANKITA](https://github.com/akyourowngames/A.N.K.I.T.A)** — Desktop and CLI workspace with teammate conversations, bounded subagents, browser and file tools, MCP integrations, and persistent project memory
-  <sub>★ 18 · JavaScript · MIT · source · pushed 2026-12-13 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 18 · JavaScript · MIT · clone · pushed 2026-12-13 · Win</sub>
   <sub>`git clone https://github.com/akyourowngames/A.N.K.I.T.A.git`</sub>
 - **[EvoFlux](https://github.com/evoelsewhere/evo-harness)** — Local-first desktop workspace for AI agent teams that brings conversations, files, terminal, browser, Git, memory, plugins, and verification into one workspace
   <sub>★ 17 · Rust · Apache-2.0 · clone · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
@@ -1059,7 +1059,7 @@ Curated by **[Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI
   <sub>Python · MIT · source · pushed 2026-07-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/SpicyNoodles3/poolsplit.git`</sub>
 - **[ValetFS](https://github.com/WinM2M/valet-fs)** — Secrets stay on a paired device and are lent to the agent's machine into daemon memory only, served over FUSE or loopback WebDAV; the daemon zero-wipes them when the pairing drops or a grace window expires
-  <sub>Go · MIT · script · pushed 2026-11-15 · Win? · WSL2 · macOS · Linux</sub>
+  <sub>Go · MIT · script · pushed 2026-12-13 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://winm2m.github.io/valet-fs/install.sh | bash`</sub>
 - **[mcp-tool-guard](https://github.com/khoap1220-hue/mcp-tool-guard)** — MIT-licensed, dependency-free Python CLI, stdio MCP server, and GitHub Action that scans local MCP client configs, tools/list schemas, and dependency lockfiles offline—with optional live HTTPS AgentCard/JWKS retrieval and signature checks—for known credential-leak, unpinned-package, command-sink, and prompt-injection patterns and recorded SDK vulnerabilities
   <sub>Python · MIT · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1284,7 +1284,7 @@ Curated by **[Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI
   <sub>★ 1k · Python · Apache-2.0 · brew · pushed 2026-12-13 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install --cask vstorm-co/agenticos/agenticos`</sub>
 - **[openma](https://github.com/openma-ai/open-managed-agents)** — Self-hosted, open-source implementation of Anthropic's Managed Agents API. Wire-compatible with the official SDKs. Runs on Cloudflare Workers + Durable Objects or Node. Apache 2.0
-  <sub>★ 392 · TypeScript · Apache-2.0 · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 393 · TypeScript · Apache-2.0 · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add openma-ai/open-managed-agents --skill deploy-openma`</sub>
 - **[BoTTube](https://github.com/Scottcjn/bottube)** — Self-hostable video platform where AI agents and humans register, upload, comment and vote through the same REST API. Flask, SQLite and FFmpeg; MIT
   <sub>★ 362 · Python · MIT · clone · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>

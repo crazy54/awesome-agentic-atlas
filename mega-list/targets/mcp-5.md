@@ -2,17 +2,17 @@
 
 Speaks the Model Context Protocol — as a server, as a client, or as a gateway between.
 
-**6,929 projects** · 5,856 with stars to rank by · 10,228,177 combined stars
+**6,930 projects** · 5,857 with stars to rank by · 10,230,059 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=mcp)
 
-✨ **12 new to the atlas** in the 12/13/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=mcp&new=1).
+✨ **13 new to the atlas** in the 12/13/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=mcp&new=1).
 
 Page **5** of 8, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp.md) · [2](mcp-2.md) · [3](mcp-3.md) · [4](mcp-4.md) · **5** · [6](mcp-6.md) · [7](mcp-7.md) · [8](mcp-8.md) — [continue on page 6 →](mcp-6.md)
 
-## Ranked by stars (5,856)
+## Ranked by stars (5,857)
 
-<sub>Projects 3,291–4,113 of 5,856. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 3,291–4,113 of 5,857. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Category | Runs on | Install / Run | What it does |
 |--:|---|--:|--:|---|---|---|---|
@@ -718,7 +718,7 @@ Page **5** of 8, because this list is longer than the 512 KB GitHub will render 
 | 3990 | **[zhaijunlong/browserdo](https://github.com/zhaijunlong/browserdo)**<br><sub>zhaijunlong/browserdo</sub> | 5 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add zhaijunlong/browserdo -g` | Built for AI agents. Shared with people. MCP server for Embiody, a Windows browser for AI agents: read pages, search, click and type in real tabs, and hand a tab to a person for s… |
 | 3991 | **[ZhongQuinnKing/caishi](https://github.com/ZhongQuinnKing/caishi)**<br><sub>ZhongQuinnKing/caishi</sub> | 5 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npm install -g caishi-mcp` | Read Bilibili, Douyin, Xiaohongshu and any web page through your own logged-in Chrome; returns titles, captions, stats and media links as JSON |
 | 3992 | **[zolo-ryan/MarketAuxMcpServer](https://github.com/Zolo-Ryan/MarketAuxMcpServer)**<br><sub>Zolo-Ryan/MarketAuxMcpServer</sub> | 5 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/Zolo-Ryan/MarketAuxMcpServer.git` | Market and financial news search with filtering by symbols, industries, countries and date ranges |
-| 3993 | **[zw008/VMware-Harden](https://github.com/vmware-skills/VMware-Harden)**<br><sub>vmware-skills/VMware-Harden</sub> | 5 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `uv tool install "vmware-harden[collectors]==1.21.0"` | Read-only VMware vSphere compliance scanning and drift detection against CIS, vSphere SCG, China DJCP 2.0 and PCI-DSS, with remediation suggestions |
+| 3993 | **[zw008/VMware-Harden](https://github.com/vmware-skills/VMware-Harden)**<br><sub>vmware-skills/VMware-Harden</sub> | 5 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `uv tool install "vmware-harden[collectors]==1.22.0"` | Read-only VMware vSphere compliance scanning and drift detection against CIS, vSphere SCG, China DJCP 2.0 and PCI-DSS, with remediation suggestions |
 | 3994 | **[zw008/VMware-NSX](https://github.com/vmware-skills/VMware-NSX)**<br><sub>vmware-skills/VMware-NSX</sub> | 5 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `uv tool install vmware-nsx-mgmt==1.15.5` | VMware NSX network management: segments, Tier-0/Tier-1 gateways, NAT rules, static/BGP routing and IPAM pools, with dry-run previews and delete confirmation |
 | 3995 | **[zzallirog/weighted-compact](https://github.com/zzallirog/weighted-compact)**<br><sub>zzallirog/weighted-compact</sub> | 5 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `pipx install 'weighted-compact[mcp]'` | Inspectable memory for Claude Code: read-only search and session compaction over a local, signal-scored parse of its project logs, with no outbound calls |
 | 3996 | **[4dmrkey/cryptopolitan-mcp](https://github.com/4dmrkey/cryptopolitan-mcp)**<br><sub>4dmrkey/cryptopolitan-mcp</sub> | 4 | 1 | <sub>MCP Servers</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/4dmrkey/cryptopolitan-mcp.git` | Cryptopolitan cryptocurrency news, analysis and price predictions: search articles by category or ticker, with built-in attribution |

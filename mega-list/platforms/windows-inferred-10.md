@@ -1,6 +1,6 @@
 # Windows — inferred
 
-The **7,922** projects that probably run on Windows but do not say so. Each verdict here comes from the install route or the language runtime, never from a release asset or from the README — that is what puts them on this page rather than with the [3,558 confirmed ones](windows.md).
+The **7,922** projects that probably run on Windows but do not say so. Each verdict here comes from the install route or the language runtime, never from a release asset or from the README — that is what puts them on this page rather than with the [3,559 confirmed ones](windows.md).
 
 Read `Why` before trusting a row. A portable runtime is a good bet and not a promise.
 
@@ -10,10 +10,11 @@ Page **10** of 11, because this list is longer than the 512 KB GitHub will rende
 
 ## The list (7,922)
 
-<sub>Projects 6,829–7,549 of 7,922. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 6,828–7,548 of 7,922. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Support | Language | Install / Run | What it does | Why |
 |--:|---|--:|--:|---|---|---|---|---|
+| 6828 | **[sapph1re/findata-mcp](https://github.com/sapph1re/findata-mcp)**<br><sub>sapph1re/findata-mcp</sub> | 1 | 1 | Win? · WSL2? · macOS? · Linux? | Python | `uvx findata-mcp` | Real-time stock data, company fundamentals, FRED economic indicators, SEC filings and crypto prices, paid per call via x402 on Base | <sub>install via uv; portable runtime (python)</sub> |
 | 6829 | **[Save Conversation](https://github.com/intellifor/save-conversation)**<br><sub>intellifor/save-conversation</sub> | 1 | 1 | Win? · WSL2? · macOS? · Linux? | Python | `npx skills add intellifor/save-conversation -g` | MIT-licensed Agent Skill (Python 3.9+ stdlib and git only, zero external dependencies) that captures, scrubs secrets from, and distills coding agent sessions into linked, non-authoritative Markdown dialogue records and… | <sub>install via npx; portable runtime (node)</sub> |
 | 6830 | **[sayfirst](https://github.com/fredaime/sayfirst-control-plane)**<br><sub>fredaime/sayfirst-control-plane</sub> | 1 | 1 | Win? · WSL2? · macOS? · Linux? | Python | `uv tool install sayfirst-cli==0.3.3` | Local control plane an agent asks before it acts: allow, deny or suspend from a readable policy, with one-person approval and a hash-chained decision record checked offline | <sub>install via uv; portable runtime (python)</sub> |
 | 6831 | **[Sayfos SDK](https://github.com/sayfos-labs/sayfos-sdk)**<br><sub>sayfos-labs/sayfos-sdk</sub> | 1 | 1 | Win? · WSL2? · macOS? · Linux? | Python | `pip install sayfos-sdk` | Runtime guardrail SDK for AI agents with provenance checks, budget governance, plan preflight, and adjudication tokens before high-risk tool actions | <sub>install via pip; portable runtime (python)</sub> |
@@ -734,7 +735,6 @@ Page **10** of 11, because this list is longer than the 512 KB GitHub will rende
 | 7546 | **[Markovo](https://github.com/fisher-byte/markovo)**<br><sub>fisher-byte/markovo</sub> | — | 1 | Win? · WSL2? · macOS? · Linux? | Python | `uvx --from "markovo==0.1.2" markovo --help` | Convert PDF, DOCX, PPTX, XLSX and authorized public pages (Google Docs, Notion, GitHub, Hacker News, YouTube) into clean, structured Markdown for agent context. Remote MCP endpoint with OAuth 2.1 (https://markovo.net/mc… | <sub>install via uv; portable runtime (python)</sub> |
 | 7547 | **[martinPisacreta/textokit-mcp](https://github.com/martinPisacreta/textokit-mcp)**<br><sub>martinPisacreta/textokit-mcp</sub> | — | 1 | Win? · WSL2? · macOS? · Linux? | JavaScript | `git clone https://github.com/martinPisacreta/textokit-mcp.git` | Pay-per-call x402 tools on Base: web reader, FX and crypto rates, Argentine CUIT, address and regulation data, Spanish translation and summaries. Remote server or npx, free samples, and every settlement published with i… | <sub>inferred from language (JavaScript)</sub> |
 | 7548 | **[MatthewLeibel/ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp)**<br><sub>MatthewLeibel/ramen-mcp</sub> | — | 1 | Win? · WSL2? · macOS? · Linux? | JavaScript | `git clone https://github.com/MatthewLeibel/ramen-mcp.git` | Connector for RAMen, one hosted memory shared by your AI apps: notes with receipts (your words, the date, the app), recall and forget, and long chats saved to continue in a fresh one. Needs a RAMen license key (free pla… | <sub>inferred from language (JavaScript)</sub> |
-| 7549 | **[mauriblint/jsonlink-mcp](https://github.com/mauriblint/jsonlink-mcp)**<br><sub>mauriblint/jsonlink-mcp</sub> | — | 1 | Win? · WSL2? · macOS? · Linux? | TypeScript | `git clone https://github.com/mauriblint/jsonlink-mcp.git` | Read any URL as clean Markdown, get link metadata (Open Graph, favicon), take desktop/mobile screenshots and extract links and images, powered by the JsonLink API | <sub>inferred from language (TypeScript)</sub> |
 
 Page **10** of 11, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](windows-inferred.md) · [2](windows-inferred-2.md) · [3](windows-inferred-3.md) · [4](windows-inferred-4.md) · [5](windows-inferred-5.md) · [6](windows-inferred-6.md) · [7](windows-inferred-7.md) · [8](windows-inferred-8.md) · [9](windows-inferred-9.md) · **10** · [11](windows-inferred-11.md) — [continue on page 11 →](windows-inferred-11.md)
 

@@ -1,10 +1,10 @@
 # macOS
 
-Every project across all 39 lists that runs on macOS — Apple silicon or Intel — **11,131** of 12,618 distinct repos, deduplicated to one row per repo.
+Every project across all 39 lists that runs on macOS — Apple silicon or Intel — **11,130** of 12,620 distinct repos, deduplicated to one row per repo.
 
 Confirmed first, then inferred, each block by stars. Confirmation means a .dmg/.pkg asset or explicit README prose; inference from a portable runtime alone only ever earns Likely.
 
-[← back to the mega list](../README.md) · [8,433 inferred →](macos-inferred.md)
+[← back to the mega list](../README.md) · [8,432 inferred →](macos-inferred.md)
 
 Page **5** of 5, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](macos.md) · [2](macos-2.md) · [3](macos-3.md) · [4](macos-4.md) · **5**.
 
@@ -116,9 +116,9 @@ A release asset for this platform, or the README saying so outright.
 | 2697 | **[zarcherlot/code-relay](https://github.com/zarcherlot/code-relay)**<br><sub>zarcherlot/code-relay</sub> | — | 1 | Win · WSL2? · macOS · Linux | Go | `npx -y code-relay-mcp@latest install --client codex` | Branch-scoped runbooks and cross-machine verification with auditable receipts for coding agents | <sub>ships Windows build (code-relay-agent-windows-amd64.exe); ships macOS build (code-relay-agent-darwin-amd64); ships Linux build (code-relay-agent-linux-arm64)…</sub> |
 | 2698 | **[Zsadigzade/trainbud](https://github.com/Zsadigzade/trainbud)**<br><sub>Zsadigzade/trainbud</sub> | — | 1 | Win · WSL2? · macOS · Linux · Docker | TypeScript | `npm install -g trainbud` | Local analysis of Garmin Connect activities, sleep, recovery, body composition, stress and VO2 max against 28-day baselines, with memory for goals and races | <sub>README states cross-platform; install via npm; portable runtime (node); Docker supported</sub> |
 
-## Inferred (8,433)
+## Inferred (8,432)
 
-No direct statement, but the install route or the language runtime implies it. On its own page so this one stays scannable: **[all 8,433 inferred macOS projects →](macos-inferred.md)**
+No direct statement, but the install route or the language runtime implies it. On its own page so this one stays scannable: **[all 8,432 inferred macOS projects →](macos-inferred.md)**
 
 Page **5** of 5, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](macos.md) · [2](macos-2.md) · [3](macos-3.md) · [4](macos-4.md) · **5**.
 

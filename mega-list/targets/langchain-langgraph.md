@@ -2,7 +2,7 @@
 
 Built on LangChain, LangGraph or LangSmith.
 
-**245 projects** · 227 with stars to rank by · 1,370,138 combined stars
+**245 projects** · 227 with stars to rank by · 1,370,191 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=langchain-langgraph)
 
@@ -105,7 +105,7 @@ Built on LangChain, LangGraph or LangSmith.
 | 86 | **[agent_java_offer](https://github.com/guoguo-tju/agent_java_offer)**<br><sub>guoguo-tju/agent_java_offer</sub> | 808 | 0 | <sub>Frameworks &amp; SDKs</sub> | <sub>WSL2? · Linux?</sub> | `git clone https://github.com/guoguo-tju/agent_java_offer.git` | 公开的 Java 后端 / AI Agent / 系统设计 / 算法面试复习资料库 |
 | 87 | **[SkyAGI](https://github.com/litanlitudan/skyagi)**<br><sub>litanlitudan/skyagi</sub> | 774 | 2 | <sub>Creative, Voice &amp; Media</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install --upgrade skyagi` | Emerging human-behavior simulation capability in LLM agents. github |
 | 88 | **[SwarmClaw](https://github.com/swarmclawai/swarmclaw)**<br><sub>swarmclawai/swarmclaw</sub> | 727 | 8 | <sub>Coding Agents</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `npm i -g @swarmclawai/swarmclaw` | Self-hosted AI runtime that orchestrates Claude Code, Codex, Gemini CLI, OpenCode, Copilot CLI, Cursor Agent, Goose, Qwen Code, and Droid with heartbeats, schedules, delegation, r… |
-| 89 | **[SourceWeft](https://github.com/SourceWeft/SourceWeft)**<br><sub>SourceWeft/SourceWeft</sub> | 723 | 1 | <sub>Assistants &amp; Domain Agents</sub> | <sub>Win · WSL2? · macOS · Linux</sub> | `git clone https://github.com/SourceWeft/SourceWeft.git` | Open-source, self-hostable AI workstation built on LangGraph and Deep Agents, with sub-agent delegation, agent skills, MCP tools, sandboxed execution, and a cited knowledge base… |
+| 89 | **[SourceWeft](https://github.com/SourceWeft/SourceWeft)**<br><sub>SourceWeft/SourceWeft</sub> | 724 | 1 | <sub>Assistants &amp; Domain Agents</sub> | <sub>Win · WSL2? · macOS · Linux</sub> | `git clone https://github.com/SourceWeft/SourceWeft.git` | Open-source, self-hostable AI workstation built on LangGraph and Deep Agents, with sub-agent delegation, agent skills, MCP tools, sandboxed execution, and a cited knowledge base… |
 | 90 | **[safelabs-eval](https://github.com/AgentSafeLabs/safelabs-eval)**<br><sub>AgentSafeLabs/safelabs-eval</sub> | 718 | 0 | <sub>Sandbox, Security &amp; Governance</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `pip install safelabs-eval` | Red-teaming and evaluation framework for AI agents, built around an OWASP-inspired ASI01–ASI10 taxonomy |
 | 91 | **[atguigu-note](https://github.com/xbsheng/atguigu-note)**<br><sub>xbsheng/atguigu-note</sub> | 629 | 0 | <sub>Coding Agents</sub> | <sub>—</sub> | `git clone https://github.com/xbsheng/atguigu-note.git` | AI 课程笔记：langchain / langgraph / python / vibe coding |
 | 92 | **[Adrian-OSS](https://github.com/secureagentics/Adrian-OSS)**<br><sub>secureagentics/Adrian-OSS</sub> | 609 | 0 | <sub>Sandbox, Security &amp; Governance</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `pip install adrian-sdk` | Open-source runtime AI agent security tool - monitors and controls AI agents, catching malicious tool use, prompt injection, and policy drift in real time, before the agent acts. |

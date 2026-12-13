@@ -11,7 +11,7 @@ Curated by **[jim-schwoebel/awesome_ai_agents](https://github.com/jim-schwoebel/
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/ollama/ollama"><img src="https://opengraph.githubassets.com/1/ollama/ollama" width="260"></a> | <a href="https://github.com/Significant-Gravitas/AutoGPT"><img src="https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/master/docs/home/.gitbook/assets/Banner_image.png" width="260"></a> | <a href="https://github.com/Significant-Gravitas/AutoGPT"><img src="https://raw.githubusercontent.com/Torantulino/Auto-GPT/master/docs/home/.gitbook/assets/Banner_image.png" width="260"></a> |
-| **[Ollama](https://github.com/ollama/ollama)**<br>★ 190k | **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)**<br>★ 188.5k | **[Auto-GPT](https://github.com/Significant-Gravitas/AutoGPT)**<br>★ 188.5k |
+| **[Ollama](https://github.com/ollama/ollama)**<br>★ 190.1k | **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)**<br>★ 188.5k | **[Auto-GPT](https://github.com/Significant-Gravitas/AutoGPT)**<br>★ 188.5k |
 | <a href="https://github.com/langchain-ai/langchain/"><img src="https://opengraph.githubassets.com/1/langchain-ai/langchain" width="260"></a> | <a href="https://github.com/OpenHands/OpenHands"><img src="https://assets.openhands.dev/screenshot/automation-preview.png" width="260"></a> | <a href="https://github.com/OpenHands/OpenHands"><img src="https://assets.openhands.dev/screenshot/automation-preview.png" width="260"></a> |
 | **[LangChain Tools](https://github.com/langchain-ai/langchain/)**<br>★ 150.7k | **[OpenHands](https://github.com/OpenHands/OpenHands)**<br>★ 95.5k | **[OpenDevin](https://github.com/OpenHands/OpenHands)**<br>★ 95.5k |
 
@@ -30,7 +30,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
 ## Repositories
 
 - **[Ollama](https://github.com/ollama/ollama)** — Ollama is a tool for running large language models locally, offering easy setup for macOS, Windows, Linux, and Docker, along with a library of models and quickstart guides for customization and integration github | github profile
-  <sub>★ 190k · Go · MIT · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 190.1k · Go · MIT · psh · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://ollama.com/install.ps1 | iex`</sub>
 - **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** — AutoGPT provides accessible AI tools for building and using AI agents, offering a comprehensive framework including Forge for agent creation, agbenchmark for performance evaluation, a leaderboard for competition, a user-friendly UI, and CLI for seamless integration and management github | github profile
   <sub>★ 188.5k · Python · source · pushed 2026-12-13 · Win? · WSL2 · macOS? · Linux · Docker</sub>
@@ -189,7 +189,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 10.3k · Python · MIT · pip · pushed 2026-10-19 · macOS</sub>
   <sub>`pip install self-operating-computer`</sub>
 - **[PraisonAI](https://github.com/MervinPraison/PraisonAI/)** — Praison AI is a low-code, centralized framework leveraging AutoGen and CrewAI to simplify creating and orchestrating multi-agent systems for LLM applications, emphasizing customization and ease of human-agent interaction github | demo | website
-  <sub>★ 10.1k · Python · MIT · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 10.2k · Python · MIT · pip · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install praisonai`</sub>
 - **[Bloop](https://github.com/BloopAI/bloop)** — Bloop is a GPT-4-based coding assistant that boosts engineer productivity by allowing natural language interactions with codebases for explanations, feature writing, error troubleshooting, and more, featuring a code-centric AI playground, fast regex search, and comprehensive code navigation tools github
   <sub>★ 9.5k · Rust · Apache-2.0 · source · pushed 2024-12-04 · Win · WSL2? · macOS · Linux?</sub>
@@ -444,7 +444,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 323 · Python · Apache-2.0 · source · pushed 2023-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/blockpipe/blockagi.git`</sub>
 - **[Streamship](https://github.com/steamship-core/python-client)** — A development platform for AI Agents offering Python SDK, cloud deployment, serverless hosting, vector search, webhooks, and media generation, with a focus on simplicity, scalability, and integration with popular models and services github | website | twitter | discord | github profile
-  <sub>★ 323 · Python · MIT · pip · pushed 2024-02-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 322 · Python · MIT · pip · pushed 2024-02-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install steamship`</sub>
 - **[Sayna](https://github.com/SaynaAI/sayna)** — Open-source voice infrastructure layer for AI agents providing unified APIs for STT/TTS, real-time audio streaming, SIP Telephony, and multi-provider support (OpenAI, Deepgram, ElevenLabs, Google, Azure, etc...). Self-hostable with WebSocket/REST interfaces for voice-enabled agent development. github
   <sub>★ 318 · Rust · Apache-2.0 · docker · pushed 2026-05-31 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -1641,7 +1641,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 124 · Jupyter Notebook · Unlicense · source · pushed 2026-10-25</sub>
   <sub>`git clone https://github.com/ananthanarayanan431/Langchain-Projects-LLM.git`</sub>
 - **[Llm-Interface](https://github.com/samestrin/llm-interface)** — A simple NPM interface for seamlessly interacting with 36 Large Language Model (LLM) providers, including OpenAI, Anthropic, Google Gemin…
-  <sub>★ 121 · JavaScript · MIT · source · pushed 2026-12-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 121 · JavaScript · MIT · source · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/samestrin/llm-interface.git`</sub>
 - **[Lilm](https://github.com/alphrc/lilm)** — Large language model fine-tuned to mimic LIHKG users' behavior
   <sub>★ 120 · Python · Apache-2.0 · source · pushed 2024-07-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1749,7 +1749,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 21.7k · Python · MIT · uv · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install pydantic-ai-pax`</sub>
 - **[Phoenix](https://github.com/Arize-ai/phoenix)** — Open source tool for testing changes in AI agent or application
-  <sub>★ 12.6k · Python · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 12.6k · Python · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @arizeai/phoenix-cli setup`</sub>
 - **[EvoAgentX](https://github.com/ANative-Lab/EvoAgentX)** — EvoAgentX is building a Self-Evolving Ecosystem of AI Agents, it will give you automated framework for evaluating and evolving agentic workflows. github
   <sub>★ 3.5k · Python · pip · pushed 2026-10-31 · Win? · WSL2? · macOS? · Linux?</sub>
