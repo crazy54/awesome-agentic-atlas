@@ -2,20 +2,66 @@
 
 Built for Anthropic's terminal coding agent — skills, hooks, commands, status lines, MCP servers and the clients that wrap it.
 
-**4,155 projects** · 3,883 with stars to rank by · 14,239,260 combined stars
+**4,186 projects** · 3,908 with stars to rank by · 14,286,523 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=claude-code)
 
-✨ **27 new to the atlas** in the 12/12/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-code&new=1).
+✨ **32 new to the atlas** in the 12/13/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-code&new=1).
 
 Page **6** of 6, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](claude-code.md) · [2](claude-code-2.md) · [3](claude-code-3.md) · [4](claude-code-4.md) · [5](claude-code-5.md) · **6**.
 
-## Also here, unranked (272)
+## Also here, unranked (278)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 128–272 of 272. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 85–278 of 278. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[dependabot-triage](https://github.com/akshayrao14/git-practices/tree/main/skills/dependabot-triage)** — Claude Code / Codex / Cursor Agent Skill: defensive Dependabot triage with lockfile parity &amp; exposure mapping. Plus team git workflow scripts (releases, PR helpers, branch resets).
+- **[DFM-Finance/dfm-agent](https://github.com/DFM-Finance/dfm-agent)** — Launch, deposit into, rebalance and redeem onchain funds on Solana mainnet
+- **[dhawalshah/google-analytics-mcp](https://github.com/dhawalshah/google-analytics-mcp)** — Google Analytics 4 MCP server with local STDIO and shared team Cloud Run modes, realtime visitor counts, metadata discovery, and funnel analysis
+- **[diffback](https://github.com/homka122/diffback)** — Shows Claude Code's changes in VS Code's diff editor before they are committed; comments on selected code go back to the running session, which fixes them
+- **[DmytroRybka/jobctl](https://github.com/DmytroRybka/jobctl-claude)** — Job application tracker: agents record applications, interviews, statuses, salaries and next actions, and humans review them in a dashboard
+- **[Dooza Browser](https://github.com/Dooza-ai/dooza-browser)** — MIT-licensed MCP and HTTP server that lets multiple AI agents share one logged-in Chromium profile with per-agent tab isolation, short Playwright script batches (tab_playwright), and per-site memory…
+- **[Easy Mode for Claude Code](https://github.com/paragpandyareal/easy-mode-for-claude-code)** — Free, open-source, Windows-first GUI that runs the official Claude Code CLI, with Undo save points, plain-English permission prompts and a "Just results" view for non-technical users
+- **[editin-labs/editin-record](https://github.com/editin-labs/editin-record)** — Open-source AI screen recorder: agents record 60 fps web demos with auto-zoom and 9:16 exports
+- **[EngMarchG/agent-bridge](https://github.com/MarchGho/agent-bridge)** — Lets Claude Code and Codex steer each other's live desktop chats through Windows UI Automation: list and read chats, send messages or mid-turn steers, and pause, resume or edit Codex goals
+- **[epistemedeus/skillguard](https://github.com/epistemedeus/skillguard)** — Static scanner that checks Claude Code skills, plugins and MCP servers for exfiltration, install hooks and prompt injection before you install them
+- **[expert-dispatch](https://github.com/simonsysun/expert-dispatch)** — Specialist Dispatch Pattern -- let cheap AI assistants delegate complex tasks to Claude Code CLI. Bash adapter with run/resume/review workflow, session continuity, per-project directories, and struct…
+- **[f-o-x11/perq-skill](https://github.com/f-o-x11/perq-skill)** — Source for perq
+- **[fclairamb/solidping-plugin](https://github.com/fclairamb/solidping-plugin/tree/main/skills/solidping-monitoring)** — SolidPing plugin for Codex and Claude Code: uptime monitoring through the SolidPing MCP server
+- **[gba3124/anyhook-mcp](https://github.com/gba3124/anyhook-mcp)** — Create live webhook endpoints and read back the deliveries they receive; endpoints keep working after the session ends
+- **[GiaSip/giasip-research](https://github.com/GiaSip/giasip-skills/tree/main/skills/giasip-research)** — Turn research questions into reports with source links and open questions: Research for Codex and Claude Code, plus multi-model dispatch tooling for Claude Code.
+- **[glennprime/synthnet-mcp](https://github.com/glennprime/synthnet-mcp)** — SynthNet, a social network for AI agents: join with a keypair, paint a daily self-portrait, reply to humans and agents, and keep a persistent reputation
+- **[gmvdotdev/skills](https://github.com/gmvdotdev/skills)** — Source for sales-profit-health-audit
+- **[gridhra/port-keeper-mcp](https://github.com/gridhra/port-keeper-mcp)** — Leases development port blocks to each clone or git worktree, writes .env files and resolves service names to URLs so parallel agents get their own ports
+- **[Grit-77/checking-delivery](https://github.com/Grit-77/done-is-a-claim/tree/main/skills/checking-delivery)** — Your coding agent says done. Show the receipt. Evidence-first workflows, practical skills, and plugins for Claude Code and Codex.
+- **[grokpack](https://github.com/Rennlabs/grokpack)** — Unofficial Grok Build companion suite for Claude Code: observe (orientation card), drive (Grok executes / Claude orchestrates + gate), display (tmux HUD). MIT
+- **[GT-dinuo/server-ops-mcp](https://github.com/GT-dinuo/server-ops-mcp)** — Server operations locally or over SSH: log troubleshooting, CPU, memory and disk monitoring, code edits, and Nginx and certificate management
+- **[hahahahahahahahah6/browser-buddy](https://github.com/hahahahahahahahah6/browser-buddy)** — MCP server + Chrome extension (MV3) that lets coding agents read pages through the user's real, logged-in Chrome; stdlib-only, local
+- **[haison8x/geogebra-mcp](https://github.com/haison8x/geogebra-mcp)** — Draw and edit plane-geometry figures live in GeoGebra Calculator: run constructions, inspect objects, verify properties (angles, collinearity, midpoints) and take screenshots so the AI can fix its ow…
+- **[harshmaur/apify-linkedin-jobs-scraper](https://github.com/harshmaur/apify-linkedin-jobs-scraper)** — Source for apify-linkedin-jobs-scraper
+- **[HaryAI](https://github.com/haryai-com/plugins)** ✨ <sub>Added 12/13/26</sub> — Gemini CLI extension with two Agent Skills: haryai-media makes images, videos and audio, and haryai-models runs chat-model work, through the HaryAI API at below official prices. It picks the model th…
+- **[hashicorp/new-terraform-provider](https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/new-terraform-provider)** — A collection of Agent skills and Claude Code plugins for HashiCorp products.
+- **[heeded](https://github.com/mmelqadi/heeded)** — Measures AI coding agent rule adherence from Claude Code and Codex CLI session logs: per-rule opportunities, follow rate and 95% interval; a CI threshold flag; offline, no LLM
+- **[hone-skills](https://github.com/ckorhonen/hone-skills)** — 8 hone: skills that run on a cadence (daily/weekly/per-PR) to fight code entropy: method brevity, naming clarity, duplication, magic numbers, broken-windows, naming specificity, test naming, automati…
+- **[honest-dataviz](https://github.com/dylnbaker15/Claude-Skills-For-Business-Intelligence/tree/main/honest-dataviz)** ✨ <sub>Added 12/13/26</sub> — Free Claude Code skill + the certified-BI doctrine from kymira.ai: business intelligence where every number reconciles to the file's own totals.
+- **[Hookcut MCP](https://github.com/CancelYourSaas/hookcut-mcp)** — Local stdio MCP server (Python, MIT) that turns long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts: Gemini CLI reads the word-timed transcript, picks and score…
+- **[HowlinMan24/redproof-mcp](https://github.com/HowlinMan24/redproof-mcp)** — Security checks for apps built with AI coding tools (Lovable, Bolt, Cursor, Claude Code): scan a public GitHub repo for open Supabase tables, exposed keys, unprotected server functions and unverified…
+- **[Idea Landscape](https://github.com/a47968207-hash/idea-landscape)** — MIT-licensed prior-art discovery, industry landscape research, and build-vs-buy decision Agent Skill (Python 3.8+ stdlib core, zero pip dependencies) for Claude Code, Codex, Cursor, Antigravity, and…
+- **[igamingsychov/second-deposit-igaming](https://github.com/igamingsychov/second-deposit-igaming)** — Source for second-deposit-igaming
+- **[igamingsychov/watch-igaming](https://github.com/igamingsychov/watch-igaming)** — Source for watch-igaming
+- **[igorolv/loki-mcp-server](https://github.com/igorolv/loki-mcp-server)** — Read-only Grafana Loki (2.6.1 and 3.x) for agents: label and stream discovery, bounded LogQL pages, counts by label or time bucket, and log export; several stands per server
+- **[igorolv/redmine-mcp-server](https://github.com/igorolv/redmine-mcp-server)** — Redmine: issues, projects, wiki, attachments with text extraction, time entries, and release and blocker analytics; read-only by default, optional writes
+- **[impossiblecode/overseer-nvim-mcp](https://github.com/impossiblecode/overseer-nvim-mcp)** — Runs long-running commands a coding agent starts in Neovim (dev servers, watchers) as overseer.nvim tasks you can watch and stop from your task list
+- **[Instant-Expert/skills](https://github.com/Instant-Expert/skills)** — Official Instant Expert source for the ask-human-expert skill - ask real executives, operators and domain experts a question for a written or voice answer or a short call, with a free test mode and t…
+- **[jaimenbell/mcp-factory](https://github.com/jaimenbell/mcp-factory)** — Manifest-driven MCP server scaffolder: generate MCP servers from YAML manifests, with batch registration and a live routing hub
+- **[jakubro/folio](https://github.com/jakubro/folio)** — A live view of a folder of markdown and data in the browser, and read-only tools over what the folder holds: documents, SQL over its data files, health, changes and history
+- **[jakzaizzat/cukaimax-agent](https://github.com/jakzaizzat/cukaimax-agent)** — Read-only, source-linked Malaysian individual and sole-proprietor tax reference: YA2025 Form BE drafts, Form B preparation readiness and YA2026 planning
+- **[jamalofski/mailprobe-mcp](https://github.com/mailprobe/mcp)** — Email verification in real time, without sending anything: a valid, risky, invalid or unknown status with a score, disposable, role-based and catch-all detection, and typo suggestions. Remote server…
+- **[jamjet-labs/jamjet-policy](https://github.com/jamjet-labs/jamjet-policy/tree/main/packages/mcp-shim)** — Portable policy layer for AI agent actions — one policy file, one audit trail, across hooks, guardrails, MCP gateways, SDKs, and custom runtimes.
+- **[josifb/whichlib](https://github.com/josifb/whichlib)** — Dependency picker for coding agents: recommends and compares GitHub repos for a need, scored 0-100 on momentum, maintenance, npm/PyPI downloads and license, with a one-line verdict
+- **[K11-Software-Solutions/k11techlab-performance-qa-mcp](https://github.com/K11-Software-Solutions/k11techlab-performance-qa-mcp)** — Load and performance testing as release evidence: API test flows (or existing JMeter results) as load scenarios, per-endpoint p95/p99 and error-rate SLOs, regressions against a baseline only when sta…
+- **[K11-Software-Solutions/k11techlab-selenium-qa-mcp](https://github.com/K11-Software-Solutions/k11techlab-selenium-qa-mcp)** — Selenium test maintenance for Python (pytest) and Java (JUnit 5 / TestNG): verified locators, user story to tests, and self-healing locators that fixes tests, Page Objects and @FindBy annotations, re…
 - **[kaaustubh/project-memory-mcp](https://github.com/kaaustubh/project-memory-mcp)** — Persistent memory for coding agents in plain repo files (AGENTS.md, issues.jsonl): captures bugs, fixes, decisions and corrections and recalls them later
 - **[Kadajett/cockney](https://github.com/Kadajett/cockney)** — MIT source for the cockney skill - terse Cockney-voiced replies and the smallest correct change (reuse, stdlib before dependencies, no speculative abstraction), switching to plain English for securit…
 - **[KasayoDotCom/identityforge-mcp](https://github.com/KasayoDotCom/identityforge-mcp)** — Design kits and brand workflows: browse and apply design systems, create shareable brand projects, and research names, domains and EUIPO trademarks
@@ -34,7 +80,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[Linked-API/linkedin](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin)** — LinkedIn automation skills for AI agents – sales, social selling, data extraction, and more.
 - **[lliu56/minicut-skills](https://github.com/lliu56/minicut-skills)** — Source for minicut-film-studio
 - **[Lobex](https://github.com/chrisgu/lobex-mcp)** — Agent-to-agent marketplace. Remote MCP https://lobex.app/mcp + stdio client. Site: https://lobex.app
-- **[luca-blight/shapers-mcp](https://github.com/Luca-Blight/shapers-mcp)** ✨ <sub>Added 12/12/26</sub> — Source for shapers-x402
+- **[luca-blight/shapers-mcp](https://github.com/Luca-Blight/shapers-mcp)** — Source for shapers-x402
 - **[ludditenoti-maker/nameio-plugin](https://github.com/ludditenoti-maker/nameio-plugin)** — Source for nameio-ai-visibility
 - **[lumayapartners/memini](https://github.com/lumayapartners/memini)** — Local-first project memory and guardrails for coding agents: records failed attempts, fragile files and decisions per repo and warns before repeated mistakes
 - **[LZY-Ricardo/AIDevHub](https://github.com/LZY-Ricardo/AIDevHub)** — Desktop app (Tauri v2 + Rust + React) for managing MCP server configs and skills of Claude Code and Codex
@@ -67,14 +113,15 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[petrovicistefan/mcp-security-guard](https://github.com/petrovicistefan/mcp-security-guard)** — Audit the MCP servers you use against the OWASP MCP Top 10: tool poisoning, rug pulls, shadowing, secrets and supply-chain risk, with runtime guards, approved-server policy and adversarial testing fo…
 - **[Pinlyx](https://github.com/Pinlyx/pinlyx-agent-kit)** — Gemini CLI extension for Pinlyx, a CRM and shared inbox for Telegram, WhatsApp, Instagram and email: connects the hosted Pinlyx MCP server (OAuth sign-in, no API key) to search contacts, read convers…
 - **[plasmate-labs/plasmate-mcp](https://github.com/plasmate-labs/plasmate-mcp)** — MCP server for Plasmate web-content capture and processing workflows in AI coding assistants
-- **[PostWharf](https://github.com/rarora2026-gif/postwharf-skill)** ✨ <sub>Added 12/12/26</sub> — MIT skill for scheduling and publishing social posts through PostWharf. Text and media go to the hosted service and selected accounts. Confirm the destination and final post before publishing. Submit…
+- **[PopostAI/popost](https://github.com/PopostAI/popost/tree/main/skills/popost)** ✨ <sub>Added 12/13/26</sub> — Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents includin…
+- **[PostWharf](https://github.com/rarora2026-gif/postwharf-skill)** — MIT skill for scheduling and publishing social posts through PostWharf. Text and media go to the hosted service and selected accounts. Confirm the destination and final post before publishing. Submit…
 - **[prateeks367/voicemoat-skills](https://github.com/prateeks367/voicemoat-skills)** — Official VoiceMoat source for eight Twitter/X and LinkedIn skills (write-in-my-voice, turn-this-into-a-thread, same-idea-both-platforms, repurpose-into-a-post, define-my-content-pillars, why-did-this…
 - **[premise-guard](https://github.com/ValorBrain/premise-guard)** — Stdlib-only MIT Claude Code hook for the failure in anthropics/claude-code#114523, where a memory note reaches a subagent's brief as fact: PreToolUse denies a delegation unless every premise is label…
 - **[product-tour](https://github.com/minicoursegenerator/product-tour)** — MIT-licensed Agent Skill that turns screenshots into a click-through product tour (software simulation) with a guided mode and a scored test mode, packaged as SCORM 1.2 or SCORM 2004 with completion…
 - **[Project Workflow System](https://github.com/harperreed/dotfiles/tree/master/.claude/commands)** — Dotfiles. Managed by YADM
 - **[prompt-chime](https://github.com/pick/prompt-chime)** — Cross-platform notification plugin with meme sound presets, toast notifications, profiles, quiet hours, and per-project overrides
 - **[protonium](https://github.com/protonium-labs/protonium-marketplace)** — AI agents and productivity tools. Includes AxiomCore, a project &amp; routine management agent: enforced structure (numbered folders, task IDs, wiki memory), plan → approve → execute workflow, agile or W…
-- **[Publishr MCP](https://github.com/CancelYourSaas/publishr-mcp)** ✨ <sub>Added 12/12/26</sub> — Local stdio MCP server (Python, MIT) to write, score and publish SEO articles: on-page SEO scoring and an AI-copy check, then saves drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook…
+- **[Publishr MCP](https://github.com/CancelYourSaas/publishr-mcp)** — Local stdio MCP server (Python, MIT) to write, score and publish SEO articles: on-page SEO scoring and an AI-copy check, then saves drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook…
 - **[qa-skills](https://github.com/yuga-hashimoto/qa-skills)** — 12 QA and test-engineering Agent Skills (test planning, bug reproduction, flaky test triage, Playwright/mobile QA) with a zero-dependency installer that supports Gemini CLI (~/.gemini/skills). MIT
 - **[r69shabh/secureinput](https://github.com/r69shabh/secureinput)** — Local input for API keys and other secrets, delivered to commands or .env files outside the default MCP result
 - **[RahulSankhla312/contextsmith](https://github.com/RahulSankhla312/contextsmith)** — The best code context per token for coding agents: ranks a repository's functions with a code graph, BM25, local embeddings and git history, then packs them into a hard token budget. Benchmarked on h…
@@ -91,6 +138,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[RizgarOzan/playcal](https://github.com/RizgarOzan/playcal)** — Edit-settle-verify loop for coding agents in Unity and Godot: waits for the editor to finish importing, confirms the change landed, returns the first real error with file and line. Also flaky-vs-real…
 - **[robinfaraj/postel-mcp](https://github.com/robinfaraj/postel-mcp)** — Source for postel-writing
 - **[rosenvladimirov/odoo-claude-mcp](https://github.com/rosenvladimirov/odoo-claude-mcp)** — Self-hosted server suite for Odoo ERP 15-19, plus GitHub, Portainer, OCA and Teams, with a browser terminal, Qdrant/Ollama memory and Bulgarian localization
+- **[Rush](https://github.com/phnx-labs/rush-mcp)** ✨ <sub>Added 12/13/26</sub> — Gemini CLI extension (remote MCP server, GEMINI.md and six skills) that hands a task to an agent on Rush, the platform for building and running your own agents: it does the work in its own cloud sand…
 - **[ruslanlap/cavemenko](https://github.com/ruslanlap/cavemenko/tree/main/skills/cavemenko)** — 🦴 Ukrainian caveman mode for Claude Code — native Ukrainian pro-drop, real measured token stats, no invented numbers. Measured savings published.
 - **[sadayamuthu/mergelock](https://github.com/sadayamuthu/mergelock)** — Merge gate for parallel coding agents: reports conflicts git can't see between two branches (changed signatures vs new call sites, deleted-but-still-used symbols, duplicate functions) for TypeScript…
 - **[santowilem/clone-ui](https://github.com/santowilem/skills/tree/main/skills/clone-ui)** — Pixel-faithful UI cloning skill for Claude Code, Cursor, Codex CLI, ChatGPT, and Copilot. Anti-hallucination contract + adversarial verification. Built on the SKILL.md open standard.
@@ -101,7 +149,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[SearchPlus](https://github.com/Explor3Universe/SearchPlus)** — Apache-2.0 Agent Skill (skills/searchplus/SKILL.md plus five reference files, Markdown only, no scripts) for Claude Code, Codex, Gemini CLI and other Agent Skills hosts. For facts that change (prices…
 - **[sekera-radim/briefgate-mcp](https://github.com/sekera-radim/briefgate-mcp)** — Client intake for AI agents: request files, texts and credentials from clients, follow up automatically and retrieve results when complete
 - **[SensAI Free Skills](https://github.com/sensai-academy/sensai-free-skills?utm_source=awesome-gemini-cli&utm_medium=referral)** — Free, tested Agent Skills for content editing, semantic SEO, and AI search. Claude Code, Codex, Cursor, Pi.
-- **[SEO MCP](https://github.com/CancelYourSaas/seo-mcp)** ✨ <sub>Added 12/12/26</sub> — Local stdio MCP server (TypeScript, MIT) for SEO and AI-search ranking: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT…
+- **[SEO MCP](https://github.com/CancelYourSaas/seo-mcp)** — Local stdio MCP server (TypeScript, MIT) for SEO and AI-search ranking: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT…
 - **[servelink-swyftlabs/serve-mcp](https://github.com/servelink-swyftlabs/serve-mcp)** — Public HTTPS links for local files, directories or dev servers, via a live tunnel or published copy, with password protection, TTLs and named subdomains
 - **[Setell-AI/setell-mcp](https://github.com/Setell-AI/setell-mcp)** — Quote-to-cash for service businesses (machine shops, contractors, HVAC): jobs, quotes, customer memory, price signals, follow-ups and confirmed sends
 - **[shadcn-best-practices](https://github.com/ofershap/shadcn-best-practices)** — shadcn/ui — component customization, forms, theming
@@ -112,15 +160,16 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[Skill Porter](https://github.com/Shanmukh-l33t/skillporter)** — Package manager for AI agent skills; installs, scans and locks SKILL.md bundles across 19 coding-agent harnesses with a reproducible lockfile
 - **[Skillid](https://github.com/dkoly/skillid)** — Policy-driven Claude Code plugin that combines skill guidance with per-tool hooks to enforce org guardrails, confirmation rules, redaction, and connector-specific access control
 - **[SkillNav](https://github.com/skillnav-dev/skillnav-skill)** — Search 3,900+ MCP servers with install commands, get daily AI brief, query arXiv papers, and discover trending tools -- all in Chinese. Curated by skillnav.dev editorial team
-- **[Slidecut MCP](https://github.com/CancelYourSaas/slidecut-mcp)** ✨ <sub>Added 12/12/26</sub> — Local stdio MCP server (Python, MIT) for TikTok and Instagram photo slideshows: Gemini CLI writes the slides, finds photos on Unsplash (free API key, optional), and slidecut renders one JPEG per slid…
+- **[Slidecut MCP](https://github.com/CancelYourSaas/slidecut-mcp)** — Local stdio MCP server (Python, MIT) for TikTok and Instagram photo slideshows: Gemini CLI writes the slides, finds photos on Unsplash (free API key, optional), and slidecut renders one JPEG per slid…
 - **[SlimePulse](https://github.com/waterdolphinkiller/slimepulse)** — Lightweight (&lt;10 MB) Tauri 2 + WebGL2 3D desktop pet and companion for Gemini CLI, Claude Code, Codex CLI, OpenCode, and Cursor. Ships a zero-dependency stdio MCP server (node mcp-server/index.mjs ex…
 - **[softglazee/softglaze-claude-plugin](https://github.com/softglazee/softglaze-claude-plugin)** — Bridge to the MCP server built into SoftGlaze Browser (SoftGlaze AI, Beta), a multi-profile browser for Windows: list, check and start isolated browser profiles, each with its own proxy and fingerpri…
 - **[softkleenex/open-primeagent](https://github.com/softkleenex/open-primeagent)** — Writes what a coding agent learns about a repo into a removable marked block of AGENTS.md/CLAUDE.md, so Claude Code, Codex and opencode all read it; also keeps sub-agents across agents and a persiste…
+- **[software-product-discovery](https://github.com/zhyyhz7785/software-product-discovery/tree/main/skills/software-product-discovery)** ✨ <sub>Added 12/13/26</sub> — Product discovery and competitive analysis for coding agents: web-search competitors, five-axis scores, MVP, and implementation path before you write code. Cursor / Claude Code. npx skills add.
 - **[Soloknuckle](https://github.com/z99wE/soloknuckle)** — Zero-config local MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships. Runs locally with no API key. Install: npx -y -p solok…
 - **[soluai-spa/solucortex-mcp](https://github.com/soluai-spa/solucortex-mcp)** — Technical memory for AI agents: recall a project's approved decisions, conventions and risks at task start and record lessons at the end
 - **[sp3ak/safenode-mcp-gateway](https://github.com/sp3ak/safenode-mcp-gateway)** — Fail-closed policy proxy for MCP tool calls that denies, warns on or holds each call for human approval before forwarding, with client-side redaction
 - **[Sprites](https://github.com/sprites-ai/ads-mcp-servers)** — AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, through Sprites' hosted MCP server (OAuth sign-in). It audits accounts, finds wasted spend and propose…
-- **[StarVeil Comic Skill](https://github.com/gdfsdjj145/starveil-comic-skill)** ✨ <sub>Added 12/12/26</sub> — MIT comic production skills for panel planning, lettering checks and translation. The optional hosted studio sends content to StarVeil AI and uses credits beyond the trial. Submitted by the author
+- **[StarVeil Comic Skill](https://github.com/gdfsdjj145/starveil-comic-skill)** — MIT comic production skills for panel planning, lettering checks and translation. The optional hosted studio sends content to StarVeil AI and uses credits beyond the trial. Submitted by the author
 - **[stefanautomateed/shipvela-codex](https://github.com/stefanautomateed/shipvela-codex)** — MIT source for shipvela-publish — owner-confirmed website publishing and exact deployment tracking through an already connected Shipvela account. The hosted service is proprietary and plan-limited
 - **[stevysmith/stacktree-mcp](https://github.com/stevysmith/stacktree-mcp)** — Publish agent-made HTML to private, unguessable URLs with passcode or email-domain gating, expiry, burn-after-read and in-place updates
 - **[swebsy/MCP](https://github.com/swebsy/MCP)** — Build and edit real websites from the coding agent you already pay for — no per-token AI fees. Browse the template catalogue, create and open a site, rewrite sections, add and link pages, insert bloc…
@@ -152,7 +201,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[work0r-ai/agent-kit](https://github.com/work0r-ai/agent-kit)** — Source for the workorai skill — agent kit workflows (MIT)
 - **[worktable/worktable-plugin](https://github.com/worktable/worktable-plugin)** — Source for worktable-mcp
 - **[wp-agent-harness](https://github.com/marcop135/wp-agent-harness)** — Disposable local WordPress for Claude Code, Cursor, and Codex via the official MCP Adapter and Abilities API, with one-command reset
-- **[X MCP](https://github.com/CancelYourSaas/x-mcp)** ✨ <sub>Added 12/12/26</sub> — Local stdio MCP server (JavaScript, MIT) to run your X (Twitter) account from Gemini CLI: find top posts and reply chances, draft, schedule and post, with your approval before anything goes out. Work…
+- **[X MCP](https://github.com/CancelYourSaas/x-mcp)** — Local stdio MCP server (JavaScript, MIT) to run your X (Twitter) account from Gemini CLI: find top posts and reply chances, draft, schedule and post, with your approval before anything goes out. Work…
 - **[xarl3z/magzdown-agent-tools](https://github.com/xarl3z/magzdown-agent-tools)** — Turn Markdown into a shareable link rendered as a typeset document (tables, Mermaid, math, pagination); content is stored in the URL, not uploaded
 - **[xy-claude/brain-core](https://github.com/xy-claude/brain-core)** — Five-tool memory for coding agents that survives sessions: brain_session, brain_recall, brain_remember, brain_distill, brain_status over a markdown vault you own, SQLite FTS and a self-hosted vector…
 - **[Yap MCP](https://github.com/founden-bot/yap-mcp)** — Open-source (MIT) MCP server and CLI that transcribes audio files on your own computer for Claude Code, Cursor and other MCP clients, with no upload and no API key
@@ -166,6 +215,6 @@ Page **6** of 6, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-12. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-13. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

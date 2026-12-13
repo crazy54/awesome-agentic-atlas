@@ -65,6 +65,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "100yenadmin/hermes-personal-assistant": {
+   "id": 1425664666,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-13"
+  },
   "100yenadmin/hermes-plan-mode": {
    "id": 1383187182,
    "section": "Assistants & Domain Agents",
@@ -184,6 +189,11 @@
    "id": 1229757805,
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
+  },
+  "ADWMC/helm-x": {
+   "id": 1324776233,
+   "section": "Sandbox, Security & Governance",
+   "since": "2026-12-13"
   },
   "AFK-surf/Comma": {
    "id": 1397409589,
@@ -594,6 +604,11 @@
    "id": 1273878424,
    "section": "Coding Agents",
    "since": "2026-10-11"
+  },
+  "AustinZ21/cinematic-skills": {
+   "id": 1455013998,
+   "section": "Agent Skills",
+   "since": "2026-12-13"
   },
   "AxiomCodeAI/axiomcodegraph": {
    "id": 1343177267,
@@ -3675,6 +3690,11 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-12-06"
   },
+  "StarKnightt/world-taste": {
+   "id": 1461614945,
+   "section": "Agent Skills",
+   "since": "2026-12-13"
+  },
   "StashDock/StashDock": {
    "id": 1425507661,
    "section": "MCP Servers",
@@ -4124,6 +4144,11 @@
    "id": 1335085754,
    "section": "Coding Agents",
    "since": "2026-10-21"
+  },
+  "VoltAgent/claude-code-skills": {
+   "id": 1084853233,
+   "section": "Agent Skills",
+   "since": "2026-12-13"
   },
   "VoltAgent/official-design-md": {
    "id": 1282360547,
@@ -6835,6 +6860,11 @@
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
   },
+  "electricsheephq/heartbeat2": {
+   "id": 1414544284,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-13"
+  },
   "electricsheephq/lcm-x": {
    "id": 1333049175,
    "section": "Context, Memory & RAG",
@@ -7214,6 +7244,11 @@
    "id": 1164005541,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "fourzkw/dsh-drawai": {
+   "id": 1371788896,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-13"
   },
   "frankbria/ralph-claude-code": {
    "id": 1045721921,
@@ -7684,6 +7719,11 @@
    "id": 1216729729,
    "section": "Context, Memory & RAG",
    "since": "2026-10-11"
+  },
+  "hejingzhouai/geminidock": {
+   "id": 1493468849,
+   "section": "Coding Agents",
+   "since": "2026-12-13"
   },
   "helloHub1212/dsh-windows-mcp": {
    "id": 1413849053,
@@ -8560,6 +8600,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
+  "kaomei/explainer-video": {
+   "id": 1485695793,
+   "section": "Agent Skills",
+   "since": "2026-12-13"
+  },
   "kaomei/stickman-video-director": {
    "id": 1321408165,
    "section": "Agent Skills",
@@ -8799,6 +8844,16 @@
    "id": 1210288370,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "laoma528/GPTplusSub": {
+   "id": 1431988078,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-13"
+  },
+  "laoma528/ProdClub": {
+   "id": 1457140623,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-13"
   },
   "larashero3-dotcom/lieflat-charts": {
    "id": 1302690078,
@@ -9239,6 +9294,11 @@
    "id": 1441146511,
    "section": "Agent Skills",
    "since": "2026-12-01"
+  },
+  "maobao-ai/banana3-25d-parallax": {
+   "id": 1490162767,
+   "section": "Agent Skills",
+   "since": "2026-12-13"
   },
   "maomada/KubeAtlas": {
    "id": 1442878501,
@@ -11095,6 +11155,11 @@
    "section": "Agent Skills",
    "since": "2026-11-20"
   },
+  "rlaope/deepseek-bot": {
+   "id": 1406980768,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-13"
+  },
   "rlaope/oh-my-hermes": {
    "id": 1258301311,
    "section": "Orchestrators & Multi-Agent",
@@ -11109,6 +11174,11 @@
    "id": 1415164610,
    "section": "Assistants & Domain Agents",
    "since": "2026-11-20"
+  },
+  "robot-agent-exploration/rax": {
+   "id": 1418127095,
+   "section": "Coding Agents",
+   "since": "2026-12-13"
   },
   "robzilla1738/harness-terminal": {
    "id": 1251734577,
@@ -11755,15 +11825,15 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
   },
+  "sno-ai/agent-skills": {
+   "id": 1399080579,
+   "section": "Coding Agents",
+   "since": "2026-10-13"
+  },
   "sno-ai/sno-station": {
    "id": 1376838660,
    "section": "Coding Agents",
    "since": "2026-10-11"
-  },
-  "sno-ai/sno-station-skills": {
-   "id": 1399080579,
-   "section": "Coding Agents",
-   "since": "2026-10-13"
   },
   "social-media-skills/skills": {
    "id": 1302867266,
@@ -12485,11 +12555,6 @@
    "section": "Sandbox, Security & Governance",
    "since": "2026-10-11"
   },
-  "ubugfkrn/infg": {
-   "id": 1203185600,
-   "section": "Agent Skills",
-   "since": "2026-11-26"
-  },
   "uclanlp/OpenVLHarness": {
    "id": 1420250493,
    "section": "Coding Agents",
@@ -13109,6 +13174,11 @@
    "id": 1201960789,
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
+  },
+  "xixu-me/apds": {
+   "id": 1203185600,
+   "section": "Agent Skills",
+   "since": "2026-11-26"
   },
   "xjli360/sealeap-amazon-skills": {
    "id": 1341876019,
