@@ -11,7 +11,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/openai/codex-plugin-cc"><img src="https://opengraph.githubassets.com/1/openai/codex-plugin-cc" width="260"></a> | <a href="https://github.com/openai/skills"><img src="https://opengraph.githubassets.com/1/openai/skills" width="260"></a> | <a href="https://github.com/openai/codex-action"><img src="https://opengraph.githubassets.com/1/openai/codex-action" width="260"></a> |
-| **[Codex Plugin for Claude Code](https://github.com/openai/codex-plugin-cc)**<br>★ 35.9k | **[Skills Catalog](https://github.com/openai/skills)**<br>★ 29.5k | **[Codex Action](https://github.com/openai/codex-action)**<br>★ 1.3k |
+| **[Codex Plugin for Claude Code](https://github.com/openai/codex-plugin-cc)**<br>★ 35.9k | **[Skills Catalog](https://github.com/openai/skills)**<br>★ 30.1k | **[Codex Action](https://github.com/openai/codex-action)**<br>★ 1.3k |
 | <a href="https://developers.openai.com/codex"><img src="https://learn.chatgpt.com/og/docs.png" width="260"></a> | <a href="https://developers.openai.com/codex/skills"><img src="https://learn.chatgpt.com/og/docs/build-skills.png" width="260"></a> | <a href="https://developers.openai.com/codex/subagents"><img src="https://learn.chatgpt.com/og/docs/agent-configuration/subagents.png" width="260"></a> |
 | **[Documentation](https://developers.openai.com/codex)**<br>★ — | **[Skills Docs](https://developers.openai.com/codex/skills)**<br>★ — | **[Subagents Docs](https://developers.openai.com/codex/subagents)**<br>★ — |
 
@@ -46,7 +46,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 35.9k · JavaScript · Apache-2.0 · npm · pushed 2026-07-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @openai/codex`</sub>
 - **[Skills Catalog](https://github.com/openai/skills)** — Official skills catalog: .system, .curated, and .experimental skills. The authoritative upstream source
-  <sub>★ 29.5k · Python · source · pushed 2026-10-28 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 30.1k · Python · source · pushed 2026-10-28 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/openai/skills.git`</sub>
 - **[Codex Action](https://github.com/openai/codex-action)** — Official GitHub Action for running codex exec in CI with sandbox controls
   <sub>★ 1.3k · JavaScript · Apache-2.0 · gh-action · pushed 2026-12-07</sub>
@@ -127,28 +127,28 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## Skills
 
 - **[affaan-m/ECC](https://github.com/affaan-m/ECC)** — Skills, memory, security checks, and workflow configuration for Codex and other coding agents
-  <sub>★ 322.1k · JavaScript · MIT · npm · pushed 2026-12-10 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 323.1k · JavaScript · MIT · npm · pushed 2026-12-15 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`npm install -g ecc-universal@2.2.3`</sub>
 - **[Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)** — Turn any codebase into an interactive knowledge graph you can explore, search, and query. Multi-platform including Codex
-  <sub>★ 96.3k · TypeScript · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 96.5k · TypeScript · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx https://github.com/Egonex-AI/Understand-Anything/releases/latest/download/understand-anything-viewer.tgz /path/to/analyzed/project`</sub>
 - **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Searchable agent skills catalog with CLI, local MCP, and plugin integrations for Codex and other coding agents
-  <sub>★ 51.4k · Python · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 51.5k · Python · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add iart-ai/<pack>`</sub>
 - **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/claude-code-skills)** — 1,000+ agent skills from official dev teams and community. Works with Codex, Claude Code, Gemini CLI, Cursor
   <sub>★ 38.1k · MIT · source · pushed 2026-12-13 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/VoltAgent/awesome-agent-skills.git`</sub>
 - **[Mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)** — Security-focused skills: vulnerability scanning, dependency auditing, OWASP checks. Works in Codex too despite the name
-  <sub>★ 37.5k · Python · Apache-2.0 · npx · pushed 2026-12-10 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 37.6k · Python · Apache-2.0 · npx · pushed 2026-12-10 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add mukul975/Anthropic-Cybersecurity-Skills`</sub>
 - **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** — 220+ skills across engineering, marketing, compliance, C-level advisory. Works with Codex despite the name
-  <sub>★ 31.2k · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 31.3k · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add alirezarezvani/claude-skills`</sub>
 - **[JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills)** — Large curated skills repository with broad category coverage
   <sub>★ 28.4k · TypeScript · MIT · npx · pushed 2026-11-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add jimliu/baoyu-skills`</sub>
 - **[wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)** — ARIS - lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, experiment automation
-  <sub>★ 20.8k · Python · MIT · clone · pushed 2026-12-02 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 20.9k · Python · MIT · clone · pushed 2026-12-15 · macOS · Linux</sub>
   <sub>`git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git`</sub>
 - **[composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills)** — Community collection of practical Codex skills for development, productivity, and SaaS workflows
   <sub>★ 17.6k · Python · clone · pushed 2026-07-26 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -163,19 +163,19 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 6.8k · MIT · npx · pushed 2026-10-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/twostraws/swiftui-agent-skill --skill swiftui-pro`</sub>
 - **[heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills)** — Cross-platform skills that work in Codex, Claude Code, and Gemini CLI
-  <sub>★ 6.5k · TypeScript · MIT · npx · pushed 2026-12-07 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 6.5k · TypeScript · MIT · npx · pushed 2026-12-14 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx skills find [query] # Search for related skills`</sub>
 - **[Dimillian/Skills](https://github.com/Dimillian/Skills)** — Codex skills by Thomas Ricouard: App Store changelog, iOS debugging, macOS packaging, SwiftUI perf audits
   <sub>★ 4.1k · Shell · MIT · source · pushed 2026-03-29 · macOS?</sub>
   <sub>`git clone https://github.com/Dimillian/Skills.git`</sub>
 - **[ljagiello/ctf-skills](https://github.com/ljagiello/ctf-skills)** — Agent skills for CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT
-  <sub>★ 3.9k · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3.9k · Python · MIT · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add ljagiello/ctf-skills`</sub>
 - **[runkids/skillshare](https://github.com/runkids/skillshare)** — CLI to sync skills across 55+ AI CLI tools from a single source. Security-audited Go binary
-  <sub>★ 3.7k · Go · MIT · psh · pushed 2026-12-12 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 3.7k · Go · MIT · psh · pushed 2026-12-15 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/runkids/skillshare/main/install.ps1 | iex`</sub>
 - **[white0dew/XiaohongshuSkills](https://github.com/white0dew/XiaohongshuSkills)** — Xiaohongshu (Little Red Book) auto-publish, auto-comment, auto-search skill for Codex and Claude Code
-  <sub>★ 3.7k · Python · MIT · source · pushed 2026-12-12 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 3.7k · Python · MIT · source · pushed 2026-12-14 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/white0dew/XiaohongshuSkills.git`</sub>
 - **[leo-lilinxiao/codex-autoresearch](https://github.com/leo-lilinxiao/codex-autoresearch)** — Self-directed iterative research skill that continuously cycles through modify, verify, and improve
   <sub>★ 3.4k · Python · MIT · source · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -187,7 +187,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 2.1k · Swift · clone · pushed 2026-08-23 · macOS</sub>
   <sub>`git clone https://github.com/Shpigford/chops.git`</sub>
 - **[aklofas/kicad-happy](https://github.com/aklofas/kicad-happy)** — KiCad PCB design assistant. Proof that skills can go deep into niche domains
-  <sub>★ 2k · Python · MIT · gh-action · pushed 2026-12-13</sub>
+  <sub>★ 2.1k · Python · MIT · gh-action · pushed 2026-12-14</sub>
   <sub>`uses: aklofas/kicad-happy@main # in .github/workflows/*.yml`</sub>
 - **[Prat011/awesome-llm-skills](https://github.com/Prat011/awesome-llm-skills)** — Platform-agnostic skills organized by use case
   <sub>★ 1.9k · Python · source · pushed 2026-07-14 · Win · WSL2? · macOS · Linux</sub>
@@ -199,7 +199,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 1.4k · Swift · MIT · source · pushed 2026-01-18 · macOS</sub>
   <sub>`git clone https://github.com/Dimillian/CodexSkillManager.git`</sub>
 - **[dpearson2699/swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills)** — 76 agent skills for iOS 26+, Swift 6.3, SwiftUI, and modern Apple frameworks
-  <sub>★ 1.4k · Python · npx · pushed 2026-07-31 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 1.4k · Python · npx · pushed 2026-12-14 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add dpearson2699/swift-ios-skills`</sub>
 - **[Bhanunamikaze/Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill)** — LLM-first SEO analysis with 16 sub-skills, 10 specialist agents, and 33 utility scripts
   <sub>★ 1.1k · Python · MIT · script · pushed 2026-10-14 · Win? · WSL2 · macOS · Linux</sub>
@@ -214,16 +214,16 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 704 · CC0-1.0 · source · pushed 2026-05-14</sub>
   <sub>`git clone https://github.com/skillmatic-ai/awesome-agent-skills.git`</sub>
 - **[codexstar69/bug-hunter](https://github.com/codexstar69/bug-hunter)** — Adversarial AI bug hunter with auto-fix - multi-agent pipeline finds security vulnerabilities, logic errors, and runtime bugs
-  <sub>★ 625 · JavaScript · MIT · npx · pushed 2026-10-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 628 · JavaScript · MIT · npx · pushed 2026-10-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx --yes https://github.com/codexstar69/bug-hunter/archive/refs/heads/main.tar.gz install --agent codex`</sub>
 - **[aldefy/compose-skill](https://github.com/aldefy/compose-skill)** — Jetpack Compose agent skill with actual androidx source code receipts. Works with Codex CLI, Claude Code, Gemini CLI
-  <sub>★ 612 · Python · clone · pushed 2026-11-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 611 · Python · clone · pushed 2026-11-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/aldefy/compose-skill.git`</sub>
 - **[mxyhi/ok-skills](https://github.com/mxyhi/ok-skills)** — 55 curated skills and AGENTS.md playbooks: research, planning, GitHub automation, browser QA, frontend design
-  <sub>★ 518 · Shell · Apache-2.0 · clone · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 520 · Shell · Apache-2.0 · clone · pushed 2026-12-15</sub>
   <sub>`git clone https://github.com/mxyhi/ok-skills.git`</sub>
 - **[aiskillstore/marketplace](https://github.com/aiskillstore/marketplace)** — Security-audited skills marketplace. One-click install with automated security analysis
-  <sub>★ 513 · Python · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 514 · Python · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skillstore add author/skill-name`</sub>
 - **[nicepkg/ai-workflow](https://github.com/nicepkg/ai-workflow)** — Workflow automation skills - chained multi-step tasks with conditional logic
   <sub>★ 302 · HTML · MIT · npx · pushed 2026-01-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -250,7 +250,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 109 · Python · MIT · clone · pushed 2026-12-09 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/simota/agent-skills.git`</sub>
 - **[gmh5225/awesome-skills](https://github.com/gmh5225/awesome-skills)** — Curated list of agent skills and tools for Claude Code, Codex, Gemini CLI, GitHub Copilot, and more
-  <sub>★ 103 · MIT · npx · pushed 2026-10-24 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 104 · MIT · npx · pushed 2026-10-24 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add yaklang/hack-skills`</sub>
 - **[DargonLee/skill-switch](https://github.com/DargonLee/skill-switch)** — Cross-platform desktop app for managing AI tool skill files - unified interface for Codex CLI, Claude Code, Gemini CLI, Cursor
   <sub>★ 101 · TypeScript · source · pushed 2026-05-01 · Win · WSL2? · macOS · Linux</sub>
@@ -280,13 +280,13 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 1.3k · TypeScript · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @rely-ai/caliber bootstrap`</sub>
 - **[claude-codex-settings](https://github.com/fcakyon/claude-codex-settings)** — Dual AGENTS.md + CLAUDE.md setup for teams running both agents side-by-side
-  <sub>★ 1.2k · JavaScript · Apache-2.0 · npx · pushed 2026-12-13 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 1.2k · JavaScript · Apache-2.0 · npx · pushed 2026-12-15 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx skills add https://github.com/fcakyon/claude-codex-settings/tree/main/plugins/capture --skill '*'`</sub>
 - **[codex-cli-best-practice](https://github.com/shanraisshan/codex-cli-best-practice)** — Battle-tested AGENTS.md patterns with sandbox mode recommendations and approval policies
   <sub>★ 1.1k · Python · MIT · source · pushed 2026-11-23 · WSL2 · macOS? · Linux</sub>
   <sub>`git clone https://github.com/shanraisshan/codex-cli-best-practice.git`</sub>
 - **[Ischca/awesome-agents-md](https://github.com/Ischca/awesome-agents-md)** — Curated list of real-world AGENTS.md files, templates, guides, and tools for Codex-based agents
-  <sub>★ 96 · source · pushed 2025-08-20</sub>
+  <sub>★ 97 · source · pushed 2025-08-20</sub>
   <sub>`git clone https://github.com/Ischca/awesome-agents-md.git`</sub>
 - **[danielrosehill/Agents.md-Templates](https://github.com/danielrosehill/Agents.md-Templates)** — Collection of AGENTS.md templates following the standard suggested by OpenAI
   <sub>★ 12 · Python · source · pushed 2025-09-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -298,7 +298,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## Subagents
 
 - **[Untrivial-ai/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)** — Agentic orchestrator for parallel coding agents - plans tasks, spawns agents, handles CI fixes and merge conflicts autonomously
-  <sub>★ 15.8k · TypeScript · Apache-2.0 · winget · pushed 2026-12-13 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 15.9k · TypeScript · Apache-2.0 · winget · pushed 2026-12-15 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`winget install --id OrchestratorInc.AgentOrchestrator -e`</sub>
 - **[VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents)** — The definitive collection. 136+ agents across 10 categories (core dev, language specialists, infra, security, data/AI, DX, domains, business, meta, orchestration). Just clone and use
   <sub>★ 6.6k · MIT · source · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
@@ -307,16 +307,16 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 1.5k · TypeScript · Apache-2.0 · clone · pushed 2026-03-16 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/GreenSheep01201/claw-empire.git`</sub>
 - **[aannoo/hcom](https://github.com/aannoo/hcom)** — Hierarchical agent communication framework. Agents delegate subtasks with context preservation
-  <sub>★ 706 · Rust · MIT · psh · pushed 2026-11-28 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 712 · Rust · MIT · psh · pushed 2026-11-28 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://github.com/aannoo/hcom/releases/latest/download/hcom-installer.ps1 | iex`</sub>
 - **[mco-org/mco](https://github.com/mco-org/mco)** — Neutral orchestration layer for Claude Code, Codex CLI, Gemini CLI, OpenCode, Qwen Code. Works from any IDE or shell
-  <sub>★ 571 · Python · MIT · npx · pushed 2026-11-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 573 · Python · MIT · npx · pushed 2026-11-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @tt-a1i/mco@latest install`</sub>
 - **[waltstephen/ArgusBot](https://github.com/waltstephen/ArgusBot)** — 24/7 supervisor agent that keeps Codex and Claude Code running, reviewing, and planning until tasks are done
   <sub>★ 320 · Python · MIT · clone · pushed 2026-04-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone <your-ArgusBot-repo-url>`</sub>
 - **[atticus98/codex-turbo](https://github.com/atticus98/codex-turbo)** — Multi-agent parallel scheduling config templates for primary agent coordination and sub-agent distribution
-  <sub>★ 200 · MIT · source · pushed 2026-05-28</sub>
+  <sub>★ 201 · MIT · source · pushed 2026-05-28</sub>
   <sub>`git clone https://github.com/atticus98/codex-turbo.git`</sub>
 - **[shinpr/sub-agents-skills](https://github.com/shinpr/sub-agents-skills)** — Cross-LLM sub-agent orchestration - routes tasks to Codex for fast refactors, Claude Code for long reasoning, Gemini for large-context analysis
   <sub>★ 104 · Python · MIT · script · pushed 2026-10-22 · WSL2 · macOS · Linux</sub>
@@ -328,13 +328,13 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 50 · Shell · MIT · clone · pushed 2025-11-07 · macOS?</sub>
   <sub>`git clone https://github.com/CoderMageFox/claudecode-codex-subagents.git`</sub>
 - **[sehoon787/my-codex](https://github.com/sehoon787/my-codex)** — All-in-one agent harness for Codex CLI - Boss meta-orchestrator, 400+ agents, 200+ skills, 3 MCP servers
-  <sub>★ 32 · JavaScript · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 32 · JavaScript · MIT · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add sehoon787/my-codex -y -g`</sub>
 - **[RBraga01/a-team](https://github.com/RBraga01/a-team)** — Specialist agents and workflow skills for planning, implementation, and review, with Codex integration
-  <sub>★ 31 · JavaScript · MIT · psh · pushed 2026-12-07 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 31 · JavaScript · MIT · psh · pushed 2026-12-14 · Win · WSL2 · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/RBraga01/a-team/main/install.ps1 | iex`</sub>
 - **[obra/external-subagents](https://github.com/obra/external-subagents)** — Run subagents as external processes with custom sandboxing
-  <sub>★ 24 · JavaScript · clone · pushed 2025-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 25 · JavaScript · clone · pushed 2025-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/obra/external-subagents`</sub>
 - **[betterup/codex-cli-subagents](https://github.com/betterup/codex-cli-subagents)** — Enterprise-focused agents for code review, migration, and compliance
   <sub>★ 18 · Python · MIT · source · pushed 2025-11-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -346,7 +346,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## MCP Servers
 
 - **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** — Persistent project memory across sessions. Codex remembers decisions, patterns, and context
-  <sub>★ 50k · C · MIT · psh · pushed 2026-12-12 · macOS</sub>
+  <sub>★ 50k · C · MIT · psh · pushed 2026-12-15 · macOS</sub>
   <sub>`irm https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/scripts/setup-windows.ps1 | iex`</sub>
 - **[PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp)** — Connect Codex to NotebookLM for research-augmented coding
   <sub>★ 3.5k · TypeScript · MIT · npx · pushed 2026-09-10 · Win? · WSL2 · macOS? · Linux?</sub>
@@ -358,7 +358,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 408 · Python · MIT · uv · pushed 2026-12-02 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`uvx --from git+https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server \`</sub>
 - **[mrphrazer/agentic-malware-analysis](https://github.com/mrphrazer/agentic-malware-analysis)** — Agentic malware analysis environment with MCP-connected disassemblers and RE tooling
-  <sub>★ 336 · YARA · GPL-2.0 · clone · pushed 2026-03-22 · WSL2 · Linux · Docker</sub>
+  <sub>★ 337 · YARA · GPL-2.0 · clone · pushed 2026-03-22 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/mrphrazer/agentic-malware-analysis.git`</sub>
 - **[Wildcard-Official/deepcontext-mcp](https://github.com/Wildcard-Official/deepcontext-mcp)** — Codebase understanding server - builds semantic index for smarter code navigation
   <sub>★ 277 · TypeScript · Apache-2.0 · clone · pushed 2025-09-22 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -391,7 +391,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 16 · Rust · MIT · npx · pushed 2026-07-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @modelcontextprotocol/inspector seiro-mcp`</sub>
 - **[alexanderclapp/clirank-mcp-server](https://github.com/alexanderclapp/clirank-mcp-server)** — API discovery and comparison MCP server with documented Codex setup and agent-readable integration guides
-  <sub>★ 6 · JavaScript · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 6 · JavaScript · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y clirank-mcp-server@latest`</sub>
 - **[vanthienha199/agent-cost-mcp](https://github.com/vanthienha199/agent-cost-mcp)** — MCP server for tracking AI agent costs in real time - per-message spending, budget alerts, visual dashboard
   <sub>★ 1 · HTML · MIT · pip · pushed 2026-03-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -406,13 +406,13 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## GUI &amp; Desktop Apps
 
 - **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** — Cross-platform desktop all-in-one assistant for Claude Code, Codex, OpenCode, OpenClaw, and Gemini CLI
-  <sub>★ 160.9k · Rust · MIT · brew · pushed 2026-12-13 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 161.5k · Rust · MIT · brew · pushed 2026-12-15 · Win · WSL2 · macOS · Linux</sub>
   <sub>`brew install --cask cc-switch`</sub>
 - **[slopus/happy](https://github.com/slopus/happy)** — Mobile and web client for Codex and Claude Code with end-to-end encryption. iOS/Android, push notifications, open-source
-  <sub>★ 25.1k · Swift · MIT · npm · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 25.1k · Swift · MIT · npm · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g happy`</sub>
 - **[xintaofei/codeg](https://github.com/spacering-net/codeg)** — Electron-based GUI with project templates and one-click sandboxing
-  <sub>★ 5k · Rust · Apache-2.0 · psh · pushed 2026-12-12 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 5k · Rust · Apache-2.0 · psh · pushed 2026-12-15 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/spacering-net/codeg/main/install.ps1 | iex`</sub>
 - **[Dimillian/CodexMonitor](https://github.com/Dimillian/CodexMonitor)** — Tauri/React/Rust desktop app for orchestrating multiple Codex agents across workspaces. Multi-workspace, Git integration, prompt library
   <sub>★ 4.4k · TypeScript · MIT · source · pushed 2026-03-26 · macOS</sub>
@@ -421,7 +421,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 4.1k · Rust · Apache-2.0 · npm · pushed 2026-10-29 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g @just-every/code`</sub>
 - **[ilysenko/codex-desktop-linux](https://github.com/ilysenko/codex-desktop-linux)** — Automated installer to run the OpenAI Codex Desktop app on Linux
-  <sub>★ 4k · JavaScript · MIT · clone · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4k · JavaScript · MIT · clone · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ilysenko/codex-desktop-linux.git`</sub>
 - **[nexu-io/nexu](https://github.com/nexu-io/nexu)** — Local-first desktop client bridging agents to WeChat, Feishu, Slack, Discord. BYOK
   <sub>★ 3.3k · TypeScript · MIT · source · pushed 2026-04-26 · macOS</sub>
@@ -436,7 +436,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 2k · Python · MIT · clone · pushed 2026-03-28 · Win · WSL2? · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/cnlimiter/codex-register.git`</sub>
 - **[DeadWaveWave/opencove](https://github.com/DeadWaveWave/opencove)** — Infinite canvas workspace for agents, tasks, knowledge, and research
-  <sub>★ 1.7k · TypeScript · MIT · script · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 1.7k · TypeScript · MIT · script · pushed 2026-12-15 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://github.com/DeadWaveWave/opencove/releases/latest/download/opencove-install.sh | sh`</sub>
 - **[nkmr-jp/prompt-line](https://github.com/nkmr-jp/prompt-line)** — Minimal prompt-centric UI. Stays out of your way
   <sub>★ 149 · TypeScript · MIT · brew · pushed 2026-12-01 · macOS</sub>
@@ -463,13 +463,13 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 3.4k · Swift · Apache-2.0 · npm · pushed 2026-11-03 · macOS</sub>
   <sub>`npm install -g remodex@latest`</sub>
 - **[K9i-0/ccpocket](https://github.com/K9i-0/sozoro)** — Access Codex from mobile devices via web UI
-  <sub>★ 1.1k · Dart · MIT · npx · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 1.1k · Dart · MIT · npx · pushed 2026-12-15 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx sozoro-bridge@latest`</sub>
 - **[PleasePrompto/ductor](https://github.com/PleasePrompto/ductor)** — Control Claude Code, Codex CLI, and Gemini CLI from Telegram. Live streaming, persistent memory, cron jobs, webhooks, Docker sandboxing
   <sub>★ 468 · Python · MIT · pipx · pushed 2026-07-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install ductor # or: uv tool install ductor`</sub>
 - **[ShunmeiCho/cc-clip](https://github.com/ShunmeiCho/cc-clip)** — Paste images into remote Claude Code and Codex CLI over SSH. Clipboard bridging for macOS and Windows
-  <sub>★ 191 · Go · MIT · script · pushed 2026-11-02 · WSL2 · macOS · Linux</sub>
+  <sub>★ 192 · Go · MIT · script · pushed 2026-11-02 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/ShunmeiCho/cc-clip/main/scripts/install.sh | sh`</sub>
 - **[demoadminjie/codex-wechat](https://github.com/demoadminjie/codex-wechat)** — WeChat bridge for controlling local Codex CLI
   <sub>★ 90 · JavaScript · MIT · source · pushed 2026-04-24 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -487,16 +487,16 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## IDE &amp; Editor Integrations
 
 - **[folke/sidekick.nvim](https://github.com/folke/sidekick.nvim)** — Neovim AI sidekick supporting Claude, Gemini, Grok, Codex, Copilot CLI and more. Built-in AI terminal
-  <sub>★ 2.8k · Lua · Apache-2.0 · source · pushed 2026-12-08 · WSL2 · Linux</sub>
+  <sub>★ 2.8k · Lua · Apache-2.0 · source · pushed 2026-12-13 · WSL2 · Linux</sub>
   <sub>`git clone https://github.com/folke/sidekick.nvim.git`</sub>
 - **[xenodium/agent-shell](https://github.com/xenodium/agent-shell)** — Emacs integration that works with Codex, Claude Code, and other terminal agents. Best-in-class Emacs experience
-  <sub>★ 2.1k · Emacs Lisp · GPL-3.0 · source · pushed 2026-12-13 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 2.2k · Emacs Lisp · GPL-3.0 · source · pushed 2026-12-14 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/xenodium/agent-shell.git`</sub>
 - **[smallmain/vscode-unify-chat-provider](https://github.com/smallmain/vscode-unify-chat-provider)** — Unify multiple AI agents (Codex, Claude, Copilot) under one VS Code chat interface
-  <sub>★ 721 · TypeScript · MIT · source · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 720 · TypeScript · MIT · source · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/smallmain/vscode-unify-chat-provider.git`</sub>
 - **[tninja/ai-code-interface.el](https://github.com/tninja/ai-code-interface.el)** — Emacs interface for multiple AI coding agents including Codex
-  <sub>★ 308 · Emacs Lisp · Apache-2.0 · source · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 308 · Emacs Lisp · Apache-2.0 · source · pushed 2026-12-14 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tninja/ai-code-interface.el.git`</sub>
 - **[johnseth97/codex.nvim](https://github.com/johnseth97/codex.nvim)** — Neovim plugin with floating terminal, keybindings, and context passing
   <sub>★ 268 · Lua · source · pushed 2025-11-20</sub>
@@ -523,7 +523,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 1.7k · Python · MIT · clone · pushed 2025-03-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tom-doerr/zsh_codex.git`</sub>
 - **[sadjow/codex-cli-nix](https://github.com/sadjow/codex-cli-nix)** — Nix flake for reproducible Codex CLI installation
-  <sub>★ 174 · Shell · MIT · clone · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 174 · Shell · MIT · clone · pushed 2026-12-15 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/sadjow/codex-cli-nix`</sub>
 - **[tom-doerr/codex.fish](https://github.com/tom-doerr/codex.fish)** — Fish shell plugin for AI-powered command completion using Codex
   <sub>★ 88 · Python · MIT · source · pushed 2024-04-20 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -538,13 +538,13 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## Hooks
 
 - **[Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)** — OmX (Oh My codeX) - add hooks, agent teams, HUDs, and more to your Codex CLI. The most popular hooks framework
-  <sub>★ 33.9k · TypeScript · MIT · npm · pushed 2026-12-13 · WSL2 · macOS? · Linux</sub>
+  <sub>★ 33.9k · TypeScript · MIT · npm · pushed 2026-12-15 · WSL2 · macOS? · Linux</sub>
   <sub>`npm install -g oh-my-codex`</sub>
 - **[PeonPing/peon-ping](https://github.com/PeonPing/peon-ping)** — Warcraft III Peon voice notifications for Codex, Claude Code, and IDEs. Stop babysitting your terminal
   <sub>★ 5.1k · Shell · MIT · brew · pushed 2026-11-06 · macOS</sub>
   <sub>`brew install PeonPing/tap/peon-ping`</sub>
 - **[shanraisshan/codex-cli-hooks](https://github.com/shanraisshan/codex-cli-hooks)** — Starter hooks collection: pre-commit validation, cost tracking, notification triggers
-  <sub>★ 76 · Python · source · pushed 2026-06-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 77 · Python · source · pushed 2026-06-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/shanraisshan/codex-cli-hooks.git`</sub>
 - **[vcz-Gray/loophaus](https://github.com/vcz-Gray/loophaus)** — Cross-platform iterative development loops via Stop hooks
   <sub>★ 23 · TypeScript · MIT · npm · pushed 2026-04-29 · Win · WSL2 · macOS · Linux</sub>
@@ -556,10 +556,10 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## Plugins
 
 - **[EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)** — Compound Engineering plugin for Claude Code, Codex, and more. Structured multi-agent workflows
-  <sub>★ 26.4k · TypeScript · MIT · clone · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 26.5k · TypeScript · MIT · clone · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/EveryInc/compound-engineering-plugin`</sub>
 - **[hashgraph-online/awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins)** — The first plugin directory. Lists 12 official + ~20 community plugins with install instructions
-  <sub>★ 1.7k · Python · Apache-2.0 · source · pushed 2026-12-13 · macOS</sub>
+  <sub>★ 1.7k · Python · Apache-2.0 · source · pushed 2026-12-15 · macOS</sub>
   <sub>`git clone https://github.com/hashgraph-online/awesome-codex-plugins.git`</sub>
 - **[agent-sh/agentsys](https://github.com/agent-sh/agentsys)** — Plugin framework with dependency resolution and version management
   <sub>★ 1k · JavaScript · MIT · npm · pushed 2026-12-05 · Win · WSL2? · macOS · Linux</sub>
@@ -574,7 +574,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## Model Providers &amp; Proxies
 
 - **[router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)** — Wrap Codex, Claude Code, Gemini CLI as OpenAI-compatible API endpoints. Multi-account load balancing, streaming
-  <sub>★ 60.6k · Go · MIT · source · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 60.7k · Go · MIT · source · pushed 2026-12-15 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/router-for-me/CLIProxyAPI.git`</sub>
 - **[icebear0828/codex-proxy](https://github.com/icebear0828/codex-proxy)** — Lightweight local relay that converts Codex Desktop's Responses API to multiple protocol interfaces (OpenAI, Anthropic, Gemini)
   <sub>★ 1.9k · TypeScript · npm · pushed 2026-12-13 · Win · WSL2 · macOS · Linux · Docker</sub>
@@ -586,7 +586,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 696 · Python · MIT · pipx · pushed 2026-10-20 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pipx install open-codex`</sub>
 - **[feiskyer/codex-settings](https://github.com/feiskyer/codex-settings)** — Ready-to-use configs for LiteLLM, Ollama, LM Studio, OpenRouter, and Azure OpenAI
-  <sub>★ 246 · Python · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 247 · Python · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add feiskyer/codex-settings`</sub>
 - **[teabranch/open-responses-server](https://github.com/teabranch/open-responses-server)** — OpenAI Responses API-compatible server. Run Codex with local models
   <sub>★ 184 · Python · MIT · pip · pushed 2026-04-08 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -595,7 +595,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 74 · TypeScript · MIT · source · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ben-vargas/ai-sdk-provider-codex-cli.git`</sub>
 - **[maksimzayats/acodex](https://github.com/maksimzayats/acodex)** — Typed Python SDK for the Codex CLI (sync/async, streaming JSONL events, structured items)
-  <sub>★ 60 · Python · MIT · uv · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 60 · Python · MIT · uv · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install acodex`</sub>
 - **[lzjever/air-gapped](https://github.com/lzjever/air-gapped)** — Portable Codex CLI + vLLM for air-gapped/offline use
   <sub>★ 18 · Shell · MIT · source · pushed 2026-03-02 · WSL2? · Linux?</sub>
@@ -607,7 +607,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## Account &amp; Auth
 
 - **[jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Universal AI IDE account manager for Codex, GitHub Copilot, Windsurf, Kiro, Cursor, Gemini CLI. Multi-account switching, quota monitoring
-  <sub>★ 21.5k · Rust · brew · pushed 2026-12-12 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 21.6k · Rust · brew · pushed 2026-12-15 · Win · WSL2 · macOS · Linux</sub>
   <sub>`brew tap jlcodes99/cockpit-tools https://github.com/jlcodes99/cockpit-tools`</sub>
 - **[qxcnm/Codex-Manager](https://github.com/qxcnm/Codex-Manager)** — Codex CLI account management and switching tool with local gateway forwarding
   <sub>★ 3k · Rust · MIT · source · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
@@ -619,13 +619,13 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 2.2k · TypeScript · npx · pushed 2026-01-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y opencode-openai-codex-auth@latest`</sub>
 - **[Lampese/codex-switcher](https://github.com/Lampese/codex-switcher)** — Switch between multiple OpenAI accounts. Useful for work/personal separation
-  <sub>★ 958 · Rust · MIT · clone · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 964 · Rust · MIT · clone · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Lampese/codex-switcher.git`</sub>
 - **[Ducksss/codex-profiles](https://github.com/Ducksss/codex-profiles)** — Run Codex CLI with named CODEX_HOME profiles that keep account configuration and local session state separate
   <sub>★ 199 · Shell · MIT · brew · pushed 2026-12-10 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`brew install Ducksss/tap/codex-profile`</sub>
 - **[burakdede/aisw](https://github.com/burakdede/aisw)** — AI Switcher (aisw) - CLI utility to manage multiple accounts for Claude Code, Codex CLI, and Gemini CLI
-  <sub>★ 170 · Rust · MIT · cargo · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 172 · Rust · MIT · cargo · pushed 2026-12-14 · Win · WSL2? · macOS · Linux</sub>
   <sub>`cargo install aisw`</sub>
 - **[bashar94/codex-cli-account-switcher](https://github.com/bashar94/codex-cli-account-switcher)** — Simple account switcher with profile support
   <sub>★ 84 · Shell · MIT · clone · pushed 2026-04-19 · macOS</sub>
@@ -637,7 +637,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## Cross-Agent Tools
 
 - **[chenhg5/cc-connect](https://github.com/chenhg5/cc-connect)** — Bridge Codex/Claude Code to 10 messaging platforms (Telegram, Slack, DingTalk, WeChat Work, LINE). No public IP required
-  <sub>★ 16.6k · Go · npm · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 16.7k · Go · npm · pushed 2026-12-15 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g cc-connect`</sub>
 - **[SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge)** — Real-time multi-AI collaboration: Claude, Codex, Gemini in simultaneous split-pane sessions with persistent context
   <sub>★ 3.7k · Python · npm · pushed 2026-12-06 · WSL2 · macOS · Linux</sub>
@@ -646,7 +646,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 2.9k · TypeScript · MIT · npx · pushed 2026-03-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add op7418/Claude-to-IM-skill`</sub>
 - **[pchalasani/claude-code-tools](https://github.com/pchalasani/claude-code-tools)** — Practical productivity tools for Claude Code and Codex CLI: session management, terminal automation, voice integration
-  <sub>★ 2k · Python · MIT · npx · pushed 2026-12-13 · WSL2 · macOS? · Linux</sub>
+  <sub>★ 2k · Python · MIT · npx · pushed 2026-12-14 · WSL2 · macOS? · Linux</sub>
   <sub>`npx skills add pchalasani/claude-code-tools -s voxtype-install`</sub>
 - **[DeepMyst/Mysti](https://github.com/DeepMyst/Mysti)** — Universal agent orchestrator. Route tasks between Codex, Claude Code, and Gemini CLI based on model strengths
   <sub>★ 1.2k · TypeScript · Apache-2.0 · source · pushed 2026-12-01 · Win · WSL2? · macOS · Linux</sub>
@@ -658,10 +658,10 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 493 · JavaScript · Apache-2.0 · clone · pushed 2026-11-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/josstei/maestro-orchestrate`</sub>
 - **[dsifry/metaswarm](https://github.com/dsifry/metaswarm)** — Self-improving multi-agent orchestration: 18 agents, 13 skills, TDD enforcement, quality gates
-  <sub>★ 455 · Shell · MIT · npx · pushed 2026-12-10 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 456 · Shell · MIT · npx · pushed 2026-12-14 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx metaswarm init`</sub>
 - **[oil-oil/codex](https://github.com/oil-oil/codex)** — Claude Code skill for delegating coding tasks to Codex CLI
-  <sub>★ 111 · PowerShell · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 110 · PowerShell · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add oil-oil/codex -g -y`</sub>
 - **[athola/skrills](https://github.com/athola/skrills)** — Cross-platform skill format. Write once, use in Codex and Claude Code
   <sub>★ 70 · Rust · MIT · cargo · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
@@ -691,13 +691,13 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 3.1k · Python · clone · pushed 2026-10-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ryfineZ/codex-session-patcher.git`</sub>
 - **[the-open-engine/zeroshot](https://github.com/the-open-engine/zeroshot)** — Zero-shot task runner. Describe what you want in plain English, get a working codebase
-  <sub>★ 2.4k · Rust · MIT · npm · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.4k · Rust · MIT · npm · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @the-open-engine-company/zeroshot`</sub>
 - **[standardagents/dmux](https://github.com/standardagents/dmux)** — Dev agent multiplexer: isolated tmux pane + Git worktree per task. Supports 11+ agents including Codex
   <sub>★ 1.8k · HTML · MIT · npm · pushed 2026-08-16 · WSL2 · macOS? · Linux</sub>
   <sub>`npm install -g dmux`</sub>
 - **[Dicklesworthstone/coding_agent_session_search](https://github.com/Dicklesworthstone/coding_agent_session_search)** — Unified TUI and CLI to index and search local coding agent session history across 11+ providers including Codex
-  <sub>★ 1.3k · Rust · scoop · pushed 2026-12-12 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 1.4k · Rust · scoop · pushed 2026-12-15 · Win · WSL2 · macOS · Linux</sub>
   <sub>`scoop bucket add dicklesworthstone https://github.com/Dicklesworthstone/scoop-bucket scoop install dicklesworthstone/cass`</sub>
 - **[kbwo/ccmanager](https://github.com/kbwo/ccmanager)** — TUI session manager for Claude Code / Gemini CLI / Codex CLI / Cursor Agent / Copilot CLI / OpenCode and more
   <sub>★ 1.3k · TypeScript · MIT · npm · pushed 2026-12-03 · WSL2 · macOS? · Linux</sub>
@@ -709,7 +709,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 862 · JavaScript · MIT · npm · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g claude-replay`</sub>
 - **[mixpeek/amux](https://github.com/mixpeek/amux)** — Open-source agent multiplexer. Run dozens of parallel Codex/Claude agents unattended via tmux. Self-healing watchdog
-  <sub>★ 590 · Rust · script · pushed 2026-12-13 · WSL2 · macOS · Linux</sub>
+  <sub>★ 591 · Rust · script · pushed 2026-12-15 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://amux.io/install.sh | bash`</sub>
 - **[digipulse-engineering/GAAI-framework](https://github.com/digipulse-engineering/GAAI-framework)** — Drop a .gaai/ folder into any project to turn AI coding tools into reliable delivery systems. Markdown + YAML + bash
   <sub>★ 164 · Shell · clone · pushed 2026-12-06 · macOS</sub>
@@ -721,7 +721,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 53 · Go · script · pushed 2026-09-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/re-cinq/shift-log/master/scripts/install.sh | bash`</sub>
 - **[2ue/ccman](https://github.com/2ue/ccman)** — Tool for managing Claude Code + Codex API + Gemini CLI + OpenCode service provider configurations
-  <sub>★ 52 · TypeScript · source · pushed 2026-09-21 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 51 · TypeScript · source · pushed 2026-09-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/2ue/ccman.git`</sub>
 - **[waskosky/agent-cli-farm](https://github.com/waskosky/agent-cli-farm)** — Tmux manager for running, monitoring, saving, and restoring Codex and other agent CLI sessions
   <sub>★ 35 · Python · MIT · source · pushed 2026-12-10 · WSL2 · macOS? · Linux</sub>
@@ -757,13 +757,13 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## Monitoring &amp; Analytics
 
 - **[steipete/CodexBar](https://github.com/steipete/CodexBar)** — macOS menu bar app showing usage stats for Codex, Claude, Cursor, Gemini without login. On-device parsing
-  <sub>★ 23.7k · Swift · MIT · brew · pushed 2026-12-13 · macOS</sub>
+  <sub>★ 23.8k · Swift · MIT · brew · pushed 2026-12-14 · macOS</sub>
   <sub>`brew install --cask codexbar`</sub>
 - **[ccusage/ccusage](https://github.com/ccusage/ccusage)** — Analyze local Codex and Claude Code usage with CLI reports and token-cost breakdowns
-  <sub>★ 19.9k · Rust · MIT · source · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 19.9k · Rust · MIT · source · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/ccusage/ccusage.git`</sub>
 - **[junhoyeo/tokscale](https://github.com/junhoyeo/tokscale)** — CLI + TUI + web dashboard tracking token usage across 16+ AI coding platforms. Rust core, contribution graphs, leaderboard
-  <sub>★ 6k · Rust · MIT · npx · pushed 2026-12-08 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 6k · Rust · MIT · npx · pushed 2026-12-14 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`npx tokscale@latest`</sub>
 - **[graykode/abtop](https://github.com/graykode/abtop)** — Like htop but for AI coding agents. Monitor Claude Code and Codex CLI sessions, tokens, context window, rate limits in real-time
   <sub>★ 3.9k · Rust · MIT · cargo · pushed 2026-09-14 · WSL2 · macOS · Linux</sub>
@@ -775,7 +775,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
   <sub>★ 55 · Python · MIT · uv · pushed 2026-09-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install git+https://github.com/NihilDigit/waybar-ai-usage`</sub>
 - **[HizTam/codex-history-viewer](https://github.com/HizTam/codex-history-viewer)** — Browse and search past Codex sessions with full context
-  <sub>★ 50 · TypeScript · MIT · source · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 50 · TypeScript · MIT · source · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/HizTam/codex-history-viewer.git`</sub>
 - **[yoavf/ai-sessions-mcp](https://github.com/yoavf/ai-sessions-mcp)** — MCP server that tracks session history, token usage, and cost across agents
   <sub>★ 31 · Go · MIT · script · pushed 2026-08-17 · Win · WSL2 · macOS · Linux</sub>
@@ -799,7 +799,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## Comparisons
 
 - **[duanyytop/agents-radar](https://github.com/duanyytop/agents-radar)** — Side-by-side benchmark of terminal AI agents on real coding tasks
-  <sub>★ 1.2k · TypeScript · MIT · source · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.2k · TypeScript · MIT · source · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/duanyytop/agents-radar.git`</sub>
 - **[GitHub stars](https://img.shields.io/github/stars/openai/codex?style=flat-square)** — Closed source
   <sub>website</sub>
@@ -877,7 +877,7 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 ## Community
 
 - **[GitHub Discussions](https://github.com/openai/codex/discussions)** — Official discussion forum. Feature requests, bug reports, tips
-  <sub>Rust · Apache-2.0 · in-repo · pushed 2026-12-13</sub>
+  <sub>Rust · Apache-2.0 · in-repo · pushed 2026-12-15</sub>
   <sub>`git clone https://github.com/openai/codex.git && cd codex/discussions`</sub>
 - **[Reddit r/ChatGPT](https://www.reddit.com/r/ChatGPT/)** — Active discussions about Codex CLI in the broader ChatGPT community
   <sub>website</sub>
@@ -913,6 +913,6 @@ Curated by **[RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-
 
 ---
 
-Snapshot 2026-12-13. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-15. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
