@@ -1,6 +1,6 @@
 # Awesome Agentic Atlas
 
-**39 curated awesome-lists merged into one.** 20,956 entries, 12,957 distinct GitHub repos, 36,128,830 stars — each entry resolved to its repo and given a screenshot, an install line, and platform evidence for Windows, WSL2, macOS, Linux and Docker.
+**39 curated awesome-lists merged into one.** 20,961 entries, 12,959 distinct GitHub repos, 36,138,662 stars — each entry resolved to its repo and given a screenshot, an install line, and platform evidence for Windows, WSL2, macOS, Linux and Docker.
 
 Every list below was made by someone else. This is not a new selection: it is their selections in one place, with the facts filled in and the overlap made visible.
 
@@ -10,14 +10,14 @@ Also here as a page you can filter in the browser, no download: **[the Atlas sit
 
 | Platform | Confirmed | Inferred | Total | Page |
 |---|--:|--:|--:|---|
-| **Windows** | 3,597 | 7,976 | 11,573 | [Windows](platforms/windows.md) · [inferred](platforms/windows-inferred.md) |
-| **macOS** | 2,737 | 8,491 | 11,228 | [macOS](platforms/macos.md) · [inferred](platforms/macos-inferred.md) |
-| **Linux** | 3,297 | 8,289 | 11,586 | [Linux](platforms/linux.md) · [inferred](platforms/linux-inferred.md) |
+| **Windows** | 3,599 | 7,976 | 11,575 | [Windows](platforms/windows.md) · [inferred](platforms/windows-inferred.md) |
+| **macOS** | 2,738 | 8,492 | 11,230 | [macOS](platforms/macos.md) · [inferred](platforms/macos-inferred.md) |
+| **Linux** | 3,298 | 8,290 | 11,588 | [Linux](platforms/linux.md) · [inferred](platforms/linux-inferred.md) |
 | **Docker** | 2,332 | 0 | 2,332 | [Docker](platforms/docker.md) |
 
 **Confirmed** means a release asset for that platform, or the README saying so outright. **Inferred** means the install route or the language runtime implies it and nothing states it — a good bet, not a promise, and each row carries the reasoning that put it there.
 
-Those four are drawn from the 12,718 distinct repos that entries across the 39 lists resolve to. A hosted product with no public repo and a folder inside a larger repo have no platform support of their own to report, so neither appears on a platform page — both are on their list's page instead.
+Those four are drawn from the 12,720 distinct repos that entries across the 39 lists resolve to. A hosted product with no public repo and a folder inside a larger repo have no platform support of their own to report, so neither appears on a platform page — both are on their list's page instead.
 
 ## Pick your topic
 
@@ -25,20 +25,20 @@ Those four are drawn from the 12,718 distinct repos that entries across the 39 l
 
 | Topic | Projects | Ranked | ★ combined | Most-starred |
 |---|--:|--:|--:|---|
-| [**Orchestrators &amp; Multi-Agent**](topics/orchestrators-multi-agent.md) | 565 | 553 | 2,861,182 | [n8n](https://github.com/n8n-io/n8n) ★ 214.3k |
-| [**Coding Agents**](topics/coding-agents.md) | 689 | 674 | 3,198,637 | [OpenCode](https://github.com/anomalyco/opencode) ★ 233.5k |
-| [**Agent Skills**](topics/agent-skills.md) | 1,886 | 1,664 | 8,705,208 | [morluto/rea](https://github.com/morluto/rea) ★ 501.2k |
-| [**MCP Servers**](topics/mcp-servers.md) | 5,763 | 4,824 | 3,018,145 | [worldmonitor](https://github.com/koala73/worldmonitor) ★ 95.1k |
-| [**Frameworks &amp; SDKs**](topics/frameworks-sdks.md) | 576 | 542 | 3,456,915 | [openclaw](https://github.com/openclaw/openclaw) ★ 396.3k |
-| [**Harnesses &amp; Runtime Infra**](topics/harnesses-runtime-infra.md) | 701 | 639 | 4,848,510 | [DeepSeek Harness (dsh)](https://github.com/deepseek-ai/deepseek-harness) ★ 295.9k |
-| [**Context, Memory &amp; RAG**](topics/context-memory-rag.md) | 191 | 186 | 1,355,529 | [RAGFlow](https://github.com/infiniflow/ragflow) ★ 95.6k |
-| [**Sandbox, Security &amp; Governance**](topics/sandbox-security-governance.md) | 245 | 211 | 547,573 | [Strix](https://github.com/usestrix/strix) ★ 80.7k |
-| [**Observability &amp; Evals**](topics/observability-evals.md) | 526 | 430 | 911,327 | [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) ★ 66k |
-| [**Plugins, Themes &amp; Clients**](topics/plugins-themes-clients.md) | 783 | 758 | 2,377,439 | [cc-switch](https://github.com/farion1231/cc-switch) ★ 161.8k |
-| [**Research &amp; Data Agents**](topics/research-data-agents.md) | 41 | 40 | 219,219 | [Pathway](https://github.com/pathwaycom/pathway) ★ 61.9k |
-| [**Creative, Voice &amp; Media**](topics/creative-voice-media.md) | 34 | 33 | 509,205 | [whisper](https://github.com/openai/whisper) ★ 114.9k |
-| [**Assistants &amp; Domain Agents**](topics/assistants-domain-agents.md) | 809 | 789 | 2,944,356 | [hermes-agent](https://github.com/NousResearch/hermes-agent) ★ 273.4k |
-| [**Docs, Learning &amp; Lists**](topics/docs-learning-lists.md) | 148 | 141 | 1,175,585 | [f/awesome-chatgpt-prompts](https://github.com/f/prompts.chat) ★ 180.1k |
+| [**Orchestrators &amp; Multi-Agent**](topics/orchestrators-multi-agent.md) | 565 | 553 | 2,861,609 | [n8n](https://github.com/n8n-io/n8n) ★ 214.3k |
+| [**Coding Agents**](topics/coding-agents.md) | 689 | 674 | 3,200,053 | [OpenCode](https://github.com/anomalyco/opencode) ★ 233.5k |
+| [**Agent Skills**](topics/agent-skills.md) | 1,886 | 1,664 | 8,707,329 | [morluto/rea](https://github.com/morluto/rea) ★ 501.3k |
+| [**MCP Servers**](topics/mcp-servers.md) | 5,765 | 4,826 | 3,022,771 | [worldmonitor](https://github.com/koala73/worldmonitor) ★ 95.1k |
+| [**Frameworks &amp; SDKs**](topics/frameworks-sdks.md) | 576 | 542 | 3,457,056 | [openclaw](https://github.com/openclaw/openclaw) ★ 396.3k |
+| [**Harnesses &amp; Runtime Infra**](topics/harnesses-runtime-infra.md) | 701 | 639 | 4,848,699 | [DeepSeek Harness (dsh)](https://github.com/deepseek-ai/deepseek-harness) ★ 295.9k |
+| [**Context, Memory &amp; RAG**](topics/context-memory-rag.md) | 191 | 186 | 1,355,626 | [RAGFlow](https://github.com/infiniflow/ragflow) ★ 95.6k |
+| [**Sandbox, Security &amp; Governance**](topics/sandbox-security-governance.md) | 245 | 211 | 547,668 | [Strix](https://github.com/usestrix/strix) ★ 80.7k |
+| [**Observability &amp; Evals**](topics/observability-evals.md) | 526 | 430 | 911,384 | [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) ★ 66k |
+| [**Plugins, Themes &amp; Clients**](topics/plugins-themes-clients.md) | 783 | 758 | 2,377,706 | [cc-switch](https://github.com/farion1231/cc-switch) ★ 161.8k |
+| [**Research &amp; Data Agents**](topics/research-data-agents.md) | 41 | 40 | 219,237 | [Pathway](https://github.com/pathwaycom/pathway) ★ 61.9k |
+| [**Creative, Voice &amp; Media**](topics/creative-voice-media.md) | 34 | 33 | 509,214 | [whisper](https://github.com/openai/whisper) ★ 114.9k |
+| [**Assistants &amp; Domain Agents**](topics/assistants-domain-agents.md) | 809 | 789 | 2,944,689 | [hermes-agent](https://github.com/NousResearch/hermes-agent) ★ 273.4k |
+| [**Docs, Learning &amp; Lists**](topics/docs-learning-lists.md) | 148 | 141 | 1,175,621 | [f/awesome-chatgpt-prompts](https://github.com/f/prompts.chat) ★ 180.1k |
 
 [**All topics, with what is on each page →**](topics/README.md)
 
@@ -48,18 +48,18 @@ The second axis: what a project plugs into, rather than what it is. Cross the tw
 
 | Runs with | Projects | Ranked | ★ combined | Most-starred |
 |---|--:|--:|--:|---|
-| [**Claude Code**](targets/claude-code.md) | 4,239 | 3,953 | 14,448,181 | [morluto/rea](https://github.com/morluto/rea) ★ 501.2k |
-| [**Claude / Anthropic**](targets/claude-anthropic.md) | 6,405 | 5,749 | 17,560,955 | [morluto/rea](https://github.com/morluto/rea) ★ 501.2k |
-| [**opencode**](targets/opencode.md) | 629 | 613 | 3,813,657 | [mattpocock/skills](https://github.com/mattpocock/skills) ★ 349k |
-| [**MCP**](targets/mcp.md) | 6,974 | 5,896 | 10,320,663 | [morluto/rea](https://github.com/morluto/rea) ★ 501.2k |
-| [**Codex / OpenAI**](targets/codex-openai.md) | 3,193 | 3,000 | 12,710,235 | [Superpowers](https://github.com/obra/superpowers) ★ 338.9k |
-| [**Gemini / Google**](targets/gemini-google.md) | 1,337 | 1,187 | 4,900,753 | [Superpowers](https://github.com/obra/superpowers) ★ 338.9k |
-| [**GitHub Copilot**](targets/github-copilot.md) | 391 | 365 | 2,228,554 | [Superpowers](https://github.com/obra/superpowers) ★ 338.9k |
-| [**Cursor**](targets/cursor.md) | 1,813 | 1,569 | 5,594,107 | [mattpocock/skills](https://github.com/mattpocock/skills) ★ 349k |
-| [**Cline / Roo**](targets/cline-roo.md) | 129 | 117 | 307,706 | [OmniRoute: Multi-Provider LLM Gateway](https://github.com/cheaper-inference/OmniRoute) ★ 94.4k |
-| [**Aider**](targets/aider.md) | 49 | 45 | 77,473 | [Aider](https://github.com/Aider-AI/aider) ★ 50.5k |
-| [**LangChain / LangGraph**](targets/langchain-langgraph.md) | 246 | 228 | 1,371,920 | [Langflow](https://github.com/langflow-ai/langflow) ★ 157.3k |
-| [**Local / Ollama**](targets/local-ollama.md) | 239 | 224 | 1,257,692 | [Ollama](https://github.com/ollama/ollama) ★ 190.3k |
+| [**Claude Code**](targets/claude-code.md) | 4,239 | 3,953 | 14,451,134 | [morluto/rea](https://github.com/morluto/rea) ★ 501.3k |
+| [**Claude / Anthropic**](targets/claude-anthropic.md) | 6,406 | 5,750 | 17,568,890 | [morluto/rea](https://github.com/morluto/rea) ★ 501.3k |
+| [**opencode**](targets/opencode.md) | 629 | 613 | 3,814,412 | [mattpocock/skills](https://github.com/mattpocock/skills) ★ 349k |
+| [**MCP**](targets/mcp.md) | 6,976 | 5,898 | 10,327,169 | [morluto/rea](https://github.com/morluto/rea) ★ 501.3k |
+| [**Codex / OpenAI**](targets/codex-openai.md) | 3,194 | 3,001 | 12,716,940 | [Superpowers](https://github.com/obra/superpowers) ★ 339k |
+| [**Gemini / Google**](targets/gemini-google.md) | 1,338 | 1,188 | 4,906,198 | [Superpowers](https://github.com/obra/superpowers) ★ 339k |
+| [**GitHub Copilot**](targets/github-copilot.md) | 391 | 365 | 2,228,904 | [Superpowers](https://github.com/obra/superpowers) ★ 339k |
+| [**Cursor**](targets/cursor.md) | 1,812 | 1,568 | 5,595,264 | [mattpocock/skills](https://github.com/mattpocock/skills) ★ 349k |
+| [**Cline / Roo**](targets/cline-roo.md) | 129 | 117 | 307,758 | [OmniRoute: Multi-Provider LLM Gateway](https://github.com/cheaper-inference/OmniRoute) ★ 94.4k |
+| [**Aider**](targets/aider.md) | 49 | 45 | 77,478 | [Aider](https://github.com/Aider-AI/aider) ★ 50.5k |
+| [**LangChain / LangGraph**](targets/langchain-langgraph.md) | 246 | 228 | 1,371,970 | [Langflow](https://github.com/langflow-ai/langflow) ★ 157.3k |
+| [**Local / Ollama**](targets/local-ollama.md) | 239 | 224 | 1,257,847 | [Ollama](https://github.com/ollama/ollama) ★ 190.4k |
 
 A project can be on several of these pages, because plenty serve Claude Code and opencode and Codex at once. A project on none of them only means no harness is named anywhere in its description.
 
@@ -77,21 +77,21 @@ A project can be on several of these pages, because plenty serve Claude Code and
 | [kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agents) | 3,052 | 263 | 262 | Frameworks, dev tools and agent products, as curated by kyrolabs. | [Agents (kyrolabs)](lists/agents-kyrolabs.md) |
 | [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) | 31,345 | 214 | 104 | e2b's catalogue of AI agents and the frameworks behind them. | [Agents (e2b)](lists/agents-e2b.md) |
 | [caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026) | 2,108 | 260 | 116 | A 2026 market survey — commercial products alongside open source. | [AI Agents 2026](lists/ai-agents-2026.md) |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 60,133 | 258 | 245 | Commands, hooks, status lines and tooling for Claude Code. | [Claude Code](lists/claude-code.md) |
-| [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) | 11,324 | 198 | 198 | Plugins, themes, agents and projects for the opencode terminal agent. | [Opencode](lists/opencode.md) |
-| [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) | 5,376 | 582 | 327 | How agent harnesses are built — primitives, papers and reference implementations. | [Harness Engineering](lists/harness-engineering.md) |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 60,138 | 258 | 245 | Commands, hooks, status lines and tooling for Claude Code. | [Claude Code](lists/claude-code.md) |
+| [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) | 11,325 | 198 | 198 | Plugins, themes, agents and projects for the opencode terminal agent. | [Opencode](lists/opencode.md) |
+| [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) | 5,377 | 582 | 327 | How agent harnesses are built — primitives, papers and reference implementations. | [Harness Engineering](lists/harness-engineering.md) |
 | [nibzard/awesome-agentic-patterns](https://github.com/nibzard/awesome-agentic-patterns) | 5,127 | 200 | 1 | Named design patterns for agentic systems. Each row is a write-up, not a tool. | [Agentic Patterns](lists/agentic-patterns.md) |
 | [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) | 6,503 | 423 | 278 | Skill directories by vendor, plus community-published skills. | [Agent Skills](lists/agent-skills.md) |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 51,581 | 594 | 589 | The upstream repos the Agentic Awesome Skills library aggregates. | [AAS Skill Sources](lists/aas-skill-sources.md) |
-| [shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awesome-llm-apps) | 148,237 | 126 | 3 | Runnable example apps. Each row is a folder inside the one repo. | [LLM App Templates](lists/llm-app-templates.md) |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,242 | 4,998 | 4,986 | A collection of MCP servers. | [MCP Servers (punkpeye)](lists/mcp-servers-punkpeye.md) |
-| [crazy54/awesome-agentic-atlas](https://github.com/crazy54/awesome-agentic-atlas) | 11 | 2,741 | 2,741 | Awesome Agentic Atlas is your guide to all the top Awesome repos for AI. | [Scouted on GitHub](lists/scouted-on-github.md) |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 51,585 | 597 | 589 | The upstream repos the Agentic Awesome Skills library aggregates. | [AAS Skill Sources](lists/aas-skill-sources.md) |
+| [shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awesome-llm-apps) | 148,238 | 126 | 3 | Runnable example apps. Each row is a folder inside the one repo. | [LLM App Templates](lists/llm-app-templates.md) |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,247 | 4,998 | 4,986 | A collection of MCP servers. | [MCP Servers (punkpeye)](lists/mcp-servers-punkpeye.md) |
+| [crazy54/awesome-agentic-atlas](https://github.com/crazy54/awesome-agentic-atlas) | 11 | 2,743 | 2,743 | Awesome Agentic Atlas is your guide to all the top Awesome repos for AI. | [Scouted on GitHub](lists/scouted-on-github.md) |
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,173 | 1,036 | 1 | Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot. | [GitHub Copilot Customizations](lists/github-copilot-customizations.md) |
 | [ai-for-developers/awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) | 2,367 | 961 | 495 | A curated list of AI-powered coding tools | [AI Coding Tools (a4d)](lists/ai-coding-tools-a4d.md) |
 | [jim-schwoebel/awesome_ai_agents](https://github.com/jim-schwoebel/awesome_ai_agents) | 2,035 | 951 | 825 | 🤖 A comprehensive list of 1,500+ resources and tools related to AI agents. | [AI Agents (Schwoebel)](lists/ai-agents-schwoebel.md) |
 | [jqueryscript/awesome-claude-code](https://github.com/jqueryscript/awesome-claude-code) | 572 | 828 | 802 | A curated list of awesome tools, IDE integrations, frameworks, and other resources for developers working with Anthropic's Claude Code. | [Claude Code (jqueryscript)](lists/claude-code-jqueryscript.md) |
 | [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) | 2,912 | 671 | 300 | The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills, 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 14 MCP c… | [Claude Code Toolkit](lists/claude-code-toolkit.md) |
-| [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 38,140 | 527 | 459 | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini… | [Agent Skills (VoltAgent)](lists/agent-skills-voltagent.md) |
+| [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 38,139 | 527 | 459 | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini… | [Agent Skills (VoltAgent)](lists/agent-skills-voltagent.md) |
 | [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) | 4,428 | 515 | 467 | A curated list of Model Context Protocol (MCP) servers | [MCP Servers (wong2)](lists/mcp-servers-wong2.md) |
 | [tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps) | 5,990 | 514 | 449 | An awesome &amp; curated list of best LLMOps tools for developers | [LLMOps (tensorchord)](lists/llmops-tensorchord.md) |
 | [Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI-Agents) | 1,289 | 503 | 474 | A collection of autonomous agents 🤖️ powered by LLM. | [AI Agents (Jenqyang)](lists/ai-agents-jenqyang.md) |
@@ -104,7 +104,7 @@ A project can be on several of these pages, because plenty serve Claude Code and
 | [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | 41,242 | 216 | 1 | 📄 Configuration files that enhance Cursor AI editor experience with custom rules and behaviors | [Cursor Rules](lists/cursor-rules.md) |
 | [rohitg00/awesome-devops-mcp-servers](https://github.com/rohitg00/awesome-devops-mcp-servers) | 1,031 | 203 | 193 | A curated list of awesome MCP servers focused on DevOps tools and capabilities. | [DevOps MCP Servers](lists/devops-mcp-servers.md) |
 | [spencerpauly/awesome-cursor-skills](https://github.com/spencerpauly/awesome-cursor-skills) | 915 | 178 | 45 | A curated list of awesome skills for Cursor | [Cursor Skills](lists/cursor-skills.md) |
-| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27,319 | 176 | 5 | A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases | [Claude Code Subagents](lists/claude-code-subagents.md) |
+| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27,325 | 176 | 5 | A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases | [Claude Code Subagents](lists/claude-code-subagents.md) |
 | [LLMSecurity/awesome-agent-skills-security](https://github.com/LLMSecurity/awesome-agent-skills-security) | 306 | 143 | 97 | 🛡️ A curated list of resources on agent skills security: attacks, defenses, frameworks, and benchmarks for securing AI agent tool use and skill ecosy… | [Agent Skill Security](lists/agent-skill-security.md) |
 | [Merit-Systems/awesome-agentic-commerce](https://github.com/Merit-Systems/awesome-agentic-commerce) | 156 | 112 | 38 | Curated resources for the agentic commerce ecosystem | [Agentic Commerce (x402)](lists/agentic-commerce-x402.md) |
 | [kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) | 1,637 | 108 | 108 | A curated list of awesome LLM agents frameworks. | [LLM Agents (kaushikb11)](lists/llm-agents-kaushikb11.md) |
@@ -121,16 +121,16 @@ Lists overlap heavily — 1524 projects are named by two or more of them. [**Lea
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/morluto/rea"><img src="https://raw.githubusercontent.com/morluto/rea/main/docs/assets/rea-showcases.png" width="260"></a> | <a href="https://github.com/openclaw/openclaw"><img src="https://opengraph.githubassets.com/1/openclaw/openclaw" width="260"></a> | <a href="https://github.com/mattpocock/skills"><img src="https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png" width="260"></a> |
-| **[morluto/rea](https://github.com/morluto/rea)**<br>★ 501.2k | **[openclaw](https://github.com/openclaw/openclaw)**<br>★ 396.3k | **[mattpocock/skills](https://github.com/mattpocock/skills)**<br>★ 349k |
+| **[morluto/rea](https://github.com/morluto/rea)**<br>★ 501.3k | **[openclaw](https://github.com/openclaw/openclaw)**<br>★ 396.3k | **[mattpocock/skills](https://github.com/mattpocock/skills)**<br>★ 349k |
 | <a href="https://github.com/obra/superpowers"><img src="https://opengraph.githubassets.com/1/obra/superpowers" width="260"></a> | <a href="https://github.com/affaan-m/ECC"><img src="https://raw.githubusercontent.com/affaan-m/ECC/main/assets/hero.png" width="260"></a> | <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://opengraph.githubassets.com/1/deepseek-ai/deepseek-harness" width="260"></a> |
-| **[Superpowers](https://github.com/obra/superpowers)**<br>★ 338.9k | **[Everything Claude Code (ECC)](https://github.com/affaan-m/ECC)**<br>★ 323.7k | **[DeepSeek Harness (dsh)](https://github.com/deepseek-ai/deepseek-harness)**<br>★ 295.9k |
+| **[Superpowers](https://github.com/obra/superpowers)**<br>★ 339k | **[Everything Claude Code (ECC)](https://github.com/affaan-m/ECC)**<br>★ 323.7k | **[DeepSeek Harness (dsh)](https://github.com/deepseek-ai/deepseek-harness)**<br>★ 295.9k |
 
 ## How to read this
 
 - **Stars, language, licence and last-push** come from the GitHub API at snapshot time. They drift daily; treat them as an order of magnitude, not a live count.
 - **Platform columns are derived evidence, not a vendor support matrix.** The strongest signal is a published release asset — a `.msi` or `windows-amd64.zip` proves native Windows, a lone `.dmg` disproves it. Then explicit README prose, then the install route, then the language runtime alone, which only ever earns a `?`.
 - **A `?` means inferred.** Every platform page carries the reasoning per row in its `Why` column, so a verdict you doubt can be checked rather than taken.
-- **1,924 entries are hosted products with no public repo** and 3,065 are items inside a larger repo (a template folder, a pattern write-up). Neither has stars or platform support of its own, so those show `—` rather than borrowing the parent's.
+- **1,926 entries are hosted products with no public repo** and 3,065 are items inside a larger repo (a template folder, a pattern write-up). Neither has stars or platform support of its own, so those show `—` rather than borrowing the parent's.
 - **17 listed repos now return an error from GitHub** — deleted, renamed, or made private. They are kept, marked, so nothing silently vanishes from a count.
 - **Screenshots are the first usable image in the README**, falling back to the project's own social card and then to GitHub's. A GitHub card means no project image could be found, not that the project has no UI.
 - **Sections keep the wording each list published.** Nothing was renamed to make the lists agree, because a section name is part of the curation.
@@ -140,10 +140,10 @@ Lists overlap heavily — 1524 projects are named by two or more of them. [**Lea
 - [Leaderboard](leaderboard.md) — top projects across every list, deduplicated
 - [Browse by topic](topics/README.md) — 14 topics, one page each
 - [Browse by harness](targets/README.md) — 12 harnesses, one page each
-- [The Atlas site](https://aaa.jeremyfhall.com/catalog/) — all 12,957 in one page, both axes filterable
-- [Windows](platforms/windows.md) — 11,573 repos
-- [macOS](platforms/macos.md) — 11,228 repos
-- [Linux](platforms/linux.md) — 11,586 repos
+- [The Atlas site](https://aaa.jeremyfhall.com/catalog/) — all 12,959 in one page, both axes filterable
+- [Windows](platforms/windows.md) — 11,575 repos
+- [macOS](platforms/macos.md) — 11,230 repos
+- [Linux](platforms/linux.md) — 11,588 repos
 - [Docker](platforms/docker.md) — 2,332 repos
 - [Orchestrators](lists/orchestrators.md) — 444 entries from `andyrewlee/awesome-agent-orchestrators`
 - [Agents (kyrolabs)](lists/agents-kyrolabs.md) — 263 entries from `kyrolabs/awesome-agents`
@@ -154,10 +154,10 @@ Lists overlap heavily — 1524 projects are named by two or more of them. [**Lea
 - [Harness Engineering](lists/harness-engineering.md) — 582 entries from `ai-boost/awesome-harness-engineering`
 - [Agentic Patterns](lists/agentic-patterns.md) — 200 entries from `nibzard/awesome-agentic-patterns`
 - [Agent Skills](lists/agent-skills.md) — 423 entries from `heilcheng/awesome-agent-skills`
-- [AAS Skill Sources](lists/aas-skill-sources.md) — 594 entries from `sickn33/agentic-awesome-skills`
+- [AAS Skill Sources](lists/aas-skill-sources.md) — 597 entries from `sickn33/agentic-awesome-skills`
 - [LLM App Templates](lists/llm-app-templates.md) — 126 entries from `shubhamsaboo/awesome-llm-apps`
 - [MCP Servers (punkpeye)](lists/mcp-servers-punkpeye.md) — 4,998 entries from `punkpeye/awesome-mcp-servers`
-- [Scouted on GitHub](lists/scouted-on-github.md) — 2,741 entries from `crazy54/awesome-agentic-atlas`
+- [Scouted on GitHub](lists/scouted-on-github.md) — 2,743 entries from `crazy54/awesome-agentic-atlas`
 - [GitHub Copilot Customizations](lists/github-copilot-customizations.md) — 1,036 entries from `github/awesome-copilot`
 - [AI Coding Tools (a4d)](lists/ai-coding-tools-a4d.md) — 961 entries from `ai-for-developers/awesome-ai-coding-tools`
 - [AI Agents (Schwoebel)](lists/ai-agents-schwoebel.md) — 951 entries from `jim-schwoebel/awesome_ai_agents`

@@ -87,10 +87,10 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.2k · Python · MIT · uv · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx token-savior-recall`</sub>
 - **[sbroenne/mcp-server-excel](https://github.com/sbroenne/mcp-server-excel)** — #️⃣ 🏠 🪟 - Automate the Excel app on Windows: Power Query, DAX, VBA, PivotTables, tables, charts, ranges and formatting
-  <sub>★ 992 · C# · MIT · source · pushed 2026-12-15 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 993 · C# · MIT · source · pushed 2026-12-15 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/sbroenne/mcp-server-excel.git`</sub>
 - **[bgauryy/octocode-mcp](https://github.com/bgauryy/octocode)** — Research, analysis and discovery across GitHub and npm in real time
-  <sub>★ 985 · Rust · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 985 · Rust · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y octocode-mcp localFetch '{"queries":[{"path":"README.md","ranges":[{"startLine":1,"endLine":1}]}]}'`</sub>
 - **[jetbrains/mcpProxy](https://github.com/JetBrains/mcp-jetbrains)** — Work with JetBrains IDEs such as IntelliJ, PyCharm, WebStorm and Android Studio
   <sub>★ 962 · JavaScript · Apache-2.0 · source · pushed 2026-01-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -111,7 +111,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 763 · Python · GPL-3.0 · source · pushed 2026-08-07 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/ckreiling/mcp-server-docker.git`</sub>
 - **[joaoh82/rustunnel](https://github.com/joaoh82/rustunnel)** — Create and manage public HTTP, TCP and UDP tunnels to local services with custom subdomains, regions and load-balanced pools, managed cloud or self-hosted
-  <sub>★ 683 · Rust · AGPL-3.0 · brew · pushed 2026-12-12 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 684 · Rust · AGPL-3.0 · brew · pushed 2026-12-12 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`brew tap joaoh82/rustunnel`</sub>
 - **[automation-ai-labs/mcp-link](https://github.com/automation-ai-labs/mcp-link)** — Integrate any API with AI agents using its OpenAPI schema
   <sub>★ 625 · Go · MIT · clone · pushed 2025-04-03 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -213,7 +213,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 183 · Python · MIT · npx · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx -y @smithery/cli install @yangkyeongmo/mcp-server-apache-airflow --client claude`</sub>
 - **[janreges/ai-distiller-mcp](https://github.com/janreges/ai-distiller)** — Extracts essential code structure from large codebases into an AI-digestible format so agents write code that correctly uses existing APIs
-  <sub>★ 177 · Go · MIT · script · pushed 2026-12-01 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 178 · Go · MIT · script · pushed 2026-12-01 · Win · WSL2 · macOS · Linux</sub>
   <sub>`curl -sSL https://raw.githubusercontent.com/janreges/ai-distiller/main/install.sh | bash`</sub>
 - **[langfuse/mcp-server-langfuse](https://github.com/langfuse/mcp-server-langfuse)** — Access and manage LLM application prompts created with Langfuse Prompt Management
   <sub>★ 176 · TypeScript · MIT · source · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -276,7 +276,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 104 · Go · Apache-2.0 · go · pushed 2026-06-22 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`go install github.com/hloiseau/mcp-gopls/v2/cmd/mcp-gopls@latest`</sub>
 - **[Umair/stalemap](https://github.com/Umair/stalemap)** — Tells coding agents which npm dependencies changed after their training cutoff, and what changed: ranked notes in AGENTS.md/CLAUDE.md, a post-edit guard that explains type errors caused by changed APIs, and a search_changes tool over type diffs, release notes and upgrade guides. npx stalemap setup --agent
-  <sub>★ 102 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 101 · TypeScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx stalemap # preview what changed and the block it would write`</sub>
 - **[WiseVision/mcp_server_ros_2](https://github.com/wise-vision/ros2_mcp)** — ROS 2 integration for AI-driven robotics applications and services
   <sub>★ 101 · Python · MPL-2.0 · uv · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -360,7 +360,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 70 · TypeScript · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y codebase-context`</sub>
 - **[jsdelivr/globalping-mcp-server](https://github.com/jsdelivr/globalping-mcp-server)** — Run ping, traceroute, mtr, HTTP and DNS measurements from locations around the world via Globalping
-  <sub>★ 70 · TypeScript · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 70 · TypeScript · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx mcp-remote https://mcp.globalping.dev/sse`</sub>
 - **[paulburgess1357/nvim-mcp](https://github.com/paulburgess1357/nvim-mcp)** — Control Neovim instances via msgpack-RPC: read and edit buffers, run commands, send keys, query LSP diagnostics and annotate code with highlights
   <sub>★ 70 · Python · MIT · source · pushed 2026-10-02 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -525,7 +525,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 36 · TypeScript · Apache-2.0 · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @dynatrace-oss/dynatrace-managed-mcp-server@latest --help`</sub>
 - **[MnemeHQ/mneme](https://github.com/MnemeHQ/mneme)** — Architectural decision governance for coding agents: submit proposals and query canonical decisions and their lineage, while humans keep final authority
-  <sub>★ 36 · Python · MIT · pip · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 36 · Python · MIT · pip · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install mneme-hq`</sub>
 - **[selvage-lab/selvage](https://github.com/selvage-lab/selvage)** — LLM-based code review with AST-based context extraction, supporting Claude, GPT, Gemini and other models via OpenRouter
   <sub>★ 36 · Python · uv · pushed 2026-07-19 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -672,7 +672,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 21 · TypeScript · MIT · npm · pushed 2026-11-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g replicant-mcp`</sub>
 - **[event4u-app/agent-config](https://github.com/event4u-app/agent-config)** — Read-only server over a governed library of skills, rules and commands for AI coding agents (Claude Code, Cursor, Copilot, Gemini CLI). Starts with npx -y @event4u/agent-config mcp-server, no API key
-  <sub>★ 20 · TypeScript · MIT · npx · pushed 2026-12-15 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 20 · TypeScript · MIT · npx · pushed 2026-12-16 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx -y @event4u/agent-config init`</sub>
 - **[ambar/simctl-mcp](https://github.com/ambar/simctl-mcp)** — Control the iOS Simulator
   <sub>★ 20 · TypeScript · MIT · npx · pushed 2025-08-22 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1593,7 +1593,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1 · JavaScript · MIT · script · pushed 2026-12-08 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`curl -sSL "https://diogenesgateway.com/install.sh" | bash`</sub>
 - **[arif-js/agentsensor](https://github.com/arif-js/agentsensor)** — Zero-config runtime and browser error sensor for AI coding agents: intercepts dev server crashes and in-browser exceptions with source-mapped stack traces for Claude Code, Cursor and Codex
-  <sub>TypeScript · MIT · npm · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>TypeScript · MIT · npm · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g agentsensor-mcp`</sub>
 - **[K11-Software-Solutions/k11techlab-performance-qa-mcp](https://github.com/K11-Software-Solutions/k11techlab-performance-qa-mcp)** — Load and performance testing as release evidence: API test flows (or existing JMeter results) as load scenarios, per-endpoint p95/p99 and error-rate SLOs, regressions against a baseline only when statistically significant, k6 or builtin engine, and guardrails that refuse to load production
   <sub>Python · MIT · pip · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1806,7 +1806,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 35.3k · Go · MIT · source · pushed 2026-12-15 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/github/github-mcp-server.git`</sub>
 - **[zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp)** — GitLab REST/GraphQL API: projects, merge requests, issues, pipelines, wikis, releases and more, for gitlab.com or self-hosted instances
-  <sub>★ 2.2k · TypeScript · MIT · npm · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 2.2k · TypeScript · MIT · npm · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @zereight/mcp-gitlab`</sub>
 - **[Tiberriver256/mcp-server-azure-devops](https://github.com/Tiberriver256/mcp-server-azure-devops)** — Azure DevOps integration for repository management, work items and pipelines
   <sub>★ 407 · TypeScript · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -2031,7 +2031,7 @@ Page **1** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 42 · Rust · MIT · cargo · pushed 2026-12-14 · WSL2 · macOS? · Linux</sub>
   <sub>`cargo install winx-code-agent`</sub>
 - **[calebgrimes/claude-duet-bridge](https://github.com/calebgrimes/claude-duet-bridge)** — Two-way bridge between Claude Duet and Claude Code: Duet starts Claude Code sessions, talks to your open terminal windows through a Claude Code channel, and gets answers back. Remote MCP server on Cloudflare Workers with OAuth
-  <sub>★ 38 · TypeScript · MIT · source · pushed 2026-12-11 · macOS</sub>
+  <sub>★ 40 · TypeScript · MIT · source · pushed 2026-12-11 · macOS</sub>
   <sub>`git clone https://github.com/calebgrimes/claude-duet-bridge.git`</sub>
 - **[religa/multi-mcp](https://github.com/religa/multi_mcp)** — Parallel multi-model code review, security analysis and debate with ChatGPT, Claude and Gemini, including consensus and OWASP Top 10 checks
   <sub>★ 37 · Python · MIT · clone · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>

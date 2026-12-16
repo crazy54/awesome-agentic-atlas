@@ -186,7 +186,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
 ## Large Model Serving
 
 - **[Ollama](https://github.com/ollama/ollama)** — Serve Llama 2 and other large language models locally from command line or through a browser interface
-  <sub>★ 190.3k · Go · MIT · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 190.4k · Go · MIT · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://ollama.com/install.ps1 | iex`</sub>
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — Port of Facebook's LLaMA model in C/C++
   <sub>★ 139.4k · C++ · MIT · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
@@ -648,7 +648,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
 ## LLMOps
 
 - **[Dify](https://github.com/langgenius/dify)** — Open-source framework aims to enable developers (and even non-developers) to quickly build useful applications based on large language models, ensuring they are visual, operable, and improvable
-  <sub>★ 163.1k · Python · source · pushed 2026-12-16 · WSL2 · Linux · Docker</sub>
+  <sub>★ 163.2k · Python · source · pushed 2026-12-16 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/langgenius/dify.git`</sub>
 - **[LangFlow](https://github.com/langflow-ai/langflow)** — An effortless way to experiment and prototype LangChain flows with drag-and-drop components and a chat interface
   <sub>★ 157.3k · Python · MIT · docker · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -1032,7 +1032,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
 ## ML Platforms
 
 - **[MLflow](https://github.com/mlflow/mlflow)** — Open source platform for the machine learning lifecycle
-  <sub>★ 29.2k · Python · Apache-2.0 · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 29.3k · Python · Apache-2.0 · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx mlflow server`</sub>
 - **[Kubeflow](https://github.com/kubeflow/kubeflow)** — Machine Learning Toolkit for Kubernetes
   <sub>★ 16k · Apache-2.0 · source · pushed 2026-09-30</sub>
@@ -1197,7 +1197,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 7.5k · Rust · Apache-2.0 · pip · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install pylance`</sub>
 - **[LakeFS](https://github.com/treeverse/lakeFS)** — Git-like capabilities for your object storage
-  <sub>★ 5.6k · Go · pip · pushed 2026-12-15 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 5.6k · Go · pip · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`pip install lakefs`</sub>
 - **[Pixeltable](https://github.com/pixeltable/pixeltable)** — Declarative multimodal AI data engine for versioned tables, computed columns, and vector search
   <sub>★ 1.7k · Python · Apache-2.0 · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1281,7 +1281,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 13.6k · Python · Apache-2.0 · source · pushed 2026-12-15 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/plasma-umass/scalene.git`</sub>
 - **[GuideLLM](https://github.com/vllm-project/guidellm)** — vLLM project's benchmark for OpenAI-compatible and vLLM servers: synchronous, concurrent and rate sweeps with TTFT, inter-token latency and throughput distributions for SLO checks
-  <sub>★ 1.9k · Python · Apache-2.0 · pip · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 1.9k · Python · Apache-2.0 · pip · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install guidellm[recommended]`</sub>
 - **[octoml-profile](https://github.com/octoml/octoml-profile)** — octoml-profile is a python library and cloud service designed to provide the simplest experience for assessing and optimizing the performance of PyTorch models on cloud hardware with state-of-the-art ML acceleration technology
   <sub>★ 112 · Apache-2.0 · pip · pushed 2023-04-24 · Win? · WSL2? · macOS? · Linux?</sub>

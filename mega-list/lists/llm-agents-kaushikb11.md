@@ -102,7 +102,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
   <sub>★ 807 · JavaScript · MIT · clone · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/aeonfun/diel-cloud`</sub>
 - **[OpenProgram](https://github.com/Fzkuji/OpenProgram)** — Agents create and refine their own workflows
-  <sub>★ 475 · Python · AGPL-3.0 · psh · pushed 2026-12-16 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 476 · Python · AGPL-3.0 · psh · pushed 2026-12-16 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://openprogram.io/install.ps1 | iex`</sub>
 - **[Octochains](https://github.com/ahmadvh/octochains)** — Parallel isolated reasoning with an aggregator
   <sub>★ 384 · Python · pip · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -243,7 +243,7 @@ Curated by **[kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/aweso
 ## Low-Code &amp; Visual Builders
 
 - **[Dify](https://github.com/langgenius/dify)** — Visual orchestration for LLM apps and agents
-  <sub>★ 163.1k · Python · source · pushed 2026-12-16 · WSL2 · Linux · Docker</sub>
+  <sub>★ 163.2k · Python · source · pushed 2026-12-16 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/langgenius/dify.git`</sub>
 - **[Kiln AI](https://github.com/Kiln-AI/Kiln)** — Desktop app for evals, RAG and fine-tuning
   <sub>★ 5.3k · Python · pip · pushed 2026-12-16 · Win · WSL2? · macOS · Linux?</sub>

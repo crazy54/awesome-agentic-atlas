@@ -2,7 +2,7 @@
 
 Built for Anthropic's terminal coding agent — skills, hooks, commands, status lines, MCP servers and the clients that wrap it.
 
-**4,239 projects** · 3,953 with stars to rank by · 14,448,181 combined stars
+**4,239 projects** · 3,953 with stars to rank by · 14,451,134 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=claude-code)
 

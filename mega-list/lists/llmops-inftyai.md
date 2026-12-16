@@ -11,7 +11,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/ollama/ollama"><img src="https://opengraph.githubassets.com/1/ollama/ollama" width="260"></a> | <a href="https://github.com/ggml-org/llama.cpp"><img src="https://github.com/user-attachments/assets/88726b48-1713-48aa-a525-95a02e78afc4" width="260"></a> | <a href="https://github.com/vllm-project/vllm"><img src="https://opengraph.githubassets.com/1/vllm-project/vllm" width="260"></a> |
-| **[Ollama](https://github.com/ollama/ollama)**<br>★ 190.3k | **[llama.cpp](https://github.com/ggml-org/llama.cpp)**<br>★ 139.4k | **[vLLM](https://github.com/vllm-project/vllm)**<br>★ 98.9k |
+| **[Ollama](https://github.com/ollama/ollama)**<br>★ 190.4k | **[llama.cpp](https://github.com/ggml-org/llama.cpp)**<br>★ 139.4k | **[vLLM](https://github.com/vllm-project/vllm)**<br>★ 98.9k |
 | <a href="https://github.com/sgl-project/sglang"><img src="https://raw.githubusercontent.com/sgl-project/sgl-learning-materials/refs/heads/main/slides/adoption.png" width="260"></a> | <a href="https://github.com/tinygrad/tinygrad"><img src="https://opengraph.githubassets.com/1/tinygrad/tinygrad" width="260"></a> | <a href="https://github.com/modular/modular"><img src="https://opengraph.githubassets.com/1/modular/modular" width="260"></a> |
 | **[SGLang](https://github.com/sgl-project/sglang)**<br>★ 39.9k | **[TinyGrad](https://github.com/tinygrad/tinygrad)**<br>★ 34.2k | **[Modular](https://github.com/modular/modular)**<br>★ 30.3k |
 
@@ -47,7 +47,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Inference Engine
 
 - **[Ollama](https://github.com/ollama/ollama)** — Get up and running with Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, and other large language models
-  <sub>★ 190.3k · Go · MIT · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 190.4k · Go · MIT · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://ollama.com/install.ps1 | iex`</sub>
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — LLM inference in C/C++
   <sub>★ 139.4k · C++ · MIT · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
@@ -473,7 +473,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 839 · TypeScript · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx agent-qa init`</sub>
 - **[Kwant](https://github.com/alexsergivan/kwant)** — Self-hosted team of AI agents in one Rust binary with @mention handoffs, scheduled routines, approval prompts, and spaces
-  <sub>★ 717 · Rust · AGPL-3.0 · script · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 719 · Rust · AGPL-3.0 · script · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://kwant.si/install.sh | sh`</sub>
 - **[5dive](https://github.com/5dive-ai/5dive)** — Self-hosted AI team. Claude Code, Codex and other CLI agents run as Linux services, share tasks and check each other's work
   <sub>★ 146 · Shell · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -509,7 +509,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
 ## Workflow
 
 - **[Dify](https://github.com/langgenius/dify)** — Production-ready platform for agentic workflow development
-  <sub>★ 163.1k · Python · source · pushed 2026-12-16 · WSL2 · Linux · Docker</sub>
+  <sub>★ 163.2k · Python · source · pushed 2026-12-16 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/langgenius/dify.git`</sub>
 - **[LangChain](https://github.com/langchain-ai/langchain)** — Build context-aware reasoning applications
   <sub>★ 150.9k · Python · MIT · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -524,7 +524,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 30.2k · TypeScript · source · pushed 2026-12-16 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/labring/FastGPT.git`</sub>
 - **[MLflow](https://github.com/mlflow/mlflow)** — Open source platform for the machine learning lifecycle
-  <sub>★ 29.2k · Python · Apache-2.0 · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 29.3k · Python · Apache-2.0 · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx mlflow server`</sub>
 - **[Haystack](https://github.com/deepset-ai/haystack)** — AI orchestration framework to build customizable, production-ready LLM applications. Connect components (models, vector DBs, file converters) to pipelines or agents that can interact with your data. With advanced retrieval methods, it's best suited for building RAG, question answering, semantic search or conversational agent chatbots
   <sub>★ 27.2k · Python · Apache-2.0 · pip · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -629,7 +629,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 46.9k · Go · Apache-2.0 · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/milvus-io/milvus.git`</sub>
 - **[Faiss](https://github.com/facebookresearch/faiss)** — A library for efficient similarity search and clustering of dense vectors
-  <sub>★ 42.1k · C++ · MIT · source · pushed 2026-12-15</sub>
+  <sub>★ 42.1k · C++ · MIT · source · pushed 2026-12-16</sub>
   <sub>`git clone https://github.com/facebookresearch/faiss.git`</sub>
 - **[chroma](https://github.com/chroma-core/chroma)** — the AI-native open-source embedding database
   <sub>★ 29.9k · Rust · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -641,7 +641,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 9.3k · C++ · Apache-2.0 · pip · pushed 2026-05-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install deeplake`</sub>
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)** — Memory for coding agents, linked to your code. Agents save and recall lessons and facts across sessions, and a lesson that names a function is flagged when that code changes. Self-hosted on ClickHouse, with a code index, document search, an MCP server, SDKs and plugins for Claude Code and Codex
-  <sub>★ 333 · Python · Apache-2.0 · source · pushed 2026-12-16 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 334 · Python · Apache-2.0 · source · pushed 2026-12-16 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/ClickHouse/loom.git`</sub>
 - **[ZizkaDB](https://github.com/ZIZKA-AI-SL/ZizkaDB)** — Audit trail database for AI agents. Tamper-evident, checksum-backed decision logs with session replay and time-travel debugging to support EU AI Act Article 12 record-keeping. Drift detection, MCP, Python &amp; TypeScript SDKs. Self-host or cloud
   <sub>★ 168 · Python · AGPL-3.0 · pip · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -788,7 +788,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 18.5k · Go · Apache-2.0 · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx opensandbox-server@1.3.0 init-config ~/.sandbox.toml --example docker`</sub>
 - **[CubeSandbox](https://github.com/TencentCloud/CubeSandbox)** — Instant, Concurrent, Secure &amp; Lightweight Sandbox for AI Agents
-  <sub>★ 13.6k · Go · source · pushed 2026-12-16 · WSL2? · Linux</sub>
+  <sub>★ 13.7k · Go · source · pushed 2026-12-16 · WSL2? · Linux</sub>
   <sub>`git clone https://github.com/TencentCloud/CubeSandbox.git`</sub>
 - **[microsandbox](https://github.com/superradcompany/microsandbox)** — Easy, fast, programmable and local-first microVM runtime and library
   <sub>★ 9.5k · Rust · Apache-2.0 · source · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
@@ -803,7 +803,7 @@ Curated by **[InftyAI/Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps)
   <sub>★ 2.2k · Rust · Apache-2.0 · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/perplexityai/SPACE.git`</sub>
 - **[Lizard Sandboxes](https://github.com/lizard-build/lizard-sdk)** — Lizard SDK for TypeScript and Python. Boot Lizard Sandboxes, Firecracker microVMs for AI agents, then run commands, read and write files, open HTTPS ports, pause, resume and snapshot. Docs: https://lizard.build/docs/sandboxes
-  <sub>★ 3 · Python · Apache-2.0 · pip · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3 · Python · Apache-2.0 · pip · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install "lizard-sdk[openai-agents]"`</sub>
 - **[E2B](https://github.com/e2b-dev/E2B)** — Secure open source cloud runtime for AI apps &amp; AI agents
   <sub>source</sub>

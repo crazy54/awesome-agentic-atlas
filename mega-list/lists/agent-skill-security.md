@@ -76,7 +76,7 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
   <sub>★ 23.2k · Rust · Apache-2.0 · source · pushed 2026-12-16 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/NVIDIA/NemoClaw.git`</sub>
 - **[CubeSandbox](https://github.com/TencentCloud/CubeSandbox)** — Hardware-isolated (per-kernel) sub-60ms sandbox for secure AI agent code execution, with an out-of-sandbox credential vault, eBPF network isolation, and domain-allowlisted egress controls with audit logging
-  <sub>★ 13.6k · Go · source · pushed 2026-12-16 · WSL2? · Linux</sub>
+  <sub>★ 13.7k · Go · source · pushed 2026-12-16 · WSL2? · Linux</sub>
   <sub>`git clone https://github.com/TencentCloud/CubeSandbox.git`</sub>
 - **[Garak](https://github.com/NVIDIA/garak)** — LLM vulnerability scanner
   <sub>★ 10.5k · Python · Apache-2.0 · source · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -112,7 +112,7 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
   <sub>★ 666 · Rust · AGPL-3.0 · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/samvallad33/vestige/main/scripts/install.ps1 | iex`</sub>
 - **[Invariant Guardrails](https://github.com/invariantlabs-ai/invariant)** — Policy-based agent security guardrails
-  <sub>★ 480 · Python · Apache-2.0 · source · pushed 2026-01-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 481 · Python · Apache-2.0 · source · pushed 2026-01-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/invariantlabs-ai/invariant.git`</sub>
 - **[Humanbound](https://github.com/humanbound/humanbound)** — Open-source adversarial testing engine, SDK, and CLI for AI agents: runs live-endpoint, multi-turn, and tool-abuse tests against a deployed agent and converts findings into deployable guardrail rules
   <sub>★ 310 · Python · Apache-2.0 · pip · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -220,7 +220,7 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
   <sub>★ 2 · Rust · Apache-2.0 · npx · pushed 2026-12-14 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx skills add bastyn-labs/bastyn-scan --skill bastyn-scan`</sub>
 - **[agentwhy](https://github.com/karolkozer/agentwhy)** — Local CLI and hooks that refuse a coding agent's obvious reads of .env files and keys, and trace from Claude Code, Codex and GitHub Copilot session records which private file an agent or subagent reached, and why; not a sandbox
-  <sub>★ 2 · TypeScript · Apache-2.0 · npx · pushed 2026-12-15 · macOS</sub>
+  <sub>★ 2 · TypeScript · Apache-2.0 · npx · pushed 2026-12-16 · macOS</sub>
   <sub>`npx @agentwhy/cli`</sub>
 - **[IdentaBar](https://github.com/idevsec/identaBar)** — Local, zero-telemetry browser and VS Code security inspector that detects hidden DOM/CSS/Unicode prompt-injection traps (including SKILL.md, AGENTS.md, and .mcp.json), discovers A2A/MCP/creduent.json manifests, and verifies Ed25519 agent identities
   <sub>★ 2 · JavaScript · source · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>

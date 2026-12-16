@@ -1,6 +1,6 @@
 # Windows — inferred
 
-The **7,976** projects that probably run on Windows but do not say so. Each verdict here comes from the install route or the language runtime, never from a release asset or from the README — that is what puts them on this page rather than with the [3,597 confirmed ones](windows.md).
+The **7,976** projects that probably run on Windows but do not say so. Each verdict here comes from the install route or the language runtime, never from a release asset or from the README — that is what puts them on this page rather than with the [3,599 confirmed ones](windows.md).
 
 Read `Why` before trusting a row. A portable runtime is a good bet and not a promise.
 

@@ -105,7 +105,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 2.8k · Python · CC-BY-4.0 · source · pushed 2026-07-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/lopopolo/harness-engineering.git`</sub>
 - **[RUCAIBox/awesome-agent-harness](https://github.com/RUCAIBox/awesome-agent-harness)** — RUCAIBox's survey paper and curated reading list on *Agent Systems with Harness Engineering*, mapping harness design across agent workflows, memory systems, skill libraries, and multi-agent orchestration with 500+ references. The clearest academic complement to vendor-specific harness engineering posts
-  <sub>★ 239 · MIT · source · pushed 2026-05-25 · Win?</sub>
+  <sub>★ 240 · MIT · source · pushed 2026-05-25 · Win?</sub>
   <sub>`git clone https://github.com/RUCAIBox/awesome-agent-harness.git`</sub>
 - **[My AI Adoption Journey](https://mitchellh.com/writing/my-ai-adoption-journey)** — The essay that coined "harness engineering" (February 2026): Mitchell Hashimoto's six-stage adoption path culminates in engineering the harness itself — every agent mistake becomes a permanent fix, whether an AGENTS.md line or a purpose-built tool, so the error class never recurs. The Ghostty numbers (commits needing correction dropping from 40% to 3% over three months of accumulated harness fixes
   <sub>website</sub>
@@ -252,7 +252,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
 ## Agent Loop
 
 - **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://github.com/microsoft/FreeHand)** — Microsoft's December 2026 minimal harness (paper, MIT) gives frontier models one bash tool, a ~200-word prompt, self-managed memory, and a context/cost/time meter — and nothing else. Across 11 model–benchmark settings (Terminal-Bench 4, OSWorld 2.1, AutomationBench, and others) it beats Codex, Claude Code, and Gemini CLI by +5.1 points on average at 45% lower cost, yet first-party harnesses win ag
-  <sub>★ 12.4k · Python · MIT · uv · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux</sub>
+  <sub>★ 12.5k · Python · MIT · uv · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`uv tool install --python 3.12 git+https://github.com/microsoft/FreeHand`</sub>
 - **[Loop Engineering](https://github.com/cobusgreyling/loop-engineering)** — Practical design system for agent loops with seven production patterns, cross-tool starter kits, and CLI tools that score readiness, scaffold state, estimate cost, detect drift, and isolate worktrees. The clearest open-source resource for moving from one-off prompting to durable, observable agent loops
   <sub>★ 11.9k · TypeScript · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -477,10 +477,10 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 773 · Go · Apache-2.0 · clone · pushed 2026-11-28 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/alash3al/stash.git`</sub>
 - **[Brain4Agent](https://github.com/SparkofSpike/Brain4Agent)** — Retrieves an agent's stored turns with BM25 and makes no model calls on the retrieval path, so memory costs no API key and no cold start. Two harness-level ideas are worth copying even if you never install it: character bigrams give CJK retrieval without a segmentation model, and the index and the query are tokenized differently (the index keeps words and bigrams, the query drops question words an
-  <sub>★ 388 · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 390 · Python · Apache-2.0 · pip · pushed 2026-12-06 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pip install "Brain4Agent[precise]" # recommended: adds jieba, hit@1 0.950`</sub>
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)** — Apache-2.0 self-hosted memory server that a team's coding agents (Claude Code, Codex, Cursor, and other MCP clients) share, backed by ClickHouse with namespace- and role-scoped tokens. Lessons name the functions or files they describe, and the Claude Code/Codex plugins surface them before an edit: after a refactor, an unambiguous rename follows the symbol and reads moved with the new location, whi
-  <sub>★ 333 · Python · Apache-2.0 · source · pushed 2026-12-16 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 334 · Python · Apache-2.0 · source · pushed 2026-12-16 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/ClickHouse/loom.git`</sub>
 - **[trajectory](https://github.com/letta-ai/trajectory)** — Letta's July 2026 library that normalizes native session transcripts from 15+ harnesses (Claude Code, Codex, Cursor, OpenCode, Pi, Gemini CLI, OpenHands, and more) into one validated, model-ready record format. Fills a real infrastructure gap — every runtime logs the same concepts (messages, reasoning, tool calls, results) in incompatible formats — and is explicitly designed for *agent* consumptio
   <sub>★ 306 · TypeScript · Apache-2.0 · pip · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -555,10 +555,10 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
 ## Skills &amp; MCP
 
 - **[superpowers](https://github.com/obra/superpowers)** — Agentic skills framework and software-development methodology whose session-start hook loads a meta-skill that makes skill use mandatory and intent-triggered, then chains brainstorming → written plan → subagent-driven TDD execution in isolated git worktrees → review → verification-before-completion. Ships one skill set across 15+ harnesses (Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI, Open
-  <sub>★ 338.9k · Shell · MIT · clone · pushed 2026-12-15</sub>
+  <sub>★ 339k · Shell · MIT · clone · pushed 2026-12-15</sub>
   <sub>`git clone https://github.com/obra/superpowers.git`</sub>
 - **[Ponytail](https://github.com/DietrichGebert/ponytail)** — Skill that makes coding agents behave like a "lazy senior dev": prefer built-in solutions, avoid new dependencies, and write the minimum code that works. Benchmarked on real Claude Code sessions with ~54% fewer lines, ~20% lower cost, and preserved safety guards — a rare harness-level incentive that fights over-engineering rather than just adding capability
-  <sub>★ 214.3k · JavaScript · MIT · source · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 214.4k · JavaScript · MIT · source · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/DietrichGebert/ponytail.git`</sub>
 - **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** — Production-grade engineering skills for AI coding agents, packaged as 24 reusable skills covering the full development lifecycle from /spec to /ship. The slash-command interface and context-aware auto-activation make it a concrete reference for turning senior-engineering judgment into agent-executable harness artifacts
   <sub>★ 125.2k · JavaScript · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -585,7 +585,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 37.6k · Python · Apache-2.0 · npx · pushed 2026-12-10 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add mukul975/Anthropic-Cybersecurity-Skills`</sub>
 - **[Composio](https://github.com/ComposioHQ/composio)** — Wraps 250+ SaaS APIs (GitHub, Slack, Linear, Notion, etc.) as agent-ready actions with managed OAuth, so tool integration becomes a one-line import rather than a custom harness component per service. The fastest path from "the agent needs to call an external API" to a production-grade, authenticated tool
-  <sub>★ 31.6k · TypeScript · MIT · pip · pushed 2026-12-16 · Win? · WSL2? · macOS · Linux</sub>
+  <sub>★ 31.6k · TypeScript · MIT · pip · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install composio composio-openai-agents openai-agents`</sub>
 - **[A2A Protocol](https://github.com/a2aproject/A2A)** — Google's open Agent-to-Agent protocol: JSON-RPC over HTTP(S)/SSE with Agent Card service discovery and a task/message/artifact communication model. The emerging standard for cross-framework agent interoperability in multi-agent harnesses
   <sub>★ 27k · Shell · Apache-2.0 · pip · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -621,7 +621,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 5.8k · TypeScript · MIT · npm · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g agent-device@nightly-0.22`</sub>
 - **[Agent Client Protocol (ACP)](https://github.com/agentclientprotocol/agent-client-protocol)** — Zed and JetBrains' open standard (Apache-2.0) applying the LSP model to coding agents: JSON-RPC 2.0 over stdio, where the editor launches the agent as a subprocess and drives sessions, streaming updates, file diffs, and permission requests through one interface. With 60+ registered agents and 12+ editor clients by late 2026, it solves the N×M editor-agent integration problem — and, like Codex's ap
-  <sub>★ 4.9k · Rust · Apache-2.0 · source · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4.9k · Rust · Apache-2.0 · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/agentclientprotocol/agent-client-protocol.git`</sub>
 - **[Agent Toolkit for AWS](https://github.com/aws/agent-toolkit-for-aws)** — Official AWS-supported MCP servers, skills, and plugins that let AI agents provision, query, and manage AWS resources through a standardized protocol interface. Worth including as the reference for how a major cloud provider productizes infrastructure access into agent-ready harness primitives rather than leaving teams to hand-roll IAM-scoped tool definitions
   <sub>★ 3.8k · Python · Apache-2.0 · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -726,7 +726,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
 ## Tool Design
 
 - **[CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — Generates agent-native CLI harnesses for any software, giving agents structured JSON access to applications that were never designed for automation. The CLI-Hub registry and auto-generated SKILL.md files turn tool expansion into a package-manager experience — solving the "long tail" of agent tool coverage without a custom wrapper per program
-  <sub>★ 74k · Python · Apache-2.0 · npx · pushed 2026-11-20 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 74.1k · Python · Apache-2.0 · npx · pushed 2026-11-20 · Win · WSL2 · macOS · Linux</sub>
   <sub>`npx skills add HKUDS/CLI-Anything --skill cli-hub-meta-skill -g -y`</sub>
 - **[outlines](https://github.com/dottxt-ai/outlines)** — Constrains token sampling via regex/CFG/JSON Schema at the decoding layer, guaranteeing structured output without model fine-tuning. The right solution when you need OpenAI Structured Outputs-equivalent reliability from a locally deployed or open-weight model
   <sub>★ 16.1k · Python · Apache-2.0 · pip · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -789,7 +789,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 18.5k · Go · Apache-2.0 · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx opensandbox-server@1.3.0 init-config ~/.sandbox.toml --example docker`</sub>
 - **[CubeSandbox](https://github.com/TencentCloud/CubeSandbox)** — Tencent Cloud's production-validated microVM sandbox for AI agents: sub-60ms cold start via snapshot cloning, &lt;5MB per-instance overhead, and true kernel-level isolation with eBPF-enforced network policies. E2B-compatible drop-in replacement that demonstrates how hyperscale cloud infrastructure can be repurposed for high-density agent execution
-  <sub>★ 13.6k · Go · source · pushed 2026-12-16 · WSL2? · Linux</sub>
+  <sub>★ 13.7k · Go · source · pushed 2026-12-16 · WSL2? · Linux</sub>
   <sub>`git clone https://github.com/TencentCloud/CubeSandbox.git`</sub>
 - **[IronClaw](https://github.com/nearai/ironclaw)** — NEAR AI's open-source agent OS that treats agent execution as a privacy-first harness problem: untrusted tools run in WASM sandboxes with capability-based permissions, credentials are injected at the host boundary with leak detection, and prompt-injection filtering plus endpoint allowlisting constrain agent behavior. The combination of local encrypted storage, hybrid-search memory, MCP server supp
   <sub>★ 12.7k · Rust · Apache-2.0 · psh · pushed 2026-11-09 · Win · WSL2 · macOS · Linux</sub>
@@ -987,7 +987,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
 ## Task Runners &amp; Orchestration
 
 - **[Orca](https://github.com/stablyai/orca)** — The AI orchestrator for running Codex, Claude Code, OpenCode, and Pi side-by-side in isolated git worktrees. It turns fleet-of-agents execution into a polished desktop IDE with a mobile companion, making parallel agent harness design accessible beyond shell-scripting teams
-  <sub>★ 187.7k · TypeScript · MIT · brew · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 187.9k · TypeScript · MIT · brew · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install --cask stablyai/orca/orca`</sub>
 - **[OmniRoute: Multi-Provider LLM Gateway](https://github.com/cheaper-inference/OmniRoute)** — Intelligent routing across multiple LLM providers with load balancing, intelligent fallbacks, rate limiting, and response caching. Achieves 40–60% token cost reduction through smart model routing (cheap models for simple tasks, capable models for complex reasoning). Essential infrastructure for harnesses operating under strict cost budgets where model selection is a per-turn decision
   <sub>★ 94.4k · TypeScript · MIT · npm · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -1230,7 +1230,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 161 · JavaScript · MIT · clone · pushed 2026-12-15 · Win · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/antropos17/Aegis.git`</sub>
 - **[TraceMetis](https://github.com/Tencent/TraceMetis)** — Reconstructs a means-end goal hierarchy and evidence cards from unmodified local session logs (Claude Code, Codex, Cursor, and others), then exports a self-contained HTML report for human review and auditing. Complements span-timeline platforms by adding the missing middle goal layer without instrumenting or changing the agent
-  <sub>★ 73 · TypeScript · npm · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 74 · TypeScript · npm · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g tracemetis`</sub>
 - **[OTel GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** — OpenTelemetry's standard attribute names for GenAI spans (gen_ai.system, gen_ai.request.model, etc.). The naming baseline that makes harness traces portable across any OTEL-compatible backend
   <sub>website</sub>
@@ -1269,7 +1269,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3.4k · Rust · MIT · brew · pushed 2026-03-19 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`brew install sentrux/tap/sentrux`</sub>
 - **[kwant](https://github.com/alexsergivan/kwant)** — Self-hosted multi-bot harness (Rust, AGPL-3.0) where a task turns *Verified* only when the harness reruns the check itself, never on the agent's word: on review, a teammate on a different model reruns the checks in a clean copy of the files, and for high-risk work it mutates the code to see whether the tests notice. A compact reference for cross-model re-verification and mutation-style checks as a
-  <sub>★ 717 · Rust · AGPL-3.0 · script · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 719 · Rust · AGPL-3.0 · script · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://kwant.si/install.sh | sh`</sub>
 - **[Coder Eval](https://github.com/UiPath/coder_eval)** — Runs real coding agents (Claude Code, Codex, Gemini, OpenCode, Pi) in a sandbox against declarative YAML tasks, scoring the files and commands they actually produced with weighted criteria and per-tool cost telemetry. The harness-specific contribution is treating skill activation as a measurable variable: a skill_triggered criterion fanned over a labelled dataset reports suite-level precision/reca
   <sub>★ 167 · Python · Apache-2.0 · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1350,7 +1350,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 979 · Python · MIT · source · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/claw-eval/claw-eval.git`</sub>
 - **[Nautilus Compass](https://github.com/chunxiaoxx/nautilus-compass)** — Independent verification &amp; judging service for AI-agent claims: preregistered gates, third-party recomputation with per-case evidence, and a public errata/ledger of its own published mistakes. Runs LongMemEval-based memory evals and the PRECOR study on quantization-induced judge degradation
-  <sub>★ 943 · Python · pip · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 944 · Python · pip · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install nautilus-compass`</sub>
 - **[STATE-Bench](https://github.com/microsoft/STATE-Bench)** — Microsoft's open-source benchmark (May 2026) measuring whether agents actually improve with experience on 450 realistic enterprise tasks across customer support, travel, and shopping. The first eval to treat memory as an independent variable with explicit learning tracks, providing a concrete way to compare memory architectures beyond simple recall metrics
   <sub>★ 116 · Python · MIT · source · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1629,7 +1629,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 18.4k · Python · Apache-2.0 · script · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://install.opensre.com | bash -s -- -gh`</sub>
 - **[Pipecat: Python Framework for Real-Time Voice Agent Pipelines](https://github.com/pipecat-ai/pipecat)** — Handles frame management, streaming media coordination, and pipeline orchestration between ASR/LLM/TTS services for sub-800ms Total Turn-Around Time voice interactions. The missing harness primitive for voice agents: manages backpressure, handles frame queueing, and exposes a simple async interface for real-time constraints. Critical infrastructure for building responsive voice-first agents
-  <sub>★ 17.8k · Python · BSD-2-Clause · uv · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 17.8k · Python · BSD-2-Clause · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install "pipecat-ai[cli]"`</sub>
 - **[DeepCode](https://github.com/HKUDS/DeepCode)** — HKUDS's open agentic coding harness (September 2026) built around goal-driven loop engineering: the agent analyzes, implements, verifies, and repairs against a natural-language Goal while the user can revise the Goal, queue instructions, or pause mid-loop. The most instructive design decisions are evidence-driven completion — selecting task-appropriate verification (tests, builds, static checks, d
   <sub>★ 16.9k · Python · MIT · uv · pushed 2026-12-15 · Win · WSL2? · macOS · Linux</sub>
@@ -1689,7 +1689,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 157 · TypeScript · MIT · script · pushed 2026-12-16 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://github.com/dmae97/omk/releases/latest/download/install.sh | sh`</sub>
 - **[Spatial Harness](https://github.com/tmlr-group/Spatial-Harness)** — NeurIPS 2026 agent harness that grounds multimodal spatial reasoning in a stateful MuJoCo physics engine instead of text-only mental rotation: a Perceiver compiles input views into an explicit 3D world state, and a Reasoner runs closed-loop Python tool calls (set_camera, turn_*, move_*, get_distances, capture_image) over a persistent simulator — also packaged as a ~200-line MCP server. A concrete
-  <sub>★ 144 · Python · Apache-2.0 · clone · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 145 · Python · Apache-2.0 · clone · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tmlr-group/Spatial-Harness.git`</sub>
 - **[coleam00/your-claude-engineer](https://github.com/coleam00/your-claude-engineer)** — Agent harness with Slack, GitHub, and Linear integrations. Useful reference for how real-world tool wiring works inside a harness
   <sub>★ 140 · Python · MIT · source · pushed 2026-02-01 · Win? · WSL2 · macOS? · Linux?</sub>

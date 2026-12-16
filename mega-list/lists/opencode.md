@@ -11,7 +11,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/anomalyco/opencode"><img src="https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/web/src/assets/lander/screenshot.png" width="260"></a> | <a href="https://github.com/anomalyco/opencode-sdk-go"><img src="https://opengraph.githubassets.com/1/anomalyco/opencode-sdk-go" width="260"></a> | <a href="https://github.com/obra/superpowers"><img src="https://opengraph.githubassets.com/1/obra/superpowers" width="260"></a> |
-| **[opencode](https://github.com/anomalyco/opencode)**<br>★ 233.5k | **[opencode-sdk-go](https://github.com/anomalyco/opencode-sdk-go)**<br>★ 166 | **[Superpowers](https://github.com/obra/superpowers)**<br>★ 338.9k |
+| **[opencode](https://github.com/anomalyco/opencode)**<br>★ 233.5k | **[opencode-sdk-go](https://github.com/anomalyco/opencode-sdk-go)**<br>★ 166 | **[Superpowers](https://github.com/obra/superpowers)**<br>★ 339k |
 | <a href="https://github.com/code-yeongyu/oh-my-openagent"><img src="https://opengraph.githubassets.com/1/code-yeongyu/oh-my-opencode" width="260"></a> | <a href="https://github.com/mem0ai/mem0"><img src="https://raw.githubusercontent.com/mem0ai/mem0/main/docs/images/banner-sm.png" width="260"></a> | <a href="https://github.com/backnotprop/plannotator"><img src="https://opengraph.githubassets.com/1/backnotprop/plannotator" width="260"></a> |
 | **[Oh My Opencode](https://github.com/code-yeongyu/oh-my-openagent)**<br>★ 71.5k | **[Mem0 OpenCode Plugin](https://github.com/mem0ai/mem0)**<br>★ 70.6k | **[Plannotator](https://github.com/backnotprop/plannotator)**<br>★ 17.5k |
 
@@ -36,7 +36,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
 ## PLUGINS
 
 - **[Superpowers](https://github.com/obra/superpowers)** — Complete software development methodology with composable skills for coding agents
-  <sub>★ 338.9k · Shell · MIT · clone · pushed 2026-12-15</sub>
+  <sub>★ 339k · Shell · MIT · clone · pushed 2026-12-15</sub>
   <sub>`git clone https://github.com/obra/superpowers.git`</sub>
 - **[Oh My Opencode](https://github.com/code-yeongyu/oh-my-openagent)** — Agents &amp; Pre-built tools
   <sub>★ 71.5k · TypeScript · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -87,10 +87,10 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 844 · Go · source · pushed 2026-12-08 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/777genius/agent-notifications.git`</sub>
 - **[OpenCode Swarm](https://github.com/ZaxbyHub/opencode-swarm)** — Verification-gated swarm with architect, review, test, and security agents
-  <sub>★ 566 · TypeScript · MIT · npm · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 565 · TypeScript · MIT · npm · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g opencode-swarm`</sub>
 - **[operator-memory](https://github.com/aerovato/operator-memory)** — Durable context for agent-driven development
-  <sub>★ 542 · TypeScript · BSD-3-Clause · npm · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 543 · TypeScript · BSD-3-Clause · npm · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install --global @aerovato/operator-helper`</sub>
 - **[Micode](https://github.com/vtemian/micode)** — Brainstorm-Plan-Implement workflow
   <sub>★ 513 · TypeScript · MIT · clone · pushed 2026-12-07 · WSL2 · Linux</sub>
@@ -149,12 +149,12 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
 - **[opencode-plugin-otel](https://github.com/DEVtheOPS/opencode-plugin-otel)** — OpenTelemetry telemetry exporter for opencode sessions, mirroring Claude Code monitoring signals
   <sub>★ 160 · TypeScript · MPL-2.0 · source · pushed 2026-11-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/DEVtheOPS/opencode-plugin-otel.git`</sub>
+- **[Opencode CMD Provider](https://github.com/rashidrazak/opencode-cmd-provider)** — Use CommandCode plans (Go, GOAT, Pro, Max) as an OpenCode provider
+  <sub>★ 151 · TypeScript · MIT · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/rashidrazak/opencode-cmd-provider.git`</sub>
 - **[Simple Memory](https://github.com/ApplauseLab/opencode-plugin-simple-memory)** — Git-based memory
   <sub>★ 151 · TypeScript · MIT · clone · pushed 2026-09-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/cnicolov/opencode-plugin-simple-memory.git`</sub>
-- **[Opencode CMD Provider](https://github.com/rashidrazak/opencode-cmd-provider)** — Use CommandCode plans (Go, GOAT, Pro, Max) as an OpenCode provider
-  <sub>★ 150 · TypeScript · MIT · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/rashidrazak/opencode-cmd-provider.git`</sub>
 - **[OpenCode Claude Code Plugin](https://github.com/khalilgharbaoui/opencode-claude-code-plugin)** — Claude models through the official Claude Code CLI, using the login you already have
   <sub>★ 136 · TypeScript · MIT · source · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/khalilgharbaoui/opencode-claude-code-plugin.git`</sub>
@@ -396,7 +396,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 2.7k · TypeScript · AGPL-3.0 · clone · pushed 2026-12-16 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/777genius/agent-teams-ai.git`</sub>
 - **[QualityLayer](https://github.com/maxritter/qualitylayer)** — Puts the engineer back in the loop of your coding agent, OpenCode included. You approve the plan before code exists
-  <sub>★ 2.2k · TypeScript · psh · pushed 2026-12-15 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 2.2k · TypeScript · psh · pushed 2026-12-16 · Win · WSL2 · macOS · Linux</sub>
   <sub>`irm https://qualitylayer.dev/install.ps1 | iex # Windows PowerShell`</sub>
 - **[Heym](https://github.com/heymrun/heym)** — Visual AI workflows with OpenCode coding agents and Go usage tracking
   <sub>★ 1.9k · Python · clone · pushed 2026-12-16 · Win? · WSL2 · Linux · Docker</sub>
@@ -471,7 +471,7 @@ Curated by **[awesome-opencode/awesome-opencode](https://github.com/awesome-open
   <sub>★ 373 · Swift · MIT · brew · pushed 2026-12-14 · macOS</sub>
   <sub>`brew install --cask calyx`</sub>
 - **[OC Monitor Share](https://github.com/Shlomob/ocmonitor-share)** — CLI monitoring tool
-  <sub>★ 370 · Python · MIT · uv · pushed 2026-12-09 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 371 · Python · MIT · uv · pushed 2026-12-09 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`uvx opencode-monitor live`</sub>
 - **[agentglass](https://github.com/SirAllap/agentglass)** — Linux desktop app showing live cost, tokens and tool calls for OpenCode and other coding agents
   <sub>★ 351 · TypeScript · MIT · clone · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>

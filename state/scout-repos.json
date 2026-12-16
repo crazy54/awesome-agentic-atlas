@@ -510,6 +510,11 @@
    "section": "MCP Servers",
    "since": "2026-10-15"
   },
+  "Anil-matcha/open-skydive": {
+   "id": 716944423,
+   "section": "MCP Servers",
+   "since": "2026-12-16"
+  },
   "Anil-matcha/suparagent": {
    "id": 645381450,
    "section": "Assistants & Domain Agents",
@@ -11259,6 +11264,11 @@
    "id": 1282048371,
    "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "realchendahuang/tonenote": {
+   "id": 1467508465,
+   "section": "MCP Servers",
+   "since": "2026-12-16"
   },
   "realiti4/claude-swap": {
    "id": 1132063646,

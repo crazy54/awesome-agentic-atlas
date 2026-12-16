@@ -2,7 +2,7 @@
 
 Targets the Cursor editor — rules, agents and composer workflows.
 
-**1,813 projects** · 1,569 with stars to rank by · 5,594,107 combined stars
+**1,812 projects** · 1,568 with stars to rank by · 5,595,264 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=cursor)
 
@@ -14,10 +14,8 @@ Page **3** of 3, because this list is longer than the 512 KB GitHub will render 
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 48–244 of 244. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 50–244 of 244. The rest are on this page's other parts, linked above and below.</sub>
 
-- **[best-directories/directory-submission-skill](https://github.com/best-directories/directory-submission-skill)** — Source for saascity-launch-audit
-- **[BlitzHash Architecture Review](https://github.com/blitzhash360-web/blitzhash-architecture-review)** — Agent skill (Claude Code, Cursor, AGENTS.md) plus CLI that maps a codebase's stack and data flow and writes a plain-English report: scorecard for security, scaling, cost, backups and tests, risky spo…
 - **[bluetieroperations-create/blackwall-mcp](https://github.com/bluetieroperations-create/blackwall-mcp)** — Risk gate that agents call before irreversible actions, returning a risk score, reversibility class, red flags and a proceed/confirm/human-required decision
 - **[bosmdavid-gif/dropthehassle-skill](https://github.com/bosmdavid-gif/dropthehassle-skill)** — Official DropTheHassle source for the dropthehassle-publish skill - check that a folder is a finished static build, publish it to a free HTTPS link, hand the human the claim link and verify it is liv…
 - **[brazaoo4/helios](https://github.com/brazaoo4/helios)** — Token-budgeted, drift-aware MCP memory engine for AI coding agents: strict 25-word facts, SQLite WAL with BM25 search, Git push webhook drift detection, and multi-client synchronization

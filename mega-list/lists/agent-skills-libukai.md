@@ -11,9 +11,9 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/obra/superpowers"><img src="https://opengraph.githubassets.com/1/obra/superpowers" width="260"></a> | <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"><img src="https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png" width="260"></a> | <a href="https://github.com/tt-a1i/archify"><img src="https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-demo-reach.png" width="260"></a> |
-| **[superpowers](https://github.com/obra/superpowers)**<br>★ 338.9k | **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>★ 164.3k | **[archify](https://github.com/tt-a1i/archify)**<br>★ 111.3k |
+| **[superpowers](https://github.com/obra/superpowers)**<br>★ 339k | **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>★ 164.4k | **[archify](https://github.com/tt-a1i/archify)**<br>★ 111.3k |
 | <a href="https://github.com/coreyhaines31/marketingskills"><img src="https://opengraph.githubassets.com/1/coreyhaines31/marketingskills" width="260"></a> | <a href="https://github.com/K-Dense-AI/scientific-agent-skills"><img src="https://opengraph.githubassets.com/1/K-Dense-AI/claude-scientific-skills" width="260"></a> | <a href="https://github.com/op7418/guizang-ppt-skill"><img src="https://github.com/user-attachments/assets/5dc316a2-401c-4e37-9123-ea081b6ae470" width="260"></a> |
-| **[marketingskills](https://github.com/coreyhaines31/marketingskills)**<br>★ 66.6k | **[scientific-skills](https://github.com/K-Dense-AI/scientific-agent-skills)**<br>★ 60.7k | **[guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)**<br>★ 31.4k |
+| **[marketingskills](https://github.com/coreyhaines31/marketingskills)**<br>★ 66.7k | **[scientific-skills](https://github.com/K-Dense-AI/scientific-agent-skills)**<br>★ 60.7k | **[guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)**<br>★ 31.4k |
 
 ## Contents
 
@@ -29,10 +29,10 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
 ## Programming &amp; Development
 
 - **[superpowers](https://github.com/obra/superpowers)** — Complete programming project workflow
-  <sub>★ 338.9k · Shell · MIT · clone · pushed 2026-12-15</sub>
+  <sub>★ 339k · Shell · MIT · clone · pushed 2026-12-15</sub>
   <sub>`git clone https://github.com/obra/superpowers.git`</sub>
 - **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — More refined and personalized UI/UX design
-  <sub>★ 164.3k · Python · MIT · clone · pushed 2026-12-16 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 164.4k · Python · MIT · clone · pushed 2026-12-16 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git`</sub>
 - **[archify](https://github.com/tt-a1i/archify)** — Verifiable, exportable architecture and workflow diagrams
   <sub>★ 111.3k · JavaScript · Apache-2.0 · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -50,7 +50,7 @@ Curated by **[libukai/awesome-agent-skills](https://github.com/libukai/awesome-a
 ## Other Types
 
 - **[marketingskills](https://github.com/coreyhaines31/marketingskills)** — Enhance marketing capabilities
-  <sub>★ 66.6k · JavaScript · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 66.7k · JavaScript · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add coreyhaines31/marketingskills --all`</sub>
 - **[scientific-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — Improve skills for researchers
   <sub>★ 60.7k · Python · MIT · npx · pushed 2026-12-14 · Win? · WSL2 · macOS? · Linux?</sub>

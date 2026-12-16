@@ -77,10 +77,10 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 19.9k · Python · MIT · pip · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`pip install rocketride`</sub>
 - **[Pipecat](https://github.com/pipecat-ai/pipecat)** — Open Source framework for voice and multimodal conversational AI
-  <sub>★ 17.8k · Python · BSD-2-Clause · uv · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 17.8k · Python · BSD-2-Clause · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install "pipecat-ai[cli]"`</sub>
 - **[e2b](https://github.com/e2b-dev/E2B)** — Open-source platform for building &amp; deploying virtual developers’ agents
-  <sub>★ 15.3k · Python · Apache-2.0 · pip · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 15.3k · Python · Apache-2.0 · pip · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install e2b`</sub>
 - **[Botpress](https://github.com/botpress/botpress)** — The building blocks for building chatbots
   <sub>★ 15k · TypeScript · MIT · npm · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -197,7 +197,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 490 · Python · Apache-2.0 · source · pushed 2026-04-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/baidu-baige/LoongFlow.git`</sub>
 - **[OpenProgram](https://github.com/Fzkuji/OpenProgram)** — Self-programming AI agent framework where agents create and refine their own workflows, with multi-agent orchestration, persistent sessions, sandboxed execution, and desktop and web interfaces
-  <sub>★ 475 · Python · AGPL-3.0 · psh · pushed 2026-12-16 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 476 · Python · AGPL-3.0 · psh · pushed 2026-12-16 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://openprogram.io/install.ps1 | iex`</sub>
 - **[Ailoy](https://github.com/brekkylab/ailoy)** — Open-source agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM sandbox to install software, run code and keep files
   <sub>★ 325 · Rust · Apache-2.0 · pip · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -386,7 +386,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 630 · TypeScript · MIT · npm · pushed 2026-12-14 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm i -g mu-agent # Node.js 22.19 or newer`</sub>
 - **[amux](https://github.com/mixpeek/amux)** — Agent multiplexer for running dozens of parallel Claude Code sessions with a web dashboard, self-healing watchdog, kanban board, agent-to-agent REST API, and mobile PWA. Python 3 + tmux
-  <sub>★ 592 · Rust · script · pushed 2026-12-16 · WSL2 · macOS · Linux</sub>
+  <sub>★ 593 · Rust · script · pushed 2026-12-16 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://amux.io/install.sh | bash`</sub>
 - **[Nightshift](https://github.com/orwa-mahmoud/nightshift)** — MIT plugin for Claude Code, Codex and Cursor that runs long coding work as a shift: a persistent punch list, a Stop-hook gate that rejects premature clock-out, parked decisions in place of blocking questions, recovery of failed sessions, and a receipt per item
   <sub>★ 548 · Shell · MIT · clone · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
@@ -527,7 +527,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 748 · TypeScript · source · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/SourceWeft/SourceWeft.git`</sub>
 - **[kwant](https://github.com/alexsergivan/kwant)** — Open-source self-hosted team of AI bots in one Rust binary — spaces, @mention handoffs, routines, approvals, any model including local. Alternative to Grok Bot, Claude Duet and OpenAI dots
-  <sub>★ 717 · Rust · AGPL-3.0 · script · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 719 · Rust · AGPL-3.0 · script · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://kwant.si/install.sh | sh`</sub>
 - **[LLama Cpp Agent](https://github.com/Maximilian-Winter/llama-cpp-agent)** — The llama-cpp-agent framework is a tool designed for easy interaction with Large Language Models
   <sub>★ 676 · Python · pip · pushed 2026-03-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -653,7 +653,7 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 563 · TypeScript · Apache-2.0 · clone · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/giselles-ai/giselle.git`</sub>
 - **[Buddy](https://github.com/ghorbelhamdi/buddy-android)** — Android AI assistant in a floating bubble that lets Claude Code, Codex, OpenCode, Antigravity or Grok read the screen, tap and type on the phone, with approval cards for risky actions. No root, adb or PC
-  <sub>★ 531 · Java · Apache-2.0 · source · pushed 2026-12-15 · WSL2? · Linux?</sub>
+  <sub>★ 532 · Java · Apache-2.0 · source · pushed 2026-12-15 · WSL2? · Linux?</sub>
   <sub>`git clone https://github.com/ghorbelhamdi/buddy-android.git`</sub>
 - **[llama-agents](https://github.com/run-llama/llama-agents)** — llama-agents is an async-first framework for building, iterating, and productionizing multi-agent systems, including multi-agent communication, distributed tool execution, human-in-the-loop, and more
   <sub>★ 474 · Python · MIT · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -707,13 +707,13 @@ Curated by **[kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agent
   <sub>★ 499 · Go · MIT · scoop · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`scoop bucket add angelnicolasc https://github.com/angelnicolasc/scoop-bucket scoop install graymatter`</sub>
 - **[MemoSync](https://github.com/SLEEPYBQ/MemoSync)** — Local workbench for Claude Code, Codex, Pi and OpenCode that puts agent memory under user review: memory changes wait for approval, you pick what each turn uses, replies cite the memories they use, and a check afterwards reports which were followed
-  <sub>★ 488 · TypeScript · MIT · clone · pushed 2026-12-14 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 491 · TypeScript · MIT · clone · pushed 2026-12-14 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/SLEEPYBQ/MemoSync.git`</sub>
 - **[CROW: LLM Wiki](https://github.com/crow-hq/llm-wiki-v2)** — Long-term memory for AI agents as a Markdown wiki you can read. A small typed classifier, not the LLM, decides which folder and note each fact or document merges into, so filing takes about a third of the LLM tokens of LLM routing; recall answers with cited notes. MCP server for Claude Code, Codex and any MCP client, and a Python library; runs fully local with Ollama
   <sub>★ 357 · Python · AGPL-3.0 · clone · pushed 2026-12-13 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/crow-hq/llm-wiki-v2`</sub>
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)** — Self-hosted shared memory, document search and a code index for agents, with namespaces and roles for sharing one server
-  <sub>★ 333 · Python · Apache-2.0 · source · pushed 2026-12-16 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 334 · Python · Apache-2.0 · source · pushed 2026-12-16 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/ClickHouse/loom.git`</sub>
 - **[Second Brain AI Agent](https://github.com/flepied/second-brain-agent)** — A streamlit app to dialog with your second brain notes using OpenAI and ChromaDB locally
   <sub>★ 314 · Python · GPL-3.0 · source · pushed 2026-04-05 · WSL2 · Linux · Docker</sub>

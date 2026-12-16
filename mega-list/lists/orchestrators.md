@@ -71,7 +71,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 600 · TypeScript · MIT · clone · pushed 2026-12-16 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/madarco/agentbox`</sub>
 - **[amux (mixpeek)](https://github.com/mixpeek/amux)** — Web dashboard plus iPhone, iPad, and Mac apps for running many agents in parallel in tmux, with a shared task board, agent-to-agent messages, and schedules. Claude Code, Codex, Gemini CLI.
-  <sub>★ 592 · Rust · script · pushed 2026-12-16 · WSL2 · macOS · Linux</sub>
+  <sub>★ 593 · Rust · script · pushed 2026-12-16 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://amux.io/install.sh | bash`</sub>
 - **[tmux-ide](https://github.com/wavyrai/tmux-ide)** — Turns any project into a tmux IDE from a checked-in `ide.yml`, including preset agent-team layouts.
   <sub>★ 587 · TypeScript · MIT · npm · pushed 2026-12-16 · WSL2 · macOS · Linux</sub>
@@ -143,7 +143,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
 ## Parallel Coding Agents — Desktop &amp; Web
 
 - **[Orca](https://github.com/stablyai/orca)** — Agentic development environment for running a fleet on your own subscription, available on desktop and mobile.
-  <sub>★ 187.7k · TypeScript · MIT · brew · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 187.9k · TypeScript · MIT · brew · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`brew install --cask stablyai/orca/orca`</sub>
 - **[OpenDesign](https://github.com/nexu-io/open-design)** — Collaborative AI design agent workspace: start from a brief, have your coding agent or OpenDesign Cloud build a prototype that follows your design system, share it for team feedback, and let the agent refine it in the same project. Local-first.
   <sub>★ 112.4k · TypeScript · Apache-2.0 · script · pushed 2026-12-16 · Win · WSL2 · macOS · Linux · Docker</sub>
@@ -178,12 +178,12 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
 - **[OpenChamber](https://github.com/openchamber/openchamber)** — Open-source workspace for running, supervising, and reviewing AI coding work across desktop, browser, editor, and mobile, with parallel model runs and per-run worktrees.
   <sub>★ 13.8k · TypeScript · MIT · winget · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`winget install OpenChamber.OpenChamber # Windows`</sub>
+- **[Freefall](https://github.com/walidboulanouar/freefall)** — Voice + screen agent for macOS that works with any model: talk, it clicks — it sees your screen and drives real apps for you.
+  <sub>★ 13.6k · Python · MIT · script · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh`</sub>
 - **[humanlayer](https://github.com/humanlayer/humanlayer)** — Human-in-the-loop control for coding agents on hard problems; the repo notes its code is now largely deprecated in favor of a rebuild.
   <sub>★ 13k · TypeScript · Apache-2.0 · source · pushed 2026-12-06 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`git clone https://github.com/humanlayer/humanlayer.git`</sub>
-- **[Freefall](https://github.com/walidboulanouar/freefall)** — Voice + screen agent for macOS that works with any model: talk, it clicks — it sees your screen and drives real apps for you.
-  <sub>★ 12.8k · Python · MIT · script · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh`</sub>
 - **[bb](https://github.com/get-bb/bb)** — Self-controlling agentic IDE that orchestrates multiple coding agents in live threads you can follow, steer, or hand off, driven from a desktop app, web app, CLI, or HTTP API.
   <sub>★ 6.8k · TypeScript · MIT · npx · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux?</sub>
   <sub>`npx bb-app@latest`</sub>
@@ -221,7 +221,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 2.6k · TypeScript · Apache-2.0 · source · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux</sub>
   <sub>`git clone https://github.com/davidondrej/cloudroom.git`</sub>
 - **[synara](https://github.com/Emanuele-web04/synara)** — GUI desktop workspace for running and managing agents across local projects.
-  <sub>★ 2.5k · TypeScript · MIT · clone · pushed 2026-12-15 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 2.5k · TypeScript · MIT · clone · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Emanuele-web04/synara.git`</sub>
 - **[Sheprd](https://github.com/sheprd-labs/sheprd)** — Native Rust/GPUI desktop client for Herdr on macOS, Linux, and Windows: organize repositories, worktrees, tabs and splits, chat with agents, review their changes, and track pull requests and usage.
   <sub>★ 2.4k · Rust · Apache-2.0 · brew · pushed 2026-12-16 · WSL2 · macOS · Linux</sub>
@@ -250,15 +250,15 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
 - **[PandaCode](https://github.com/aicodeking/pandacode)** — Calm desktop workspace for coding agents, built with Tauri 2 on your OS webview; free, no account, no telemetry. MIT-based license requiring public forks to link back.
   <sub>★ 1.7k · Rust · npx · pushed 2026-12-14 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx pandacode`</sub>
+- **[Opensky](https://github.com/saadkamal/opensky)** — Free AI desktop agent for macOS, Windows, and Linux: control your desktop by voice or text — open apps, click, scroll, and type across windows — with Codex, Gemini Live, or fully offline via Ollama and Whisper.
+  <sub>★ 1.7k · JavaScript · MIT · clone · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`git clone https://github.com/saadkamal/opensky.git`</sub>
 - **[Waku](https://github.com/egoist/waku)** — Native macOS desktop app for working with local coding agents, keeping projects, sessions, and transcripts on your machine. Supports Amp, Claude Code, Codex CLI, Cursor CLI, Grok Build, OpenCode, and Pi.
   <sub>★ 1.6k · Rust · GPL-3.0 · script · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://waku.sh/install.sh | sh`</sub>
 - **[Harness by Autonomous](https://github.com/autonomous-ai/openharness)** — Open-source desktop and mobile command center for supervising Claude Code, Codex, OpenCode, and other coding agents across machines.
   <sub>★ 1.6k · TypeScript · MIT · script · pushed 2026-12-16 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://harness.autonomous.ai/cli/install.sh | bash`</sub>
-- **[Opensky](https://github.com/saadkamal/opensky)** — Free AI desktop agent for macOS, Windows, and Linux: control your desktop by voice or text — open apps, click, scroll, and type across windows — with Codex, Gemini Live, or fully offline via Ollama and Whisper.
-  <sub>★ 1.6k · JavaScript · MIT · clone · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`git clone https://github.com/saadkamal/opensky.git`</sub>
 - **[jean](https://github.com/coollabsio/jean)** — Desktop and web app for orchestrating agents across multiple projects and their git worktrees. Claude, Codex, OpenCode.
   <sub>★ 1.5k · TypeScript · Apache-2.0 · brew · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`brew tap coollabsio/jean`</sub>
@@ -302,13 +302,13 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 625 · Rust · MIT · source · pushed 2026-12-16 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`git clone https://github.com/yicheng47/runner.git`</sub>
 - **[Vicoa](https://github.com/vicoa-ai/vicoa)** — Agentic IDE and AI orchestrator for running a team of coding agents from desktop, web, or mobile, with real-time sync, parallel git worktrees, and push notifications. Claude Code, Codex, OpenCode, Gemini, Cursor, GitHub Copilot, Kimi, Hermes.
-  <sub>★ 564 · Python · AGPL-3.0 · npm · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 565 · Python · AGPL-3.0 · npm · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npm i -g @vicoa/cli # Node.js 18+`</sub>
 - **[omg.dev](https://github.com/BennyKok/omg.dev)** — Open-source parallel-agent harness: run coding agents on your own computer or a hosted one, controlled from a single web UI with a mobile client. Claude Code, Codex, Grok, Cursor, OpenCode, Copilot, Pi.
   <sub>★ 562 · TypeScript · MIT · bun · pushed 2026-12-15 · WSL2 · macOS? · Linux</sub>
   <sub>`bun install --global @omg-dev/cli`</sub>
 - **[diri](https://github.com/cristicretu/diri)** — Native macOS app running Claude Code, Codex, Cursor, Gemini, and shells in parallel across git worktrees or remote hosts, with live status, session persistence across restarts, a menu-bar rollup, and an MCP server for agents to spawn others.
-  <sub>★ 539 · Odin · AGPL-3.0 · brew · pushed 2026-12-16 · macOS</sub>
+  <sub>★ 540 · Odin · AGPL-3.0 · brew · pushed 2026-12-16 · macOS</sub>
   <sub>`brew install --cask diri`</sub>
 - **[Trina AX](https://github.com/trina-app/trina-ax)** — Self-hosted team web workspace that runs Claude Code and Codex for everyone on a company server, with shared files and skills and every file the AI opens checked against the folder permissions of the person asking. Claude Code, Codex.
   <sub>★ 526 · TypeScript · AGPL-3.0 · clone · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -350,7 +350,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 330 · Rust · MIT · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://github.com/powerfooI/roamgate/releases/latest/download/install-roamgate.ps1 | iex`</sub>
 - **[aizen](https://github.com/vivy-company/aizen)** — macOS workspace that organizes worktrees, environments, and agent sessions per project.
-  <sub>★ 312 · Swift · GPL-3.0 · clone · pushed 2026-08-01 · macOS</sub>
+  <sub>★ 313 · Swift · GPL-3.0 · clone · pushed 2026-08-01 · macOS</sub>
   <sub>`git clone https://github.com/vivy-company/aizen.git`</sub>
 - **[MulmoTerminal](https://github.com/receptron/mulmoterminal)** — Browser grid of live Claude Code / Codex sessions started with one `npx` command. Each cell is a real PTY with a colour-coded status, tmux-backed persistence, and a git worktree per cell. For Claude Code, needs-you is shown separately from done, read from the CLI's own hooks.
   <sub>★ 295 · TypeScript · MIT · npm · pushed 2026-12-16 · WSL2 · macOS? · Linux</sub>
@@ -527,7 +527,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 46 · TypeScript · MIT · npx · pushed 2026-12-16 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`bunx delegatus-cli`</sub>
 - **[Orchbee](https://github.com/i-need-token/orchbee)** — Open-source app that runs coding agents side by side, each in its own terminal, in Sessions that keep running after the window closes and that its desktop app, terminal UI, and CLI share; agents can start and direct other agents through the `orchbee` CLI. Windows, macOS, Linux. Claude Code, Codex, Antigravity CLI, and 30 more. MIT.
-  <sub>★ 44 · Rust · MIT · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 45 · Rust · MIT · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://orchbee.com/install.ps1 | iex`</sub>
 - **[Volt](https://github.com/LeulAria/volt)** — Open-source agentic workspace on the VS Code core that runs agent chats side by side, each optionally in its own Git worktree, with subagents, hunk-level keep or undo of agent edits, and a Git checkpoint per turn. Claude Code, Codex, OpenCode, Cursor, Grok, Antigravity, Kimi, and any ACP agent, plus local models through Ollama.
   <sub>★ 42 · TypeScript · MIT · script · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
@@ -620,7 +620,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 16 · Go · MIT · npx · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx --yes @manishiitg/agentworks`</sub>
 - **[Yardsort](https://github.com/joaoh82/yardsort)** — Cross-platform Tauri desktop app giving each task its own git worktree and real terminal, with live per-file diffs, agent hand-offs, YAML workflows, and terminals that keep running after the window closes.
-  <sub>★ 15 · Rust · GPL-3.0 · winget · pushed 2026-12-14 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 15 · Rust · GPL-3.0 · winget · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`winget install joaoh82.Yardsort`</sub>
 - **[TaskHandoff](https://github.com/edgestorage/task-handoff)** — Self-hosted web control plane that runs Codex sessions in isolated Docker workspaces on local and remote machines, with per-task checkouts, a diff review gate, and planner/executor/human handoff.
   <sub>★ 13 · TypeScript · Apache-2.0 · script · pushed 2026-12-16 · Win · WSL2 · macOS · Linux · Docker</sub>
@@ -653,7 +653,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 122.3k · TypeScript · MIT · npx · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx paperclipai@latest onboard --yes`</sub>
 - **[ruflo](https://github.com/ruvnet/ruflo)** — Meta-harness for deploying coordinated swarms and conversational multi-agent workflows. Formerly claude-flow.
-  <sub>★ 84.4k · TypeScript · MIT · npm · pushed 2026-12-16 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 84.5k · TypeScript · MIT · npm · pushed 2026-12-16 · Win · WSL2 · macOS · Linux</sub>
   <sub>`npm install -g ruflo@latest`</sub>
 - **[crewAI](https://github.com/crewAIInc/crewAI)** — Framework for orchestrating role-playing, autonomous AI agents that collaborate through defined roles, tools, and task delegation.
   <sub>★ 61.9k · Python · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -865,7 +865,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 95.7k · TypeScript · MIT · npm · pushed 2026-12-16 · Win? · WSL2 · macOS? · Linux? · Docker</sub>
   <sub>`npm install -g @openhands/agent-canvas`</sub>
 - **[multica](https://github.com/multica-ai/multica)** — Managed agents platform where you assign tasks, track progress, and let agents compound skills between runs.
-  <sub>★ 60.6k · Go · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 60.7k · Go · psh · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/multica-ai/multica/main/scripts/install.ps1 | iex`</sub>
 - **[symphony](https://github.com/openai/symphony)** — Turns project work into isolated autonomous runs, so teams manage the work rather than supervise the agent.
   <sub>★ 28.5k · Elixir · Apache-2.0 · source · pushed 2026-09-15 · WSL2? · macOS · Linux</sub>
@@ -904,10 +904,10 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 807 · JavaScript · MIT · clone · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/aeonfun/diel-cloud`</sub>
 - **[Machinist](https://github.com/owainlewis/machinist)** — Keeps coding agents working on a repository without making a human orchestrate every step from a terminal, pulling tasks from trusted ticket queues into isolated Codex workspaces.
-  <sub>★ 647 · Go · MIT · script · pushed 2026-12-16 · WSL2 · macOS · Linux</sub>
+  <sub>★ 648 · Go · MIT · script · pushed 2026-12-16 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://machinist.sh/install.sh | sh`</sub>
 - **[no_human](https://github.com/no-human-ai/no_human)** — Takes a ticket (Jira, Linear, monday.com, GitHub/GitLab issues) to a reviewed pull request on your own machine: a second model in a fresh session reviews each diff and is told to refute "done", a tamper guard blocks net test reductions before that review, and merging stays human. Claude Code as the coder; Codex and local backends optional. MIT.
-  <sub>★ 320 · Python · MIT · uv · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 321 · Python · MIT · uv · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
   <sub>`uv tool install no-human # or: pipx install no-human — the wheel ships the board`</sub>
 - **[Orbi](https://github.com/orbi-build/orbi)** — Picks up GitHub Issues labeled `ai-ready`, implements each in an isolated worktree, has a separate session review the PR against the Issue's acceptance criteria, then merges only the reviewed head and cuts a tagged release. Runs on Pi with any OpenAI-compatible API or a Codex subscription.
   <sub>★ 270 · Python · AGPL-3.0 · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -934,7 +934,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 74 · TypeScript · MIT · gh-action · pushed 2026-10-31</sub>
   <sub>`uses: lixiaoyiao/dsh-action@main # in .github/workflows/*.yml`</sub>
 - **[Frink](https://github.com/benord-labs/frink)** — Desktop app that starts a Flow from a ticket (Linear, Jira, Shortcut, ClickUp), an alert or event (Sentry, PostHog, Vercel, Cloudflare, Supabase, and more), any webhook, or a schedule, then runs it as a graph of agent, shell, condition, and approval steps in its own worktree and parks blocked agents in a Work Queue. Claude Code, Codex.
-  <sub>★ 61 · TypeScript · MIT · source · pushed 2026-12-04 · WSL2? · macOS · Linux</sub>
+  <sub>★ 61 · TypeScript · MIT · source · pushed 2026-12-16 · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/benord-labs/frink.git`</sub>
 - **[ProPR](https://github.com/integry/propr)** — Runs Claude Code, Codex, OpenCode, and Mistral Vibe in parallel, with a Docker container and Git worktree per task, and turns labeled GitHub issues into reviewable pull requests.
   <sub>★ 58 · TypeScript · Apache-2.0 · npm · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1048,7 +1048,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 395 · TypeScript · Apache-2.0 · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add openma-ai/open-managed-agents --skill deploy-openma`</sub>
 - **[Loom](https://github.com/ClickHouse/loom)** — Self-hosted MCP backend for shared memory, document search, and code indexing on ClickHouse. Claude Code, Codex, and Cursor.
-  <sub>★ 333 · Python · Apache-2.0 · source · pushed 2026-12-16 · Win? · WSL2 · Linux · Docker</sub>
+  <sub>★ 334 · Python · Apache-2.0 · source · pushed 2026-12-16 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/ClickHouse/loom.git`</sub>
 - **[guild](https://github.com/mathomhaus/guild)** — Shared context, memory, and task coordination as a single Go binary over local SQLite with hybrid keyword and semantic search.
   <sub>★ 300 · Go · Apache-2.0 · psh · pushed 2026-12-14 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -1060,7 +1060,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 237 · TypeScript · MIT · npm · pushed 2026-12-15 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm i -g aiwg`</sub>
 - **[agent-plane](https://github.com/speedshop/agent-plane)** — Secure, scalable backend for AI agents: every agent gets its own sandbox on any compute provider, secrets stay unreadable behind a proxy, and short-lived tokens govern what each agent can reach.
-  <sub>★ 159 · Ruby · MIT · source · pushed 2026-12-16 · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 161 · Ruby · MIT · source · pushed 2026-12-16 · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/speedshop/agent-plane.git`</sub>
 - **[Agent Barn](https://github.com/aai-labs/agent-barn)** — Open-source (Apache-2.0) control plane for AI agents: teams talk to agents in Slack, Teams, Telegram, Discord or email, agents work across Jira, GitHub, Confluence and more, and every conversation, tool call, log and cost is recorded. Runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm.
   <sub>★ 120 · Python · Apache-2.0 · clone · pushed 2026-12-16 · Win? · WSL2 · Linux · Docker</sub>
@@ -1138,7 +1138,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 11 · TypeScript · MIT · script · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://imaister.dev/quickstart.sh | bash`</sub>
 - **[Unified AI System](https://github.com/happy520ai/unified-ai-system)** — Self-hosted gateway and agent control plane that puts prompt enhancement, virtual-key budgets, response caching and a hash-chained audit trail in front of OpenAI-compatible, Anthropic and Gemini traffic, and re-exposes governed tools over MCP to Codex, Cursor and Cline.
-  <sub>★ 11 · JavaScript · Apache-2.0 · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 11 · JavaScript · Apache-2.0 · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add happy520ai/unified-ai-system --skill unified-ai-gateway --agent codex --copy --yes`</sub>
 - **[House Party Protocol](https://github.com/rusharlabs/house-party-protocol)** — Coordinates Claude Code and Codex CLI teams through spec-driven waves, parallel lanes, independent-family review, and artifact-bound human approvals.
   <sub>★ 10 · Python · MIT · pip · pushed 2026-12-15 · WSL2 · macOS? · Linux</sub>
@@ -1177,7 +1177,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 32.5k · TypeScript · Apache-2.0 · npm · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g openmausbot`</sub>
 - **[nanoclaw](https://github.com/nanocoai/nanoclaw)** — Lightweight OpenClaw alternative running in containers, connecting to WhatsApp, Telegram, Slack, Discord, and Gmail.
-  <sub>★ 31.3k · TypeScript · MIT · clone · pushed 2026-12-15 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 31.3k · TypeScript · MIT · clone · pushed 2026-12-16 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/nanocoai/nanoclaw.git`</sub>
 - **[picoclaw](https://github.com/sipeed/picoclaw)** — Tiny and fast assistant deployable anywhere.
   <sub>★ 30.2k · Go · MIT · clone · pushed 2026-11-26 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -1234,7 +1234,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 842 · Elixir · AGPL-3.0 · source · pushed 2026-12-15 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/AFK-surf/Comma.git`</sub>
 - **[kwant](https://github.com/alexsergivan/kwant)** — Self-hosted team of AI bots in one binary, with separate spaces for work and home, @mention handoffs between bots, approvals, and scheduled routines. Runs on a laptop, a VPS, or as a Mac app, with cloud or local models.
-  <sub>★ 717 · Rust · AGPL-3.0 · script · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 719 · Rust · AGPL-3.0 · script · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://kwant.si/install.sh | sh`</sub>
 - **[yoji](https://github.com/firecrawl/yoji)** — Minimal agentic workspace that keeps tasks, calendar, inbox, and your AI agents in one place: keyboard-driven task list, planned work sessions, and agent chats beside your messages, on a Convex deployment you own.
   <sub>★ 692 · TypeScript · Apache-2.0 · source · pushed 2026-12-14 · Win · WSL2? · macOS · Linux</sub>
@@ -1306,7 +1306,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 58 · TypeScript · Apache-2.0 · script · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`wget -qO- https://raw.githubusercontent.com/teydra/OpenAutark/main/scripts/install-linux.sh | bash`</sub>
 - **[Grux](https://github.com/dotcomjack/grux)** — Native macOS agent that runs agent swarms in parallel, opens terminal sessions it can undo, and reaches your mail, calendar and meetings; runs on a local Ollama model or your own Anthropic key, and any coding agent can drive it over MCP or its CLI.
-  <sub>★ 34 · Swift · MIT · npx · pushed 2026-12-06 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>★ 34 · Swift · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`npx @dotcomjack/grux`</sub>
 - **[Hotline](https://github.com/1broseidon/hotline)** — Self-hosted chat room for a team of agents you reach from desktop or phone, each with its own Linux computer in a container, plus scheduled jobs, voice calls, and teammates that hand work to each other. Any model; Claude Code and Codex over ACP.
   <sub>★ 33 · Rust · Apache-2.0 · script · pushed 2026-12-15 · Win · WSL2? · macOS · Linux</sub>
@@ -1324,7 +1324,7 @@ Curated by **[andyrewlee/awesome-agent-orchestrators](https://github.com/andyrew
   <sub>★ 11 · Rust · MIT · script · pushed 2026-12-14 · Win · WSL2? · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/adelphidata/borg/main/scripts/install.sh | bash`</sub>
 - **[OpenAmer](https://github.com/openamer/openamer)** — Windows-native personal agent runtime that drives the real desktop in the background (filesystem, terminal, GUI, browser via CDP), keeps persistent memory, runs scheduled jobs, and coordinates peer instances over a local A2A mesh.
-  <sub>★ 11 · Python · Apache-2.0 · script · pushed 2026-12-15 · Win? · WSL2 · macOS · Linux</sub>
+  <sub>★ 11 · Python · Apache-2.0 · script · pushed 2026-12-16 · Win? · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/openamer/openamer/main/scripts/install.sh | bash`</sub>
 
 ## Resting
