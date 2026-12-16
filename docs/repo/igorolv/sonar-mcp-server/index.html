@@ -65,7 +65,7 @@ try {
 <main><div class="wrap">
 <section>
   <h2>Install</h2>
-  <div class="cmdrow"><code class="cmd" id="cmd">docker run -i --rm -e SONAR_URL=https://sonar.example.com -e SONAR_TOKEN=your_token ghcr.io/igorolv/sonar-mcp-server:latest</code><button class="copy" hidden data-for="cmd" aria-label="Copy install command for igorolv/sonar-mcp-server">Copy</button></div>
+  <div class="cmdrow"><code class="cmd" id="cmd">docker run -i --rm -v &quot;${HOME}/.sonar-mcp-server:/data&quot; \</code><button class="copy" hidden data-for="cmd" aria-label="Copy install command for igorolv/sonar-mcp-server">Copy</button></div>
 </section>
 
 <section class="source-preview" id="source-preview" aria-labelledby="source-preview-title">

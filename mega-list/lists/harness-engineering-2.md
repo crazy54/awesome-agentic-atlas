@@ -4,7 +4,7 @@ How agent harnesses are built — primitives, papers and reference implementatio
 
 Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-578 entries · 324 distinct repos · 21 sections
+582 entries · 327 distinct repos · 21 sections
 
 [← back to the mega list](../README.md)
 
@@ -12,21 +12,40 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ## Contents
 
+- [Related Awesome Lists](#related-awesome-lists) (8)
 - [Production Infrastructure &amp; Operations](#production-infrastructure--operations) (25)
 - [Adjacent Collections](#adjacent-collections) (7)
 
+## Related Awesome Lists
+
+<sub>Entries 5–8 of 8. The rest are on this page's other parts, linked above and below.</sub>
+
+- **[Awesome Context Engineering](https://github.com/Meirtz/Awesome-Context-Engineering)** — Comprehensive survey on context engineering: prompt engineering, RAG, context window management, production AI systems
+  <sub>★ 3.3k · MIT · source · pushed 2026-05-28 · Win?</sub>
+  <sub>`git clone https://github.com/Meirtz/Awesome-Context-Engineering.git`</sub>
+- **[Awesome Code as Agent Harness Papers](https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers)** — Curated companion list to the *Code as Agent Harness* survey, organizing research on code-centric agentic systems across interface, mechanisms, and scaling layers. A focused research map for anyone building harnesses where code is the executable scaffold rather than just the output
+  <sub>★ 788 · MIT · source · pushed 2026-05-20 · Win?</sub>
+  <sub>`git clone https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers.git`</sub>
+- **[DEEP-JLU/Awesome-Graph-Engineering](https://github.com/DEEP-JLU/Awesome-Graph-Engineering)** — August 2026 survey companion on graph engineering in the era of LLM agents, organizing research from model intelligence through individual intelligence (loop architecture, runtime orchestration, memory, environment feedback) to system intelligence (task graphs, agent coordination, state management). Its loop-architecture and state-management sections are a research-grade complement to this list, a
+  <sub>★ 441 · MIT · source · pushed 2026-12-10</sub>
+  <sub>`git clone https://github.com/DEEP-JLU/Awesome-Graph-Engineering.git`</sub>
+- **[ICLR 2026 MemAgents Workshop](https://sites.google.com/view/memagent-iclr26/)** — Interdisciplinary workshop (April 27, Rio de Janeiro) covering episodic/semantic memory, knowledge graphs, vector databases, retrieval pipelines, temporal credit assignment, and context management for agentic systems. The canonical venue for memory architecture research and standards; accepts full papers (9pg), short papers (4pg), tiny papers (2pg)
+  <sub>website</sub>
+  <sub>`https://sites.google.com/view/memagent-iclr26/`</sub>
+
 ## Production Infrastructure &amp; Operations
 
-<sub>Entries 2–25 of 25. The rest are on this page's other parts, linked above and below.</sub>
-
+- **[getagentseal/codeburn](https://github.com/getagentseal/codeburn)** — Free, local tool that tracks AI coding token usage and cost across 31 tools and agents by model, project, and task. Worth including because cross-tool cost visibility is the missing prerequisite for agent FinOps in multi-tool teams — most observability tools either require cloud upload or only cover a single provider
+  <sub>★ 12.1k · TypeScript · MIT · npx · pushed 2026-12-16 · macOS</sub>
+  <sub>`npx codeburn`</sub>
 - **[truefoundry/trueforge](https://github.com/truefoundry/trueforge)** — TrueFoundry's open-source agent harness runtime: runs the execution loop, MCP tools, skills, sandboxing, approvals, context management, and session state, exposing it through a chat UI, HTTP API, and embeddable UI SDK. A concrete reference for turning a model-plus-tools stack into a production-grade agent without building the loop from scratch
-  <sub>★ 6.9k · TypeScript · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 7k · TypeScript · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @truefoundry/trueforge@latest`</sub>
 - **[builderz-labs/mission-control](https://github.com/builderz-labs/mission-control)** — Self-hosted orchestration dashboard for agent task dispatch, multi-agent workflow coordination, and spend monitoring across gateways. The zero-external-dependency design (SQLite, single pnpm start) makes it the most practical open-source control plane for teams that need governance and cost visibility without building infrastructure from scratch
   <sub>★ 6.6k · TypeScript · MIT · docker · pushed 2026-12-14 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`docker run --rm -p 127.0.0.1:3000:3000 ghcr.io/builderz-labs/mission-control:latest`</sub>
 - **[kvcache-ai/AgentENV](https://github.com/kvcache-ai/AgentENV)** — Distributed platform for running agent environments at scale, powering Kimi K3's agentic RL training. Sub-50ms snapshot boot/resume, native fork support for parallel workflows, and overlaybd-based image loading make it the right infrastructure layer when your harness needs thousands of ephemeral sandboxes rather than a handful
-  <sub>★ 3.8k · Rust · MIT · script · pushed 2026-12-15 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 3.8k · Rust · MIT · script · pushed 2026-12-16 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/kvcache-ai/AgentENV/main/scripts/install.sh | sudo bash`</sub>
 - **[Claude Managed Agents: Self-Hosted Sandboxes and MCP Tunnels](https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes)** — Anthropic's May 2026 enterprise deployment pattern keeps the agent orchestration loop on Anthropic's infrastructure while moving tool execution into customer-controlled sandboxes; combined with MCP tunnels for private-network tool access, it's the reference architecture for data-residency-conscious production harnesses
   <sub>website</sub>
@@ -101,13 +120,13 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 1.9k · MIT · source · pushed 2026-12-13 · Win?</sub>
   <sub>`git clone https://github.com/VoltAgent/awesome-ai-agent-papers.git`</sub>
 - **[RyanAlberts/best-of-Agent-Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses)** — A curated, ranked list of 124 agent harnesses, rescored weekly and published as machine-readable data with an MCP server. The most practical complement for discovering and comparing harnesses, and a rare example of a list built to be consumed by agents themselves
-  <sub>★ 1.7k · Python · CC-BY-SA-4.0 · npx · pushed 2026-12-14 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 1.8k · Python · CC-BY-SA-4.0 · npx · pushed 2026-12-14 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx skills add https://github.com/RyanAlberts/best-of-Agent-Harnesses/tree/main/skills/<name>`</sub>
 - **[bradAGI/awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents)** — Catalog of 80+ terminal-native AI coding agents (open-source and proprietary) plus the harnesses that orchestrate, sandbox, and extend them: session managers, parallel runners, autonomous loop infrastructure, and credential vaults. The most comprehensive reference for the CLI agent layer that most harness infrastructure is designed to host
   <sub>★ 1.5k · Python · source · pushed 2026-12-15 · macOS</sub>
   <sub>`git clone https://github.com/bradAGI/awesome-cli-coding-agents.git`</sub>
 - **[EvoMap/awesome-agent-evolution](https://github.com/EvoMap/awesome-agent-evolution)** — April 2026 curated list covering agent evolution, memory systems, multi-agent architectures, and self-improvement. Complements this list with a forward-looking lens on the next generation of agent capabilities — where harnesses must adapt to agents that modify their own scaffolding over time
-  <sub>★ 253 · JavaScript · source · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 253 · JavaScript · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/EvoMap/awesome-agent-evolution.git`</sub>
 - **[jiji262/awesome-harness-engineering](https://github.com/jiji262/awesome-harness-engineering)** — Focuses on platform delivery governance, IDP, GitOps, and AI-native engineering. Overlaps with this list on the platform engineering side; more Harness-the-company oriented
   <sub>★ 52 · source · pushed 2026-11-23 · Win? · WSL2? · Linux?</sub>
@@ -120,6 +139,6 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-15. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-16. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

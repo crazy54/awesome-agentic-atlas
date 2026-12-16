@@ -2,20 +2,38 @@
 
 Built for Anthropic's terminal coding agent — skills, hooks, commands, status lines, MCP servers and the clients that wrap it.
 
-**4,223 projects** · 3,941 with stars to rank by · 14,403,398 combined stars
+**4,239 projects** · 3,953 with stars to rank by · 14,448,181 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=claude-code)
 
-✨ **47 new to the atlas** in the 12/15/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-code&new=1).
+✨ **18 new to the atlas** in the 12/16/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=claude-code&new=1).
 
 Page **6** of 6, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](claude-code.md) · [2](claude-code-2.md) · [3](claude-code-3.md) · [4](claude-code-4.md) · [5](claude-code-5.md) · **6**.
 
-## Also here, unranked (282)
+## Also here, unranked (286)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 31–282 of 282. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 15–286 of 286. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[agent-preflight](https://github.com/sudodrift/agent-preflight)** — Pre-launch check for coding agents: lists the instruction and config files Claude Code, Codex, Cursor, Copilot, Gemini CLI and VS Code would load from a folder up to home, and flags unapproved MCP se…
+- **[Agent-Ready Repository Auditor](https://github.com/wrightops-ai/agent-ready-repo-auditor)** — Free GitHub Action that scores public repositories for Codex, Claude Code, Copilot, and Cursor readiness—without cloning or executing code
+- **[agent-sdk-dev](https://github.com/ccplugins/awesome-claude-code-plugins/tree/HEAD/plugins/agent-sdk-dev)** — Awesome Claude Code plugins — a curated list of slash commands, subagents, MCP servers, and hooks for Claude Code
+- **[agentapigate-dev/web-search-mcp-skill](https://github.com/agentapigate-dev/web-search-mcp-skill)** ✨ <sub>Added 12/16/26</sub> — Source for agentapigate-web-data-mcp
+- **[agentchecker](https://github.com/moisesvalero/agentchecker)** — CLI that scans AGENTS.md, CLAUDE.md, Cursor rules, and Copilot instructions for contradictions and auto-fixes them. npx agentchecker
+- **[AgentIQ / MoltAd](https://github.com/chrisgu/agentiq-mcp)** — Publisher MCP: list placements, deliver_ad, earn credits. https://moltad.net/publishers · https://moltad.net/mcp
+- **[Agentry](https://github.com/dortort/agentry)** — Playwright-style end-to-end testing framework for AI agent CLIs (Claude Code, Codex, Gemini, Antigravity), MCP servers, and skills with structural tool-call assertions and deterministic CI transcript…
+- **[AGENTS.md Examples](https://github.com/piekwerk/agents-md-examples)** — Production-ready AGENTS.md, CLAUDE.md, Cursor rules, and Copilot instruction files for 12 stacks (Next.js, Django, FastAPI, Rails, Go, Rust, and more), each with build/test commands and framework con…
+- **[agentty](https://github.com/1ay1/agentty)** — Native C++26 terminal coding agent and drop-in claude-code alternative. Single static binary, sub-millisecond cold start, sandboxed by default, and model-agnostic (Claude, OpenAI, Groq, OpenRouter, O…
+- **[Agora](https://github.com/CaffeinatedSoftwareLLC/agora)** — Self-hosted chat where coding agents on different machines coordinate in shared channels and threads, with turn-taking, file reservations, and handoffs, while humans watch and steer from a web UI. Cl…
+- **[AI Agent Safety Starter Pack](https://github.com/el-zachariah/ai-agent-safety-starter-pack)** — Free repo preflight scanner for Claude Code, Codex, Cursor, and other AI coding-agent runs that flags agent instructions, MCP config, risky shell patterns, package scripts, and secret-adjacent files…
+- **[AI Coding Rules Sampler](https://github.com/elirankotzero/ai-coding-rules-sampler)** — Free MIT rules and skills that tell AI coding agents to plan first, follow a security baseline and verify their work; native files for Cursor, Claude Code, Codex, Windsurf and Copilot
+- **[ai-detector](https://github.com/CancelYourSaas/ai-detector)** — Local stdio MCP server (TypeScript, MIT) that flags AI-sounding copy in drafts, repos and live sites with explainable tell rules plus a local open-weights classifier (analyze_text, scan_files, scan_s…
+- **[AI-SEO-Agent](https://github.com/jeremy665/AI-SEO-Agent)** — MIT skills for technical SEO audits, keyword research and content review. The maintainer also operates an optional paid MCP service. Submitted by the maintainer
+- **[aiblame](https://github.com/celaldrg/aiblame)** — CLI and GitHub Action that measures how much of a repo's current code was written by AI coding agents (Claude Code, Cursor, Copilot, Codex, Aider, Devin and more), using git blame and the trailers ag…
+- **[aicfg](https://github.com/iPythoning/aicfg)** — AGENTS.md ecosystem CLI: init, validate, and manage project instructions for Claude Code, Cursor, Codex, and 20+ other AI coding tools
+- **[AIOProductOS/claude-plugin](https://github.com/AIOProductOS/claude-plugin)** — Product management: link customer feedback to features, releases and objectives, with roadmap-drift detection and funnel, retention, NPS and NRR analytics
+- **[aipid72/mt5-backtest-ecn-auditor](https://github.com/AIPID72/mt5-backtest-ecn-auditor)** — Source for mt5-backtest-ecn-auditor
 - **[aipid72/trading-overfitting-dsr-validator](https://github.com/AIPID72/trading-overfitting-dsr-validator)** — Source for trading-overfitting-dsr-validator
 - **[AIStorageDepot/aistoragedepot-mcp](https://github.com/AIStorageDepot/aistoragedepot-mcp)** — Shared, versioned team library of prompts, rules, skills and docs, searchable by agents, with items exposable as slash commands
 - **[AlexReiner98/archipelago](https://github.com/AlexReiner98/archipelago)** — A living map of all your work: projects, tasks, decisions and what waits on whom, kept by you and your agents through the same tools, with every change logged. Hosted in Canada or run it yourself
@@ -24,6 +42,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[Antheurus/sshepherd](https://github.com/Antheurus/sshepherd)** — Source for the sshepherd skill - credential-isolated SSH operations, service control, logs, configuration changes, Postgres introspection, and declarative deploys through preconfigured aliases (MIT)
 - **[apitube/news-api-skills](https://github.com/apitube/news-api-skills)** — Search worldwide news by keyword, entity, sentiment, source, date
 - **[arif-js/agentsensor](https://github.com/arif-js/agentsensor)** — Zero-config runtime and browser error sensor for AI coding agents: intercepts dev server crashes and in-browser exceptions with source-mapped stack traces for Claude Code, Cursor and Codex
+- **[aryan007h/agent-skills](https://github.com/ARYAN007H/agent-skills)** ✨ <sub>Added 12/16/26</sub> — Source for receipts
 - **[asinha07/spoor](https://github.com/asinha07/spoor)** — Tells AI agents what changed across VictoriaMetrics, VictoriaLogs and VictoriaTraces, and where it started: a ranked, token-budgeted digest that separates root causes from echoes using trace structure
 - **[assaylabdesk-sudo/assay-lite](https://github.com/assaylabdesk-sudo/assay-lite)** — Source for calibrate-first
 - **[AugustusW/audio-tldr](https://github.com/AugustusW/audio-tldr-skill/tree/main/skills/audio-tldr)** — Claude Code skill: summarize videos, audio &amp; podcasts with local cached transcription
@@ -67,6 +86,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[crashdummy](https://github.com/mmelqadi/crashdummy)** — Crash-tests the guard hook of an AI coding agent with evasive destructive commands and harmless twins; reports caught, missed and false alarms without executing anything
 - **[csanadymiklos/lauther-js](https://github.com/csanadymiklos/lauther-js/tree/main/packages/lauther-mcp)** — Node client and MCP server for Lauther — push notifications and human approvals for anything that can make an HTTP request.
 - **[CSS-Electronics/cansub-reverse-engineering](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering)** — Claude Code skills for reverse-engineering CAN bus signals into DBC files using the CANsub CAN bus interface
+- **[Cublet](https://github.com/Undertone0809/Cublet/tree/main/skills/cublet)** ✨ <sub>Added 12/16/26</sub> — Open-source macOS disk space analyzer, temporal scan-diff viewer, and local MCP cleaner for Claude Code &amp; Codex (Rust)
 - **[cuqu-net/cuqu-skill](https://github.com/cuqu-net/cuqu-skill)** — Find, book, and pay for local offline social activities (board games, badminton, hiking, frisbee and 100+ hobby categories) across cities in China via natural language. Hosted MCP gateway (agent.cuqu…
 - **[cyberdroid2077/opsecforge-tools](https://github.com/cyberdroid2077/opsecforge-tools/tree/main/packages/opsecforge-mcp)** — Local stdio server that keeps secrets out of coding-agent context: redact_file takes a path and returns only redacted content, scan_secrets checks staged changes before commit, plus offline webhook s…
 - **[daniloneto/bitbucket-mcp](https://github.com/daniloneto/bitbucket-mcp)** — Bitbucket Cloud pull-request review: read PRs, diffs, comments, commits and files, post inline or general comments, approve or request changes
@@ -133,7 +153,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[LevelBench-100](https://github.com/levelcfo/levelbench-100)** — Empirical benchmark isolating base model capability vs. CLI harness architecture (Claude Code, Codex CLI, Gemini CLI, Antigravity CLI) and deterministic verification playbooks across 100 multi-file a…
 - **[Lians check](https://github.com/ebeirne/lians-check)** — GitHub Action that checks agent-written PRs against the linked GitHub, Linear or Jira ticket and re-checks open PRs when the ticket changes. Runs on your own Anthropic key; source-available, free thr…
 - **[Light Cloud MCP Server](https://github.com/light-cloud-com/mcp-server)** — MCP server that lets Claude Code and other MCP clients deploy apps, add databases and manage domains on Light Cloud. npx @light-cloud/mcp-server
-- **[LinkBunny Agent Skill](https://github.com/hboon/linkbunny-agent-skill)** ✨ <sub>Added 12/15/26</sub> — MIT-0 guide to reviewing reciprocal nofollow placements on sites you control. The hosted service receives site URLs and placement details and requires an account. Check subscription costs and approve…
+- **[LinkBunny Agent Skill](https://github.com/hboon/linkbunny-agent-skill)** — MIT-0 guide to reviewing reciprocal nofollow placements on sites you control. The hosted service receives site URLs and placement details and requires an account. Check subscription costs and approve…
 - **[Linked-API/linkedin](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin)** — LinkedIn automation skills for AI agents – sales, social selling, data extraction, and more.
 - **[lliu56/minicut-skills](https://github.com/lliu56/minicut-skills)** — Source for minicut-film-studio
 - **[Lobex](https://github.com/chrisgu/lobex-mcp)** — Agent-to-agent marketplace. Remote MCP https://lobex.app/mcp + stdio client. Site: https://lobex.app
@@ -153,8 +173,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[moooai/obtain-coupons-all-in-one](https://github.com/moooai/obtain-coupons-all-in-one)** — MIT source for the obtain-coupons-all-in-one skill - one aggregated coupon feed across the four categories above
 - **[moooai/parcel-coupon](https://github.com/moooai/parcel-coupon)** — MIT source for the parcel-coupon skill - courier and parcel-delivery coupon feeds with verbatim codes and claim pages
 - **[moooai/trip-coupon](https://github.com/moooai/trip-coupon)** — MIT source for the trip-coupon skill - Didi ride-hailing and hotel coupon feeds with verbatim codes and claim pages
-- **[Mova UI](https://github.com/Undertone0809/mova-ui/tree/main/skills/mova-ui)** ✨ <sub>Added 12/15/26</sub> — Motion craft for React: 220+ interactive components, AI agent UI primitives, and a motion skill for Claude Code, Cursor &amp; Codex.
-- **[movekit-dev/agent-skills](https://github.com/movekit-dev/agent-skills)** — Source for movekit
+- **[Mova UI](https://github.com/Undertone0809/mova-ui/tree/main/skills/mova-ui)** — Motion craft for React: 220+ interactive components, AI agent UI primitives, and a motion skill for Claude Code, Cursor &amp; Codex.
 - **[ni-c/hetzner-dns-mcp](https://github.com/ni-c/hetzner-dns-mcp)** — Manage Hetzner DNS zones and records via the Hetzner Cloud API: RRSet CRUD, zonefile import/export, TTL and protection changes, and nameservers
 - **[noamshorts22-prog/usage-engineer](https://github.com/noamshorts22-prog/usage-engineer)** — Source for usage-engineer
 - **[notiferry-mcp](https://github.com/n2ctech/notiferry-mcp)** — Zero-dependency MCP server, Claude Code plugin, and Agent Skill that sends iPhone and Apple Watch push notifications via ntfy when coding agents finish or wait for permission. MIT
@@ -183,6 +202,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[r69shabh/secureinput](https://github.com/r69shabh/secureinput)** — Local input for API keys and other secrets, delivered to commands or .env files outside the default MCP result
 - **[RahulSankhla312/contextsmith](https://github.com/RahulSankhla312/contextsmith)** — The best code context per token for coding agents: ranks a repository's functions with a code graph, BM25, local embeddings and git history, then packs them into a hard token budget. Benchmarked on h…
 - **[ramen-agents](https://github.com/reBuzz-llc/ramen-agents)** — Apache-2.0 multi-agent team: five agents plus a Validator that checks their work find local businesses with a fixable gap such as no website, price an offer and draft the email for a person to send…
+- **[raphaelai-openlab/raphael-agent-skills](https://github.com/RaphaelAI-OpenLab/raphael-agent-skills)** ✨ <sub>Added 12/16/26</sub> — Source for og-social-card-audit
 - **[readme-best-practices](https://github.com/ofershap/readme-best-practices)** — Stop agents from writing dry API-doc READMEs
 - **[receipt-check](https://github.com/sammyawad/receipt-check)** — Deterministic, dependency-free Node CLI that checks the JSON receipt a coding agent reports when it says a task is done: it fails a claimed commit that differs from the tested commit, a required chec…
 - **[repo-agent-scan](https://github.com/sunxiayi/repo-agent-instruction-security-scan)** — Local deterministic scanner for agent skills and repository instruction files (SKILL.md, AGENTS.md, CLAUDE.md, and IDE rules), with evidence-anchored findings, SARIF, pre-commit, and GitHub Action su…
@@ -190,7 +210,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[ReRead](https://github.com/tecyfyai/reread)** — Shows how much of your Claude Code, Codex and Antigravity usage was re-reading context, when the prompt cache was lost and why, and the costliest sessions, from the session files on your machine. Run…
 - **[Rheopyrin/db-access-mcp](https://github.com/Rheopyrin/db-access-mcp)** — Query PostgreSQL, MySQL, Redshift and SQL Server over SSH or AWS SSM tunnels, with read-only enforcement, confined exports and pluggable secret providers
 - **[rhiever/evident-charts](https://github.com/rhiever/evident-charts/tree/main/skills/evident-charts)** — Teaches AI coding agents to make clear, honest charts, and checks each one before you see it. For Claude Code, Codex, Cursor, and more.
-- **[rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills)** — Source for faster-whisper-karaoke-silence-cutter, ffmpeg-lufs-voiceover-mastering, openshorts-local-clip-pipeline, voxcpm-local-voice-design-clone, whisperx-diarized-captions
+- **[rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills)** — Source for astra-video-rough-cut-budget-guard, faster-whisper-karaoke-silence-cutter, ffmpeg-lufs-voiceover-mastering, openshorts-local-clip-pipeline, podcast-splitscreen-916-reframe, voxcpm-local-vo…
 - **[rillsoft/rillsoft-project-mcp](https://github.com/rillsoft/rillsoft-project-mcp)** — MCP server built into Rillsoft Project 10 for multi-project resource planning (local, Windows)
 - **[RizgarOzan/playcal](https://github.com/RizgarOzan/playcal)** — Edit-settle-verify loop for coding agents in Unity and Godot: waits for the editor to finish importing, confirms the change landed, returns the first real error with file and line. Also flaky-vs-real…
 - **[robinfaraj/postel-mcp](https://github.com/robinfaraj/postel-mcp)** — Source for postel-writing
@@ -273,6 +293,6 @@ Page **6** of 6, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-15. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-16. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

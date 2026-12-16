@@ -2,20 +2,28 @@
 
 Targets the Cursor editor — rules, agents and composer workflows.
 
-**1,805 projects** · 1,564 with stars to rank by · 5,573,215 combined stars
+**1,813 projects** · 1,569 with stars to rank by · 5,594,107 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=cursor)
 
-✨ **14 new to the atlas** in the 12/15/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=cursor&new=1).
+✨ **9 new to the atlas** in the 12/16/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=cursor&new=1).
 
 Page **3** of 3, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](cursor.md) · [2](cursor-2.md) · **3**.
 
-## Also here, unranked (241)
+## Also here, unranked (244)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 53–241 of 241. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 48–244 of 244. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[best-directories/directory-submission-skill](https://github.com/best-directories/directory-submission-skill)** — Source for saascity-launch-audit
+- **[BlitzHash Architecture Review](https://github.com/blitzhash360-web/blitzhash-architecture-review)** — Agent skill (Claude Code, Cursor, AGENTS.md) plus CLI that maps a codebase's stack and data flow and writes a plain-English report: scorecard for security, scaling, cost, backups and tests, risky spo…
+- **[bluetieroperations-create/blackwall-mcp](https://github.com/bluetieroperations-create/blackwall-mcp)** — Risk gate that agents call before irreversible actions, returning a risk score, reversibility class, red flags and a proceed/confirm/human-required decision
+- **[bosmdavid-gif/dropthehassle-skill](https://github.com/bosmdavid-gif/dropthehassle-skill)** — Official DropTheHassle source for the dropthehassle-publish skill - check that a folder is a finished static build, publish it to a free HTTPS link, hand the human the claim link and verify it is liv…
+- **[brazaoo4/helios](https://github.com/brazaoo4/helios)** — Token-budgeted, drift-aware MCP memory engine for AI coding agents: strict 25-word facts, SQLite WAL with BM25 search, Git push webhook drift detection, and multi-client synchronization
+- **[Burapa-J/apexsignal-b2b-mcp-suite](https://github.com/Burapa-J/apexsignal-b2b-mcp-suite)** — B2B domain contact enrichment, bulk email DNS MX verification, ATS job listings (Greenhouse, Lever, Ashby), and executive lead finding via Apify
+- **[calm-console-design](https://github.com/tunglambk/calm-console-design)** — Apache-2.0 design guide for admin panels and internal tools. Maps API responses to loading, empty, error and success states and checks layouts on desktop and mobile. Submitted by the author
+- **[canopy-labs/featureflip-mcp](https://github.com/canopy-labs/featureflip-mcp)** — Manage Featureflip feature flags: create and toggle flags, edit targeting rules and find stale flags
 - **[Caravaca-Labs/pagetranslate-mcp](https://github.com/Caravaca-Labs/pagetranslate-mcp)** — Translate local PDF, scanned PDF, DOCX and EPUB files into 70+ languages with PageTranslate and get the same kind of file back with its layout kept; uploading returns the exact price before anything…
 - **[ces107/agent-forge](https://github.com/Ces107/agent-forge)** — Source for launch-check
 - **[Chat2Local](https://github.com/umbrellayusan/Chat2Local)** — Open-source Chrome and Firefox extension + zero-dependency Python 3.10+ local sandbox (127.0.0.1:18923) with Reverse MCP File-Sink, letting Antigravity (agy), Gemini CLI, Claude Code, and Cursor offl…
@@ -64,6 +72,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[haison8x/geogebra-mcp](https://github.com/haison8x/geogebra-mcp)** — Draw and edit plane-geometry figures live in GeoGebra Calculator: run constructions, inspect objects, verify properties (angles, collinearity, midpoints) and take screenshots so the AI can fix its ow…
 - **[HaryAI](https://github.com/haryai-com/plugins)** — Gemini CLI extension with two Agent Skills: haryai-media makes images, videos and audio, and haryai-models runs chat-model work, through the HaryAI API at below official prices. It picks the model th…
 - **[hernaninverso/eleata-einvoice-mcp](https://github.com/eleata/eleata-einvoice-mcp)** — Validate EU electronic invoices (Peppol BIS, XRechnung, Factur-X/ZUGFeRD, UBL, CII) and explain rejection codes
+- **[Holosol Frontier Harnesses](https://github.com/staccDOTsol/holosol-frontier-harnesses)** ✨ <sub>Added 12/16/26</sub> — Gemini CLI extension (gemini-extension.json, GEMINI.md, 10 custom TOML commands) wiring 16 live remote Streamable HTTP MCP servers (150 tools) for 14-chain Solana and EVM SuperRPC, AIChat.fyi AI infe…
 - **[honest-dataviz](https://github.com/dylnbaker15/Claude-Skills-For-Business-Intelligence/tree/main/honest-dataviz)** — Free Claude Code skill + the certified-BI doctrine from kymira.ai: business intelligence where every number reconciles to the file's own totals.
 - **[hostsmith/mcp-server](https://github.com/hostsmith/mcp-server)** — Agentic hosting service for static sites and files. Publish sites, PDFs, images, video, or ZIP archives to a public URL directly from Cursor, Claude, or any MCP client. Custom domains, password prote…
 - **[HowlinMan24/redproof-mcp](https://github.com/HowlinMan24/redproof-mcp)** — Security checks for apps built with AI coding tools (Lovable, Bolt, Cursor, Claude Code): scan a public GitHub repo for open Supabase tables, exposed keys, unprotected server functions and unverified…
@@ -90,7 +99,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[layergen/eodly-mcp](https://github.com/layergen/eodly-mcp)** — Read your team's end-of-day reports in Eodly: who shipped with GitHub and Linear proof, who is silent, who is slipping, plus the team roster
 - **[LazyInvestor/fauxgen-mcp](https://github.com/LazyInvestor/fauxgen-mcp)** — Generate fictional test identities, addresses, phones, Luhn cards and IBANs for QA fixtures (66 countries). Companion web tools at https://fauxgen.com
 - **[lazymac/k-mcp](https://github.com/lazymac2x/lazymac-k-mcp)** — Korea-focused MCP utilities for privacy compliance, KRW/BOK rates, business registration lookup, geocoding, and NLP
-- **[LinkBunny Agent Skill](https://github.com/hboon/linkbunny-agent-skill)** ✨ <sub>Added 12/15/26</sub> — MIT-0 guide to reviewing reciprocal nofollow placements on sites you control. The hosted service receives site URLs and placement details and requires an account. Check subscription costs and approve…
+- **[LinkBunny Agent Skill](https://github.com/hboon/linkbunny-agent-skill)** — MIT-0 guide to reviewing reciprocal nofollow placements on sites you control. The hosted service receives site URLs and placement details and requires an account. Check subscription costs and approve…
 - **[Linked-API/linkedin](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin)** — LinkedIn automation skills for AI agents – sales, social selling, data extraction, and more.
 - **[Luckycat133/traecnclaw-mcp-skill](https://github.com/Luckycat133/traecn-mcp)** — Local server and Agent Skill for TraeCN desktop automation on macOS
 - **[ludditenoti-maker/nameio-plugin](https://github.com/ludditenoti-maker/nameio-plugin)** — Source for nameio-ai-visibility
@@ -112,8 +121,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[MohGanji/mindmapio-mcp](https://github.com/MohGanji/mindmapio-mcp)** — Create mindmaps of any topic in mindmap.io from Claude, Cursor or any AI agent. Every node can be an AI chat. Also hosted at https://mindmap.io/mcp with OAuth
 - **[Mopra/exit1.dev.mcp](https://github.com/Mopra/exit1.dev.mcp)** — Official MCP server for exit1.dev uptime monitoring: create, update, pause and delete website, API, redirect, ping, TCP, DNS, domain expiry and heartbeat monitors, read uptime stats and check history…
 - **[MortalPastry/wyrd-mcp](https://github.com/MortalPastry/wyrd-mcp)** — Read and search one granted notes folder, read-only, behind a tested path fence that refuses everything outside it and documents its known limits
-- **[Mova UI](https://github.com/Undertone0809/mova-ui/tree/main/skills/mova-ui)** ✨ <sub>Added 12/15/26</sub> — Motion craft for React: 220+ interactive components, AI agent UI primitives, and a motion skill for Claude Code, Cursor &amp; Codex.
-- **[movekit-dev/agent-skills](https://github.com/movekit-dev/agent-skills)** — Source for movekit
+- **[Mova UI](https://github.com/Undertone0809/mova-ui/tree/main/skills/mova-ui)** — Motion craft for React: 220+ interactive components, AI agent UI primitives, and a motion skill for Claude Code, Cursor &amp; Codex.
 - **[Murmure — AI DevTools Community Sentiment Tracker](https://github.com/murmurecc/ai-devtools-sentiment)** — Weekly sentiment analysis of AI developer tools (Cursor, Windsurf, Linear, Devin, etc.) based on Reddit, HN, GitHub Issues, and Discord
 - **[notiferry-mcp](https://github.com/n2ctech/notiferry-mcp)** — Zero-dependency MCP server, Claude Code plugin, and Agent Skill that sends iPhone and Apple Watch push notifications via ntfy when coding agents finish or wait for permission. MIT
 - **[oddsrelay/oddsrelay-mcp](https://github.com/oddsrelay/oddsrelay-mcp)** — Official OddsRelay server: UK and Irish bookmaker and exchange odds, matched boards, one event's prices, and the sport, bookmaker and coverage lists. Read-only; every call that spends tokens is price…
@@ -139,7 +147,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[RedHold/diagrams-mcp-app-core](https://github.com/RedHold/diagrams-mcp-app-core)** — Generate and edit draw.io cloud architecture diagrams from prompts, Terraform or Kubernetes manifests, fix Well-Architected warnings and export to SVG
 - **[repo-agent-scan](https://github.com/sunxiayi/repo-agent-instruction-security-scan)** — Local deterministic scanner for agent skills and repository instruction files (SKILL.md, AGENTS.md, CLAUDE.md, and IDE rules), with evidence-anchored findings, SARIF, pre-commit, and GitHub Action su…
 - **[rhiever/evident-charts](https://github.com/rhiever/evident-charts/tree/main/skills/evident-charts)** — Teaches AI coding agents to make clear, honest charts, and checks each one before you see it. For Claude Code, Codex, Cursor, and more.
-- **[rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills)** — Source for faster-whisper-karaoke-silence-cutter, ffmpeg-lufs-voiceover-mastering, openshorts-local-clip-pipeline, voxcpm-local-voice-design-clone, whisperx-diarized-captions
+- **[rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills)** — Source for astra-video-rough-cut-budget-guard, faster-whisper-karaoke-silence-cutter, ffmpeg-lufs-voiceover-mastering, openshorts-local-clip-pipeline, podcast-splitscreen-916-reframe, voxcpm-local-vo…
 - **[rmb/omniforce-mcp](https://github.com/rmb/omniforce-mcp)** — Audit any site's GEO/AI-search readiness and query OmniForce's tracked prompts, competitors and AI citation runs. (npm: @omniforce/mcp)
 - **[robinfaraj/postel-mcp](https://github.com/robinfaraj/postel-mcp)** — Source for postel-writing
 - **[rozetyp/grounder-mcp](https://github.com/rozetyp/grounder-mcp)** — Live web grounding for local and cloud LLMs: web search, page fetch, token-capped cited evidence packs and an agentic search-and-read research loop
@@ -184,7 +192,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[tarek369/asomaster-mcp](https://github.com/tarek369/asomaster-mcp)** — App Store and Google Play ASO from the ASOMaster desktop app: keyword ranks in 107 markets, real Apple Ads and Google Ads popularity, rival tracking, AI listing drafts and localization, and publishin…
 - **[tattlr](https://github.com/kaygaaf/tattlr)** — Local CLI that reads session logs from Gemini CLI and other coding agents, and can hook those agents to block risky tool calls before they run
 - **[testslim](https://github.com/yuga-hashimoto/testslim)** — Single-binary Go CLI that compresses verbose Go, Jest, Pytest, Playwright, and Gradle test output by 80-95% so Gemini CLI loops avoid burning context tokens on passing test logs. MIT
-- **[The SEO Agent](https://github.com/jeremy665/theseoagent-mcp)** ✨ <sub>Added 12/15/26</sub> — Gemini CLI extension for site audits, keyword research and article drafts through MCP. Requires a paid account and an API key
+- **[The SEO Agent](https://github.com/jeremy665/theseoagent-mcp)** — Gemini CLI extension for site audits, keyword research and article drafts through MCP. Requires a paid account and an API key
 - **[think-first](https://github.com/ofershap/think-first)** — Plan-before-code behavior modifier for agents
 - **[Tivrin MCP](https://github.com/Tivrin/tivrin-mcp-server)** — Zero-auth remote Streamable HTTP MCP server (https://tivrin.com/mcp/public, Official MCP Registry io.github.Tivrin/tivrin-mcp-server) exposing 600,000+ direct-employer open roles across 33,000+ compa…
 - **[tivrin/tivrin-claude-cursor-skills](https://github.com/Tivrin/tivrin-claude-cursor-skills)** — Source for tivrin-job-search
@@ -210,6 +218,6 @@ Page **3** of 3, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-15. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-16. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

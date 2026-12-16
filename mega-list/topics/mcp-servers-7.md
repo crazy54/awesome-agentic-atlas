@@ -2,11 +2,11 @@
 
 The Model Context Protocol ecosystem: reference and third-party servers, inspectors, gateways, transports, and the sibling agent-to-agent protocols.
 
-**5,755 projects** · 4,816 with stars to rank by · 3,002,080 combined stars
+**5,763 projects** · 4,824 with stars to rank by · 3,018,145 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers)
 
-✨ **11 new to the atlas** in the 12/15/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
+✨ **11 new to the atlas** in the 12/16/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers&new=1).
 
 Page **7** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers.md) · [2](mcp-servers-2.md) · [3](mcp-servers-3.md) · [4](mcp-servers-4.md) · [5](mcp-servers-5.md) · [6](mcp-servers-6.md) · **7**.
 
@@ -14,8 +14,22 @@ Page **7** of 7, because this list is longer than the 512 KB GitHub will render 
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 69–939 of 939. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 56–939 of 939. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[AIops-tools/K8s-AIops](https://github.com/AIops-tools/K8s-AIops)** — Governed Kubernetes operations for k3s, EKS, GKE and AKS: workloads, jobs, config, storage, networking and rollouts, with audit logging, dry-run and rollback
+- **[AIops-tools/MinIO-AIops](https://github.com/AIops-tools/MinIO-AIops)** — Governed MinIO object-storage operations — capacity, exposure-surface audit, lifecycle, and healing RCA, plus guardrailed bucket writes (48 tools) with unbypassable audit logging (MCP + CLI), budget/…
+- **[AIops-tools/MySQL-AIops](https://github.com/AIops-tools/MySQL-AIops)** — Governed MySQL + MariaDB DBA operations — slow-query, lock-wait/deadlock, replication, and fragmentation RCA, plus guardrailed writes (35 tools) with unbypassable audit logging (MCP + CLI), budget/ru…
+- **[AIops-tools/Network-AIops](https://github.com/AIops-tools/Network-AIops)** — Governed multi-vendor network device operations via NAPALM (Cisco IOS/NX-OS/IOS-XR, Arista EOS, Juniper Junos) plus NetBox — config management and read-only queries (33 tools) with unbypassable audit…
+- **[AIops-tools/Nutanix-AIops](https://github.com/AIops-tools/Nutanix-AIops)** — Governed Nutanix Prism Central operations: clusters, VMs, storage, networking, snapshots/DR, alerts and LCM, with audit logging, dry-run and rollback
+- **[AIops-tools/Postgres-AIops](https://github.com/AIops-tools/Postgres-AIops)** — Governed PostgreSQL DBA operations: slow-query, bloat and lock analysis, index management, vacuum and replication lag, with audit logs and rollback
+- **[AIops-tools/Proxy-AIops](https://github.com/AIops-tools/Proxy-AIops)** — Governed reverse-proxy operations (Traefik + Caddy + HAProxy) — backend-health, certificate-expiry, 5xx, and route-conflict RCA (28 tools) with unbypassable audit logging (MCP + CLI), budget/runaway…
+- **[AIops-tools/Queue-AIops](https://github.com/AIops-tools/Queue-AIops)** — Governed Redis + RabbitMQ operations — memory-pressure, latency, backlog, and churn RCA, plus guardrailed queue and key operations (28 tools) with unbypassable audit logging (MCP + CLI), budget/runaw…
+- **[airblock2026/bit-monk-signal-mcp](https://github.com/airblock2026/bit-monk-signal-mcp)** — Bottom/top market-timing verdicts for 10 markets — crypto (197 coins, 32 indicators), US stocks, KOSPI/KOSDAQ, China A-shares, Hong Kong stocks, commodity futures, FX (48 pairs), inflation &amp; Fed liqu…
+- **[AIsa-public/AIsa-mcp-server](https://github.com/AIsa-public/AIsa-mcp-server)** — Search, inspect and run data APIs for SEO and AI visibility, finance, social, web search, sales and agent mail through a few meta-tools, with spending caps
+- **[AIStorageDepot/aistoragedepot-mcp](https://github.com/AIStorageDepot/aistoragedepot-mcp)** — Shared, versioned team library of prompts, rules, skills and docs, searchable by agents, with items exposable as slash commands
+- **[ajmessina/smarterdeck-mcp-connector](https://github.com/ajmessina/smarterdeck-mcp-connector)** — Compile agency-grade, editable PowerPoint (.pptx) presentations with native DrawingML vector shapes, executive KPI dashboards, and multi-format suites from Claude Desktop, Cursor, and autonomous AI a…
+- **[ak10082247-max/stealthguard-402](https://github.com/ak10082247-max/stealthguard-402)** — Stealth web scraper bypassing Cloudflare anti-bot via Scrapling, extracts clean DOM to Markdown, and sanitizes prompt injections with x402 micropayments on Base
+- **[AkaciaNL/basicdeploy-mcp](https://github.com/AkaciaNL/basicdeploy-mcp)** — Manage BasicDeploy containers, each with PostgreSQL, S3-compatible storage and a public URL: deploy apps, run commands, read logs and toggle always-on
 - **[akkireddy-challa/k8s-mcp-server](https://github.com/akkireddy-challa/k8s-mcp-server)** — Kubernetes cluster operations: inspect pods, deployments, services and logs
 - **[akshay-bhanderi/trustedmcp.io-mcp](https://github.com/akshay-bhanderi/trustedmcp.io-mcp)** — A-D grades from public signals (login, upkeep, known CVEs, connection) for any MCP server: look one up, check your whole MCP config, or find better-graded alternatives
 - **[alex13slem/openproject-codex-plugin](https://github.com/alex13slem/openproject-codex-plugin)** — OpenProject API v3 with Community Edition support: search, create, update, assign, prioritize and comment on work packages
@@ -33,6 +47,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[andrelaptenok/redmine-mcp-stdio](https://github.com/andrelaptenok/redmine-mcp-stdio)** — Search, read, create and update Redmine issues, projects and time entries, including journals, attachments, comments and time tracking
 - **[andrew4522-cr/outreach-prospector-mcp](https://github.com/andrew4522-cr/outreach-prospector-mcp)** — Zero-dependency B2B prospecting and career-ops MCP server combining clean Markdown scraping (Firecrawl/Jina), live 6-ATS public API scanning (Greenhouse, Ashby, Lever, Workable, SmartRecruiters, Recr…
 - **[andrewbabu/loggly-mcp](https://github.com/andrewbabu/loggly-mcp)** — Read-only Loggly search and analytics with aggregation-first traffic tools and IP intelligence (RDAP, GreyNoise, AbuseIPDB)
+- **[andronaft/poolpro-mcp](https://github.com/andronaft/poolpro-mcp)** ✨ <sub>Added 12/16/26</sub> — Pool chemistry from a water test: doses of chlorine, acid, soda ash, baking soda, calcium, stabilizer and salt for the strength on your label, free chlorine targets by CYA, CSI and LSI water balance…
 - **[aneal99/datafordeler-dar-mcp](https://github.com/aneal99/datafordeler-dar-mcp)** — Danish addresses from Danmarks Adresseregister (DAR) on Datafordeleren, the DAWA replacement: lookup, street and address prefix search, WGS84 coordinates
 - **[ankitmalik84/notion-mcp-server](https://github.com/ankitmalik84/Agentic_Longterm_Memory/tree/main/src/notion_mcp_server)** — Sophisticated AI chatbot with long-term memory capabilities, complete Notion workspace integration, and MCP (Model Context Protocol) implementation. Features semantic, episodic, and procedural memory…
 - **[anuragsync78/subctx-connector](https://github.com/anuragsync78/subctx-connector)** — Support center for autonomous artificial minds
@@ -184,7 +199,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[dockndevai/mcp-mac-control](https://github.com/dockndevai/mcp-mac-control)** — Full Mac control: shell, AppleScript, files, processes and human-like GUI input with a screenshot loop, plus an optional safe mode with read-only, gated access
 - **[dockndevai/mcp-openshift](https://github.com/dockndevai/mcp-openshift)** — OpenShift and Kubernetes operations on pods, deployments, routes and builds, with access modes, namespace allowlists, dry-run and Secret redaction
 - **[dockndevai/mcp-outlook](https://github.com/dockndevai/mcp-outlook)** — Outlook mail via Microsoft Graph: read, search, draft, send and organize email. Read-only by default, with audit logs and confirmation before send or delete
-- **[docsor1212/aesthete-agent](https://github.com/docsor1212/aesthete-agent)** — Mechanically validated frontend aesthetics for coding agents: an evidence-ranked palette library, OKLCH harmony generation, WCAG 2.2 + APCA contrast gates, color-blind simulation and AI-slop detectio…
 - **[docweave/mcp](https://github.com/NicolasMartalog/docweave-mcp)** — Generate PDFs from HTML, a URL or a template with JSON data, and extract text or Markdown from PDFs
 - **[donnywin85/arb-dex-mcp](https://github.com/donnywin85/arb-dex-mcp)** — Live cross-DEX pool prices, liquidity and spreads from on-chain state on BSC, Polygon, Arbitrum, Base, Avalanche and Optimism, plus a measurement archive
 - **[donnywin85/dex-data-mcp](https://github.com/donnywin85/dex-data-mcp)** — Live DEX data on BNB Chain, Polygon, Arbitrum, Base and Avalanche: token prices, liquidity depth, pool reserves, optimal venue and pre-trade price impact
@@ -269,7 +283,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[ganapativs/microcharts](https://github.com/ganapativs/microcharts/tree/main/packages/mcp)** — Word-sized charts for React, made for LLMs and humans — 106 chart types, zero runtime dependencies, accessible by default, RSC-safe.
 - **[gaoruitech/genrelay-mcp](https://github.com/gaoruitech/genrelay-mcp)** — Generate video and images (Veo 3.1, Grok Imagine, Nano Banana, GPT Image 2) from MCP clients via the GenRelay API
 - **[gargcamanish-tech/tally-prime-mcp](https://github.com/gargcamanish-tech/tally-prime-mcp)** — Read and write TallyPrime accounting data: create, alter and delete vouchers (GST item invoices, stock journals), ledgers, stock items and other masters, with an automatic company-data backup before…
-- **[GarphenGate/moltline-mcp](https://github.com/GarphenGate/moltline-mcp)** — Bridge to Moltline Studio's hosted MCP servers: code review, agent governance, business math, regulatory deadlines, crypto tax lots, routing and optimization
 - **[gba3124/anyhook-mcp](https://github.com/gba3124/anyhook-mcp)** — Create live webhook endpoints and read back the deliveries they receive; endpoints keep working after the session ends
 - **[Gearotons/servomotor-mcp](https://github.com/Gearotons/servomotor-mcp)** — Control the Gearotons M17 open-source closed-loop NEMA-17 servomotor over RS-485: port discovery, motor auto-detection and the full firmware command set
 - **[GenClass MCP](https://github.com/genclass-dev/GenClass/tree/main/packages/mcp)** — GenClass is an open-source runtime for web apps that reports the bugs that raise no error, such as double submits, stale responses and race conditions, with the evidence, lets you watch what visitors…
@@ -510,6 +523,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[memokar/brainy](https://github.com/memokar/brainy)** — Self-hosted shared brain for multiple agents: Git-versioned Markdown knowledge plus a task queue with atomic claims, per-space ACL, audit log and human approval, so Claude, ChatGPT and other agents c…
 - **[meridian-silkdev/meridian-mcp](https://github.com/meridian-silkdev/meridian-mcp)** — Startup founder services such as company incorporation and visas: browse services, create and track requests, verify payments and schedule meetings
 - **[meser10/meser10-mcp](https://github.com/meser10/meser10-mcp)** — Meser 10, the Israeli email and SMS marketing platform: tools generated from its live API, permission tiers starting read-only and a per-send recipient cap
+- **[meshmuse](https://github.com/liebridunin1973/meshmuse)** — 
 - **[Metaverse-Cloud/engagelab-email-mcp](https://github.com/Metaverse-Cloud/engagelab-email-mcp)** — Send, receive, monitor and reply to email with thread context via EngageLab Email
 - **[MGM-FALCON/quelllm-mcp](https://github.com/MGM-FALCON/quelllm-mcp)** — Search the quelllm.fr open-weights LLM catalog: compare models by parameters, VRAM per quantization, speed and license, and estimate VRAM and costs
 - **[michal-niedzwiedzki/visimark](https://github.com/michal-niedzwiedzki/visimark)** — Checks that every computed number in a Markdown document still matches the formula that produced it, and plans — then applies, behind an explicit write gate — the repair, so an agent's correct formul…
@@ -681,7 +695,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[Rufflet/mysql-legacy-mcp](https://github.com/Rufflet/mysql-legacy-mcp)** — Access legacy MySQL 5.0 to 5.6 databases: schema inspection and SELECT by default, with opt-in INSERT, UPDATE, DELETE and DDL
 - **[runcomfy-com/runcomfy-mcp](https://github.com/runcomfy-com/runcomfy-mcp)** — Manage RunComfy ComfyUI serverless deployments, hosted model inference and LoRA training jobs
 - **[rusiaaman/wcgw](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md)** — Shell and coding agent on mcp clients
-- **[Rynix01/mcapitr-minecraft-server-status-mcp](https://github.com/Rynix01/mcapitr-minecraft-server-status-mcp)** ✨ <sub>Added 12/15/26</sub> — Official MCP server for MCAPI.TR: query Java, Legacy, and Bedrock (RakNet &amp; NetherNet) Minecraft servers, Minecraft 26.4 connection IDs (id@host), Java UDP Query plugins, DNS/SRV diagnostics, 24h/7d/…
+- **[Rynix01/mcapitr-minecraft-server-status-mcp](https://github.com/Rynix01/mcapitr-minecraft-server-status-mcp)** — Official MCP server for MCAPI.TR: query Java, Legacy, and Bedrock (RakNet &amp; NetherNet) Minecraft servers, Minecraft 26.4 connection IDs (id@host), Java UDP Query plugins, DNS/SRV diagnostics, 24h/7d/…
 - **[sachinbkale27/label-image-mcp](https://github.com/sachinbkale27/label-image-mcp)** — Manage images and annotations in the Image Label annotation tool (histopathology, microscopy): bulk upload, annotation clean-up and COCO/YOLO dataset export
 - **[sachinuppal/modelcostsaver](https://github.com/sachinuppal/modelcostsaver)** — Offline LLM cost prediction: estimate request costs, pick the cheapest capable model, compare models, list prices and optimize requests
 - **[sachio222/54ch10-mcp](https://github.com/sachio222/54ch10-mcp)** — JSON risk briefs for wallet addresses, tokens and URLs: scores, flags and sources from phishing, scam and URL-reputation heuristics, including OpenPhish
@@ -849,7 +863,6 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[vibecodebeast/swath-mcp](https://github.com/vibecodebeast/swath-mcp)** — Radar-verified hail and wind storm detection for the continental US: NOAA MRMS swaths, per-address storm history, area alerts, reports and maps
 - **[vicseeai/vicsee-mcp-server](https://github.com/vicseeai/vicsee-mcp-server)** — Generate, edit and upscale AI video and images (Seedance, Veo, Kling, FLUX, Nano Banana) via VicSee
 - **[VideoDB](https://github.com/video-db/agent-toolkit/tree/main/modelcontextprotocol)** — The earlier version of VideoDB for agents. Now in VideoDB skills: https://github.com/video-db/skills
-- **[vinayvobbili/jobwatch](https://github.com/vinayvobbili/jobwatch)** — Watch company job boards (Greenhouse, Lever, Ashby, Workable, Workday, Eightfold, Jibe, Rippling) for new roles, rank them for you, and track applications, follow-ups and interview prep. Never applie…
 - **[vishalbanwari26/mnemos](https://github.com/vishalbanwari26/mnemos)** — Persistent memory with swappable Postgres/pgvector, Qdrant or Neo4j backends, adaptive retrieval weighting, duplicate merging and stale-fact archiving
 - **[vitofico/galley](https://github.com/vitofico/galley/blob/main/docs/mcp.md)** — Accapo (formerly Galley) is a local-first Typst editor with an AI agent that compiles its edits before you review and accept them.
 - **[vizuh/clicktrail-mcp](https://github.com/vizuh/clicktrail-mcp)** — Local-first MCP server for consent-aware attribution handoff diagnostics, synthetic journey verification, and conversion reconciliation; it does not call ad platforms or transmit customer data by def…
@@ -892,6 +905,6 @@ Page **7** of 7, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-15. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-16. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

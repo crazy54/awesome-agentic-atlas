@@ -240,7 +240,7 @@
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
   },
-  "AIpRoBuilder/FlowX": {
+  "AIpRoBuilder/Utter": {
    "id": 1323569556,
    "section": "MCP Servers",
    "since": "2026-11-30"
@@ -1270,11 +1270,6 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
-  "Egonex-AI/Understand-Anything": {
-   "id": 1182081931,
-   "section": "Coding Agents",
-   "since": "2026-10-11"
-  },
   "Electricitysheep/dsh-handbook": {
    "id": 1333258936,
    "section": "Frameworks & SDKs",
@@ -1885,6 +1880,11 @@
    "section": "MCP Servers",
    "since": "2026-10-21"
   },
+  "HyunSeob/droidpod": {
+   "id": 1490733056,
+   "section": "MCP Servers",
+   "since": "2026-12-16"
+  },
   "IBM/mcp-context-forge": {
    "id": 979886407,
    "section": "MCP Servers",
@@ -2145,6 +2145,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "JialaoLiu/dsh-baton": {
+   "id": 1424249299,
+   "section": "MCP Servers",
+   "since": "2026-12-16"
+  },
   "JiangNanGenius/floe-agent": {
    "id": 1332399543,
    "section": "Assistants & Domain Agents",
@@ -2353,6 +2358,11 @@
   "KnockOutEZ/wigolo": {
    "id": 1208642537,
    "section": "MCP Servers",
+   "since": "2026-10-11"
+  },
+  "KnowifyLab/Understand-Anything": {
+   "id": 1182081931,
+   "section": "Coding Agents",
    "since": "2026-10-11"
   },
   "KorroAi/mue-x": {
@@ -2869,6 +2879,11 @@
    "id": 1439885901,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-31"
+  },
+  "NANA7MI0/dsh-purge-go": {
+   "id": 1453746333,
+   "section": "Sandbox, Security & Governance",
+   "since": "2026-12-16"
   },
   "NB-Corp/gpt-with-taste": {
    "id": 1415870680,
@@ -3774,6 +3789,11 @@
    "id": 1248011103,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "StanislavV01/pdfctx": {
+   "id": 1473841698,
+   "section": "MCP Servers",
+   "since": "2026-12-16"
   },
   "StarKnightt/golden-line": {
    "id": 1476348651,
@@ -5510,6 +5530,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
+  "automatis-tools/agents-can-communicate": {
+   "id": 1335268848,
+   "section": "Orchestrators & Multi-Agent",
+   "since": "2026-12-16"
+  },
   "automazeio/ccpm": {
    "id": 1040397982,
    "section": "Coding Agents",
@@ -5779,6 +5804,11 @@
    "id": 1169560166,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
+  },
+  "brig-sh/brig": {
+   "id": 1331950531,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-16"
   },
   "brightdata/brightdata-mcp": {
    "id": 966718614,
@@ -6057,7 +6087,7 @@
   },
   "chipfighter/context-attachment-manager": {
    "id": 1384702527,
-   "section": "MCP Servers",
+   "section": "Context, Memory & RAG",
    "since": "2026-10-21"
   },
   "chirpz-ai/pandaprobe": {
@@ -6545,6 +6575,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
+  "darrenprx/lolPing": {
+   "id": 1402295557,
+   "section": "MCP Servers",
+   "since": "2026-12-16"
+  },
   "data-goblin/claude-code-filetree": {
    "id": 1401239862,
    "section": "Coding Agents",
@@ -6714,6 +6749,11 @@
    "id": 1230659792,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-31"
+  },
+  "didilili/mianstack": {
+   "id": 1442436968,
+   "section": "Context, Memory & RAG",
+   "since": "2026-12-16"
   },
   "didilili/shopkeeper-agent": {
    "id": 1212059169,
@@ -7104,6 +7144,11 @@
    "id": 1449548089,
    "section": "Plugins, Themes & Clients",
    "since": "2026-11-20"
+  },
+  "escape9th/x-post-reader": {
+   "id": 1411641425,
+   "section": "Agent Skills",
+   "since": "2026-12-16"
   },
   "esengine/DeepSeek-Reasonix": {
    "id": 1216785679,
@@ -7962,7 +8007,7 @@
   },
   "hi-harness/hi-harness": {
    "id": 1477919782,
-   "section": "Assistants & Domain Agents",
+   "section": "Agent Skills",
    "since": "2026-12-12"
   },
   "hi0001234d/nexpath": {
@@ -8229,6 +8274,11 @@
    "id": 911831076,
    "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "icodehq/icode-dive": {
+   "id": 1497409915,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-16"
   },
   "idavidov13/agentic-playwright": {
    "id": 1332868730,
@@ -9625,6 +9675,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "michaelheina/threejs-cinematic-skill-for-agents": {
+   "id": 1483612983,
+   "section": "Agent Skills",
+   "since": "2026-12-16"
+  },
   "michaelmjhhhh/pi-atelier": {
    "id": 1301570059,
    "section": "Coding Agents",
@@ -9819,6 +9874,11 @@
    "id": 1326531152,
    "section": "Coding Agents",
    "since": "2026-10-11"
+  },
+  "mirabase/mirabase": {
+   "id": 1486824926,
+   "section": "Context, Memory & RAG",
+   "since": "2026-12-16"
   },
   "mirli-ai/soundbox": {
    "id": 1417977704,
@@ -10940,6 +11000,11 @@
    "section": "Agent Skills",
    "since": "2026-11-20"
   },
+  "pibotspace/PiBot": {
+   "id": 1466272233,
+   "section": "Orchestrators & Multi-Agent",
+   "since": "2026-11-26"
+  },
   "pierridotite/mobile-agent-testers": {
    "id": 1460452633,
    "section": "Assistants & Domain Agents",
@@ -11044,6 +11109,11 @@
    "id": 1230167645,
    "section": "Coding Agents",
    "since": "2026-10-11"
+  },
+  "priyankavergadia/fde-cookbook": {
+   "id": 1492304675,
+   "section": "Observability & Evals",
+   "since": "2026-12-16"
   },
   "professorpalmer/Puppetmaster": {
    "id": 1231210975,
@@ -12295,6 +12365,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-11-20"
   },
+  "synvia-corp/Open-Higgsfield": {
+   "id": 1482841898,
+   "section": "MCP Servers",
+   "since": "2026-12-16"
+  },
   "t8y2/dbx": {
    "id": 1224172037,
    "section": "MCP Servers",
@@ -13020,14 +13095,9 @@
    "section": "Agent Skills",
    "since": "2026-11-28"
   },
-  "w01fb0ss/PiBot": {
-   "id": 1466272233,
-   "section": "Orchestrators & Multi-Agent",
-   "since": "2026-11-26"
-  },
   "wainmann/agent-manager": {
    "id": 1301824521,
-   "section": "MCP Servers",
+   "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
   },
   "walidboulanouar/freefall": {
