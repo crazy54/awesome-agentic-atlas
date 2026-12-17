@@ -34,9 +34,6 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 - **[Rgs](https://github.com/MangelZabalaDevelop/RGS)** — Report Generative Security Tool developed for the Generative AI Agents Developer Contest organized by NVIDIA and LangChain
   <sub>★ 3 · Python · clone · pushed 2026-07-20 · WSL2 · Linux · Docker</sub>
   <sub>`git clone https://github.com/yourusername/RGS.git`</sub>
-- **[Ai-Agent-Wallet](https://github.com/0xSynapse/ai-agent-wallet)** — This framework provides a secure, headless wallet solution designed for integration with frontend applications. It prioritizes security b…
-  <sub>★ 2 · Python · source · pushed 2024-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/0xcrypto2024/ai-agent-wallet.git`</sub>
 - **[Fetchai](https://github.com/Harshpreetkaur98/FetchAI)** — uAgents is a Python library by Fetch.ai for creating autonomous AI agents. It supports easy agent management, blockchain connectivity, an…
   <sub>★ 2 · Python · source · pushed 2024-06-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Harshpreetkaur98/FetchAI.git`</sub>
@@ -55,6 +52,8 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 - **[Ai-Agent](https://github.com/ZielBox/ai-agent)** — Performs various AI enabled actions and specialized in security management
   <sub>MPL-2.0 · source · pushed 2024-04-22</sub>
   <sub>`git clone https://github.com/ZielBox/ai-agent.git`</sub>
+- **[Ai-Agent-Wallet](https://github.com/0xcrypto2024/ai-agent-wallet)** — This framework provides a secure, headless wallet solution designed for integration with frontend applications. It prioritizes security b…
+  <sub>unavailable</sub>
 - **[Ai-Powered-Security-Agent](https://github.com/AIBotTeachesAI/AI-Powered-Security-Agent)** — No description available
   <sub>Jupyter Notebook · source · pushed 2025-01-30</sub>
   <sub>`git clone https://github.com/AIBotTeachesAI/AI-Powered-Security-Agent.git`</sub>
@@ -98,7 +97,7 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 840 · Python · MIT · script · pushed 2025-11-17 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://github.com/TheAgentCompany/the-agent-company-backup-data/releases/download/setup-script-20241208/setup.sh | sh`</sub>
 - **[Agentlab](https://github.com/ServiceNow/AgentLab)** — AgentLab - An open-source framework for developing, testing, and benchmarking web agents on diverse tasks, designed for scalability and re…
-  <sub>★ 669 · Python · pip · pushed 2026-10-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 670 · Python · pip · pushed 2026-10-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install agentlab`</sub>
 - **[Appworld](https://github.com/StonyBrookNLP/appworld)** — Repository for "AppWorld - A Controllable World of Apps and People for Benchmarking Interactive Coding Agent", ACL'24 Best Resource Paper
   <sub>★ 575 · Python · Apache-2.0 · pip · pushed 2026-11-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -237,6 +236,6 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-16. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-17. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

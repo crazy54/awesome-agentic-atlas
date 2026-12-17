@@ -4,7 +4,7 @@ Named design patterns for agentic systems. Each row is a write-up, not a tool.
 
 Curated by **[nibzard/awesome-agentic-patterns](https://github.com/nibzard/awesome-agentic-patterns)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-200 entries · 1 distinct repos · 8 sections
+201 entries · 1 distinct repos · 8 sections
 
 [← back to the mega list](../README.md)
 
@@ -17,7 +17,7 @@ Curated by **[nibzard/awesome-agentic-patterns](https://github.com/nibzard/aweso
 
 ## Contents
 
-- [Orchestration &amp; Control](#orchestration--control) (61)
+- [Orchestration &amp; Control](#orchestration--control) (62)
 - [Context &amp; Memory](#context--memory) (23)
 - [Tool Use &amp; Environment](#tool-use--environment) (22)
 - [Reliability &amp; Eval](#reliability--eval) (31)
@@ -106,6 +106,9 @@ Curated by **[nibzard/awesome-agentic-patterns](https://github.com/nibzard/aweso
 - **[Explicit Posterior-Sampling Planner](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/explicit-posterior-sampling-planner.md)** — A curated catalogue of awesome agentic AI patterns
   <sub>HTML · Apache-2.0 · in-repo · pushed 2026-12-16</sub>
   <sub>`git clone https://github.com/nibzard/awesome-agentic-patterns.git && cd awesome-agentic-patterns/patterns/explicit-posterior-sampling-planner.md`</sub>
+- **[External Completion Arbiter](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/external-completion-arbiter.md)** — A curated catalogue of awesome agentic AI patterns
+  <sub>HTML · Apache-2.0 · in-repo · pushed 2026-12-16</sub>
+  <sub>`git clone https://github.com/nibzard/awesome-agentic-patterns.git && cd awesome-agentic-patterns/patterns/external-completion-arbiter.md`</sub>
 - **[Factory over Assistant](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/factory-over-assistant.md)** — A curated catalogue of awesome agentic AI patterns
   <sub>HTML · Apache-2.0 · in-repo · pushed 2026-12-16</sub>
   <sub>`git clone https://github.com/nibzard/awesome-agentic-patterns.git && cd awesome-agentic-patterns/patterns/factory-over-assistant.md`</sub>
@@ -322,9 +325,9 @@ Curated by **[nibzard/awesome-agentic-patterns](https://github.com/nibzard/aweso
 - **[LLM-Friendly API Design](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/llm-friendly-api-design.md)** — A curated catalogue of awesome agentic AI patterns
   <sub>HTML · Apache-2.0 · in-repo · pushed 2026-12-16</sub>
   <sub>`git clone https://github.com/nibzard/awesome-agentic-patterns.git && cd awesome-agentic-patterns/patterns/llm-friendly-api-design.md`</sub>
-- **[MCP Pattern Injection](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/mcp-pattern-injection.md)** — A curated catalogue of awesome agentic AI patterns
+- **[MCP Pattern Server for Coding Assistants](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/mcp-pattern-server-for-coding-assistants.md)** — A curated catalogue of awesome agentic AI patterns
   <sub>HTML · Apache-2.0 · in-repo · pushed 2026-12-16</sub>
-  <sub>`git clone https://github.com/nibzard/awesome-agentic-patterns.git && cd awesome-agentic-patterns/patterns/mcp-pattern-injection.md`</sub>
+  <sub>`git clone https://github.com/nibzard/awesome-agentic-patterns.git && cd awesome-agentic-patterns/patterns/mcp-pattern-server-for-coding-assistants.md`</sub>
 - **[Multi-Platform Communication Aggregation](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/multi-platform-communication-aggregation.md)** — A curated catalogue of awesome agentic AI patterns
   <sub>HTML · Apache-2.0 · in-repo · pushed 2026-12-16</sub>
   <sub>`git clone https://github.com/nibzard/awesome-agentic-patterns.git && cd awesome-agentic-patterns/patterns/multi-platform-communication-aggregation.md`</sub>
@@ -523,7 +526,7 @@ Curated by **[nibzard/awesome-agentic-patterns](https://github.com/nibzard/aweso
 - **[Transitive Vouch-Chain Trust](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/transitive-vouch-chain-trust.md)** — A curated catalogue of awesome agentic AI patterns
   <sub>HTML · Apache-2.0 · in-repo · pushed 2026-12-16</sub>
   <sub>`git clone https://github.com/nibzard/awesome-agentic-patterns.git && cd awesome-agentic-patterns/patterns/transitive-vouch-chain-trust.md`</sub>
-- **[Zero-Knowledge Verified Agent Egress](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/zero-knowledge-verified-agent-egress.md)** — A curated catalogue of awesome agentic AI patterns
+- **[Verified Agent Egress](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/zero-knowledge-verified-agent-egress.md)** — A curated catalogue of awesome agentic AI patterns
   <sub>HTML · Apache-2.0 · in-repo · pushed 2026-12-16</sub>
   <sub>`git clone https://github.com/nibzard/awesome-agentic-patterns.git && cd awesome-agentic-patterns/patterns/zero-knowledge-verified-agent-egress.md`</sub>
 - **[Zero-Trust Agent Mesh](https://github.com/nibzard/awesome-agentic-patterns/tree/HEAD/patterns/zero-trust-agent-mesh.md)** — A curated catalogue of awesome agentic AI patterns
@@ -653,6 +656,6 @@ Curated by **[nibzard/awesome-agentic-patterns](https://github.com/nibzard/aweso
 
 ---
 
-Snapshot 2026-12-16. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-17. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

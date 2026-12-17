@@ -205,6 +205,11 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-11-20"
   },
+  "AFangTeam/TriBody-Agents": {
+   "id": 1488728964,
+   "section": "Orchestrators & Multi-Agent",
+   "since": "2026-12-17"
+  },
   "AGI-Edgerunners/LLM-Agents-Papers": {
    "id": 647651782,
    "section": "Assistants & Domain Agents",
@@ -309,6 +314,11 @@
    "id": 1355304204,
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
+  },
+  "Aenvo/MuseLink": {
+   "id": 1469638984,
+   "section": "Orchestrators & Multi-Agent",
+   "since": "2026-12-17"
   },
   "AeternaLabsHQ/pullmd": {
    "id": 1222258735,
@@ -800,6 +810,11 @@
    "section": "Context, Memory & RAG",
    "since": "2026-10-11"
   },
+  "Carm1ne6/quant-strategies": {
+   "id": 1491681275,
+   "section": "Agent Skills",
+   "since": "2026-12-17"
+  },
   "CatCatUncle/AijentraWork": {
    "id": 1329587981,
    "section": "MCP Servers",
@@ -1075,6 +1090,11 @@
    "section": "Coding Agents",
    "since": "2026-11-28"
   },
+  "DeadInternetStudios/unslop-godot": {
+   "id": 1482277955,
+   "section": "Agent Skills",
+   "since": "2026-12-17"
+  },
   "DenisSergeevitch/agents-best-practices": {
    "id": 1240191065,
    "section": "Agent Skills",
@@ -1324,6 +1344,11 @@
    "id": 1214367522,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
+  },
+  "EschatiaLabs/localdive": {
+   "id": 1497116370,
+   "section": "MCP Servers",
+   "since": "2026-12-17"
   },
   "EthanXiang777/ash-agents": {
    "id": 1256616890,
@@ -2900,6 +2925,11 @@
    "section": "Agent Skills",
    "since": "2026-11-20"
   },
+  "NVIDIA/AutoFA": {
+   "id": 1461338888,
+   "section": "Observability & Evals",
+   "since": "2026-12-17"
+  },
   "NVIDIA/NemoClaw": {
    "id": 1182547092,
    "section": "Assistants & Domain Agents",
@@ -3815,6 +3845,11 @@
    "section": "MCP Servers",
    "since": "2026-12-01"
   },
+  "StaysUp/agentbus": {
+   "id": 1448712866,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-17"
+  },
   "Storybloq/storybloq": {
    "id": 1213015951,
    "section": "MCP Servers",
@@ -3999,6 +4034,11 @@
    "id": 1464795219,
    "section": "Sandbox, Security & Governance",
    "since": "2026-11-26"
+  },
+  "TiElixir/blender-anything": {
+   "id": 1499238862,
+   "section": "Agent Skills",
+   "since": "2026-12-17"
   },
   "Tiger3807861189/J-Space-Cognition-Suite": {
    "id": 1308234922,
@@ -6455,6 +6495,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
+  "crispens/fanqiecli": {
+   "id": 1495055625,
+   "section": "Agent Skills",
+   "since": "2026-12-17"
+  },
   "cristicretu/diri": {
    "id": 1322798245,
    "section": "Coding Agents",
@@ -6619,6 +6664,11 @@
    "id": 1105906942,
    "section": "Coding Agents",
    "since": "2026-10-11"
+  },
+  "daugf2527/maiyulao-cad": {
+   "id": 1489181077,
+   "section": "MCP Servers",
+   "since": "2026-12-17"
   },
   "daveebbelaar/bama": {
    "id": 1431986839,
@@ -7595,6 +7645,11 @@
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
   },
+  "getkern/kern": {
+   "id": 1304895218,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-17"
+  },
   "getpaseo/paseo": {
    "id": 1075381375,
    "section": "Assistants & Domain Agents",
@@ -8144,6 +8199,11 @@
    "id": 1273290231,
    "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "huizhi-ai/AI-IAM": {
+   "id": 1498974460,
+   "section": "MCP Servers",
+   "since": "2026-12-17"
   },
   "hujjun/mcd-saver-strategist": {
    "id": 1411225475,
@@ -9445,6 +9505,16 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
   },
+  "lymvista/DeskDive": {
+   "id": 1497571407,
+   "section": "MCP Servers",
+   "since": "2026-12-17"
+  },
+  "lynote-ai/ai-tutor": {
+   "id": 1459648484,
+   "section": "Agent Skills",
+   "since": "2026-12-17"
+  },
   "lyra81604/zhengxi-views": {
    "id": 1274950277,
    "section": "Agent Skills",
@@ -10314,6 +10384,11 @@
    "id": 1235403234,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "nexu-io/opentv": {
+   "id": 1496612577,
+   "section": "Agent Skills",
+   "since": "2026-12-17"
   },
   "ngocanhnckh/renderlint": {
    "id": 1433367790,
@@ -12325,6 +12400,11 @@
    "section": "Coding Agents",
    "since": "2026-11-20"
   },
+  "supercorp-ai/supergateway": {
+   "id": 906621484,
+   "section": "MCP Servers",
+   "since": "2026-12-17"
+  },
   "superdesigndev/treg": {
    "id": 1301657572,
    "section": "MCP Servers",
@@ -12475,6 +12555,11 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-10-11"
   },
+  "tencentmusic/modus": {
+   "id": 1422907381,
+   "section": "Coding Agents",
+   "since": "2026-12-17"
+  },
   "teng-lin/notebooklm-py": {
    "id": 1129786550,
    "section": "Agent Skills",
@@ -12484,6 +12569,11 @@
    "id": 1322068936,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "tensorpass/aiconnect": {
+   "id": 1455312287,
+   "section": "MCP Servers",
+   "since": "2026-12-17"
   },
   "termio-sh/termio": {
    "id": 1247881971,
