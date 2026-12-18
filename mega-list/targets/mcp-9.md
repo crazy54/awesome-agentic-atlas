@@ -2,20 +2,45 @@
 
 Speaks the Model Context Protocol — as a server, as a client, or as a gateway between.
 
-**6,984 projects** · 5,908 with stars to rank by · 10,361,276 combined stars
+**7,001 projects** · 5,918 with stars to rank by · 10,380,759 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=mcp)
 
-✨ **8 new to the atlas** in the 12/17/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=mcp&new=1).
+✨ **20 new to the atlas** in the 12/18/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=mcp&new=1).
 
 Page **9** of 9, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp.md) · [2](mcp-2.md) · [3](mcp-3.md) · [4](mcp-4.md) · [5](mcp-5.md) · [6](mcp-6.md) · [7](mcp-7.md) · [8](mcp-8.md) · **9**.
 
-## Also here, unranked (1,076)
+## Also here, unranked (1,083)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 1,046–1,076 of 1,076. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 1,028–1,083 of 1,083. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[valueguysam/xoom-foods-mcp](https://github.com/valueguysam/xoom-foods-mcp)** — Browse 105+ restaurant-prepared meals across 6 cuisines, compare subscription plans, check shipping to 48 US states and get order links. Hosted SSE endpoint and npm package
+- **[VariantGate](https://github.com/Clensh/variantgate-agent)** — Gemini CLI extension that asks a person before Gemini CLI runs a shell command, writes or edits a file: a BeforeTool hook holds each call until a person says yes in the VariantGate inbox (alerts by e…
+- **[veezeehq/veezee-mcp](https://github.com/veezeehq/veezee-mcp)** — Real-time LinkedIn, X (Twitter) and Reddit data: profiles, companies, posts, search and sentiment
+- **[verax-ai/verax](https://github.com/verax-ai/verax)** — Sits between an agent and its tools: every call passes a policy gate and leaves a signed decision record before it runs, a refusal is recorded like an approval, payments wait for an operator on the s…
+- **[VerbatimCV/verbatimcv-mcp](https://github.com/VerbatimCV/verbatimcv-mcp)** — Official VerbatimCV server: parse CVs and resumes (PDF or DOCX, local file or URL) into versioned JSON where every candidate preference carries the verbatim quote it came from, nothing is invented, a…
+- **[vibecode-anything](https://github.com/nguyenthanhthe/vibecode-anything)** — Zero-dependency differential verification oracle and benchmark harness that locks reference specs into isolated external holdout vaults to catch stubbed, overfit, or tampered coding-agent outputs acr…
+- **[vibecodebeast/swath-mcp](https://github.com/vibecodebeast/swath-mcp)** — Radar-verified hail and wind storm detection for the continental US: NOAA MRMS swaths, per-address storm history, area alerts, reports and maps
+- **[vicseeai/vicsee-mcp-server](https://github.com/vicseeai/vicsee-mcp-server)** — Generate, edit and upscale AI video and images (Seedance, Veo, Kling, FLUX, Nano Banana) via VicSee
+- **[VideoDB](https://github.com/video-db/agent-toolkit/tree/main/modelcontextprotocol)** — The earlier version of VideoDB for agents. Now in VideoDB skills: https://github.com/video-db/skills
+- **[vishalbanwari26/mnemos](https://github.com/vishalbanwari26/mnemos)** — Persistent memory with swappable Postgres/pgvector, Qdrant or Neo4j backends, adaptive retrieval weighting, duplicate merging and stale-fact archiving
+- **[vitofico/galley](https://github.com/vitofico/galley/blob/main/docs/mcp.md)** — Accapo (formerly Galley) is a local-first Typst editor with an AI agent that compiles its edits before you review and accept them.
+- **[vivek081166/japan-utils-mcp](https://github.com/vivek081166/japan-utils-mcp)** — Japan utilities: era and Western year conversion, kanji-to-romaji, postal codes, national holidays, kana and width conversion, and name splitting
+- **[vizuh/clicktrail-mcp](https://github.com/vizuh/clicktrail-mcp)** — Local-first MCP server for consent-aware attribution handoff diagnostics, synthetic journey verification, and conversion reconciliation; it does not call ad platforms or transmit customer data by def…
+- **[VOMO Connector &amp; CLI](https://github.com/Vomo-ai/vomo-connector)** — MIT connector and CLI for searching transcripts and meeting notes through VOMO’s hosted service. Requires a VOMO account with saved notes and read access. Paid plans are available. Submitted by the V…
+- **[vruum-gtm/mcp](https://github.com/vruum-gtm/mcp)** — Revenue platform for outbound, deals, pipeline and CRM automation, with people, outreach, engagement and research tools
+- **[w1991e/sess-sdk](https://github.com/w1991e/sess-sdk/tree/master/adapters/mcp)** — Sess SDK and agent adapters (Node, MCP, OpenClaw): ask a person, continue with their verified answer.
+- **[WAIaaS](https://github.com/minhoyoo-iotrust/WAIaaS)** — Self-hosted wallet-as-a-service for AI agents with multi-chain support (EVM + Solana), DeFi operations (swap, bridge, staking, lending), 3-tier security, and MCP server with 30+ tools. github
+- **[wayknow/clearjson](https://github.com/wayknow/clearjson)** — Large-file-safe JSON MCP server. Format, validate, search, JSONPath query, deep diff, and format conversion (CSV/TSV/YAML/TypeScript). 10 tools, zero dependencies
+- **[WCAG-Compliance/wcagc-mcp](https://github.com/WCAG-Compliance/wcagc-mcp)** — Accessibility scanning with axe-core (WCAG 2.1 AA, EN 301 549, PDF/UA) via wcagc: scan URLs and PDFs, crawl sites, replay journeys and read violation trends
+- **[Web Content Extraction MCP](https://github.com/siopenany/just-mcps/tree/main/packages/web-content-extraction-mcp)** — Open-source MCP servers for Claude, Cursor &amp; AI agents: TikTok, Xiaohongshu, YouTube, Reddit, Amazon, Airbnb, Zillow, Hyperliquid, Google Maps and more. One npx command per server. Powered by OpenAny…
+- **[wenerme/wener-mssql-mcp](https://github.com/wenerme/wode/tree/develop/packages/wener-mssql-mcp)** — Wener Node, Bun, NestJS, React Utils, Hooks &amp; Demos
+- **[WhaleCupl/ai-daily-insights-mcp](https://github.com/WhaleCupl/ai-daily-insights-mcp)** — List, fetch and full-text search structured daily AI news from AI Daily Insights, a Chinese AI-industry briefing
+- **[whatsinmycloud/aws-audit-scanner](https://github.com/whatsinmycloud/aws-audit-scanner)** — Read-only AWS audit scanner: public S3 buckets, root and user MFA gaps, unused access keys, world-open security groups, CloudTrail gaps, and forgotten EC2/EBS/RDS spend across every region. Only make…
+- **[WhichModel](https://github.com/Which-Model/whichmodel-mcp)** — AI model pricing &amp; recommendation MCP server for Claude Code. Helps choose the right model for every task at the best price. Cross-verified data updated every 4 hours. MCP endpoint: https://whichmode…
+- **[williamblakecunningham-max/screenverity-mcp](https://github.com/williamblakecunningham-max/screenverity-mcp)** — U.S. exclusion, debarment and license screening (OIG LEIE, SAM.gov, state boards) with an Ed25519-signed receipt of the exact list snapshots checked
 - **[WireVCR](https://github.com/imadeddinedz/wirevcr)** — MIT-licensed Go flight recorder, in-memory Copy-on-Write VFS replay engine, Needleman-Wunsch trajectory differ, 6-bucket Tokenflation profiler, and mcp.lock / DLP firewall for AI coding agents (Claud…
 - **[Wiro AI Skills](https://github.com/wiroai/Wiro-Skills)** — MIT skills (wiro-image, wiro-edit-image, wiro-video, wiro-music, wiro-speech, wiro-transcribe, wiro-3d, wiro-models) that pick a model from the Wiro AI catalog of 1,000+ models, show its price and ru…
 - **[Wism-Corp/scrupp-mcp-server](https://github.com/Wism-Corp/scrupp-mcp-server)** — Scrupp: export LinkedIn, Sales Navigator and Apollo searches, find decision makers, and find and verify work emails
@@ -52,6 +77,6 @@ Page **9** of 9, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-17. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-18. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

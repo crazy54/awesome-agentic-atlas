@@ -4,7 +4,7 @@ Runnable example apps. Each row is a folder inside the one repo.
 
 Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awesome-llm-apps)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-126 entries · 3 distinct repos · 17 sections
+130 entries · 3 distinct repos · 17 sections
 
 [← back to the mega list](../README.md)
 
@@ -20,12 +20,12 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - [Starter AI Agents](#starter-ai-agents) (13)
 - [Advanced AI Agents](#advanced-ai-agents) (22)
 - [Always-on Agents](#always-on-agents) (2)
-- [Multi-agent Teams](#multi-agent-teams) (14)
+- [Multi-agent Teams](#multi-agent-teams) (15)
 - [Autonomous Game-Playing Agents](#autonomous-game-playing-agents) (3)
-- [RAG (Retrieval Augmented Generation)](#rag-retrieval-augmented-generation) (21)
+- [RAG (Retrieval Augmented Generation)](#rag-retrieval-augmented-generation) (22)
 - [LLM Apps with Memory](#llm-apps-with-memory) (6)
 - [Chat with X](#chat-with-x) (6)
-- [Agent Skills](#agent-skills) (9)
+- [Agent Skills](#agent-skills) (11)
 - [MCP AI Agents](#mcp-ai-agents) (7)
 - [Voice AI Agents](#voice-ai-agents) (5)
 - [Generative UI and Agentic Frontends](#generative-ui-and-agentic-frontends) (7)
@@ -199,6 +199,9 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - **[⚖️ LLM Panel Agent Team](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team)** — Three vendors review the same diff blind, then argue it out anonymously
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team`</sub>
+- **[🔍 AI PR Review Agent Team](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/advanced_ai_agents/multi_agent_apps/agent_teams/ai_pr_review_agent_team)** — A Google ADK team on Gemini that clones and tests your repo's new PRs every week, in OpenBot
+  <sub>in-repo</sub>
+  <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/advanced_ai_agents/multi_agent_apps/agent_teams/ai_pr_review_agent_team`</sub>
 
 ## Autonomous Game-Playing Agents
 
@@ -271,6 +274,9 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - **[🖼️ Vision RAG](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/rag_tutorials/vision_rag)** — Ask questions about images and PDF pages with Embed-4
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/rag_tutorials/vision_rag`</sub>
+- **[🧾 Financial Claim Verifier](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/rag_tutorials/financial_claim_verifier)** — Catch wrong-year citations and unsupported inputs by recomputing LLM answers from PDF cells
+  <sub>in-repo</sub>
+  <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/rag_tutorials/financial_claim_verifier`</sub>
 - **[🩺 RAG Failure Diagnostics Clinic](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/rag_tutorials/rag_failure_diagnostics_clinic)** — Find out why your RAG pipeline is wrong, systematically
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/rag_tutorials/rag_failure_diagnostics_clinic`</sub>
@@ -346,9 +352,15 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - **[🧾 Notary](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/agent_skills/notary)** — Makes your agent show a checkable receipt for every number it reports, so a stale or invented figure never reaches your summary
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/agent_skills/notary`</sub>
+- **[📨 Shift Brief](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/agent_skills/shift-brief)** — Hands a sub-task to a labmate as a bundle their agent can start from alone, checked for missing files and leaked secrets before you send it
+  <sub>in-repo</sub>
+  <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/agent_skills/shift-brief`</sub>
 - **[♾️ Self-Improving Agent Skills](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/agent_skills/self-improving-agent-skills)** — Automatically optimize agent skills using Gemini and ADK
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/agent_skills/self-improving-agent-skills`</sub>
+- **[🔤 Arabic Text Doctor](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/agent_skills/arabic-text-doctor)** — Checks Arabic text for hidden encoding, punctuation, and digit problems (PDF presentation forms, Persian lookalike letters, tatweel, bidi controls) and applies only safe mechanical fixes
+  <sub>in-repo</sub>
+  <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/agent_skills/arabic-text-doctor`</sub>
 
 ## MCP AI Agents
 
@@ -467,6 +479,6 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 
 ---
 
-Snapshot 2026-12-17. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-18. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
