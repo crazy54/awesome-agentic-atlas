@@ -1,1830 +1,1920 @@
 {
- "checked": "2026-12-12",
+ "checked": "2026-12-19",
  "repos": {
+  "0xcrypto2024/ai-agent-wallet": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
+  },
   "20alexl/claude-engram": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "402signalhq/402signal": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "9hannahnine-jpg/arc-gate-mcp": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Acqusys/taskeract-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "AdelElo13/claude-harness": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Adfin-Engineering/mcp-server-adfin": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "AgentPostmortem/Skill-audit": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "AgentsMesh/AgentsMesh": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Agnuxo1/benchclaw-integrations": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "AlgorithmicResearchGroup/ML-Research-Agent-Public": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "AlgorithmicResearchGroup/ML-Research-Agent-Tasks": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Archaofan/xusbcan-cli": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ArmorerLabs/Armorer-Guard": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "BerriAI/reliableGPT": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Bloodrock-AI/baseline-agent": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
-  },
-  "BotHarness/DeepSeekBot": {
-   "status": "404",
-   "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "BrethofAI/brethof-brain-client": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "BuyWhere/buywhere-mcp": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "CSP911/routemind": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
+  },
+  "CaffeinatedSoftwareLLC/agora": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "Calera-Labs/finsec-mcp": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Cehha79/aka-recht": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Cheapaifun/Cheap_ai": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Connectry-io/connectrylab-architect-cert-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "CorexAI/CorexAI": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Cubiczan/chp-mcp": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Cubiczan/governed-mcp-gateway": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Cubiczan/trust-ledger-os": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "CuriousBox-AI/ProdE-mc": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "CyberAlbSecOP/Awesome_GPT_Super_Prompting": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "CyberAlbSecOP/KEVLAR-Anti-Leak-System-Prompts": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "CyberAlbSecOP/MINOTAUR_Impossible_GPT_Security_Challenge": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "DeepBlueDynamics/gnosis-container": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "DevAgentForge/claude-code-webui": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Dicklesworthstone/meta_skilld": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "DnaFin/claudex": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Doug-218/blender-ai-copilot-forge": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ElPaisano/agent-bound": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Elkidogz/technical-change-skill": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "EmblemCompany/Agent-skills": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Eugeene1337/LunaAI": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "EvanRMora/agentstatus": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "FlowElement-xinliuyuansu/m_flow": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Folkbench/folkbench": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "GraphTechnologyDevelopers/rag-architect": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Guipetris/axiom": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "HEOJUNFO/ai-film-crew": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Hams-Ollo/Project-S.O.C.R.A.T.E.S.": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "IBM/mcp-cli": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "IBM/wxflows": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "IncredibleDevHQ/Incredible.dev": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "JDDavenport/context-kit": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
-  },
-  "JimLiu/baoyu-design": {
-   "status": "404",
-   "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "JohnBreth/LangChainTest": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Kzino/vorim-mcp-server": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Leeroo-AI/kapso": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Leutenegger/book-to-skill": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "LiCinCan/blender-ai-mcp-addon": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Lifecycle-Innovations-Limited/claude-ops": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "LockedinLabs-AI/agent-console": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Lucas2944/prpack": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Lucas2944/prpack-action": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Lulu-The-Narwhal/dali-mcp": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "LuniaKunal/mcp-twitter": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "MKirovBG/scribefy-mcp": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "MetaMindFramework/MetaMind": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Michael-WhiteCapData/ollama-handoff": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Moha2005269/agentgo-mcp": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "MongLong0214/agent-operator-score": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Moresl/cchub": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Newscatcher/catchall-mcp": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "NexusFeed/nexusfeed-mcp": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Nocetic/flowlyai": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "Nutshell2000/agent-data-tools": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "OyadotAI/oya-browser": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Perseus-Computing-LLC/perseus": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "PierrunoYT/claude-3-artifacts": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "PolicyLayer/Intercept": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "PolicyLayer/PolicyLayer": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "RaheesAhmed/devstream": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
-  },
-  "RustXNG/RustXNG": {
-   "status": "404",
-   "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "SLP-DEV1/qwen-dap-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Sentinel-Gate/Sentinelgate": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "SergiuPogor/curlshot-mcp": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Shaisolaris/solaris-dev-shop": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ShineStormEnhance/Capri-AI": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Shpigford/skills": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ShunsukeHayashi/Miyabi": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "SkatAI/crewai": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Spicy-API/nsfw-ai-skill": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Styro13/Synnex_Symphony": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Syenzzz/mcd-coupon-strategist": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "TangGee/aiopsterm": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "TechHU-GS/cc-discipline": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ThePlugJumbo/openops": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Tiberriver256/mcp-server-github-actions": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "To3akaRin/mac-computer-use": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Turbo-Puffin/measure-mcp-server": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "TwilledWave/Tago": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "UPinar/contrastapi": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Unka-Malloc/DAVID": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Verodat/verodat-mcp-server": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "VinciGit00/Scrapegraph-ai": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "YasinOnline/AgenticAI": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "YurunChen/repo-docs-skills": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ZENG3LD/dig2crawl": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ZENG3LD/gate4agent": {
    "status": "404",
    "since": "2026-10-24",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Zamr77/LLM-Deployment-Tools-LLMOps": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ZelunGlenn/TheAgentsGameAI": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ZeroDayEvil/ai-security-tool": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "Zydanny/x402-intel-engine": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "abduznik/Git-Alchemist": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "adacreativeco/ada-turbo-ai-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "adexbn/walk-kcal": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "agentfm-ai/agent-fm": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "agentmark-ai/agentmark": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "alexcsh0/swarmnode-cpp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "almagashi/friendship_meter": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "amenti-labs/opendivination": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ami-guru/x402-scraper-engine": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "andyliszewski/grounding-ai": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ankitkapur1992-hlido/hlido-mcp": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "anomalyco/ai-skill": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "anomalyco/opencode-sdk-js": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "anomalyco/opencode-sdk-python": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "anpekesen/namegender-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "answeryt/Jumping-Agent-platform": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "anthropics/ai-harness-scorecard": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "anvevoice/anvevoice": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "aptratcn/skill-audit": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "aqueducthq/aqueduct": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "ardeyouxipianyi/workbuddy2api-hub": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "arian-gogani/nobulex": {
    "status": "451",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "astafford8488/agentaegis-mcp": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "auroracapital/upres-cli": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "avabuildsdata/mcp-us-business-data": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "avelikiy/great_cto": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "aws-samples/Intelli-Agent": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "awss1i/assay": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "axelfreeman/marketing-mindset": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "aydinfer/ai-agents-tool-dev": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "baba786/phabricator-mcp-server": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "baiblinocun1986/blender-ai-copilot-hub": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "bawadou/ai-data-extractor": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "bborota/cairn-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "beam-cloud/beta9": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "benzgasfuncring197110/blender-ai-copilot-bridge": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "bjoernzosel/ai-agent-test": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "bolivian-peru/baozi-mcp": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "bolivian-peru/os-moda": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "bonk1t/agentic-platform": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "bookwjitchieni1986/blender-ai-mcp-addon": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "bottobot/defense-mcp-server": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "breakstageaxe61/genspark-claw": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "cerebrixos-org/tuning-engines-cli": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "chrishayuk/mcp-cli": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "clarvia-project/scanner": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "cloudQuant/backtrader-mcp": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "cloudsealed/cloudsealed-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "composiohq/rube": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "conduit8/conduit8": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "connerlambden/bgpt-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "connerlambden/helium-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "credoksopho1984/blender-ai-copilot-studio": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "crwdla/tokentab": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "cueapi/cueapi-core": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "damejan80/tokentab": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "dangoddard-trilogy/agent-smith-e2e-test": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "dat999zx/knowl": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "datastax/astra-assistants-api": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "davidahmann/gait": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "dean/HAL": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "degausai/wonda": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "deusXmachina-dev/memorylane": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "devgiordane/openfiles": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "dhiraj-inti/TestAI": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "doomsday-network/doom-pay": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "doomsday-network/doomsday": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "doublewordai/control-layer": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "drewbloom/multiAgentWorkflow": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "dust-tt/dust": {
    "status": "404",
    "since": "2026-10-24",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "dwylq/aicost": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "elder-plinius/BasiliskToken": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "emaarco/agento-patronum": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "enterwiz/ai-anime-art-generator": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "executeautomation/playwright-mcp-server": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "explorium-ai/gtm-skills": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "faddy19/AgentProcessingUnit": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "fasuizu-br/brainiall-mcp-server": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "fasuizu-br/speech-ai-examples": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "fetchSERP/fetchserp-mcp-server-node": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "fiddler-labs/fiddler-auditor": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "findavoulot1973/Blender-AI-MCP-Suite": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "flisk-sh/flisk": {
    "status": "blocked",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "foomprep/toolla": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "fractalmind-ai/agent-manager-skill": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "francescoalemanno/dex": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "fumbdendade19718/blender-ai-copilot-desk": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "fuseairflow57/codex-executor": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "garvitsurana/burnd": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "gbatistuta0/appfactory": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "genesiscode2026/velqiris-alexa-market-truth": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "geolabel/geolabel-mcp": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "gethrbr/context-tax": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "getrupt/ashra-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "golproductions/check-gemini": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "graygnatconsole/mcp-audit-tool": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "gregoriofraile/gasolineras-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "hanshs474/jevx-mcp": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "hanshs474/kavel-mcp": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "hashgraph-online/registry-broker": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "henu-wang/tokrepo": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "henu-wang/tokrepo-mcp-server": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "henu-wang/tokrepo-search-skill": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "hkqr/my-free-code": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "hustvl/DiVLA": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "hustvl/RoboMamba": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "hyperionxmota/cook-county-property-mcp": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "iamzhihuix/happy-claude-skills": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "iamzhihuix/skills-manage": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "icohangar-ops/codesentinel": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ilyautov/hh-mcp-ru": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "imnotdev25/crewai-web-render": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "imuratalpay/ghost-cursor": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "imuratalpay/ui-diff": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "infai-tech/vulnfeed-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ingero-io/ingero": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "integromat/make-mcp-server": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "jaechang-hits/SciAgent-Skills": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "jaggernaut007/Nexus-MCP": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "jatechan/ai-data-extractor": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "jaydubya818/Agentic-KB": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "jdubois/azure-cli-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "jthack/threat-hunting-with-sigma-rules-skill": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "juanjuandog/FinSight-AI": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "kc23go/anybrowse": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "ker0olos/ignite": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "kill136/axon": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "kilnside/edison": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "kindrat86/agentmail": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "kindrat86/mcp-deal-flow-signal": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "krrishdholakia/betterprompt": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "kruzovic7/ai-data-extractor": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "kuri-sun/cc-config-viewer": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "kurtnebiev-elvis4/ai-vertical-saas-gen": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "kyisaiah47/compound-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "lab101-ai/agentictrust": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "lalipa2003-arch/JailbreakHub": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "langgpt/LangGPT": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "launsion-boop/EchoCoding": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "lebrowndnasty-hash/ai-app-builder": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "leon7482/chatgpt-plus-codex": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "liebridunin1973/meshmuse": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "loginmqv/mcp-server-prometheus": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "loulanyue/dream-xi-ai": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "lume-cory/eng-security-review-agent": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "lunacompsia-oss/ai-coding-tools-pricing": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "lunacompsia-oss/mcp-server-changelog": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "lunacompsia-oss/mcp-server-deps": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "lunacompsia-oss/mcp-server-license": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "lunary-ai/lunary": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "mafedelahoz/mcp-cuddlynest": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "marykovziridze/screaming-frog-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "matthiastjong/shellgate": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "mavihsrr/LLM_tools": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "metawake/ragtune": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "mi60dev/visionaire-engine": {
    "status": "404",
    "since": "2026-11-14",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "michaelshimeles/ralphy": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "microsoft/phi-4": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "milisp/codexia": {
    "status": "404",
    "since": "2026-10-24",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "milisp/mcp-linker": {
    "status": "404",
    "since": "2026-10-24",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "milkomida77/guardian-agent-prompts": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "mobb-dev/bugsy": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "morsechimwai/lemmaly": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "mrhlaingbwardev/agentic-hacking-skills": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "mrhlaingbwardev/web-security-skill": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "mrprewsh/seo-aeo-engine": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "mturac/everything-openai-codex": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "mturac/recsys-pipeline-architect": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "muranwirebaugh-cmyk/ours-mcp": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "mutableai/monitors4codegen": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "mysubb01/agent-ops-prompt-generator": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
-  },
-  "neoma-pcam/pcam-live": {
-   "status": "404",
-   "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "neverpaytwice/ai-token-cost-scripts": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "nex-crm/nex-as-a-skill": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "nickdesi/ZipAI": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "okimesem1983/blender-ai-mcp-addon": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "onestardao/WFGY": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "oov1317/singularis-mcp": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
-  },
-  "openartifactsai/open-artifacts": {
-   "status": "404",
-   "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "openclaw/skills": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "oschina/gitee": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "particlefuture/MCPDiscovery": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "pathrule/mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "playidea-lab/pcq": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "pollinations/chucknorris-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "pollinations/model-context-protocol": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "portia-ai/portia-sdk-python": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "portiaAI/portia-sdk-python": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "prajapatimehul/aws-cost-saver": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "precygtrucqui1981/blender-ai-copilot-lab": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "predibase/lorax": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "print-yuhuan/Gemini-CLI-Termux": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "proliferate-ai/proliferate": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "proofofwork-agency/reporecall": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "pulumi/mcp-server": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "pumanitro/global-chat": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "puzzlet-ai/agentmark": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "puzzlet-ai/promptdx": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "quantumproxies/quanticdata-mcp-server": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "qune-tech/ocds-mcp": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "racdeufindurch198812/Blender-AI-MCP-Studio": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "realityinspector/simple-llm-exporter": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "reefapi/reefapi-mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "replicate/skills": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "retracn/automationnation-mcp": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "rickhayashi296/codex-executor-luau": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "rinbayconra1977/mit-institute-free-ai-api": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "rokbenko/crew-news": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "roomi-fields/gemini-notebook-mcp": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "roomi-fields/notebooklm-mcp": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "roomi-fields/rtfm": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "routerhubSI/uncensored-ai-api": {
    "status": "404",
    "since": "2026-11-28",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "sailorpepe/undesirables-mcp-server": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "sascharo/gxtract": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "saurav61091/mcp-openapi": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "sequilade/tokentab": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "sergeyizmailov/knowledge-delta-skills": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "shisan12323/giky-api-visual-planner": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "shwetd19/SmartCall-Ai": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "simonweniger/agentkit-sdk": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "sourcegraph/sourcegraph": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "stefantsezarov/SaveSaveSaveSave": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "su-kaka/agy2api": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "sunnja69/akephalos": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "swarmnode-ai/swarmnode-dotnet": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "swarmnode-ai/swarmnode-go": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "swarmnode-ai/swarmnode-node": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "swarmnode-ai/swarmnode-python": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "swarmnode-ai/swarmnode-rust": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "synchronicity-labs/mcp-server": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "tcconnally/perseus": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "teamwork/mcp": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "thefrederiksen/devthrottle": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "theihtisham/agent-shadow-brain": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "theihtisham/omni-skills-forge": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "theluckystrike/ai-usage-meter-vscode": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "theluckystrike/mcp-statement-of-account": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "thenest-hub/nest-ai": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "thirdweb-dev/ai": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "thrash888/terraform-mcp-server": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "tigranbs/mcgravity": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "tinybirdco/mcp-tinybird": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "tiobeharxi1987/blender-ai-copilot-flow": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "tldraw/tldraw-llm-starter": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "token-metrics/mcp": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "tom2tomtomtom/redbaez-agent-builder-complete": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "tradecatlabs/vibe-coding-cn": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "trendsmcp-ai/Trends-MCP": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "trhhubsd/ARTEX": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "trilogy-group/aws-pricing-mcp": {
    "status": "404",
    "since": "2026-10-31",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "tuannvm/codex-mcp-server": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
+  },
+  "tuannvm/mcp-trino": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "tunedforai/x402-mcp": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "voidborne-d/behuman": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "voidborne-d/humanize-chinese": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "voidborne-d/lambda-lang": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "voidborne-d/sober-coding": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "voidly-ai/mcp-server": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "vpuna/vpuna-ai-search": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "wack/canary": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "wartzar-bee/enclave": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "wd041216-bit/ironclaw-agent-guard": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "whoisabhishekadhikari/lovable-cleanup": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "wzchav/tokentab": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "xfloukiex-lab/road-poneglyph": {
    "status": "404",
    "since": "2026-11-07",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "xi-kari/crossframe-skill": {
    "status": "404",
    "since": "2026-11-21",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "yakuikai/tokentab": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "yayashuxue/agent-marketplace-proxy": {
    "status": "404",
    "since": "2026-10-22",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
+  },
+  "yulongwu-x/BriefCheck": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
+  },
+  "yushang657/DSH-YS-pojia": {
+   "status": "404",
+   "since": "2026-12-19",
+   "seen": "2026-12-19"
   },
   "yxs1640-png/xflux": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "zaialamm/citable-mcp": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "zovo-one/mcp-pdf": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "zovo-one/mcp-price-tracker": {
    "status": "404",
    "since": "2026-12-12",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   },
   "zovulrira1974/blender-ai-copilot-assets": {
    "status": "404",
    "since": "2026-12-05",
-   "seen": "2026-12-12"
+   "seen": "2026-12-19"
   }
  }
 }
