@@ -2,20 +2,26 @@
 
 Speaks the Model Context Protocol — as a server, as a client, or as a gateway between.
 
-**7,001 projects** · 5,918 with stars to rank by · 10,380,759 combined stars
+**7,002 projects** · 5,927 with stars to rank by · 10,582,828 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=mcp)
 
-✨ **20 new to the atlas** in the 12/18/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=mcp&new=1).
+✨ **13 new to the atlas** in the 12/19/26 import — marked below, and [filterable on the site](https://aaa.jeremyfhall.com/catalog/#target=mcp&new=1).
 
 Page **9** of 9, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp.md) · [2](mcp-2.md) · [3](mcp-3.md) · [4](mcp-4.md) · [5](mcp-5.md) · [6](mcp-6.md) · [7](mcp-7.md) · [8](mcp-8.md) · **9**.
 
-## Also here, unranked (1,083)
+## Also here, unranked (1,075)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 1,028–1,083 of 1,083. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 1,014–1,075 of 1,075. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[Uptrack-App/uptrack-mcp](https://github.com/Uptrack-App/uptrack-mcp)** — Uptime monitoring MCP server. 10 tools for listing/creating/pausing monitors and acknowledging incidents. Remote Streamable-HTTP at api.uptrack.app/mcp (OAuth 2.0) or stdio via npx @uptrack-app/mcp
+- **[User0856/snaprender-mcp](https://github.com/User0856/snaprender-integrations/tree/main/mcp-server)** — Official integrations for the SnapRender screenshot API: MCP server, LangChain, CrewAI, AutoGen, n8n, OpenClaw, Postman
+- **[USPS Physical Mail &amp; Handwritten Letters MCP](https://github.com/FlicLabs/usps-mail-mcp)** — Zero-API-key hosted Streamable HTTP MCP server (https://mcpmails.com/mcp/physical, 17 tools), zero-dependency stdio CLI (npx -y github:FlicLabs/usps-mail-mcp), and MIT Agent Skill (usps-physical-mail…
+- **[Ustay-coder/verdict](https://github.com/Ustay-coder/verdict)** — Scores text, files and web pages against a rubric with decision models (Jev, Clef, OpenAI Decisions), keeps the probabilities, and routes low-confidence answers to human review
+- **[vaemail/vaemail-mcp](https://github.com/vaemail/vaemail-mcp)** — Send transactional email, authenticate sending domains, track delivery and diagnose deliverability, with scoped API keys and dry-run mode
+- **[Val7h/dados-b3-mcp](https://github.com/Val7h/dados-b3-mcp)** — Auditable fundamentals for Brazilian B3 stocks (ROE, P/E, dividends, Piotroski, Graham, restatements) and real-estate funds (FIIs), traceable to CVM sources
 - **[valueguysam/xoom-foods-mcp](https://github.com/valueguysam/xoom-foods-mcp)** — Browse 105+ restaurant-prepared meals across 6 cuisines, compare subscription plans, check shipping to 48 US states and get order links. Hosted SSE endpoint and npm package
 - **[VariantGate](https://github.com/Clensh/variantgate-agent)** — Gemini CLI extension that asks a person before Gemini CLI runs a shell command, writes or edits a file: a BeforeTool hook holds each call until a person says yes in the VariantGate inbox (alerts by e…
 - **[veezeehq/veezee-mcp](https://github.com/veezeehq/veezee-mcp)** — Real-time LinkedIn, X (Twitter) and Reddit data: profiles, companies, posts, search and sentiment
@@ -77,6 +83,6 @@ Page **9** of 9, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-18. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-19. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

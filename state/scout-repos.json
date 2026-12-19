@@ -710,6 +710,11 @@
    "section": "Coding Agents",
    "since": "2026-10-31"
   },
+  "Besty0728/Unity-Skills": {
+   "id": 1136752401,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-19"
+  },
   "BigPizzaV3/ClaudeMom": {
    "id": 1454950288,
    "section": "Plugins, Themes & Clients",
@@ -839,6 +844,11 @@
    "id": 1158200188,
    "section": "Assistants & Domain Agents",
    "since": "2026-11-26"
+  },
+  "CharlieDreemur/Anyone3D": {
+   "id": 1497710712,
+   "section": "Agent Skills",
+   "since": "2026-12-19"
   },
   "Charonyuu/whatsmyagentdoing": {
    "id": 1431137168,
@@ -1079,6 +1089,11 @@
    "id": 1247256864,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "DanielOu1208/stardive": {
+   "id": 1499065266,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-19"
   },
   "Danielxu0208/rsi_eval": {
    "id": 1415560203,
@@ -3865,6 +3880,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-12-17"
   },
+  "Steelman-Labs/dexter": {
+   "id": 1491710727,
+   "section": "Assistants & Domain Agents",
+   "since": "2026-12-19"
+  },
   "Storybloq/storybloq": {
    "id": 1213015951,
    "section": "MCP Servers",
@@ -4717,7 +4737,7 @@
   },
   "ZhuLinsen/daily_stock_analysis": {
    "id": 1131513930,
-   "section": "Assistants & Domain Agents",
+   "section": "MCP Servers",
    "since": "2026-10-11"
   },
   "ZiChuanLan/agent-purge": {
@@ -7237,7 +7257,7 @@
   },
   "ersinkoc/phonebox": {
    "id": 1449548089,
-   "section": "Plugins, Themes & Clients",
+   "section": "Coding Agents",
    "since": "2026-11-20"
   },
   "escape9th/x-post-reader": {
@@ -7840,6 +7860,11 @@
    "section": "Agent Skills",
    "since": "2026-11-28"
   },
+  "gosuda/The-Dalcom-Skills": {
+   "id": 1436531087,
+   "section": "Agent Skills",
+   "since": "2026-12-19"
+  },
   "gotalab/cc-sdd": {
    "id": 1021219064,
    "section": "Agent Skills",
@@ -8190,6 +8215,11 @@
    "section": "Plugins, Themes & Clients",
    "since": "2026-11-20"
   },
+  "hridaya423/kelvin": {
+   "id": 1482564197,
+   "section": "MCP Servers",
+   "since": "2026-12-19"
+  },
   "hridaya423/phonedriver": {
    "id": 1450202768,
    "section": "MCP Servers",
@@ -8409,6 +8439,11 @@
    "id": 1178833585,
    "section": "Agent Skills",
    "since": "2026-10-11"
+  },
+  "ihou/DiffCode": {
+   "id": 1457871473,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-19"
   },
   "ilysenko/codex-desktop-linux": {
    "id": 1150380174,
@@ -8939,6 +8974,11 @@
    "id": 1338600136,
    "section": "Orchestrators & Multi-Agent",
    "since": "2026-10-11"
+  },
+  "keli-wen/cospan": {
+   "id": 1459096377,
+   "section": "Orchestrators & Multi-Agent",
+   "since": "2026-12-19"
   },
   "kenryu42/cc-safety-net": {
    "id": 1122873619,
@@ -11210,6 +11250,11 @@
    "section": "Assistants & Domain Agents",
    "since": "2026-12-18"
   },
+  "polang233/dsh-plugin-index": {
+   "id": 1423577082,
+   "section": "MCP Servers",
+   "since": "2026-12-19"
+  },
   "poolsideai/pool": {
    "id": 1210429561,
    "section": "Assistants & Domain Agents",
@@ -11319,6 +11364,11 @@
    "id": 1432859403,
    "section": "MCP Servers",
    "since": "2026-10-31"
+  },
+  "qybaihe/botark": {
+   "id": 1444179327,
+   "section": "Orchestrators & Multi-Agent",
+   "since": "2026-12-19"
   },
   "qybaihe/mu": {
    "id": 1381412852,
@@ -11694,6 +11744,11 @@
    "id": 1251246810,
    "section": "Assistants & Domain Agents",
    "since": "2026-10-11"
+  },
+  "rustyardorg/rustyard": {
+   "id": 1496357476,
+   "section": "MCP Servers",
+   "since": "2026-12-19"
   },
   "ruvnet/metaharness": {
    "id": 1268611404,
@@ -12195,6 +12250,11 @@
    "section": "Agent Skills",
    "since": "2026-10-11"
   },
+  "smokeeaasd/flawless-ui-ux": {
+   "id": 1444413035,
+   "section": "Agent Skills",
+   "since": "2026-12-19"
+  },
   "smol-machines/smolvm": {
    "id": 1119210021,
    "section": "Assistants & Domain Agents",
@@ -12399,6 +12459,11 @@
    "id": 997085842,
    "section": "Coding Agents",
    "since": "2026-10-11"
+  },
+  "strelov1/freehire": {
+   "id": 1261698251,
+   "section": "MCP Servers",
+   "since": "2026-12-19"
   },
   "strukto-ai/mirage": {
    "id": 1231135337,
@@ -12664,6 +12729,11 @@
    "id": 1215501706,
    "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "the-open-engine/zeroshot": {
+   "id": 1122859216,
+   "section": "Orchestrators & Multi-Agent",
+   "since": "2026-12-19"
   },
   "the-snowpear/omp-studio": {
    "id": 1342009544,

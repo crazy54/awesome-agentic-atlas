@@ -4,91 +4,91 @@ Claude Code skills: a curated collection of 1000+ agent skills from official dev
 
 Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-527 entries · 459 distinct repos · 1 sections
+526 entries · 458 distinct repos · 1 sections
 
 [← back to the mega list](../README.md)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/mattpocock/skills"><img src="https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png" width="260"></a> | <a href="https://github.com/DietrichGebert/ponytail"><img src="https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/v5/hero.jpg" width="260"></a> | <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"><img src="https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png" width="260"></a> |
-| **[mattpocock/skills](https://github.com/mattpocock/skills)**<br>★ 351.4k | **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)**<br>★ 215.7k | **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>★ 165.2k |
+| **[mattpocock/skills](https://github.com/mattpocock/skills)**<br>★ 352.5k | **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)**<br>★ 216.2k | **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**<br>★ 165.5k |
 | <a href="https://github.com/Leonxlnx/taste-skill"><img src="https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/examples/v2/coffee-storefront.webp" width="260"></a> | <a href="https://github.com/thedotmack/claude-mem"><img src="https://raw.githubusercontent.com/thedotmack/claude-mem/main/docs/public/cm-preview.gif" width="260"></a> | <a href="https://github.com/Panniantong/Agent-Reach"><img src="https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/assets/sponsors/coreclaw.png" width="260"></a> |
-| **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)**<br>★ 130.7k | **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**<br>★ 123.3k | **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)**<br>★ 121.8k |
+| **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)**<br>★ 131.2k | **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)**<br>★ 123.4k | **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)**<br>★ 122.1k |
 
 ## Contents
 
-- [Community Skills](#community-skills) (527)
+- [Community Skills](#community-skills) (526)
 
 ## Community Skills
 
 - **[mattpocock/skills](https://github.com/mattpocock/skills)** — 17 dev workflow skills: PRD writing, TDD, codebase architecture, git guardrails, issue triage, refactoring plans, and more
-  <sub>★ 351.4k · Shell · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 352.5k · Shell · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills@latest add mattpocock/skills -a <agent> # cursor, opencode, devin, windsurf, amp, pi`</sub>
 - **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** — Simplify code by stripping unnecessary complexity
-  <sub>★ 215.7k · JavaScript · MIT · source · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 216.2k · JavaScript · MIT · source · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/DietrichGebert/ponytail.git`</sub>
 - **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — UI/UX design patterns and best practices
-  <sub>★ 165.2k · Python · MIT · clone · pushed 2026-12-18 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 165.5k · Python · MIT · clone · pushed 2026-12-19 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git`</sub>
 - **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** — High-agency frontend skill that gives AI good taste with tunable design variance, motion intensity, and visual density to stop generic UI slop
-  <sub>★ 130.7k · JavaScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 131.2k · JavaScript · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Leonxlnx/taste-skill --skill design-taste-frontend`</sub>
 - **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** — Compresses and persists agent memory across sessions
-  <sub>★ 123.3k · TypeScript · Apache-2.0 · npm · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 123.4k · TypeScript · Apache-2.0 · npm · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g claude-mem`</sub>
 - **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** — Multi-platform search CLI for 17 sites including Chinese platforms
-  <sub>★ 121.8k · Python · MIT · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 122.1k · Python · MIT · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Panniantong/Agent-Reach.git`</sub>
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** — Write videos as HTML and render them to MP4: launch films, explainers, captions, charts and 450+ ready-made blocks, by HeyGen
-  <sub>★ 109.9k · TypeScript · Apache-2.0 · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 110.3k · TypeScript · Apache-2.0 · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add heygen-com/hyperframes # pick "Core Skills" in the picker`</sub>
 - **[Lum1104/understand-anything](https://github.com/KnowifyLab/Understand-Anything)** — Interactive codebase knowledge graphs via multi-agent LLM analysis
-  <sub>★ 96.9k · TypeScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 97k · TypeScript · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx https://github.com/KnowifyLab/Understand-Anything/releases/latest/download/understand-anything-viewer.tgz /path/to/analyzed/project`</sub>
 - **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** — Scores jobs against your CV, tailors resumes, tracks applications
-  <sub>★ 89.3k · JavaScript · MIT · npm · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 89.4k · JavaScript · MIT · npm · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm i -g @santifer/career-ops`</sub>
 - **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** — Research any topic across Reddit, X, YouTube, HN, Polymarket, and the web, ranked by upvotes, likes, and real money instead of editors
-  <sub>★ 85.5k · Python · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 85.8k · Python · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add mvanhorn/last30days-skill -g`</sub>
 - **[blader/humanizer](https://github.com/blader/humanizer)** — Remove signs of AI-generated writing from text, making it sound more natural and human
-  <sub>★ 82k · Python · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 82.3k · Python · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add blader/humanizer`</sub>
 - **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — Scientific research and analysis skills
-  <sub>★ 60.9k · Python · MIT · npx · pushed 2026-12-14 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 61k · Python · MIT · npx · pushed 2026-12-14 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx skills add K-Dense-AI/scientific-agent-skills`</sub>
 - **[mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)** — 753 cybersecurity skills across 38 domains: cloud security, pentesting, red teaming, DFIR, malware analysis, threat intel, and more (MITRE ATT&amp;CK mapped)
-  <sub>★ 37.7k · Python · Apache-2.0 · npx · pushed 2026-12-10 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 37.8k · Python · Apache-2.0 · npx · pushed 2026-12-10 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add mukul975/Anthropic-Cybersecurity-Skills`</sub>
 - **[AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)** — Universal SEO skill for comprehensive website analysis and optimization
-  <sub>★ 36.2k · Python · MIT · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 36.3k · Python · MIT · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/AgriciDaniel/claude-seo.git`</sub>
 - **[zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)** — Generate animation-rich HTML presentations with visual style previews
-  <sub>★ 34.7k · JavaScript · MIT · clone · pushed 2026-06-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 34.8k · JavaScript · MIT · clone · pushed 2026-06-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/zarazhangrui/frontend-slides.git`</sub>
 - **[wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)** — Autonomous ML research with cross-model review loops and GPU deployment
-  <sub>★ 21k · Python · MIT · clone · pushed 2026-12-15 · macOS · Linux</sub>
+  <sub>★ 21.1k · Python · MIT · clone · pushed 2026-12-15 · macOS · Linux</sub>
   <sub>`git clone https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git`</sub>
 - **[Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** — Automatically convert documentation websites, GitHub repositories, and PDFs into Claude AI skills in minutes
   <sub>★ 15.5k · Python · MIT · clone · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/yusufkaraaslan/Skill_Seekers.git`</sub>
 - **[ibelick/ui-skills](https://github.com/ibelick/ui-skills)** — Opinionated, evolving constraints to guide agents when building interfaces
-  <sub>★ 12.4k · TypeScript · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 12.4k · TypeScript · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx ui-skills start`</sub>
 - **[ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills)** — Research social outliers, comments, competitors, ads, and trends
-  <sub>★ 9.7k · Python · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 9.8k · Python · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add ScrapeCreators/social-media-research-skills`</sub>
 - **[yang0/handraw-style](https://github.com/yang0/handraw-style)** — Hand-drawn illustration styles, layouts, and prompts for image generation
   <sub>★ 8.9k · HTML · source · pushed 2026-12-17 · Win? · macOS?</sub>
   <sub>`git clone https://github.com/yang0/handraw-style.git`</sub>
+- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** — Agentic engineering with formal verification and independent model review
+  <sub>★ 7.9k · JavaScript · MIT · npx · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`npx skills add DeadInternetStudios/100x-engineer-skill --skill '*' -g`</sub>
 - **[PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill)** — Interact with NotebookLM for document-based conversations
   <sub>★ 7.8k · Python · MIT · clone · pushed 2026-09-10 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/PleasePrompto/notebooklm-skill`</sub>
-- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** — Agentic engineering with formal verification and independent model review
-  <sub>★ 7.8k · JavaScript · MIT · npx · pushed 2026-12-18 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`npx skills add DeadInternetStudios/100x-engineer-skill --skill '*' -g`</sub>
 - **[rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes)** — Workflow skills, project memory, and model routing for Hermes Agent
-  <sub>★ 6.8k · Python · MIT · npm · pushed 2026-12-18 · macOS</sub>
+  <sub>★ 6.8k · Python · MIT · npm · pushed 2026-12-19 · macOS</sub>
   <sub>`npm install -g oh-my-hermes`</sub>
 - **[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** — LinkedIn marketing skills: viral hooks, comment drafting, algorithm audit, humanizer
   <sub>★ 6.7k · Python · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -103,7 +103,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 4.4k · MIT · clone · pushed 2026-12-14</sub>
   <sub>`git clone https://github.com/nowork-studio/notfair-plugin.git`</sub>
 - **[rebelytics/task-observer](https://github.com/rebelytics/one-skill-to-rule-them-all)** — Meta-skill for continuous skill improvement &amp; automatic skill creation
-  <sub>★ 4.2k · Markdown · CC-BY-4.0 · npx · pushed 2026-12-15 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 4.2k · Markdown · CC-BY-4.0 · npx · pushed 2026-12-18 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills@1.8.1 add rebelytics/one-skill-to-rule-them-all --skill task-observer`</sub>
 - **[Nanako0129/sepia](https://github.com/Nanako0129/sepia)** — De-AI writing skill fixing narrative structure before word choice
   <sub>★ 4.1k · Python · MIT · npx · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
@@ -120,20 +120,20 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
 - **[lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill)** — Browser automation with Playwright
   <sub>★ 3.4k · JavaScript · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add lackeyjb/playwright-skill --skill playwright-skill --global --yes`</sub>
-- **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)** — Architecture diagrams of your stack with official logos
-  <sub>★ 3.3k · TypeScript · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add caru-ini/stack-diagram`</sub>
 - **[iart-ai/motion-skills](https://github.com/iart-ai/motion-skills)** — Motion graphics and video skills: kinetic type, charts, explainers
-  <sub>★ 3.3k · JavaScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3.4k · JavaScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add iart-ai/motion-skills`</sub>
+- **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)** — Architecture diagrams of your stack with official logos
+  <sub>★ 3.3k · TypeScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add caru-ini/stack-diagram`</sub>
 - **[KhazP/vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template)** — Plan MVPs into PRD, tech design, and AGENTS.md
   <sub>★ 3.3k · TypeScript · MIT · npx · pushed 2026-11-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx vibeworkflow`</sub>
 - **[aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills)** — 69 marketing skills across SEO/GEO, influencer, paid ads, and email on one shared contract, with 5 benchmark-driven auditor gates (CORE-EEAT, CITE, C³, ROAS, SEND) and keyless data connectors
-  <sub>★ 3.3k · Python · Apache-2.0 · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3.3k · Python · Apache-2.0 · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add aaron-he-zhu/aaron-marketing-skills`</sub>
 - **[cbrock84/headcount](https://github.com/cbrock84/headcount)** — Company departments as installable skills, each citing its sources
-  <sub>★ 2.6k · Markdown · MIT · source · pushed 2026-12-01</sub>
+  <sub>★ 2.6k · Markdown · MIT · source · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/cbrock84/headcount.git`</sub>
 - **[EricJujianZou/rederive](https://github.com/EricJujianZou/rederive)** — Understand any codebase by re-designing its decisions from first principles
   <sub>★ 2.6k · Python · MIT · npx · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -142,7 +142,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 2.6k · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Illyism/seo-skills`</sub>
 - **[deusyu/translate-book](https://github.com/deusyu/translate-book)** — Translate books (PDF/DOCX/EPUB) via parallel sub-agents with resume
-  <sub>★ 2.6k · Python · MIT · npx · pushed 2026-12-15 · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 2.6k · Python · MIT · npx · pushed 2026-12-19 · WSL2 · macOS? · Linux?</sub>
   <sub>`npx skills add deusyu/translate-book`</sub>
 - **[antonbabenko/terraform-skill](https://github.com/antonbabenko/terraform-skill)** — Terraform and OpenTofu patterns: testing, modules, state, CI/CD
   <sub>★ 2.5k · npx · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -151,7 +151,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 2.5k · Python · MIT · npx · pushed 2026-01-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/op7418/Youtube-clipper-skill`</sub>
 - **[HUANGCHIHHUNGLeo/claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video)** — Scene-aware keyframes plus transcripts so any LLM watches videos
-  <sub>★ 2.4k · Python · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.5k · Python · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add HUANGCHIHHUNGLeo/claude-real-video # adds the skill to Claude Code, Cursor, Codex, Copilot, Gemini CLI`</sub>
 - **[appeeky/aso-skills](https://github.com/appeeky/aso-skills)** — 30+ App Store Optimization skills for keyword research, metadata optimization, competitor analysis, creative optimization, and mobile growth strategies via Appeeky API
   <sub>★ 2.4k · MDX · MIT · npx · pushed 2026-12-01 · macOS</sub>
@@ -160,17 +160,17 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 2.3k · Python · MIT · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add zhuyansen/new-term-radar`</sub>
 - **[aklofas/kicad-happy](https://github.com/aklofas/kicad-happy)** — AI-powered KiCad electronics design review and analysis
-  <sub>★ 2.1k · Python · MIT · gh-action · pushed 2026-12-14</sub>
+  <sub>★ 2.1k · Python · MIT · gh-action · pushed 2026-12-19</sub>
   <sub>`uses: aklofas/kicad-happy@main # in .github/workflows/*.yml`</sub>
 - **[ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills)** — Agent skills for solopreneurs with SEO, geo, and LLM tools
-  <sub>★ 2k · Python · Apache-2.0 · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2k · Python · Apache-2.0 · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add ReScienceLab/opc-skills`</sub>
-- **[eatmoreduck/boss-zhipin-scraper](https://github.com/eatmoreduck/boss-zhipin-scraper)** — BOSS Zhipin (zhipin.com) job scraper via Chrome CDP, plaintext salaries
-  <sub>★ 1.9k · Python · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add eatmoreduck/boss-zhipin-scraper`</sub>
 - **[everyinfra/everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins)** — Public data from 100+ platforms, web search, CAPTCHA solving
   <sub>★ 1.9k · Python · Apache-2.0 · pipx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install everyinfra # command-line tool (or: uv tool install everyinfra)`</sub>
+- **[eatmoreduck/boss-zhipin-scraper](https://github.com/eatmoreduck/boss-zhipin-scraper)** — BOSS Zhipin (zhipin.com) job scraper via Chrome CDP, plaintext salaries
+  <sub>★ 1.9k · Python · MIT · npx · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add eatmoreduck/boss-zhipin-scraper`</sub>
 - **[tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)** — 28 eval-informed mental models for decisions, debugging, systems, and strategy
   <sub>★ 1.8k · JavaScript · MIT · npx · pushed 2026-08-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add tjboudreaux/cc-thinking-skills`</sub>
@@ -178,7 +178,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 1.8k · JavaScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add TencentEdgeOne/edgeone-makers-tools`</sub>
 - **[everyinfra/seo-skills](https://github.com/everyinfra/seo-skills)** — Open-source SEO and GEO audits, keyword and SERP research
-  <sub>★ 1.7k · Python · Apache-2.0 · script · pushed 2026-12-18 · WSL2 · macOS · Linux</sub>
+  <sub>★ 1.8k · Python · Apache-2.0 · script · pushed 2026-12-19 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.sh | bash`</sub>
 - **[nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills)** — 150+ ecommerce skills for Amazon, Shopify, Etsy, TikTok sellers
   <sub>★ 1.7k · Python · MIT · npx · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>
@@ -190,10 +190,10 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 1.6k · Shell · MIT · npm · pushed 2026-12-17 · WSL2 · macOS · Linux</sub>
   <sub>`npm i -g agmsg`</sub>
 - **[abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill)** — Clean, honest dashboard UI for web and SwiftUI
-  <sub>★ 1.5k · Shell · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.6k · Shell · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add abdiraimov-otabek/dashboard-design-skill -g`</sub>
 - **[first-fluke/oh-my-agent](https://github.com/first-fluke/oh-my-agent)** — Harness skills linked into Claude Code, Codex, Cursor and more
-  <sub>★ 1.5k · TypeScript · MIT · psh · pushed 2026-12-18 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 1.5k · TypeScript · MIT · psh · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
   <sub>`irm https://raw.githubusercontent.com/first-fluke/oh-my-agent/main/cli/install.ps1 | iex`</sub>
 - **[bevibing/tutor-skills](https://github.com/bevibing/tutor-skills)** — Transform docs or codebases into Obsidian StudyVaults with interactive quizzes
   <sub>★ 1.5k · Shell · MIT · npx · pushed 2026-02-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -220,52 +220,52 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 1.3k · MIT · npx · pushed 2026-11-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx clawhub@latest install youtube-full`</sub>
 - **[Innei/ryugi](https://github.com/Innei/artideck)** — Interactive artboards, design docs and reviews for coding agents
-  <sub>★ 1.3k · Swift · npm · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.3k · Swift · npm · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g artideck`</sub>
 - **[rorkai/app-store-connect-cli-skills](https://github.com/rorkai/app-store-connect-cli-skills)** — Automate App Store deployments and management using ASC CLI
-  <sub>★ 1.2k · Python · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1.2k · Python · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add rorkai/app-store-connect-cli-skills`</sub>
 - **[superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill)** — Creates design systems from existing codebases and iterates UI drafts
   <sub>★ 1.2k · JavaScript · MIT · npm · pushed 2026-08-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @superdesign/cli@latest`</sub>
 - **[prompt-security/clawsec](https://github.com/prompt-security/clawsec)** — Security skill suite with drift detection, automated audits, and skill integrity verification
-  <sub>★ 1.1k · JavaScript · AGPL-3.0 · npx · pushed 2026-12-18 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 1.1k · JavaScript · AGPL-3.0 · npx · pushed 2026-12-19 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx skills add prompt-security/clawsec --skill clawsec-suite -a openclaw --global -y`</sub>
-- **[duyunzhoudyz/dyz-gongwen-skills](https://github.com/duyunzhoudyz/dyz-gongwen-skills)** — Chinese official document drafting, review and GB/T 9704 formatting
-  <sub>★ 1.1k · Python · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add duyunzhoudyz/dyz-gongwen-skills`</sub>
 - **[emotixco/claude-skills-founder](https://github.com/emotixco/claude-skills-founder)** — Validate ideas, research competitors, price, pitch, and plan launches
   <sub>★ 1.1k · Markdown · MIT · clone · pushed 2026-12-17 · Win?</sub>
   <sub>`git clone https://github.com/emotixco/claude-skills-founder.git`</sub>
+- **[duyunzhoudyz/dyz-gongwen-skills](https://github.com/duyunzhoudyz/dyz-gongwen-skills)** — Chinese official document drafting, review and GB/T 9704 formatting
+  <sub>★ 1.1k · Python · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add duyunzhoudyz/dyz-gongwen-skills`</sub>
 - **[komako-workshop/digital-oracle](https://github.com/komako-workshop/digital-oracle)** — Compares Polymarket and Kalshi odds with macroeconomic indicators
   <sub>★ 1k · Python · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add komako-workshop/digital-oracle`</sub>
+- **[lawve-ai/awesome-legal-skills](https://github.com/lawve-ai/awesome-legal-skills)** — Curated agent skills for automating legal workflows
+  <sub>★ 1k · Python · source · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/lawve-ai/awesome-legal-skills.git`</sub>
 - **[indranilbanerjee/digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro)** — 150-skill engagement methodology — 12-Part Strategy Flow, 25 specialist agents, EU AI Act Article 50 ready (C2PA signing), 6-platform AEO/GEO incl. Google AI Mode
   <sub>★ 1k · Python · AGPL-3.0 · source · pushed 2026-12-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/indranilbanerjee/digital-marketing-pro.git`</sub>
-- **[lawve-ai/awesome-legal-skills](https://github.com/lawve-ai/awesome-legal-skills)** — Curated agent skills for automating legal workflows
-  <sub>★ 1k · Python · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/lawve-ai/awesome-legal-skills.git`</sub>
 - **[AThevon/genjutsu](https://github.com/AThevon/genjutsu)** — Motion, design systems and whole websites for Web, Android, SwiftUI
   <sub>★ 1k · JavaScript · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://genjutsu.athevon.dev -g`</sub>
 - **[komal-SkyNET/claude-skill-homeassistant](https://github.com/komal-SkyNET/claude-skill-homeassistant)** — Supercharge and manage Home Assistant workflows
-  <sub>★ 988 · MIT · pipx · pushed 2026-07-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 989 · MIT · pipx · pushed 2026-07-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install homeassistant-cli`</sub>
 - **[huifer/WellAlly-health](https://github.com/huifer/WellAlly-health)** — A health assistant skill for medical information analysis, symptom tracking, and wellness guidance
-  <sub>★ 980 · Shell · MIT · source · pushed 2026-07-16</sub>
+  <sub>★ 981 · Shell · MIT · source · pushed 2026-07-16</sub>
   <sub>`git clone https://github.com/huifer/WellAlly-health.git`</sub>
 - **[agiwhitelist/auteur](https://github.com/agiwhitelist/auteur)** — Builds websites gated by an anti-slop linter and motion QA
-  <sub>★ 943 · JavaScript · MIT · npx · pushed 2026-08-06 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 942 · JavaScript · MIT · npx · pushed 2026-08-06 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add agiwhitelist/auteur`</sub>
 - **[busabase/busabase](https://github.com/busabase/busabase)** — Approval-first database workspace for AI agents
-  <sub>★ 930 · TypeScript · MIT · npm · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 924 · TypeScript · MIT · npm · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npm i -g busabase # then: busabase server`</sub>
 - **[sno-ai/sno-station-skills](https://github.com/sno-ai/agent-skills)** — Claude Code and Codex skills: cross-vendor review, quota handoff
-  <sub>★ 884 · Shell · Apache-2.0 · npx · pushed 2026-12-16 · WSL2 · macOS? · Linux</sub>
+  <sub>★ 884 · Shell · Apache-2.0 · npx · pushed 2026-12-18 · WSL2 · macOS? · Linux</sub>
   <sub>`npx skills add sno-ai/agent-skills`</sub>
 - **[wshuyi/x-article-publisher-skill](https://github.com/wshuyi/x-article-publisher-skill)** — Publish articles to X/Twitter
-  <sub>★ 881 · Python · MIT · clone · pushed 2026-01-25 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 882 · Python · MIT · clone · pushed 2026-01-25 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/wshuyi/x-article-publisher-skill.git`</sub>
 - **[yuwen-cool/yuwen-publish-precheck](https://github.com/yuwen-cool/yuwen-publish-precheck)** — Review Chinese social content before publishing, with source-backed corrections
   <sub>★ 833 · Python · MIT · clone · pushed 2026-10-08 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -274,7 +274,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 807 · JavaScript · MIT · clone · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/aeonfun/diel-cloud`</sub>
 - **[bitwize-music-studio/claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills)** — Full-lifecycle AI music album production
-  <sub>★ 778 · Python · CC0-1.0 · source · pushed 2026-12-16 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 781 · Python · CC0-1.0 · source · pushed 2026-12-16 · Win · WSL2 · macOS · Linux</sub>
   <sub>`git clone https://github.com/bitwize-music-studio/claude-ai-music-skills.git`</sub>
 - **[Optim-Agent/optim-agent](https://github.com/Optim-Agent/optim-agent)** — Agent-guided optimization for measurable system tuning
   <sub>★ 769 · Python · MIT · source · pushed 2026-08-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -283,7 +283,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 750 · source · pushed 2026-04-07 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/ZhangHanDong/makepad-skills.git`</sub>
 - **[assafkip/claudemy](https://github.com/assafkip/claudemy)** — Any topic into 2-minute audio lessons with cited sources
-  <sub>★ 746 · Python · MIT · source · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 747 · Python · MIT · source · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/assafkip/claudemy.git`</sub>
 - **[ognjengt/founder-skills](https://github.com/ognjengt/founder-skills)** — Claude skills for founders with packaged startup workflows
   <sub>★ 734 · JavaScript · MIT · npx · pushed 2026-05-18 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -295,28 +295,28 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 708 · Shell · CC-BY-4.0 · npx · pushed 2026-10-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add meodai/skill.color-expert`</sub>
 - **[ehmo/platform-design-skills](https://github.com/ehmo/platform-design-skills)** — 300+ design rules from Apple HIG, Material Design 3, and WCAG 2.2 for cross-platform apps
-  <sub>★ 704 · MIT · npx · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 705 · MIT · npx · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add ehmo/platform-design-skills`</sub>
 - **[ZeKaiNie/universal-examprep-skill](https://github.com/ZeKaiNie/universal-examprep-skill)** — Multimodal grounded active-learning tutor for college textbooks (PDF/PPTX/DOCX). Features native PDF vector diagram cropping (pypdfium2), real homework quiz banks, hard exit-code anti-hallucination, and persistent cross-session state. Tested on 1,000+ pages of real college courseware on small cheap models
-  <sub>★ 684 · Python · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 691 · Python · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add ZeKaiNie/universal-examprep-skill`</sub>
 - **[AbubakrChan/product-launch-motion](https://github.com/AbubakrChan/product-launch-motion)** — Website URL to 60 fps launch video with music
-  <sub>★ 631 · JavaScript · MIT · npx · pushed 2026-10-21 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 633 · JavaScript · MIT · npx · pushed 2026-10-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add AbubakrChan/product-launch-motion`</sub>
 - **[gitroomhq/postiz-agent](https://github.com/gitroomhq/postiz-agent)** — Schedule social media posts across 28+ platforms programmatically
-  <sub>★ 625 · TypeScript · npm · pushed 2026-12-18 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 625 · TypeScript · npm · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g postiz`</sub>
 - **[Qiuner/birdview](https://github.com/Qiuner/birdview)** — Put architecture and constraints at the center of AI coding
   <sub>★ 623 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Qiuner/birdview --skill birdview`</sub>
 - **[ai-driven-dev/framework](https://github.com/ai-driven-dev/framework)** — AI-Driven Development framework: from idea to draft pull request
-  <sub>★ 610 · TypeScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 612 · TypeScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @ai-driven-dev/cli@latest setup`</sub>
 - **[openaccountants/openaccountants](https://github.com/openaccountants/openaccountants)** — 371 tax classification skills across 134 countries
-  <sub>★ 567 · HTML · AGPL-3.0 · source · pushed 2026-12-18</sub>
+  <sub>★ 568 · HTML · AGPL-3.0 · source · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/openaccountants/openaccountants.git`</sub>
 - **[JimmySadek/video-fetcher-to-markdown](https://github.com/JimmySadek/video-fetcher-to-markdown)** — Create Obsidian-ready Markdown notes from YouTube videos
-  <sub>★ 558 · Python · MIT · npx · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 559 · Python · MIT · npx · pushed 2026-12-07 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add JimmySadek/video-fetcher-to-markdown`</sub>
 - **[NoizAI/skills](https://github.com/NoizAI/skills)** — Human-like TTS workflows with local/cloud APIs and app delivery
   <sub>★ 545 · Python · npx · pushed 2026-09-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -325,22 +325,22 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 544 · Python · script · pushed 2026-12-14 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/mhfed/vn-law-check/main/install.sh | bash`</sub>
 - **[educlopez/ui-craft](https://github.com/educlopez/ui-craft)** — Design judgment for AI agents: detects generic UI, scores screens
-  <sub>★ 528 · JavaScript · MIT · scoop · pushed 2026-12-18 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 530 · JavaScript · MIT · scoop · pushed 2026-12-18 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`scoop bucket add educlopez https://github.com/educlopez/scoop-bucket scoop install educlopez/ui-craft`</sub>
 - **[kyy-logs/code-review-gate-skill](https://github.com/kyy-logs/code-review-gate-skill)** — Evidence-backed static code review with a JSON-derived merge gate
-  <sub>★ 527 · Python · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 527 · Python · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y skills add kyy-logs/code-review-gate-skill --agent codex --skill code-review-gate --yes`</sub>
 - **[luchasarie/bro](https://github.com/luchasarie/bro-skill)** — Re-explains the last reply in plain language
-  <sub>★ 509 · Shell · MIT · clone · pushed 2026-12-04</sub>
+  <sub>★ 510 · Shell · MIT · clone · pushed 2026-12-04</sub>
   <sub>`git clone https://github.com/luchasarie/bro-skill.git`</sub>
 - **[OneWave-AI/claude-skills](https://github.com/OneWave-AI/claude-skills)** — 225 business, everyday-life, and coding skills, many with scripts
-  <sub>★ 482 · Python · MIT · clone · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 483 · Python · MIT · clone · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/OneWave-AI/claude-skills.git`</sub>
 - **[BrianRWagner/ai-marketing-claude-code-skills](https://github.com/BrianRWagner/ai-marketing-skills)** — 17 marketing frameworks for cold outreach, homepage audit, social cards, and more
   <sub>★ 480 · JavaScript · MIT · clone · pushed 2026-11-14 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/BrianRWagner/ai-marketing-claude-code-skills.git`</sub>
 - **[zapier/zapier-mcp](https://github.com/zapier/mcp)** — Official plugin distribution for the hosted Zapier MCP server. Connects Claude to thousands of apps — send messages, pull data, trigger workflows
-  <sub>★ 474 · MIT · source · pushed 2026-12-17</sub>
+  <sub>★ 474 · MIT · source · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/zapier/zapier-mcp.git`</sub>
 - **[obra/superpowers-lab](https://github.com/obra/superpowers-lab)** — Lab environment for Claude superpowers
   <sub>★ 445 · Shell · MIT · source · pushed 2026-06-01 · WSL2 · macOS · Linux</sub>
@@ -355,19 +355,19 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 398 · MIT · npx · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add CosmoBlk/email-marketing-bible`</sub>
 - **[orwa-mahmoud/nightshift](https://github.com/orwa-mahmoud/nightshift)** — Punch list, clock-out gate and receipts for long agent runs
-  <sub>★ 396 · Rust · MIT · clone · pushed 2026-12-18 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`git clone https://github.com/orwa-mahmoud/nightshift.git`</sub>
+  <sub>★ 397 · Rust · MIT · npx · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`npx nightshift-agents@latest`</sub>
 - **[goul4rt/lgpd-skills](https://github.com/goul4rt/lgpd-skills)** — LGPD privacy audits, consent ledgers and DSAR endpoints
-  <sub>★ 387 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 391 · TypeScript · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add goul4rt/lgpd-skills`</sub>
 - **[Neeeophytee/finding-unknowns-skills](https://github.com/Neeeophytee/finding-unknowns-skills)** — 8 meta-skills that make a coding agent surface your unknowns before they get expensive: blindspot pass, interview, reference hunt, implementation plan/notes, pitch packager, and a pre-merge change quiz. Works in Claude Code, Codex, and Cursor via the agentskills.io SKILL.md format
-  <sub>★ 383 · JavaScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 384 · JavaScript · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Neeeophytee/finding-unknowns-skills`</sub>
 - **[zxkane/aws-skills](https://github.com/zxkane/aws-skills)** — AWS development with infrastructure automation and cloud architecture patterns
   <sub>★ 381 · Python · MIT · npx · pushed 2026-06-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/zxkane/aws-skills --skill aws-cdk-development`</sub>
 - **[SupercmoHQ/superCMO-skills](https://github.com/SupercmoHQ/superCMO-skills)** — Open-source skills + local MCP server for marketing video &amp; image production: UGC videos, ad videos, product photography, and image ads from a product photo and a brief; casts AI actors, picks the best image/video models, edits any-length clips with consistent actor and product, and researches competitor ads. BYO or managed keys, Apache-2.0
-  <sub>★ 377 · Python · Apache-2.0 · npx · pushed 2026-11-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 379 · Python · Apache-2.0 · npx · pushed 2026-11-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx --yes @supercmo/skills@0.1.27 --all`</sub>
 - **[smixs/creative-director-skill](https://github.com/smixs/creative-director-skill)** — AI creative director with recursive self-assessment: 20+ methodologies (SIT, TRIZ, Bisociation, SCAMPER, Synectics), 3-axis evaluation calibrated against Cannes/D&amp;AD/HumanKind, 5-phase process from brief to presentation
   <sub>★ 361 · Python · CC-BY-4.0 · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -382,43 +382,43 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 347 · JavaScript · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Aboudjem/humanizer-skill -g`</sub>
 - **[zscole/model-hierarchy-skill](https://github.com/zscole/model-hierarchy-skill)** — Cost-optimized model routing based on task complexity
-  <sub>★ 342 · Python · MIT · source · pushed 2026-02-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 341 · Python · MIT · source · pushed 2026-02-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/zscole/model-hierarchy-skill.git`</sub>
 - **[EveryInc/charlie-cfo-skill](https://github.com/EveryInc/charlie-cfo-skill)** — Bootstrapped CFO financial management inspired by Charlie Munger
   <sub>★ 340 · MIT · npx · pushed 2026-01-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add EveryInc/charlie-cfo-skill`</sub>
 - **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse)** — Turn PDFs and papers into styled slides
-  <sub>★ 333 · Python · MIT · clone · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 334 · Python · MIT · clone · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/helloo1568/slidemuse.git`</sub>
+- **[akseolabs-seo/seo-coach](https://github.com/akseolabs-seo/seo-coach)** — Beginner SEO coaching on your own site, step by step
+  <sub>★ 331 · JavaScript · MIT · clone · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/akseolabs-seo/seo-coach`</sub>
+- **[Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills)** — Script, edit and publish short-form and YouTube videos
+  <sub>★ 330 · JavaScript · MIT · npx · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`npx skills add Melvynx/video-agent-skills -a claude-code`</sub>
 - **[talkstream/ru-text](https://github.com/talkstream/ru-text)** — Proofreads Russian text: typography, bureaucratese, AI-writing tells; scores 0–10
-  <sub>★ 327 · Shell · MIT · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 329 · Shell · MIT · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add talkstream/ru-text`</sub>
 - **[uucz/moyu](https://github.com/uucz/moyu)** — Anti-over-engineering skill with 5 variants and 10 platforms
   <sub>★ 326 · Python · MIT · npx · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add uucz/moyu`</sub>
-- **[Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills)** — Script, edit and publish short-form and YouTube videos
-  <sub>★ 321 · JavaScript · MIT · npx · pushed 2026-12-13 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`npx skills add Melvynx/video-agent-skills -a claude-code`</sub>
 - **[ohad6k/emulo](https://github.com/ohad6k/emulo)** — Mines AI coding logs into personal agent profiles
   <sub>★ 310 · HTML · MIT · npx · pushed 2026-10-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add ohad6k/emulo@emulo`</sub>
-- **[akseolabs-seo/seo-coach](https://github.com/akseolabs-seo/seo-coach)** — Beginner SEO coaching on your own site, step by step
-  <sub>★ 305 · JavaScript · MIT · clone · pushed 2026-11-26 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/akseolabs-seo/seo-coach`</sub>
 - **[KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills)** — 280+ skills for literature review, analysis, and paper writing
-  <sub>★ 295 · Python · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 296 · Python · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add KalarisLabs/research-agent-skills`</sub>
 - **[backtrue/thinkwithblack-skill](https://github.com/backtrue/thinkwithblack-skill)** — 365 bilingual marketing workflows for ads, pricing, and customer retention
   <sub>★ 289 · Python · MIT · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/backtrue/thinkwithblack-skill.git`</sub>
 - **[Hyacehila/humanizer-zh-next](https://github.com/Hyacehila/humanizer-zh-next)** — Chinese writing editor with academic and grant proposal modes
-  <sub>★ 283 · Python · MIT · npx · pushed 2026-10-25 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 284 · Python · MIT · npx · pushed 2026-10-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/Hyacehila/humanizer-zh-next`</sub>
 - **[qdrant/skills](https://github.com/qdrant/skills)** — Agent skills for Qdrant vector search, covering scaling, performance optimization, search quality, monitoring, deployment, model migration, version upgrades, and SDK usage across Python, TypeScript, Rust, Go, .NET, and Java
-  <sub>★ 274 · Python · Apache-2.0 · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 274 · Python · Apache-2.0 · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add qdrant/skills/meta/qdrant-advisor`</sub>
 - **[bmz404/ReelCue](https://github.com/bmz404/ReelCue)** — Scores videos with reference-guided original music and timed sound effects
-  <sub>★ 272 · Python · MIT · source · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 274 · Python · MIT · source · pushed 2026-12-11 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/bmz404/ReelCue.git`</sub>
 - **[shouldnotappearcalm/a-share-skill](https://github.com/shouldnotappearcalm/a-share-skill)** — China A-share (Shanghai/Shenzhen) skills: real-time quotes, K-line history, technical indicators, events, capital flows, sector heatmaps, and paper trading. Works with Claude Code, Cursor, Codex, and Qoder
   <sub>★ 265 · Python · MIT · source · pushed 2026-10-11 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -426,17 +426,17 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
 - **[dembrandt/dembrandt-skills](https://github.com/dembrandt/dembrandt-skills)** — UX and design system skills: hierarchy, typography, accessibility, interactions
   <sub>★ 264 · JavaScript · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add dembrandt/dembrandt-skills --all`</sub>
+- **[pattern-ai-labs/agentcall](https://github.com/pattern-ai-labs/agentcall)** — Let your AI agents join Google Meet, Zoom, Teams calls and collaborate like a real team-mate
+  <sub>★ 261 · Python · MIT · npx · pushed 2026-12-16 · WSL2 · macOS? · Linux</sub>
+  <sub>`npx skills add pattern-ai-labs/agentcall --agent junie`</sub>
 - **[kklimuk/docx-cli](https://github.com/kklimuk/docx-cli)** — Work on .docx files at ~1/2 cost of other skills
   <sub>★ 260 · TypeScript · MIT · npx · pushed 2026-11-12 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add kklimuk/docx-cli`</sub>
-- **[pattern-ai-labs/agentcall](https://github.com/pattern-ai-labs/agentcall)** — Let your AI agents join Google Meet, Zoom, Teams calls and collaborate like a real team-mate
-  <sub>★ 254 · Python · MIT · npx · pushed 2026-12-16 · WSL2 · macOS? · Linux</sub>
-  <sub>`npx skills add pattern-ai-labs/agentcall --agent junie`</sub>
 - **[Azhi-ss/academic-figure-skills](https://github.com/Azhi-ss/academic-figure-skills)** — 3-skill pack for publication-ready academic figures and architecture diagrams: grounds structure in repos/papers (fig-analyze), renders and visually audits with 3+1 style profiles (fig-draw), and exports editable PowerPoint with native text boxes (fig-pptx)
-  <sub>★ 254 · Python · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 256 · Python · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Azhi-ss/academic-figure-skills -g --all`</sub>
 - **[coderabbitai/skills](https://github.com/coderabbitai/skills)** — Code review and PR autofix workflows for coding agents
-  <sub>★ 252 · Python · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 252 · Python · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add coderabbitai/skills`</sub>
 - **[scarletkc/vexor](https://github.com/scarletkc/vexor)** — Vector-powered CLI for semantic file search with a Claude/Codex skill
   <sub>★ 251 · Python · MIT · pip · pushed 2026-10-31 · Win · WSL2? · macOS? · Linux</sub>
@@ -445,28 +445,28 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 243 · JavaScript · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/oliver-zehentleitner/keep-the-why/tree/latest/skills/keep-the-why`</sub>
 - **[Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp)** — 15 skills for read-only search, product cards, seller details, reviews, and cross-marketplace price comparison across 12 Russian and Chinese marketplaces without API keys
-  <sub>★ 241 · Python · MIT · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 242 · Python · MIT · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx ru-marketplace-mcp setup`</sub>
 - **[Xquik-dev/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper)** — Tweet search, profile tweets, follower export, media, posting, replies, MCP
-  <sub>★ 239 · TypeScript · MIT · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 240 · TypeScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`bunx skills@1.5.3 add Xquik-dev/x-twitter-scraper`</sub>
 - **[scarletkc/agents](https://github.com/scarletkc/agents)** — Reusable standards and workflow skills for AI coding agents
-  <sub>★ 233 · Python · Apache-2.0 · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 234 · Python · Apache-2.0 · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add scarletkc/agents -g`</sub>
+- **[LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui)** — Reviews AI-generated interfaces for layout problems and missing states
+  <sub>★ 224 · Python · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills@1.10.1 add https://github.com/LeoStehlik/no-slop-ui --skill no-slop-ui`</sub>
 - **[tinqiao-oss/engramory](https://github.com/tinqiao-oss/engramory)** — Curated plain-Markdown long-term memory with a size-capped index
   <sub>★ 223 · JavaScript · MIT · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tinqiao-oss/engramory.git`</sub>
 - **[Kayforkind/reimagine-it](https://github.com/Kayforkind/reimagine-it)** — Redesign HTML pages using only their existing content
   <sub>★ 221 · JavaScript · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx reimagine-it --auto -i page.html -o redesign.html`</sub>
-- **[LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui)** — Reviews AI-generated interfaces for layout problems and missing states
-  <sub>★ 220 · Python · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills@1.10.1 add https://github.com/LeoStehlik/no-slop-ui --skill no-slop-ui`</sub>
 - **[jthack/ffuf-claude-skill](https://github.com/jthack/ffuf_claude_skill)** — Web fuzzing with ffuf
   <sub>★ 217 · Python · clone · pushed 2025-10-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/jthack/ffuf_claude_skill`</sub>
 - **[MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop)** — Removes named AI writing tells (tricolons, em-dash pileups, hedging stacks, sycophancy openers, stock vocab like "delve"/"crucial"). Split lint/rewrite modes for auditing your own text without auto-rewriting. Five intensity levels, MIT
-  <sub>★ 214 · Python · MIT · pipx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 215 · Python · MIT · pipx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pipx install unslop`</sub>
 - **[taisly/agent](https://github.com/taisly/agent)** — Codex plugin, Agent Skill, CLI, and MCP server for publishing approved short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook through Taisly
   <sub>★ 214 · JavaScript · MIT · npm · pushed 2026-12-16 · Win · WSL2? · macOS · Linux</sub>
@@ -478,7 +478,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 213 · Shell · npx · pushed 2026-04-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Digidai/product-manager-skills`</sub>
 - **[infrasity-labs/dev-gtm-claude-skills](https://github.com/Infrasity-Labs/dev-gtm-claude-skills)** — GTM-focused skill collection for developer go-to-market workflows including launch planning, positioning, and outbound sequences
-  <sub>★ 210 · Python · MIT · npx · pushed 2026-11-23 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 212 · Python · MIT · npx · pushed 2026-11-23 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add Infrasity-Labs/dev-gtm-claude-skills`</sub>
 - **[hqhq1025/skill-optimizer](https://github.com/hqhq1025/skill-optimizer)** — Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis. Works with Claude Code, Codex, and any Agent Skills-compatible agent
   <sub>★ 206 · Python · MIT · clone · pushed 2026-05-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -487,37 +487,37 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 205 · Python · MIT · npx · pushed 2026-10-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add kgraph57/mckinsey-style-visualization-skill`</sub>
 - **[funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design)** — Audits AI-generated frontend for 90 design tells, with a scanner
-  <sub>★ 193 · JavaScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 194 · JavaScript · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add funboy322/avoid-ai-design`</sub>
 - **[LumioGames/LGUI](https://github.com/LumioGames/LGUI)** — Build and preview game interfaces across engines with LGUI
-  <sub>★ 193 · JavaScript · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 194 · JavaScript · source · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/LumioGames/LGUI.git`</sub>
 - **[off-grid-ai/skills](https://github.com/wednesday-solutions/alfred)** — 49 skills for testing, design review, refactoring and deploys
   <sub>★ 191 · Python · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add wednesday-solutions/alfred`</sub>
 - **[Krocean/PPHTML-BD](https://github.com/Krocean/PPHTML-BD)** — Run interactive HTML pages inside PowerPoint slide shows
-  <sub>★ 189 · PowerShell · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 190 · PowerShell · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Krocean/PPHTML-BD -g`</sub>
+- **[CHSZLab/aae](https://github.com/CHSZLab/AgenticAlgorithmEngineering)** — Hypothesis-driven performance optimization with verified patches and PDF reports
+  <sub>★ 189 · Python · MIT · clone · pushed 2026-12-19 · WSL2 · Linux</sub>
+  <sub>`git clone https://github.com/CHSZLab/AgenticAlgorithmEngineering`</sub>
 - **[vaibhavarora14/job-application-agent](https://github.com/vaibhavarora14/job-application-agent)** — JobAppAgent: free MIT open-source job application agent, one verified résumé
   <sub>★ 187 · JavaScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx job-application-agent@latest install --source=readme`</sub>
-- **[CHSZLab/aae](https://github.com/CHSZLab/AgenticAlgorithmEngineering)** — Hypothesis-driven performance optimization with verified patches and PDF reports
-  <sub>★ 187 · Python · MIT · clone · pushed 2026-12-18 · WSL2 · Linux</sub>
-  <sub>`git clone https://github.com/CHSZLab/AgenticAlgorithmEngineering`</sub>
 - **[raintree-technology/hig-doctor](https://github.com/raintree-technology/hig-doctor)** — Apple Human Interface Guidelines as 14 agent skills covering platforms, foundations, components, patterns, inputs, and technologies for iOS, macOS, visionOS, watchOS, and tvOS
-  <sub>★ 185 · TypeScript · MIT · gh-action · pushed 2026-12-17</sub>
+  <sub>★ 186 · TypeScript · MIT · gh-action · pushed 2026-12-18</sub>
   <sub>`uses: raintree-technology/hig-doctor@main # in .github/workflows/*.yml`</sub>
 - **[laulauraluo/looks-good-to-ai](https://github.com/laulauraluo/looks-good-to-ai)** — Three-pass review workflow for AI-generated pull requests
   <sub>★ 184 · Python · MIT · npx · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add laulauraluo/looks-good-to-ai`</sub>
 - **[Vladimir-Human/humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru)** — Rewrites AI-written Russian text while preserving numbers, dates, and names
-  <sub>★ 182 · Python · MIT · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 183 · Python · MIT · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Vladimir-Human/humanizer-ru`</sub>
 - **[taskade/mcp](https://github.com/taskade/mcp)** — Run Taskade projects, agents and automations from your agent
-  <sub>★ 176 · TypeScript · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 176 · TypeScript · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @modelcontextprotocol/inspector -e TASKADE_API_KEY=your-api-key-here -- npx -y @taskade/mcp-server`</sub>
 - **[Koloyaaa/foreign-academic-translator](https://github.com/Koloyaaa/academic-translation-toolkit)** — Translate foreign academic handouts into Chinese with subject glossaries
-  <sub>★ 171 · Python · MIT · source · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 172 · Python · MIT · source · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Koloyaaa/academic-translation-toolkit.git`</sub>
 - **[Alisa0808/vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill)** — Rewrites a rough idea or shot script into text-to-video prompts
   <sub>★ 171 · JavaScript · npx · pushed 2026-06-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -535,40 +535,40 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 154 · HTML · MIT · clone · pushed 2026-11-11</sub>
   <sub>`git clone https://github.com/9929y/genai-mesh-gradient.git`</sub>
 - **[akseolabs-seo/cinematic-ui](https://github.com/akseolabs-seo/cinematic-ui)** — Direct websites like films: director, shot list, screened frames
-  <sub>★ 152 · JavaScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 153 · JavaScript · MIT · npx · pushed 2026-11-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add akseolabs-seo/cinematic-ui`</sub>
 - **[salemalem/npmscan-mcp-plugin](https://github.com/salemalem/npmscan-mcp-plugin)** — Audit npm packages for malware and trust vulnerabilities
-  <sub>★ 150 · TypeScript · MIT · pipx · pushed 2026-12-09 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 149 · TypeScript · MIT · pipx · pushed 2026-12-09 · Win · WSL2? · macOS · Linux</sub>
   <sub>`pipx install --force "plugin-scanner==3.57.0"`</sub>
 - **[midasmatterhorn/artcraft-skills](https://github.com/midasmatterhorn/artcraft-skills)** — 20 agent skills for the ArtCraft creative apps
-  <sub>★ 145 · PowerShell · MIT · npx · pushed 2026-12-15 · Win · WSL2 · macOS · Linux</sub>
+  <sub>★ 146 · PowerShell · MIT · npx · pushed 2026-12-15 · Win · WSL2 · macOS · Linux</sub>
   <sub>`npx skills add midasmatterhorn/artcraft-skills`</sub>
 - **[wrsmith108/linear-claude-skill](https://github.com/wrsmith108/linear-claude-skill)** — Manage Linear issues, projects, and teams
-  <sub>★ 142 · TypeScript · MIT · clone · pushed 2026-07-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 143 · TypeScript · MIT · clone · pushed 2026-07-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/wrsmith108/linear-claude-skill`</sub>
 - **[tronghieu/agent-skills](https://github.com/tronghieu/agent-skills)** — 18 method-driven skills for knowledge work: strategy, research, writing
   <sub>★ 140 · Python · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add tronghieu/agent-skills`</sub>
 - **[AlphaMao1/AlphaMao_Skills](https://github.com/AlphaMao1/AlphaMao_Skills)** — Agent workflows for creator research, course planning, and prototyping
-  <sub>★ 139 · Python · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 139 · Python · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add AlphaMao1/AlphaMao_Skills --skill pet-3d-holo-card`</sub>
 - **[MetcalfSolutions/Satori](https://github.com/MetcalfSolutions/Satori)** — Open-source wisdom companion skill (Apache 2.0) for coding agents and web chat, built to be outgrown: one lens per turn, a local SQLite memory vault, and trigger discipline that stays silent during pure coding work
-  <sub>★ 132 · Python · Apache-2.0 · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 133 · Python · Apache-2.0 · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add metcalfsolutions/satori`</sub>
 - **[ollygarden/opentelemetry-agent-skills](https://github.com/ollygarden/opentelemetry-agent-skills)** — Vendor-neutral OpenTelemetry skills: SDKs, Collector, OTTL, semantic conventions
-  <sub>★ 131 · Go · Apache-2.0 · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 132 · Go · Apache-2.0 · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/ollygarden/opentelemetry-agent-skills`</sub>
 - **[mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)** — Build Three.js apps and games with Mint MCP 3D assets
   <sub>★ 128 · TypeScript · MIT · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx https://github.com/mintdotgg/mint-agent-skills/releases/download/v0.2.0/mintgg-setup-0.2.0.tgz`</sub>
-- **[JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills)** — Design, UI polish, code review grading, AI evals, SEO audits
-  <sub>★ 121 · JavaScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
-  <sub>`npx skills add JasonColapietro/suede-creator-skills`</sub>
 - **[YannisKiefer/dark-psychology-skills](https://github.com/YannisKiefer/dark-psychology-skills)** — 13 sales and negotiation skills for agents distilled from 36 books (CIA psyop manuals, FBI behavioral research, propaganda science, persuasion classics); every tactic passes an honest-influence filter: it must still work when fully disclosed
-  <sub>★ 120 · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 121 · Python · MIT · npx · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add YannisKiefer/dark-psychology-skills`</sub>
+- **[JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills)** — Design, UI polish, code review grading, AI evals, SEO audits
+  <sub>★ 121 · JavaScript · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>`npx skills add JasonColapietro/suede-creator-skills`</sub>
 - **[ScrapeAtlas/social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills)** — Social media research skills: outlier posts, comment mining, ads, influencers
-  <sub>★ 118 · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 119 · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add ScrapeAtlas/social-media-agent-skills`</sub>
 - **[siril9/presentation-skill](https://github.com/siril9/presentation-skill)** — Generate editable PowerPoint decks from source with visual QA
   <sub>★ 117 · Python · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -576,23 +576,23 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
 - **[squirrelscan/squirrelscan](https://github.com/squirrelscan/skills)** — Audits websites for SEO, performance, security, accessibility and returns fixes
   <sub>★ 113 · TypeScript · MIT · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add squirrelscan/skills`</sub>
-- **[woniu9524/open-web-bridge](https://github.com/woniu9524/open-web-bridge)** — Drive your real, logged-in Chrome via CDP from Claude Code, Codex, or Gemini CLI: semantic snapshots, real mouse clicks, human handoff for captchas and logins, HAR capture and replay
-  <sub>★ 108 · JavaScript · MIT · npm · pushed 2026-08-23 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npm i -g open-web-bridge # CLI + extension files + agent skill, one command`</sub>
 - **[soba-labs/langchain-agent-skills](https://github.com/soba-labs/langchain-agent-skills)** — LangChain, LangGraph, LangSmith and Deep Agents development skills
   <sub>★ 108 · Python · MIT · npx · pushed 2026-11-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add soba-labs/langchain-agent-skills`</sub>
 - **[qingsongcui/contextcore](https://github.com/qingsongcui/ContextCore)** — Cross-agent session relay and source-cited memory across coding assistants
   <sub>★ 102 · Python · MIT · pip · pushed 2026-12-17 · macOS</sub>
   <sub>`pip install contextcore`</sub>
+- **[woniu9524/open-web-bridge](https://github.com/woniu9524/open-web-bridge)** — Drive your real, logged-in Chrome via CDP from Claude Code, Codex, or Gemini CLI: semantic snapshots, real mouse clicks, human handoff for captchas and logins, HAR capture and replay
+  <sub>★ 101 · JavaScript · MIT · npm · pushed 2026-08-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npm i -g open-web-bridge # CLI + extension files + agent skill, one command`</sub>
 - **[Tubo2333/obsidian-knowledge-brain](https://github.com/Tubo2333/obsidian-knowledge-brain)** — Cross-session knowledge memory and rule evolution for AI coding agents
   <sub>★ 101 · Python · MIT · clone · pushed 2026-07-02 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Tubo2333/obsidian-knowledge-brain.git`</sub>
 - **[Kevin7Qi/codex-collab](https://github.com/Kevin7Qi/codex-collab)** — Collaborate with Codex from Claude Code
-  <sub>★ 100 · TypeScript · MIT · clone · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 100 · TypeScript · MIT · clone · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Kevin7Qi/codex-collab.git`</sub>
 - **[Xquik-dev/tweetclaw](https://github.com/Xquik-dev/tweetclaw)** — Post tweets, replies, DMs; search, monitor, run giveaways
-  <sub>★ 98 · TypeScript · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 98 · TypeScript · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add xquik-dev/tweetclaw`</sub>
 - **[muthuishere/hand-drawn-diagrams](https://github.com/muthuishere/hand-drawn-diagrams)** — Generate hand-drawn Excalidraw diagrams from a prompt — animated SVG, hosted edit link, and PNG export. Works with Claude Code, Codex, Gemini CLI, and any agent supporting standard skill paths
   <sub>★ 98 · Python · npx · pushed 2026-09-27 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -607,10 +607,10 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 94 · Shell · MIT · npx · pushed 2026-10-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add eduardo-sl/go-agent-skills`</sub>
 - **[vmware-skills/VMware-AIops](https://github.com/vmware-skills/VMware-AIops)** — AI-powered VMware vCenter/ESXi monitoring and operations: inventory queries, health/alarms, VM lifecycle (create, delete, snapshot, clone, migrate), vSAN management, Aria Operations analytics, and scheduled log scanning. Supports Claude Code, Gemini CLI, Codex, Aider, Trae, Kimi, and MCP
-  <sub>★ 93 · Python · MIT · uv · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 93 · Python · MIT · uv · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install vmware-aiops==2.6.0`</sub>
 - **[ouxxyy/ouba-classmate](https://github.com/ouxxyy/ouba-classmate)** — Career skills: deterministic resume-JD matching, mock interviews, employer checks
-  <sub>★ 93 · Python · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 93 · Python · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add ouxxyy/ouba-classmate --list`</sub>
 - **[selfishprimate/seekter](https://github.com/selfishprimate/seekter)** — Daily job search, rule-based filtering and form filling in Chrome
   <sub>★ 91 · JavaScript · MIT · npx · pushed 2026-11-12 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -621,24 +621,24 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
 - **[archcore-ai/archcore](https://github.com/archcore-ai/archcore)** — Spec-driven development and context engineering for AI coding agents
   <sub>★ 82 · TypeScript · Apache-2.0 · psh · pushed 2026-12-13 · Win · WSL2 · macOS? · Linux?</sub>
   <sub>`irm https://archcore.ai/install.ps1 | iex`</sub>
-- **[humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill)** — Rewrite DOCX/PPTX in place, incl. Arabic
-  <sub>★ 80 · Python · Apache-2.0 · clone · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/humanpen/humanpen-skill`</sub>
+- **[jgsystemsconsulting/jgs-se-knowledge-packs](https://github.com/jgsystemsconsulting/jgs-se-knowledge-packs)** — 74 licence-vetted systems-engineering reference packs for coding agents
+  <sub>★ 81 · Python · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add jgsystemsconsulting/jgs-se-knowledge-packs -l # list available packs`</sub>
+- **[publora/skills](https://github.com/publora/skills)** — Draft, schedule and publish posts to ten social networks
+  <sub>★ 80 · Python · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add publora/skills`</sub>
 - **[Cap-go/capgo-skills](https://github.com/Cap-go/capgo-skills)** — Capacitor app upgrades, live updates, native builds and migrations
   <sub>★ 80 · JavaScript · MIT · npm · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @capgo/cli`</sub>
-- **[jgsystemsconsulting/jgs-se-knowledge-packs](https://github.com/jgsystemsconsulting/jgs-se-knowledge-packs)** — 74 licence-vetted systems-engineering reference packs for coding agents
-  <sub>★ 80 · Python · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add jgsystemsconsulting/jgs-se-knowledge-packs -l # list available packs`</sub>
 - **[Ericyoung-183/alpha-insights](https://github.com/Ericyoung-183/alpha-insights)** — Harness-enforced business research for Claude Code and Codex
   <sub>★ 79 · Python · MIT · clone · pushed 2026-06-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Ericyoung-183/alpha-insights.git`</sub>
-- **[publora/skills](https://github.com/publora/skills)** — Draft, schedule and publish posts to ten social networks
-  <sub>★ 78 · Python · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add publora/skills`</sub>
 - **[zhuyansen/backlink-guard](https://github.com/zhuyansen/backlink-guard)** — Vet link sources against Google spam policies before submitting
   <sub>★ 78 · Python · MIT · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add zhuyansen/backlink-guard`</sub>
+- **[humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill)** — Rewrite DOCX/PPTX in place, incl. Arabic
+  <sub>★ 76 · Python · Apache-2.0 · clone · pushed 2026-12-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/humanpen/humanpen-skill`</sub>
 - **[arifszn/slide-wright](https://github.com/arifszn/slide-wright)** — Generate themed HTML slide decks, export to PowerPoint or PDF
   <sub>★ 75 · JavaScript · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add arifszn/slide-wright`</sub>
@@ -670,7 +670,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 65 · Shell · MIT · script · pushed 2026-02-07 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/hanfang/claude-memory-skill/main/install.sh | bash`</sub>
 - **[wgwtest/novel-writing](https://github.com/wgwtest/novel-writing)** — Plans and revises fiction with viewpoint, dialogue, and style checks
-  <sub>★ 64 · Python · MIT · npx · pushed 2026-09-26 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 65 · Python · MIT · npx · pushed 2026-09-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/wgwtest/novel-writing --skill novel-writing`</sub>
 - **[wendylabsinc/claude-skills](https://github.com/wendylabsinc/claude-skills)** — Swift Server development guidance with linting tool for best practices
   <sub>★ 64 · Swift · clone · pushed 2026-11-18 · macOS</sub>
@@ -700,32 +700,35 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 54 · clone · pushed 2026-01-27</sub>
   <sub>`git clone https://github.com/robzolkos/skill-rails-upgrade.git`</sub>
 - **[shalintripathi/saas-marketing-agents](https://github.com/shalintripathi/saas-marketing-agents)** — B2B SaaS marketing team: 90 agents, one orchestrator
-  <sub>★ 53 · Markdown · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 53 · Markdown · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add shalintripathi/saas-marketing-agents`</sub>
 - **[zilliztech/milvus-skill](https://github.com/zilliztech/milvus-skill)** — Manage Milvus collections, indexes, vector searches, and RAG workflows
   <sub>★ 51 · Apache-2.0 · pip · pushed 2026-03-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install pymilvus`</sub>
 - **[kinprove/genealogy-research-recipes](https://github.com/Kinprove/genealogy-research-recipes)** — Fact-checked recipes for DNA evidence and genealogy record searches
-  <sub>★ 51 · Python · npx · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 51 · Python · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Kinprove/genealogy-research-recipes`</sub>
+- **[kinlace/parent-recap](https://github.com/kinlace/parent-recap)** — Evening email brief of Finnish school, daycare and club messages
+  <sub>★ 50 · Python · MIT · psh · pushed 2026-12-18 · Win · macOS?</sub>
+  <sub>`irm https://raw.githubusercontent.com/kinlace/parent-recap/stable/install.ps1 | iex`</sub>
 - **[gfargo/tui-design-skill](https://github.com/gfargo/tui-design-skill)** — Design and review clean, professional terminal UIs and CLIs
   <sub>★ 50 · Python · MIT · npx · pushed 2026-11-29 · WSL2 · macOS? · Linux</sub>
   <sub>`npx skills add gfargo/tui-design-skill`</sub>
 - **[HKTITAN/skills](https://github.com/HKTITAN/skills)** — UI craft, design tokens, SVG, sound and launch film skills
-  <sub>★ 50 · JavaScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 50 · JavaScript · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add HKTITAN/skills`</sub>
 - **[khasky/awesome-agent-skills](https://github.com/khasky/awesome-agent-skills)** — 50 skills for code review, audits, testing, debugging and git
   <sub>★ 50 · Python · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add ./skills -g -s "*" -a claude-code codex gemini-cli -y`</sub>
+- **[romene-dev/echo](https://github.com/romene-dev/echo)** — Great engineers' and designers' principles review your code and designs
+  <sub>★ 50 · Python · MIT · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add romene-dev/echo`</sub>
 - **[more-io/apple-bridges](https://github.com/more-io/claude-apple-bridges)** — Native macOS app access — manage Apple Reminders, Calendar, Contacts, Notes, Mail, and tmux sessions via Swift CLI bridges
   <sub>★ 50 · Swift · MIT · clone · pushed 2026-12-07 · macOS</sub>
   <sub>`git clone https://github.com/more-io/claude-apple-bridges.git`</sub>
 - **[kulchankas/paranoid](https://github.com/kulchankas/paranoid)** — Pentests your running app: find, prove, patch, re-verify
   <sub>★ 49 · Python · MIT · npx · pushed 2026-10-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add kulchankas/paranoid/skills/paranoid`</sub>
-- **[romene-dev/echo](https://github.com/romene-dev/echo)** — Great engineers' and designers' principles review your code and designs
-  <sub>★ 49 · Python · MIT · npx · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add romene-dev/echo`</sub>
 - **[aurite-ai/agent-verifier](https://github.com/Aurite-ai/agent-verifier)** — Reviews AI agent code for secrets, unbounded loops, hallucinated tools
   <sub>★ 48 · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add aurite-ai/agent-verifier -a claude-code -a cursor -a <your-fav-coding-agent>`</sub>
@@ -759,21 +762,18 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
 - **[perso-ai/perso-dubbing](https://github.com/perso-ai/perso-dubbing-plugin)** — Video translator: dubbing, lip-sync, subtitles, and short clips
   <sub>★ 40 · JavaScript · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx perso-dubbing --host <agent> # → ~/.<agent>/skills`</sub>
-- **[kinlace/parent-recap](https://github.com/kinlace/parent-recap)** — Evening email brief of Finnish school, daycare and club messages
-  <sub>★ 39 · Python · MIT · psh · pushed 2026-12-18 · Win · macOS?</sub>
-  <sub>`irm https://raw.githubusercontent.com/kinlace/parent-recap/stable/install.ps1 | iex`</sub>
 - **[swaylq/humanize-chinese](https://github.com/swaylq/humanize-chinese)** — Detect and rewrite AI-generated Chinese text, fully offline, no LLM
-  <sub>★ 39 · Python · npx · pushed 2026-08-29 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 38 · Python · npx · pushed 2026-08-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/swaylq/humanize-chinese.git`</sub>
+- **[ysskrishna/ai-agent-skills](https://github.com/ysskrishna/ai-agent-skills)** — Structured thinking skills: five whys, pre-mortem, trade-offs
+  <sub>★ 37 · Python · MIT · npx · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add ysskrishna/ai-agent-skills`</sub>
 - **[frmoretto/clarity-gate](https://github.com/frmoretto/clarity-gate)** — Epistemic quality verification for RAG systems
-  <sub>★ 37 · Python · clone · pushed 2026-03-02 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 37 · Python · clone · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/frmoretto/clarity-gate`</sub>
 - **[wedsamuel1230/embedded-engineering-skills](https://github.com/wedsamuel1230/embedded-engineering-skills)** — 27 embedded engineering skills covering bring-up, power rails, EMC, OTA and production test
   <sub>★ 37 · Python · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add wedsamuel1230/embedded-engineering-skills`</sub>
-- **[ysskrishna/ai-agent-skills](https://github.com/ysskrishna/ai-agent-skills)** — Structured thinking skills: five whys, pre-mortem, trade-offs
-  <sub>★ 36 · Python · MIT · npx · pushed 2026-11-18 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add ysskrishna/ai-agent-skills`</sub>
 - **[lukstei/slop-grader](https://github.com/lukstei/slop-grader)** — Rule-based CLI tool powered by TypeSafe Jev that evaluates documents against custom rulesets, producing document scores and line-by-line violation flags to guide auto-fixing with an AI agent
   <sub>★ 36 · TypeScript · MIT · npx · pushed 2026-10-29 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @lukstei/slop-grader@latest -r no-ai-slop examples/slop.md`</sub>
@@ -793,7 +793,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 31 · Python · MIT · source · pushed 2026-02-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/rameerez/claude-code-startup-skills.git`</sub>
 - **[metalbear-co/skills](https://github.com/metalbear-co/skills)** — Skills that let agents code and test against your Kubernetes cluster using mirrord
-  <sub>★ 31 · Python · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 31 · Python · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add metalbear-co/skills`</sub>
 - **[nagameTW/formosa-humanizer](https://github.com/nagameTW/formosa-humanizer)** — Removes AI-writing markers from Taiwan Traditional Chinese text
   <sub>★ 30 · Markdown · MIT · npx · pushed 2026-10-22 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -804,15 +804,15 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
 - **[dannwaneri/spec-writer](https://github.com/dannwaneri/spec-writer)** — Turns vague requests into spec, plan, and tasks
   <sub>★ 30 · clone · pushed 2026-03-18</sub>
   <sub>`git clone https://github.com/dannwaneri/spec-writer.git`</sub>
+- **[hlibsuslov/telegram-bot-ui](https://github.com/hlibsuslov/telegram-bot-ui)** — Design Telegram bot keyboards, widgets and Mini Apps
+  <sub>★ 30 · Python · MIT · clone · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/hlibsuslov/telegram-bot-ui.git`</sub>
 - **[NotMyself/claude-win11-speckit-update-skill](https://github.com/NotMyself/claude-win11-speckit-update-skill)** — Windows 11 system management
   <sub>★ 30 · PowerShell · MIT · clone · pushed 2025-10-26 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/NotMyself/claude-win11-speckit-update-skill`</sub>
 - **[VoDaiLocz/kilo-kit-mcp](https://github.com/VoDaiLocz/kilo-kit-mcp)** — Comprehensive library of 177 curated skills paired with an MCP runtime enforcing protocol-level C4 workflow gates, hard-gated command execution with security guardrails, and 5 cognitive reasoning engines (Tree of Thoughts DAG, Adversarial Grilling, 5-Whys Root Cause Tracer, Context Compactor, Self-Evolution) for Claude Code, Cursor, Antigravity, and Codex
   <sub>★ 29 · Python · Apache-2.0 · npm · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npm install -g @vodailocz/kilo-kit-mcp`</sub>
-- **[hlibsuslov/telegram-bot-ui](https://github.com/hlibsuslov/telegram-bot-ui)** — Design Telegram bot keyboards, widgets and Mini Apps
-  <sub>★ 29 · Python · MIT · clone · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/hlibsuslov/telegram-bot-ui.git`</sub>
 - **[szarkans/multi](https://github.com/szarkans/multi)** — several models review the same code, one merged report
   <sub>★ 28 · Shell · MIT · npx · pushed 2026-12-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add szarkans/multi`</sub>
@@ -846,15 +846,15 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
 - **[TranNhatPhi/ptechstack](https://github.com/TranNhatPhi/ptechstack)** — Compile agent skills and load workflow context on demand
   <sub>★ 20 · Rust · MIT · psh · pushed 2026-12-14 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/TranNhatPhi/ptechstack/main/scripts/install.ps1 | iex`</sub>
+- **[nospicyplease/amazon-ppc-advanced-skills](https://github.com/nospicyplease/amazon-ppc-advanced-skills)** — Amazon Ads PPC diagnosis, growth planning and search-term harvesting
+  <sub>★ 20 · Python · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add nospicyplease/amazon-ppc-advanced-skills`</sub>
 - **[ethos-link/rails-conventions](https://github.com/ethos-link/rails-conventions)** — Rails 8 conventions for consistent production code changes
   <sub>★ 19 · Ruby · MIT · npx · pushed 2026-12-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/ethos-link/rails-conventions --skill rails-conventions`</sub>
 - **[momentic-ai/skills](https://github.com/momentic-ai/skills)** — Write, run, and repair Momentic browser and mobile E2E tests
   <sub>★ 19 · JavaScript · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y momentic@latest --version`</sub>
-- **[nospicyplease/amazon-ppc-advanced-skills](https://github.com/nospicyplease/amazon-ppc-advanced-skills)** — Amazon Ads PPC diagnosis, growth planning and search-term harvesting
-  <sub>★ 19 · Python · MIT · clone · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`git clone https://github.com/nospicyplease/amazon-ppc-advanced-skills.git`</sub>
 - **[speakeasy-api/sdk-generation-skills](https://github.com/speakeasy-api/sdk-generation-skills)** — Generate SDKs, MCP servers, and Terraform providers from OpenAPI specs
   <sub>★ 18 · Python · Apache-2.0 · npx · pushed 2026-02-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add speakeasy-api/skills`</sub>
@@ -862,7 +862,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>★ 17 · Python · MIT · npx · pushed 2026-11-15 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`npx skills add KyungHwanKim-devs/kubegap -g`</sub>
 - **[Sendmux/skills](https://github.com/qubrics/skills)** — Sendmux email and mailbox workflows for agents
-  <sub>★ 15 · JavaScript · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 15 · JavaScript · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add qubrics/skills`</sub>
 - **[emrekgn/tailored-resume](https://github.com/emrekgn/tailored-resume-skill)** — Tailor resumes to job listings while preserving verified experience
   <sub>★ 15 · HTML · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -879,18 +879,18 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
 - **[NovaCode37/claude-security-skills](https://github.com/NovaCode37/claude-security-skills)** — Eight security review skills: secrets, Python SAST, vulnerable dependencies, Dockerfiles, HTTP headers, CORS, JWTs and prompt injection, standard library only and also runnable in CI
   <sub>★ 13 · Python · MIT · npx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add NovaCode37/claude-security-skills`</sub>
+- **[karero/croftweaver](https://github.com/karero/croftweaver)** — Builds small-business websites, then keeps improving their SEO and GEO
+  <sub>★ 12 · Python · MIT · npx · pushed 2026-12-19 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>`npx skills add karero/croftweaver --skill '*' -g`</sub>
+- **[Virlo-AI/openshortform](https://github.com/Virlo-AI/openshortform)** — Audit short videos and research trends across social platforms
+  <sub>★ 12 · JavaScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add Virlo-AI/openshortform`</sub>
 - **[tushaarmehtaa/tushar-skills](https://github.com/tushaarmehtaa/tushar-skills)** — 34 workflow skills for deploys, outreach, fundraising, specs, launches
   <sub>★ 12 · TypeScript · MIT · npx · pushed 2026-11-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add tushaarmehtaa/tushar-skills --skill <slug> -g -a codex -y`</sub>
 - **[mailtrap/mailtrap-skills](https://github.com/mailtrap/mailtrap-skills)** — Send emails via API/SMTP with sandbox testing
   <sub>★ 11 · Python · MIT · npx · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y mcp-mailtrap`</sub>
-- **[karero/croftweaver](https://github.com/karero/croftweaver)** — Builds small-business websites, then keeps improving their SEO and GEO
-  <sub>★ 11 · Python · MIT · npx · pushed 2026-12-18 · Win? · WSL2 · macOS? · Linux?</sub>
-  <sub>`npx skills add karero/croftweaver --skill '*' -g`</sub>
-- **[Virlo-AI/openshortform](https://github.com/Virlo-AI/openshortform)** — Audit short videos and research trends across social platforms
-  <sub>★ 11 · JavaScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add Virlo-AI/openshortform`</sub>
 - **[bablobanov/hermes-agent-telegram-checklist](https://github.com/bablobanov/hermes-agent-telegram-checklist)** — Create and manage native Telegram checklists with verified writes
   <sub>★ 11 · Python · MIT · npx · pushed 2026-10-15 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add bablobanov/hermes-agent-telegram-checklist`</sub>
@@ -912,15 +912,15 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
 - **[SHADOWPR0/security-bluebook-builder](https://github.com/SHADOWPR0/security-bluebook-builder)** — Build security Blue Books for sensitive apps
   <sub>★ 8 · clone · pushed 2026-12-12</sub>
   <sub>`git clone https://github.com/SHADOWPR0/security-bluebook-builder.git`</sub>
+- **[felipealvarenga/fintech-skills](https://github.com/felipealvarenga/fintech-skills)** — 13 fintech engineering skills with vectors and measured evals
+  <sub>★ 8 · Python · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add felipealvarenga/fintech-skills`</sub>
 - **[sujunmin/agy-ppt](https://github.com/sujunmin/agy-ppt)** — Generate PowerPoint decks without the AI-slop look, purpose-built for the Antigravity+Kiro+Codex pipeline; GPT image rendering handles dense Traditional Chinese slide text far better than Gemini
   <sub>★ 7 · Python · MIT · clone · pushed 2026-10-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/sujunmin/agy-ppt.git`</sub>
 - **[JasperLin2333/yuanxing](https://github.com/JasperLin2333/yuanxing)** — Interactive AI prototyping workbench with flow canvas and PRD
   <sub>★ 7 · JavaScript · MIT · npx · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add JasperLin2333/context-continuity --skill context-continuity`</sub>
-- **[felipealvarenga/fintech-skills](https://github.com/felipealvarenga/fintech-skills)** — 13 fintech engineering skills with vectors and measured evals
-  <sub>★ 7 · Python · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
-  <sub>`npx skills add felipealvarenga/fintech-skills`</sub>
 - **[posteyai/skills](https://github.com/posteyai/skills)** — Draft, schedule and publish social posts to nine networks
   <sub>★ 6 · JavaScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y skills add posteyai/skills -a <agent> -s postey -y`</sub>
@@ -946,10 +946,10 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-06</sub>
   <sub>`git clone https://github.com/sandbaseai/sandbase-skills.git && cd sandbase-skills/research/multi-source-search`</sub>
 - **[ilyautov/humanizer-ru](https://github.com/ilyautov/humanizer-ru/tree/main/skills/humanizer-ru)** — Removes 64 AI-writing markers from Russian text, with scanner
-  <sub>Python · MIT · in-repo · pushed 2026-12-12</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/ilyautov/humanizer-ru.git && cd humanizer-ru/skills/humanizer-ru`</sub>
 - **[vanshyadav1408/linkedin-outreach](https://github.com/vanshyadav1408/Omentir/tree/main/plugins/omentir/skills/linkedin-outreach)** — LinkedIn prospecting, scoring, and outreach drafts through Omentir MCP
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-18</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/vanshyadav1408/Omentir.git && cd Omentir/plugins/omentir/skills/linkedin-outreach`</sub>
 - **[socai-io/jev-social](https://github.com/socai-io/jev-social/tree/v0.1.10/skills/jev-social)** — Route local social research through Jev and socai CLI
   <sub>JavaScript · MIT · in-repo · pushed 2026-12-01</sub>
@@ -1018,7 +1018,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-11-24</sub>
   <sub>`git clone https://github.com/apify/awesome-skills.git && cd awesome-skills/skills/apify-reddit-scraper`</sub>
 - **[arcmira/find-quotes](https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/find-quotes)** — Find timestamped quotes and clips in YouTube and podcast transcripts
-  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-11</sub>
+  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/arcmira/mcp.git && cd mcp/plugins/arcmira/skills/find-quotes`</sub>
 - **[akii-technologies-ltd/schema-markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup)** — Write and check JSON-LD markup for a web page
   <sub>Markdown · MIT · in-repo · pushed 2026-12-03</sub>
@@ -1027,16 +1027,16 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>JavaScript · in-repo · pushed 2026-12-15</sub>
   <sub>`git clone https://github.com/rnthking/redya-skills.git && cd redya-skills/skill/redya-xiaohongshu`</sub>
 - **[hermoso-ai/hermoso](https://github.com/hermoso-ai/hermoso/tree/main/skills)** — Ad research, image and video ads, posting, campaign management
-  <sub>JavaScript · Apache-2.0 · in-repo · pushed 2026-12-17</sub>
+  <sub>JavaScript · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/hermoso-ai/hermoso.git && cd hermoso/skills`</sub>
 - **[ColinGPT9/clips-kitty](https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty)** — Turn long videos into captioned vertical clips locally
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/ColinGPT9/clips-studio.git && cd clips-studio/skills/clips-kitty`</sub>
 - **[A7s-AI/a7s-analytics](https://github.com/A7s-AI/a7s/tree/main/skills/a7s-analytics)** — Inventory web analytics and plan verified two-stage migrations
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/A7s-AI/a7s.git && cd a7s/skills/a7s-analytics`</sub>
 - **[PopostAI/popost](https://github.com/PopostAI/popost/tree/main/skills/popost)** — Remake viral social videos and carousels with editable projects
-  <sub>HTML · in-repo · pushed 2026-12-17</sub>
+  <sub>HTML · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/PopostAI/popost.git && cd popost/skills/popost`</sub>
 - **[notiondevs/Notion Skills for Claude](https://www.notion.so/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0)** — Skills for working with Notion
   <sub>website</sub>
@@ -1066,7 +1066,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Shell · MIT · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/obra/superpowers.git && cd superpowers/skills/using-superpowers/SKILL.md`</sub>
 - **[xberg-io/xberg](https://github.com/xberg-io/xberg/tree/main/plugin/skills/xberg)** — Extract text, tables, and metadata from 101+ document formats
-  <sub>Rust · MIT · in-repo · pushed 2026-12-18</sub>
+  <sub>Rust · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/xberg-io/xberg.git && cd xberg/plugin/skills/xberg`</sub>
 - **[NeoLabHQ/write-concisely](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/docs/skills/write-concisely)** — Applies the famous *The Elements of Style* book principles to make documentation and writing clearer and more professional by eliminating wordiness and improving structure
   <sub>TypeScript · GPL-3.0 · in-repo · pushed 2026-12-12</sub>
@@ -1096,10 +1096,10 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Python · MIT · in-repo · pushed 2026-12-15</sub>
   <sub>`git clone https://github.com/AugustusW/audio-tldr-skill.git && cd audio-tldr-skill/skills/audio-tldr`</sub>
 - **[voygr-tech/placecall](https://github.com/voygr-tech/placecall/tree/main/skills/placecall)** — Calls US businesses by phone and returns outcome and transcript
-  <sub>Shell · MIT · in-repo · pushed 2026-12-17</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/voygr-tech/placecall.git && cd placecall/skills/placecall`</sub>
 - **[777genius/agent-notifications](https://github.com/777genius/agent-notifications/tree/main/skills/agent-notifications)** — Send desktop attention and progress alerts during agent tasks
-  <sub>Go · in-repo · pushed 2026-12-18</sub>
+  <sub>Go · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/777genius/agent-notifications.git && cd agent-notifications/skills/agent-notifications`</sub>
 - **[kochetkov-ma/brewpage-publish](https://github.com/kochetkov-ma/claude-brewcode/tree/main/skills/brewpage-publish)** — Publish pages, files or folder sites to shareable brewpage.app links
   <sub>JavaScript · MIT · in-repo · pushed 2026-12-15</sub>
@@ -1114,7 +1114,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Shell · GPL-3.0 · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/tw93/Mole.git && cd Mole/skills/mole`</sub>
 - **[Frihet-io/frihet-mcp](https://github.com/Frihet-io/frihet-mcp/tree/main/skills/frihet-mcp)** — AI-native ERP skills for invoicing, CRM, expenses, and tax compliance
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-18</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/Frihet-io/frihet-mcp.git && cd frihet-mcp/skills/frihet-mcp`</sub>
 - **[Heyvhuang/coordinator](https://github.com/Heyvhuang/copybook-skills/tree/main/standalone/coordinator)** — Run several Claude or Codex agents as one delivery team
   <sub>in-repo</sub>
@@ -1123,7 +1123,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Python · MIT · in-repo · pushed 2026-12-17</sub>
   <sub>`git clone https://github.com/jordan-gibbs/prosode.git && cd prosode/skills/prosode/SKILL.md`</sub>
 - **[Rootly-AI-Labs/rootly-incident-responder](https://github.com/rootlyhq/rootly-mcp-server/blob/main/examples/skills/rootly-incident-responder.md)** — AI-powered incident response with ML similarity matching, solution suggestions, and on-call coordination. Requires Rootly MCP Server
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-17</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/rootlyhq/rootly-mcp-server.git && cd rootly-mcp-server/examples/skills/rootly-incident-responder.md`</sub>
 - **[sanjay3290/postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres)** — Execute safe read-only SQL queries against PostgreSQL databases
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-11-02</sub>
@@ -1201,7 +1201,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>JavaScript · MIT · in-repo · pushed 2026-09-17</sub>
   <sub>`git clone https://github.com/reliefeai/browser-relay.git && cd browser-relay/skills/browser-relay`</sub>
 - **[Simon-He95/markstream-install](https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install)** — Install streaming Markdown renderers across five frontend frameworks
-  <sub>Vue · MIT · in-repo · pushed 2026-12-18</sub>
+  <sub>Vue · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/Simon-He95/markstream-vue.git && cd markstream-vue/.agents/skills/markstream-install`</sub>
 - **[drogers0/github-image-upload](https://github.com/drogers0/gh-image/tree/main/skills/github-image-upload)** — Attach screenshots, PDFs, logs, zips, and videos to GitHub PRs, issues, and comments, returning canonical user-attachments URLs. GitHub has no public attachment-upload API. Works with Claude Code, Codex, Cursor, and Gemini CLI
   <sub>Go · MIT · in-repo · pushed 2026-11-04</sub>
@@ -1216,19 +1216,19 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-10-01</sub>
   <sub>`git clone https://github.com/Continuum-AI-Corp/OrcaReplay.git && cd OrcaReplay/skills/orca-replay`</sub>
 - **[tt-a1i/archify](https://github.com/tt-a1i/archify/tree/main/archify)** — Ten interactive HTML diagram types and explainers for anything
-  <sub>JavaScript · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
+  <sub>JavaScript · Apache-2.0 · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/tt-a1i/archify.git && cd archify/archify`</sub>
 - **[d1vai/d1v](https://github.com/d1vai/d1v-cli/blob/main/skills/d1v/SKILL.md)** — Deploy web projects with verified previews and confirmed production releases
-  <sub>Rust · MIT · in-repo · pushed 2026-12-18</sub>
+  <sub>Rust · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/d1vai/d1v-cli.git && cd d1v-cli/skills/d1v/SKILL.md`</sub>
 - **[hermes-labs-ai/lintlang](https://github.com/hermes-labs-ai/lintlang/blob/main/.agents/skills/lintlang/SKILL.md)** — Lint agent instructions for ambiguous tools and missing bounds
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/hermes-labs-ai/lintlang.git && cd lintlang/.agents/skills/lintlang/SKILL.md`</sub>
 - **[UiPath/check-skill](https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/check-skill)** — Measures whether a Claude Code skill triggers: precision and recall
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/UiPath/coder_eval.git && cd coder_eval/plugins/coder-eval/skills/check-skill`</sub>
 - **[unbrowse-ai/unbrowse](https://github.com/unbrowse-ai/unbrowse/tree/main/skill)** — Search, call, and read websites via hosted API or MCP
-  <sub>Rust · Apache-2.0 · in-repo · pushed 2026-12-17</sub>
+  <sub>Rust · Apache-2.0 · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/unbrowse-ai/unbrowse.git && cd unbrowse/skill`</sub>
 - **[exadel-inc/agentic-readiness-assessment](https://github.com/exadel-inc/agentic-readiness-assessment/tree/main/skills/agentic-readiness-assessment)** — Assess repository readiness for AI coding agents and prioritize fixes
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-14</sub>
@@ -1249,7 +1249,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/gal-a/qikly.git && cd qikly/.claude/skills/qikly`</sub>
 - **[supercorp-ai/supercov](https://github.com/supercorp-ai/supercov/tree/main/plugins/supercov/skills/supercov)** — Measure test coverage and write tests for untested code
-  <sub>Rust · MIT · in-repo · pushed 2026-12-18</sub>
+  <sub>Rust · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/supercorp-ai/supercov.git && cd supercov/plugins/supercov/skills/supercov`</sub>
 - **[edonadei/evaluate-skill](https://github.com/edonadei/caliper/tree/main/skills/evaluate-skill)** — Measures skill reliability with repeated runs, with and without it
   <sub>Rust · MIT · in-repo · pushed 2026-12-14</sub>
@@ -1267,7 +1267,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Python · MIT · in-repo · pushed 2026-12-16</sub>
   <sub>`git clone https://github.com/beastlabai/multi-llm-plugin.git && cd multi-llm-plugin/skills/multi-llm`</sub>
 - **[laolaoshiren/zh-code-reviewer](https://github.com/laolaoshiren/claude-code-skills-zh/tree/main/skills/zh-code-reviewer)** — Chinese-output code review skill with structured findings and fix suggestions
-  <sub>Python · MIT · in-repo · pushed 2026-12-17</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/laolaoshiren/claude-code-skills-zh.git && cd claude-code-skills-zh/skills/zh-code-reviewer`</sub>
 - **[GAURAV-1313/codecall](https://github.com/GAURAV-1313/codecall/tree/main/plugins/codecall/skills/codecall)** — Quizzes you on agent-written code, traces flows, runs debugging drills
   <sub>TypeScript · MIT · in-repo · pushed 2026-10-29</sub>
@@ -1296,9 +1296,6 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
 - **[buddy/buddy](https://github.com/buddy/buddy-plugin/tree/main/skills/buddy)** — Deploy apps, run pipelines and expose ports with Buddy
   <sub>MIT · in-repo · pushed 2026-12-17</sub>
   <sub>`git clone https://github.com/buddy/buddy-plugin.git && cd buddy-plugin/skills/buddy`</sub>
-- **[awss1i/checking-a-page](https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page)** — Check a web page by driving every control in Chromium
-  <sub>in-repo</sub>
-  <sub>`git clone https://github.com/awss1i/assay.git && cd assay/plugins/assay/skills/checking-a-page`</sub>
 - **[anysearch-ai/anysearch](https://github.com/anysearch-ai/anysearch-skill/blob/main/SKILL.md)** — Search web and domain sources with parallel queries
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/anysearch-ai/anysearch-skill.git && cd anysearch-skill/SKILL.md`</sub>
@@ -1309,7 +1306,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>TypeScript · MIT · in-repo · pushed 2026-12-17</sub>
   <sub>`git clone https://github.com/BingoWon/apple-rag-mcp.git && cd apple-rag-mcp/skills/apple-dev-docs`</sub>
 - **[e2e-inc/e2e](https://github.com/e2e-inc/e2e/tree/main/skills/e2e)** — Write, run and debug end-to-end tests for web and mobile
-  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
+  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/e2e-inc/e2e.git && cd e2e/skills/e2e`</sub>
 - **[anasfik/FlutterGuard](https://github.com/anasfik/FlutterGuard/tree/main/skill)** — Static security audit of released Flutter APKs on Android
   <sub>Kotlin · MIT · in-repo · pushed 2026-12-10</sub>
@@ -1321,13 +1318,13 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>TypeScript · MIT · in-repo · pushed 2026-12-17</sub>
   <sub>`git clone https://github.com/hyper-elements/hyper-elements.git && cd hyper-elements/skills/email-testing`</sub>
 - **[rootsiemen/loophole-security-scan](https://github.com/rootsiemen/loophole/tree/main/skills/loophole-security-scan)** — Run Loophole SAST scans, triage findings, fix and verify
-  <sub>Python · MIT · in-repo · pushed 2026-12-18</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/rootsiemen/loophole.git && cd loophole/skills/loophole-security-scan`</sub>
 - **[redhat-et/ripwire](https://github.com/redhat-et/ripwire/tree/main/skills)** — Ranked call-graph map, blast radius and quality-delta checks for agents
-  <sub>C++ · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
+  <sub>C++ · Apache-2.0 · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/redhat-et/ripwire.git && cd ripwire/skills`</sub>
 - **[mvanhorn/printing-press](https://github.com/mvanhorn/cli-printing-press/tree/main/skills/printing-press)** — Generates agent-first Go CLIs and MCP servers for any API
-  <sub>Go · MIT · in-repo · pushed 2026-12-16</sub>
+  <sub>Go · MIT · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/mvanhorn/cli-printing-press.git && cd cli-printing-press/skills/printing-press`</sub>
 - **[mostafasudo/worktree-compose](https://github.com/mostafasudo/worktree-compose/blob/main/SKILL.md)** — Run an isolated Docker Compose stack per git worktree
   <sub>TypeScript · MIT · in-repo · pushed 2026-12-17</sub>
@@ -1336,13 +1333,13 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/openqodex/openqodex.git && cd openqodex/skills/openqodex`</sub>
 - **[goodnight000/api-anything](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything)** — Call websites as JSON APIs instead of driving a browser
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-18</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/goodnight000/api-anything.git && cd api-anything/skills/api-anything`</sub>
 - **[Nimbleway/web-router](https://github.com/Nimbleway/webrouter/tree/main/skills/web-router)** — Search, read and research the web; search works keyless
-  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-17</sub>
+  <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/Nimbleway/webrouter.git && cd webrouter/skills/web-router`</sub>
 - **[Makson179/bello](https://github.com/Makson179/Bello/tree/main/plugins/bello)** — Delegate coding to Bello with supervisor, reviewer and adversary roles
-  <sub>Python · MIT · in-repo · pushed 2026-12-17</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/Makson179/Bello.git && cd Bello/plugins/bello`</sub>
 - **[flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev/tree/main/skills/herdr-jev)** — Multi-model triage and triad orchestration for coding agents
   <sub>TypeScript · MIT · in-repo · pushed 2026-12-18</sub>
@@ -1363,10 +1360,10 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-14</sub>
   <sub>`git clone https://github.com/TestSprite/testsprite-cli.git && cd testsprite-cli/skills/testsprite-verify.skill.md`</sub>
 - **[lusor-ai/skills](https://github.com/lusor-ai/lusor/tree/main/skills)** — Phone app skills for agents on real iPhone and Android
-  <sub>TypeScript · AGPL-3.0 · in-repo · pushed 2026-12-18</sub>
+  <sub>TypeScript · AGPL-3.0 · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/lusor-ai/lusor.git && cd lusor/skills`</sub>
 - **[441777523/setup-gemini-hub](https://github.com/441777523/gemini-local-master-hub/tree/main/skills/setup-gemini-hub)** — Interactive setup and agent scanner for Gemini Local Master Hub
-  <sub>JavaScript · AGPL-3.0 · in-repo · pushed 2026-12-18</sub>
+  <sub>JavaScript · AGPL-3.0 · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/441777523/gemini-local-master-hub.git && cd gemini-local-master-hub/skills/setup-gemini-hub`</sub>
 - **[komako-workshop/stringers](https://github.com/komako-workshop/stringers/tree/main/skills/stringers)** — Research mobile apps and run local App Store preflight
   <sub>Python · MIT · in-repo · pushed 2026-12-18</sub>
@@ -1399,19 +1396,19 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>TypeScript · GPL-3.0 · in-repo · pushed 2026-12-12</sub>
   <sub>`git clone https://github.com/NeoLabHQ/context-engineering-kit.git && cd context-engineering-kit/plugins/customaize-agent/skills/prompt-engineering`</sub>
 - **[chrono-meta/context-doctor](https://github.com/chrono-meta/forge-harness/tree/main/plugins/fh-meta/skills/context-doctor)** — Generates .claudeignore and flags context bloat before it costs tokens
-  <sub>Shell · MIT · in-repo · pushed 2026-12-18</sub>
+  <sub>Shell · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/chrono-meta/forge-harness.git && cd forge-harness/plugins/fh-meta/skills/context-doctor`</sub>
 - **[orziz/odai](https://github.com/orziz/odai/tree/main/skills/odai)** — Govern evidence, responsibility routing, safety boundaries, and verified delivery
   <sub>JavaScript · MIT · in-repo · pushed 2026-12-15</sub>
   <sub>`git clone https://github.com/orziz/odai.git && cd odai/skills/odai`</sub>
 - **[vshulcz/deja-history](https://github.com/vshulcz/deja-vu/tree/main/claude-plugin/skills/deja-history)** — Searches your own past sessions across 43 coding agents
-  <sub>Go · MIT · in-repo · pushed 2026-12-17</sub>
+  <sub>Go · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/vshulcz/deja-vu.git && cd deja-vu/claude-plugin/skills/deja-history`</sub>
 - **[vshulcz/deja-search](https://github.com/vshulcz/deja-vu/tree/main/skills/deja-search)** — CLI session recall and blame across 43 coding agents
-  <sub>Go · MIT · in-repo · pushed 2026-12-17</sub>
+  <sub>Go · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/vshulcz/deja-vu.git && cd deja-vu/skills/deja-search`</sub>
 - **[vshulcz/deja-reflect](https://github.com/vshulcz/deja-vu/tree/main/skills/deja-reflect)** — Distill recurring agent fixes into project rules files
-  <sub>Go · MIT · in-repo · pushed 2026-12-17</sub>
+  <sub>Go · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/vshulcz/deja-vu.git && cd deja-vu/skills/deja-reflect`</sub>
 - **[ruslanlap/cavemenko](https://github.com/ruslanlap/cavemenko/tree/main/skills/cavemenko)** — Ukrainian pro-drop reply style, measured -49% tokens
   <sub>JavaScript · in-repo · pushed 2026-10-12</sub>
@@ -1435,7 +1432,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Go · MIT · in-repo · pushed 2026-12-15</sub>
   <sub>`git clone https://github.com/muqsitnawaz/mq.git && cd mq/skills/mq`</sub>
 - **[NB-Corp/gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste/tree/master/skills/gpt-with-taste)** — Plain-language coding rules and judgment calibration for GPT-6.2
-  <sub>JavaScript · MIT · in-repo · pushed 2026-12-05</sub>
+  <sub>JavaScript · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/NB-Corp/gpt-with-taste.git && cd gpt-with-taste/skills/gpt-with-taste`</sub>
 - **[avalonreset/cto-legends](https://github.com/avalonreset/cto-legends/blob/main/cto_legends/SKILL.md)** — Single-skill CLI router loading isolated agent modules on demand
   <sub>Python · MIT · in-repo · pushed 2026-12-13</sub>
@@ -1453,7 +1450,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>website</sub>
   <sub>`https://paulo.com.br/skills/genealogy-research/SKILL.md`</sub>
 - **[helius-labs/helius-skills](https://github.com/helius-labs/core-ai/tree/main/helius-skills)** — Ship Solana apps end-to-end; transaction sending, asset queries, real-time streaming, token swaps, prediction markets, browser wallets, and deep research into protocol internals all powered by Helius APIs, DFlow trading, and Phantom wallet integrations
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-18</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/helius-labs/core-ai.git && cd core-ai/helius-skills`</sub>
 - **[Orkas-AI/video-router](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router)** — Route video requests through deterministic agent production stages
   <sub>TypeScript · MIT · in-repo · pushed 2026-12-13</sub>
@@ -1474,7 +1471,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Python · in-repo · pushed 2026-12-05</sub>
   <sub>`git clone https://github.com/GarethManning/education-agent-skills.git && cd education-agent-skills/skills/curriculum-assessment/competency-unpacker`</sub>
 - **[morluto/rea](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything)** — Reverse-engineer binaries, applications, and runtimes with REA
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-18</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/morluto/rea.git && cd rea/.agents/skills/reverse-engineer-anything`</sub>
 - **[apitube/news-api-skills](https://github.com/apitube/news-api-skills)** — Search worldwide news by keyword, entity, sentiment, source, date
   <sub>MIT · npx · pushed 2026-08-23 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1486,7 +1483,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>JavaScript · MIT · in-repo · pushed 2026-12-17</sub>
   <sub>`git clone https://github.com/renezander030/capcut-cli.git && cd capcut-cli/skills/capcut-edit`</sub>
 - **[MartinDelophy/edit-timeline-studio](https://github.com/MartinDelophy/ai-video-editor/tree/main/skills/edit-timeline-studio)** — Create editable video timelines with captions, voiceovers, and verified exports
-  <sub>JavaScript · MIT · in-repo · pushed 2026-12-13</sub>
+  <sub>JavaScript · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/MartinDelophy/ai-video-editor.git && cd ai-video-editor/skills/edit-timeline-studio`</sub>
 - **[Tencent/aig-agent-redteam](https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam)** — One-command Agent red-team security assessment skill
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-11</sub>
@@ -1513,7 +1510,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Python · MIT · in-repo · pushed 2026-12-17</sub>
   <sub>`git clone https://github.com/MetaMask/agent-skills.git && cd agent-skills/skills/metamask-agent-wallet`</sub>
 - **[verdikta/verdikta-bounties-onboarding](https://github.com/verdikta/verdikta-applications/tree/main/skills/verdikta-bounties-onboarding)** — Hunt and post AI-judged escrow bounties on Base
-  <sub>JavaScript · MIT · in-repo · pushed 2026-12-17</sub>
+  <sub>JavaScript · MIT · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/verdikta/verdikta-applications.git && cd verdikta-applications/skills/verdikta-bounties-onboarding`</sub>
 - **[federicodeponte/autonomous-research](https://github.com/federicodeponte/opendraft/tree/master/skills/autonomous-research)** — One topic line to a cited paper, every DOI checked
   <sub>Python · MIT · in-repo · pushed 2026-11-04</sub>
@@ -1546,19 +1543,19 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/mims-harvard/ToolUniverse.git && cd ToolUniverse/skills`</sub>
 - **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered)** — Find open-source reverse-engineered tools for closed apps and devices
-  <sub>Python · MIT · in-repo · pushed 2026-12-17</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/alexgaoth/awesome-reverse-engineered.git && cd awesome-reverse-engineered/plugin/skills/find-reverse-engineered`</sub>
 - **[c2g-dev/city2graph](https://github.com/c2g-dev/city2graph/tree/main/skills/city2graph)** — Build and analyse urban, street, transit, and spatial graphs
   <sub>Python · BSD-3-Clause · in-repo · pushed 2026-12-09</sub>
   <sub>`git clone https://github.com/c2g-dev/city2graph.git && cd city2graph/skills/city2graph`</sub>
 - **[awesome-aeco/awesome-aeco](https://github.com/awesome-aeco/Awesome-AECO/tree/main/skills/awesome-aeco)** — Finds existing open-source AECO tools before you build new ones
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-18</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/awesome-aeco/Awesome-AECO.git && cd Awesome-AECO/skills/awesome-aeco`</sub>
 - **[Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill)** — Query portfolios and trade Chinese mutual funds through iFund
   <sub>npx · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add Hithink-Tech-Org/ThsFund-Skill`</sub>
 - **[watchingyourback1/ai-video-pricing](https://github.com/watchingyourback1/ai-video-pricing-index/tree/main/skills/ai-video-pricing)** — Live AI video pricing, retry clip costs, and MCP
-  <sub>Jupyter Notebook · in-repo · pushed 2026-12-18</sub>
+  <sub>Jupyter Notebook · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/watchingyourback1/ai-video-pricing-index.git && cd ai-video-pricing-index/skills/ai-video-pricing`</sub>
 - **[pihu26112005/ghibli-stickman-story](https://github.com/pihu26112005/claude-editing-skills/tree/main/skills/168-ai-ghibli-stickman-story)** — Painted stick-figure story reels from one idea
   <sub>Python · MIT · in-repo · pushed 2026-12-18</sub>
@@ -1567,7 +1564,7 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Python · MIT · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/pihu26112005/claude-editing-skills.git && cd claude-editing-skills/skills/169-ai-one-take-ink-story`</sub>
 - **[JunLin615/optical-design](https://github.com/JunLin615/os-optics-kit/tree/main/skills/optical-design)** — Optical design, ray tracing, and 3D physical optics simulation
-  <sub>Python · MIT · in-repo · pushed 2026-12-17</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/JunLin615/os-optics-kit.git && cd os-optics-kit/skills/optical-design`</sub>
 - **[tasteray/elicitation](https://github.com/tasteray/skills/tree/main/elicitation)** — Uncover user values and taste through natural conversation
   <sub>TypeScript · MIT · in-repo · pushed 2026-12-17</sub>
@@ -1597,15 +1594,15 @@ Curated by **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/aweso
   <sub>Shell · MIT · in-repo · pushed 2026-12-08</sub>
   <sub>`git clone https://github.com/czlonkowski/n8n-skills.git && cd n8n-skills/skills/n8n-workflow-patterns`</sub>
 - **[danoszz/penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera)** — Offline rule-based security checks for repos, dependencies and agent configs
-  <sub>JavaScript · MIT · in-repo · pushed 2026-12-17</sub>
+  <sub>JavaScript · MIT · in-repo · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/danoszz/penthera.git && cd penthera/skills/penthera`</sub>
 - **[samvallad33/vestige-guardrails](https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails)** — Blocks destructive shell commands and stores cross-session codebase memory
-  <sub>Rust · AGPL-3.0 · in-repo · pushed 2026-12-16</sub>
+  <sub>Rust · AGPL-3.0 · in-repo · pushed 2026-12-19</sub>
   <sub>`git clone https://github.com/samvallad33/vestige.git && cd vestige/skills/vestige-guardrails`</sub>
 
 
 ---
 
-Snapshot 2026-12-18. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-19. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

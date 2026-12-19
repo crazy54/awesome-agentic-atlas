@@ -4,7 +4,7 @@
 
 Curated by **[jim-schwoebel/awesome_ai_agents](https://github.com/jim-schwoebel/awesome_ai_agents)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-951 entries · 825 distinct repos · 8 sections
+950 entries · 824 distinct repos · 8 sections
 
 [← back to the mega list](../README.md)
 
@@ -12,12 +12,12 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ## Contents
 
-- [Security](#security) (38)
+- [Security](#security) (37)
 - [Benchmarks](#benchmarks) (48)
 
 ## Security
 
-<sub>Entries 17–38 of 38. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 17–37 of 37. The rest are on this page's other parts, linked above and below.</sub>
 
 - **[Agriaid](https://github.com/shamspias/AgriAid)** — AgriAid is an AI-powered tool for farmers &amp; agricultural agents in Bangladesh, offering plant disease forecasting &amp; identification. Using…
   <sub>★ 7 · Python · clone · pushed 2023-03-31 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -52,8 +52,6 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 - **[Ai-Agent](https://github.com/ZielBox/ai-agent)** — Performs various AI enabled actions and specialized in security management
   <sub>MPL-2.0 · source · pushed 2024-04-22</sub>
   <sub>`git clone https://github.com/ZielBox/ai-agent.git`</sub>
-- **[Ai-Agent-Wallet](https://github.com/0xcrypto2024/ai-agent-wallet)** — This framework provides a secure, headless wallet solution designed for integration with frontend applications. It prioritizes security b…
-  <sub>unavailable</sub>
 - **[Ai-Powered-Security-Agent](https://github.com/AIBotTeachesAI/AI-Powered-Security-Agent)** — No description available
   <sub>Jupyter Notebook · source · pushed 2025-01-30</sub>
   <sub>`git clone https://github.com/AIBotTeachesAI/AI-Powered-Security-Agent.git`</sub>
@@ -91,7 +89,7 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3.3k · Python · Apache-2.0 · clone · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/xlang-ai/OSWorld`</sub>
 - **[Awesome-Llm-Long-Context-Modeling](https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling)** — Must-read papers and blogs on LLM based Long Context Modeling 🔥
-  <sub>★ 2.2k · MIT · source · pushed 2026-12-14 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 2.2k · MIT · source · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling.git`</sub>
 - **[Theagentcompany](https://github.com/TheAgentCompany/TheAgentCompany)** — An agent benchmark with tasks in a simulated software company
   <sub>★ 841 · Python · MIT · script · pushed 2025-11-17 · Win? · WSL2 · macOS · Linux · Docker</sub>
@@ -236,6 +234,6 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-18. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-19. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
