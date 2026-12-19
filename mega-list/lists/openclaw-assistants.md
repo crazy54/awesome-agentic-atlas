@@ -31,7 +31,7 @@ Curated by **[machinae/awesome-claws](https://github.com/machinae/awesome-claws)
   <sub>★ 50.9k · Python · MIT · psh · pushed 2026-12-19 · Win · WSL2? · macOS? · Linux · Docker</sub>
   <sub>`irm https://raw.githubusercontent.com/HKUDS/nanobot/main/scripts/install.ps1 | iex`</sub>
 - **[AstrBot](https://github.com/AstrBotDevs/AstrBot)** — Python - Agentic IM chatbot infrastructure with broad IM platform support, LLM integrations, plugins, and AI features
-  <sub>★ 48.6k · Python · AGPL-3.0 · psh · pushed 2026-12-18 · Win · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 48.6k · Python · AGPL-3.0 · psh · pushed 2026-12-19 · Win · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`irm https://docs.astrbot.app/install.ps1 | iex`</sub>
 - **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)** — Rust - Trait-driven, zero-overhead AI infrastructure with a fully swappable core that deploys across environments
   <sub>★ 33.8k · Rust · Apache-2.0 · script · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>

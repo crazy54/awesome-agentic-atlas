@@ -11,7 +11,7 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/obra/superpowers"><img src="https://opengraph.githubassets.com/1/obra/superpowers" width="260"></a> | <a href="https://github.com/anthropics/skills"><img src="https://opengraph.githubassets.com/1/anthropics/skills" width="260"></a> | <a href="https://github.com/addyosmani/agent-skills"><img src="https://addyosmani.com/assets/images/addys-agent-skills.jpg" width="260"></a> |
-| **[obra/superpowers](https://github.com/obra/superpowers)**<br>★ 340.6k | **[anthropics/skills](https://github.com/anthropics/skills)**<br>★ 209.7k | **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)**<br>★ 125.7k |
+| **[obra/superpowers](https://github.com/obra/superpowers)**<br>★ 340.7k | **[anthropics/skills](https://github.com/anthropics/skills)**<br>★ 209.7k | **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)**<br>★ 125.7k |
 | <a href="https://github.com/browser-use/browser-use"><img src="https://github.com/user-attachments/assets/135885e8-1141-4e10-b719-bf690ae7d260" width="260"></a> | <a href="https://github.com/career-ops-hq/career-ops"><img src="https://raw.githubusercontent.com/career-ops-hq/career-ops/main/docs/demo.gif" width="260"></a> | <a href="https://github.com/mvanhorn/last30days-skill"><img src="https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/media/pr-assets/last30days-ad.gif" width="260"></a> |
 | **[browser-use/browser-use](https://github.com/browser-use/browser-use)**<br>★ 123.9k | **[career-ops](https://github.com/career-ops-hq/career-ops)**<br>★ 89.4k | **[last30days](https://github.com/mvanhorn/last30days-skill)**<br>★ 85.8k |
 
@@ -29,7 +29,7 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
 ## Productivity
 
 - **[obra/superpowers](https://github.com/obra/superpowers)** — 324.3k ⭐ - Complete dev workflow (Debug/TDD/Code Review/Planning)
-  <sub>★ 340.6k · Shell · MIT · clone · pushed 2026-12-18</sub>
+  <sub>★ 340.7k · Shell · MIT · clone · pushed 2026-12-18</sub>
   <sub>`git clone https://github.com/obra/superpowers.git`</sub>
 - **[career-ops](https://github.com/career-ops-hq/career-ops)** — 84.3k ⭐ - Open-source AI job search agent for Claude Code, Codex and OpenCode: scans company career pages, scores each job posting 1-5 against your CV, tailors an ATS-friendly resume and tracks applications; you submit every application yourself. No telemetry; your CV goes only to the AI provider you choose. Website
   <sub>★ 89.4k · JavaScript · MIT · npm · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -38,7 +38,7 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
   <sub>★ 85.8k · Python · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add mvanhorn/last30days-skill -g`</sub>
 - **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** — 62.1k ⭐ - Marketing Skills (SEO/Copywriting/CRO/Ads)
-  <sub>★ 67.1k · JavaScript · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 67.2k · JavaScript · MIT · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add coreyhaines31/marketingskills --all`</sub>
 - **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** — 30.3k ⭐ - 20+ productivity tools with 8 expert Agents
   <sub>★ 31.4k · Python · MIT · npx · pushed 2026-12-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -209,7 +209,7 @@ Curated by **[JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome
   <sub>★ 3.4k · JavaScript · MIT · npx · pushed 2026-12-09 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add iart-ai/motion-skills`</sub>
 - **[best-skills](https://github.com/xstongxue/best-skills)** — 3.2k ⭐ - High-quality Skills collection for paper writing, dev workflow, and content creation
-  <sub>★ 3.3k · Python · Apache-2.0 · source · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3.3k · Python · Apache-2.0 · source · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/xstongxue/best-skills.git`</sub>
 - **[nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills)** — 1.5k ⭐ - E-commerce skills for AI agents covering product research, marketing, and operations across Amazon, Shopify, TikTok Shop, and more
   <sub>★ 1.7k · Python · MIT · npx · pushed 2026-12-04 · Win · WSL2? · macOS · Linux</sub>

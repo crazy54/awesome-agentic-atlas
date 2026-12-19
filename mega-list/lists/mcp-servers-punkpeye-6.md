@@ -143,7 +143,7 @@ Page **6** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 110 · TypeScript · MIT · source · pushed 2026-12-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/opgginc/opgg-mcp.git`</sub>
 - **[hope1026/weppy-roblox-mcp](https://github.com/hope1026/weppy-roblox-mcp)** — Control a live Roblox Studio session via a plugin: create scripts, instances, terrain, lighting and assets, with bidirectional sync and automated playtests
-  <sub>★ 96 · PowerShell · psh · pushed 2026-12-18 · Win · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 96 · PowerShell · psh · pushed 2026-12-19 · Win · WSL2? · macOS? · Linux?</sub>
   <sub>`irm https://raw.githubusercontent.com/hope1026/weppy-roblox-mcp/main/install.ps1 | iex`</sub>
 - **[pab1ito/chess-mcp](https://github.com/pab1it0/chess-mcp)** — Access Chess.com player data, game records and other public information
   <sub>★ 96 · Python · MIT · source · pushed 2026-06-26 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -458,7 +458,7 @@ Page **6** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 4 · JavaScript · MIT · source · pushed 2026-12-04 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/aidc2026ai-melon/aidc-ai-mcp.git`</sub>
 - **[jgsystemsconsulting/jgs-magic-sysmlv1-mcp](https://github.com/jgsystemsconsulting/jgs-magic-sysmlv1-mcp)** — Bridge to live SysML v1 models in CATIA Magic: query, audit, trace and edit blocks, requirements, allocations and diagrams over a local, air-gapped connection
-  <sub>★ 4 · Python · source · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 4 · Python · source · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/jgsystemsconsulting/jgs-magic-sysmlv1-mcp.git`</sub>
 - **[BerkantACUN/ifc-ruhsat](https://github.com/BerkantACUN/ifc-ruhsat)** — Checks an IFC building model against Türkiye's building-permit BIM regulation (Official Gazette 33331, in force Sept 2027): mandatory IFC 4.3 classes and category codes, per-class attribute and property-set requirements (all 68 annex tables, incl. the Türkiye-specific TREpys_ sets), TUREF coordinate system, naming templates and space geometry — and fills in the regulation's 21-row Annex-9 quality-
   <sub>★ 4 · Python · MIT · uv · pushed 2026-09-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -664,12 +664,12 @@ Page **6** of 7, because this list is longer than the 512 KB GitHub will render 
 - **[dev-mirzabicer/ticktick-sdk](https://github.com/dev-mirzabicer/ticktick-sdk)** — Async Python SDK and MCP server for TickTick: tasks, projects, tags, habits, focus/pomodoro sessions and user analytics
   <sub>★ 149 · Python · MIT · pip · pushed 2026-01-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install ticktick-sdk`</sub>
+- **[MaxEllis/orcaslicer-mcp](https://github.com/MaxEllis/orcaslicer-mcp)** — Drive a running OrcaSlicer 3D-printing slicer: load models, tune settings, slice, compare variants and render the plate, with an offline settings reference
+  <sub>★ 149 · Python · AGPL-3.0 · source · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`git clone https://github.com/MaxEllis/orcaslicer-mcp.git`</sub>
 - **[roychri/mcp-server-asana](https://github.com/roychri/mcp-server-asana)** — Interact with the Asana API
   <sub>★ 149 · TypeScript · MIT · source · pushed 2026-05-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/roychri/mcp-server-asana.git`</sub>
-- **[MaxEllis/orcaslicer-mcp](https://github.com/MaxEllis/orcaslicer-mcp)** — Drive a running OrcaSlicer 3D-printing slicer: load models, tune settings, slice, compare variants and render the plate, with an offline settings reference
-  <sub>★ 147 · Python · AGPL-3.0 · source · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
-  <sub>`git clone https://github.com/MaxEllis/orcaslicer-mcp.git`</sub>
 - **[wanaku-ai/wanaku](https://github.com/wanaku-ai/wanaku)** — Wanaku MCP router: an extensible routing engine for integrating enterprise systems with AI agents
   <sub>★ 139 · Rust · Apache-2.0 · script · pushed 2026-12-18 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/wanaku-ai/wanaku/main/get-wanaku.sh | bash`</sub>
@@ -965,7 +965,7 @@ Page **6** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 5 · TypeScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y @offorte/mcp-server@0`</sub>
 - **[UnitVectorY-Labs/mcp-graphql-forge](https://github.com/UnitVectorY-Labs/mcp-graphql-forge)** — Expose curated GraphQL queries as modular tools via configuration
-  <sub>★ 5 · Go · MIT · go · pushed 2026-12-18 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 5 · Go · MIT · go · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
   <sub>`go install github.com/UnitVectorY-Labs/mcp-graphql-forge@latest`</sub>
 - **[megberts/mcp-websitepublisher-ai](https://github.com/megberts/mcp-websitepublisher-ai)** — Build and publish websites through conversation: manage pages, assets, entities, records and integrations
   <sub>★ 5 · MIT · source · pushed 2026-12-15 · Win?</sub>
@@ -2252,7 +2252,7 @@ Page **6** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 14 · Go · MIT · source · pushed 2025-07-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/cloudbet/sports-mcp-server.git`</sub>
 - **[dohyung1/x402-fpl-api](https://github.com/dohyung1/x402-fpl-api)** — Personalized Fantasy Premier League insights: captain picks, transfer suggestions, differentials, fixture outlook, price predictions and live points
-  <sub>★ 12 · Python · MIT · clone · pushed 2026-03-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 13 · Python · MIT · clone · pushed 2026-03-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/dohyung1/x402-fpl-api.git`</sub>
 - **[labeveryday/nba_mcp_server](https://github.com/labeveryday/nba-stats-mcp)** — Live and historical NBA statistics: player stats, game scores, team data and advanced analytics
   <sub>★ 11 · Python · MIT · clone · pushed 2026-04-04 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -2489,7 +2489,7 @@ Page **6** of 7, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 13 · JavaScript · MIT · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y health-export-mcp http # http://127.0.0.1:27185/mcp, read-only`</sub>
 - **[Bartolome69/garmin-mcp](https://github.com/Bartolome69/garmin-mcp)** — Garmin Connect for ChatGPT and Claude: read runs, sleep, HRV and recovery, and write structured workouts and training plans to the Garmin calendar so they sync to the watch. Hosted at daash.run, or run it yourself
-  <sub>★ 7 · Python · MIT · script · pushed 2026-12-18 · WSL2 · macOS · Linux</sub>
+  <sub>★ 7 · Python · MIT · script · pushed 2026-12-19 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/Bartolome69/garmin-mcp/main/scripts/bootstrap.sh | bash`</sub>
 - **[leonhardprinz/healthaccess-mcp](https://github.com/leonhardprinz/healthaccess-mcp)** — Apple Health and Apple Watch data from local files: workouts with every interval and pool length, daily sleep, HRV and vitals, written as JSON by a free iPhone app into a folder you own. Also puts AI-written workout plans back on the Apple Watch
   <sub>★ 2 · Swift · MIT · npx · pushed 2026-12-13 · Win? · WSL2? · macOS? · Linux?</sub>

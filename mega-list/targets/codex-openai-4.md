@@ -2,7 +2,7 @@
 
 Targets Codex, the OpenAI API, or the OpenAI Agents SDK.
 
-**3,238 projects** · 3,040 with stars to rank by · 12,932,538 combined stars
+**3,238 projects** · 3,040 with stars to rank by · 12,934,742 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=codex-openai)
 
@@ -12,10 +12,11 @@ Page **4** of 4, because this list is longer than the 512 KB GitHub will render 
 
 ## Ranked by stars (3,040)
 
-<sub>Projects 2,383–3,040 of 3,040. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 2,382–3,040 of 3,040. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Category | Runs on | Install / Run | What it does |
 |--:|---|--:|--:|---|---|---|---|
+| 2382 | **[Openai-Tools](https://github.com/tipani86/OpenAI-Tools)**<br><sub>tipani86/OpenAI-Tools</sub> | 13 | 1 | <sub>Frameworks &amp; SDKs</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/tipani86/OpenAI-Tools.git` | Toolkit to get the most out of your OpenAI Account |
 | 2383 | **[Opencode Usage Monitor](https://github.com/Mark1708/opencode-usage-monitor)**<br><sub>Mark1708/opencode-usage-monitor</sub> | 13 | 1 | <sub>Plugins, Themes &amp; Clients</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/Mark1708/opencode-usage-monitor.git` | Monitor OpenAI and Z.AI usage quotas in the TUI |
 | 2384 | **[sonjari/sonjari](https://github.com/sonjari/sonjari)**<br><sub>sonjari/sonjari</sub> | 13 | 1 | <sub>MCP Servers</sub> | <sub>Win · WSL2? · macOS · Linux</sub> | `git clone https://github.com/sonjari/sonjari.git` | Claude thinks, your GPU reads. A local sub-agent on your own GPU that takes the token-heavy work off Claude Code and Codex: browsing in your logged-in Chrome, reading many pages… |
 | 2385 | **[TaskHandoff](https://github.com/edgestorage/task-handoff)**<br><sub>edgestorage/task-handoff</sub> | 13 | 1 | <sub>Coding Agents</sub> | <sub>Win · WSL2 · macOS · Linux · Docker</sub> | `curl -fsSL https://github.com/edgestorage/task-handoff/releases/latest/download/install-server.sh \| sudo sh` | Self-hosted web control plane that runs Codex sessions in isolated Docker workspaces on local and remote machines, with per-task checkouts, a diff review gate, and planner/executo… |

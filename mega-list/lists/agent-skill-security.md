@@ -11,7 +11,7 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/Significant-Gravitas/AutoGPT"><img src="https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/master/docs/home/.gitbook/assets/Banner_image.png" width="260"></a> | <a href="https://github.com/f/prompts.chat"><img src="https://raw.githubusercontent.com/f/prompts.chat/main/public/sponsors/clemta.webp" width="260"></a> | <a href="https://github.com/punkpeye/awesome-mcp-servers"><img src="https://opengraph.githubassets.com/1/punkpeye/awesome-mcp-servers" width="260"></a> |
-| **[AutoGPT Plugins](https://github.com/Significant-Gravitas/AutoGPT)**<br>★ 188.6k | **[awesome-chatgpt-prompts](https://github.com/f/prompts.chat)**<br>★ 180.3k | **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)**<br>★ 99.4k |
+| **[AutoGPT Plugins](https://github.com/Significant-Gravitas/AutoGPT)**<br>★ 188.6k | **[awesome-chatgpt-prompts](https://github.com/f/prompts.chat)**<br>★ 180.4k | **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)**<br>★ 99.4k |
 | <a href="https://github.com/e2b-dev/awesome-ai-agents"><img src="https://opengraph.githubassets.com/1/e2b-dev/awesome-ai-agents" width="260"></a> | <a href="https://github.com/promptfoo/promptfoo"><img src="https://raw.githubusercontent.com/promptfoo/promptfoo/main/site/static/img/claude-vs-gpt-example%402x.png" width="260"></a> | <a href="https://github.com/NVIDIA/NemoClaw"><img src="https://opengraph.githubassets.com/1/NVIDIA/NemoClaw" width="260"></a> |
 | **[awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)**<br>★ 31.4k | **[Promptfoo](https://github.com/promptfoo/promptfoo)**<br>★ 28.6k | **[NemoClaw](https://github.com/NVIDIA/NemoClaw)**<br>★ 23.2k |
 
@@ -49,7 +49,7 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
 ## Related Awesome Lists
 
 - **[awesome-chatgpt-prompts](https://github.com/f/prompts.chat)** — Prompt engineering (includes adversarial examples)
-  <sub>★ 180.3k · MDX · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 180.4k · MDX · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx prompts.chat new my-prompt-library`</sub>
 - **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — MCP server ecosystem (attack surface reference)
   <sub>★ 99.4k · MIT · source · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
@@ -115,7 +115,7 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
   <sub>★ 481 · Python · Apache-2.0 · source · pushed 2026-01-12 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/invariantlabs-ai/invariant.git`</sub>
 - **[Humanbound](https://github.com/humanbound/humanbound)** — Open-source adversarial testing engine, SDK, and CLI for AI agents: runs live-endpoint, multi-turn, and tool-abuse tests against a deployed agent and converts findings into deployable guardrail rules
-  <sub>★ 315 · Python · Apache-2.0 · pip · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 316 · Python · Apache-2.0 · pip · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install 'humanbound[engine]'`</sub>
 - **[Clawvisor](https://github.com/clawvisor/clawvisor)** — AI agent gateway for purpose-based authorization, credential vaulting, and audit logging — agents declare task scope, humans approve once, Clawvisor enforces on every request without the agent ever seeing credentials
   <sub>★ 288 · Go · script · pushed 2026-12-16 · WSL2 · macOS · Linux · Docker</sub>
@@ -133,7 +133,7 @@ Curated by **[LLMSecurity/awesome-agent-skills-security](https://github.com/LLMS
   <sub>★ 123 · JavaScript · MIT · gh-action · pushed 2026-12-19</sub>
   <sub>`uses: Berserk-hub150/skillhawk@main # in .github/workflows/*.yml`</sub>
 - **[DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner)** — Open-source scanner for MCP servers that traces tool inputs to command, file and network sinks in source code and npm/PyPI packages, checks authentication on live servers, flags poisoned tool descriptions, and reports coverage gaps
-  <sub>★ 105 · Go · Apache-2.0 · go · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 106 · Go · Apache-2.0 · go · pushed 2026-11-30 · Win · WSL2? · macOS · Linux</sub>
   <sub>`go install github.com/devlab-group/mcp-scanner/cmd/mcp-scanner@latest`</sub>
 - **[PIC Standard](https://github.com/pic-standard/pic-standard)** — Local-first standard and reference verifier that checks agent intent, provenance, and evidence at the action boundary and fails closed before high-impact tool calls; Python CLI, MCP/LangGraph/OpenClaw integrations, HTTP bridge, and a language-agnostic conformance suite
   <sub>★ 73 · Python · Apache-2.0 · clone · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>

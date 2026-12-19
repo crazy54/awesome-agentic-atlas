@@ -2,14 +2,14 @@
 
 Reading rather than running: guides, courses, pattern write-ups, practice postures, and the other awesome-lists this one was merged from.
 
-**150 projects** · 143 with stars to rank by · 1,177,360 combined stars
+**150 projects** · 143 with stars to rank by · 1,177,380 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=docs-learning-lists)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://github.com/f/prompts.chat"><img src="https://raw.githubusercontent.com/f/prompts.chat/main/public/sponsors/clemta.webp" width="260"></a> | <a href="https://github.com/Shubhamsaboo/awesome-llm-apps"><img src="https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/docs/banner/unwind_black.png" width="260"></a> | <a href="https://github.com/punkpeye/awesome-mcp-servers/"><img src="https://opengraph.githubassets.com/1/punkpeye/awesome-mcp-servers" width="260"></a> |
-| **[f/awesome-chatgpt-prompts](https://github.com/f/prompts.chat)**<br>★ 180.3k | **[awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**<br>★ 148.5k | **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/)**<br>★ 99.4k |
+| **[f/awesome-chatgpt-prompts](https://github.com/f/prompts.chat)**<br>★ 180.4k | **[awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**<br>★ 148.6k | **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/)**<br>★ 99.4k |
 | <a href="https://github.com/shareAI-lab/learn-claude-code"><img src="https://opengraph.githubassets.com/1/shareAI-lab/learn-claude-code" width="260"></a> | <a href="https://github.com/dair-ai/Prompt-Engineering-Guide"><img src="https://cdn.rawgit.com/standard/standard/master/docs/logos/serpapi.png" width="260"></a> | <a href="https://github.com/openai/openai-cookbook"><img src="https://opengraph.githubassets.com/1/openai/openai-cookbook" width="260"></a> |
 | **[Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code)**<br>★ 81.8k | **[Prompt Engineering Guide (DAIR.AI)](https://github.com/dair-ai/Prompt-Engineering-Guide)**<br>★ 80.9k | **[OpenAI Cookbook](https://github.com/openai/openai-cookbook)**<br>★ 78.5k |
 
@@ -17,8 +17,8 @@ Reading rather than running: guides, courses, pattern write-ups, practice postur
 
 | # | Project | ★ | Lists | Plugs into | Runs on | Install / Run | What it does |
 |--:|---|--:|--:|---|---|---|---|
-| 1 | **[f/awesome-chatgpt-prompts](https://github.com/f/prompts.chat)**<br><sub>f/prompts.chat</sub> | 180.3k | 3 | <sub>Claude / Anthropic, Codex / OpenAI, Gemini / Google</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx prompts.chat new my-prompt-library` | World's largest open-source prompt library. 1000s of prompts for all major models |
-| 2 | **[awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**<br><sub>Shubhamsaboo/awesome-llm-apps</sub> | 148.5k | 3 | <sub>Claude Code, Claude / Anthropic, MCP, Codex / OpenAI, Gemini / Google, LangChain / LangGraph</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard` | Collection of production LLM applications with source code across RAG, multi-agent, and tool-use patterns. Good reference for how harness primitives combine in real applications |
+| 1 | **[f/awesome-chatgpt-prompts](https://github.com/f/prompts.chat)**<br><sub>f/prompts.chat</sub> | 180.4k | 3 | <sub>Claude / Anthropic, Codex / OpenAI, Gemini / Google</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx prompts.chat new my-prompt-library` | World's largest open-source prompt library. 1000s of prompts for all major models |
+| 2 | **[awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**<br><sub>Shubhamsaboo/awesome-llm-apps</sub> | 148.6k | 3 | <sub>Claude Code, Claude / Anthropic, MCP, Codex / OpenAI, Gemini / Google, LangChain / LangGraph</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npx skills add https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard` | Collection of production LLM applications with source code across RAG, multi-agent, and tool-use patterns. Good reference for how harness primitives combine in real applications |
 | 3 | **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/)**<br><sub>punkpeye/awesome-mcp-servers</sub> | 99.4k | 3 | <sub>MCP</sub> | <sub>Win · WSL2? · macOS · Linux · Docker</sub> | `git clone https://github.com/punkpeye/awesome-mcp-servers/.git` | Curated list of 10,000+ community MCP servers. ~30K+ ⭐ |
 | 4 | **[Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code)**<br><sub>shareAI-lab/learn-claude-code</sub> | 81.8k | 3 | <sub>Claude Code, Claude / Anthropic</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `npm i -g @shareai-lab/kode` | by shareAI-lab - A really interesting analysis of how coding agents like Claude Code are designed. It attempts to break an agent down into its fundamental parts and reconstruct it… |
 | 5 | **[Prompt Engineering Guide (DAIR.AI)](https://github.com/dair-ai/Prompt-Engineering-Guide)**<br><sub>dair-ai/Prompt-Engineering-Guide</sub> | 80.9k | 1 | <sub>Codex / OpenAI</sub> | <sub>—</sub> | `git clone https://github.com/dair-ai/Prompt-Engineering-Guide.git` | The definitive open-source guide and resource hub. 3M+ learners. ~55K+ ⭐ |

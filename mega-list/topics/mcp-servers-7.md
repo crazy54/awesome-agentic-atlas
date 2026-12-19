@@ -2,7 +2,7 @@
 
 The Model Context Protocol ecosystem: reference and third-party servers, inspectors, gateways, transports, and the sibling agent-to-agent protocols.
 
-**5,768 projects** · 4,839 with stars to rank by · 3,137,949 combined stars
+**5,768 projects** · 4,838 with stars to rank by · 3,138,598 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers)
 
@@ -10,14 +10,12 @@ The Model Context Protocol ecosystem: reference and third-party servers, inspect
 
 Page **7** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers.md) · [2](mcp-servers-2.md) · [3](mcp-servers-3.md) · [4](mcp-servers-4.md) · [5](mcp-servers-5.md) · [6](mcp-servers-6.md) · **7**.
 
-## Also here, unranked (929)
+## Also here, unranked (930)
 
 No stars of their own to rank by — a folder inside someone else's repository, or a link GitHub no longer serves. Listed anyway, so nothing quietly disappears from a count.
 
-<sub>Projects 30–929 of 929. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 32–930 of 930. The rest are on this page's other parts, linked above and below.</sub>
 
-- **[Aderali06/sqlite-mcp-server](https://github.com/Aderali06/sqlite-mcp-server)** — Safe, read-only SQLite MCP server with auto schema discovery, row limits, and structured AI error handling
-- **[AdesiaHQ/bangermap-integrations](https://github.com/AdesiaHQ/bangermap-integrations)** — YouTube outlier research: rank a channel's uploads against its own baseline (Shorts and long-form separately), compare channels and find niche overperformers
 - **[adjacentai/necl-hn-mcp](https://github.com/adjacentai/necl-hn-mcp)** — Hacker News: top stories by time window, category feeds, comment threads and full-text search via Algolia
 - **[AEGISGOVDAO/aegisgov-sec-mcp](https://github.com/AEGISGOVDAO/aegisgov-sec-mcp)** — SEC EDGAR data: search public companies, retrieve 10-K, 10-Q and 8-K filings, and access XBRL financial data
 - **[afanasenkoa/instavision-mcp](https://github.com/afanasenkoa/instavision-mcp)** — InstaVision Instagram creator and lead discovery: find accounts by niche, city, follower range or lookalike accounts, estimate credits, run searches and export the results
@@ -603,6 +601,7 @@ No stars of their own to rank by — a folder inside someone else's repository, 
 - **[omnom62/freshdesk-mcp](https://github.com/omnom62/freshdesk-mcp)** — Self-hosted Freshdesk server: ticket search, conversations, attachment text extraction, image OCR and status, group and company enrichment
 - **[oneappsworld/callchatsyn-mcp](https://github.com/oneappsworld/callchatsyn-mcp)** — Small-business customer service via CallChatSyn: answer customer questions from the business's own FAQs (English/Chinese), list open appointment times in its time zone, and book appointments
 - **[onvaou-app/onvaou-itineraires-mcp](https://github.com/onvaou-app/onvaou-itineraires-mcp)** — Bike, e-bike, kick scooter, motorcycle, wheelchair and walking routes across Europe from the On va où ? Routing API, with safe, balanced and fast variants
+- **[opendata-forge/eu-spain-public-data-mcp](https://github.com/opendata-forge/eu-spain-public-data-mcp)** — Search Spain's official gazettes (BOE, BORME), open EU funding calls and EU public tenders (TED) from keyless official APIs. Read-only, source-linked JSON
 - **[opendatalab/MinerU-Ecosystem](https://github.com/opendatalab/MinerU-Ecosystem/tree/main/mcp)** — Convert PDFs, Word and PowerPoint files, images and spreadsheets to Markdown via the MinerU document parsing API
 - **[openITCOCKPIT/openITCOCKPIT-MCP-Server](https://github.com/openITCOCKPIT/openITCOCKPIT-MCP-Server)** — Access openITCOCKPIT monitoring: host and service state, check history, logs, downtimes, acknowledgements, software inventory and pending security updates
 - **[openpouch/openpouch](https://github.com/openpouch/openpouch)** — App hosting for agents: deploy to a live URL, verify, view logs, inspect, roll back and delete, with human approval for production

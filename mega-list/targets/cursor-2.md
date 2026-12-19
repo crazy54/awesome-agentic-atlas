@@ -2,7 +2,7 @@
 
 Targets the Cursor editor — rules, agents and composer workflows.
 
-**1,827 projects** · 1,581 with stars to rank by · 5,638,514 combined stars
+**1,827 projects** · 1,581 with stars to rank by · 5,639,495 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=cursor)
 

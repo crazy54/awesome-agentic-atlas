@@ -1,10 +1,10 @@
 # Linux
 
-Every project across all 39 lists that runs on Linux — **11,673** of 12,810 distinct repos, deduplicated to one row per repo.
+Every project across all 39 lists that runs on Linux — **11,674** of 12,811 distinct repos, deduplicated to one row per repo.
 
 Confirmed first, then inferred, each block by stars. Nearly every container and CI path implies Linux, so this is the widest of the four — filter on Conf. to tighten it.
 
-[← back to the mega list](../README.md) · [8,339 inferred →](linux-inferred.md)
+[← back to the mega list](../README.md) · [8,340 inferred →](linux-inferred.md)
 
 Page **6** of 6, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](linux.md) · [2](linux-2.md) · [3](linux-3.md) · [4](linux-4.md) · [5](linux-5.md) · **6**.
 
@@ -19,9 +19,9 @@ A release asset for this platform, or the README saying so outright.
 | 3333 | **[zhangshangyu/redock-skill](https://github.com/ZhangShangyu/redock-skill)**<br><sub>ZhangShangyu/redock-skill</sub> | — | 1 | WSL2 · macOS? · Linux | Python | `npx skills add ZhangShangyu/redock-skill --skill redock-mobile-workflow` | Source for redock-mobile-workflow | <sub>requires tmux (Unix-only); install via npx; portable runtime (node)</sub> |
 | 3334 | **[Zsadigzade/trainbud](https://github.com/Zsadigzade/trainbud)**<br><sub>Zsadigzade/trainbud</sub> | — | 1 | Win · WSL2? · macOS · Linux · Docker | TypeScript | `npm install -g trainbud` | Local analysis of Garmin Connect activities, sleep, recovery, body composition, stress and VO2 max against 28-day baselines, with memory for goals and races | <sub>README states cross-platform; install via npm; portable runtime (node); Docker supported</sub> |
 
-## Inferred (8,339)
+## Inferred (8,340)
 
-No direct statement, but the install route or the language runtime implies it. On its own page so this one stays scannable: **[all 8,339 inferred Linux projects →](linux-inferred.md)**
+No direct statement, but the install route or the language runtime implies it. On its own page so this one stays scannable: **[all 8,340 inferred Linux projects →](linux-inferred.md)**
 
 Page **6** of 6, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](linux.md) · [2](linux-2.md) · [3](linux-3.md) · [4](linux-4.md) · [5](linux-5.md) · **6**.
 

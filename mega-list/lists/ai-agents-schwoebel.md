@@ -171,7 +171,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 15.9k · Go · MIT · script · pushed 2025-10-03 · Win · WSL2 · macOS · Linux</sub>
   <sub>`curl -sL https://plandex.ai/install.sh | bash`</sub>
 - **[LiveKit Agents](https://github.com/livekit/agents)** — An open-source framework for building real-time, programmable participants that run on servers, enabling easy integration with LiveKit WebRTC sessions for processing or generating audio, video, and data streams GitHub | docs | demo
-  <sub>★ 15.7k · Python · Apache-2.0 · npx · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 15.8k · Python · Apache-2.0 · npx · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npx skills add livekit/agent-skills --skill livekit-agents`</sub>
 - **[AI Scientist](https://github.com/SakanaAI/AI-Scientist)** — The AI Scientist: Towards Fully Automated Open-Ended Scientific. github
   <sub>★ 15.2k · Jupyter Notebook · docker · pushed 2026-12-09 · WSL2 · Linux · Docker</sub>
@@ -1632,7 +1632,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 130 · Python · source · pushed 2024-05-07 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/clinicalml/co-llm.git`</sub>
 - **[Dnd-Llm-Game](https://github.com/tegridydev/dnd-llm-game)** — MVP of an idea using multiple local LLM models to simulate and play D&amp;D
-  <sub>★ 129 · Python · source · pushed 2026-12-12 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 129 · Python · source · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tegridydev/dnd-llm-game.git`</sub>
 - **[Llmroofline](https://github.com/feifeibear/LLMRoofline)** — Compare different hardware platforms via the Roofline Model for LLM inference tasks
   <sub>★ 127 · Jupyter Notebook · source · pushed 2024-03-13</sub>
@@ -2648,7 +2648,7 @@ Page **1** of 2, because this list is longer than the 512 KB GitHub will render 
   <sub>★ 3.7k · TypeScript · Apache-2.0 · script · pushed 2026-12-14 · Win? · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://onecli.sh/start | sh`</sub>
 - **[Agentic_Security](https://github.com/msoedov/agentic_security)** — Agentic LLM Vulnerability Scanner / AI red teaming kit
-  <sub>★ 2.1k · Python · Apache-2.0 · uv · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.1k · Python · Apache-2.0 · uv · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install --python 3.15 git+https://github.com/msoedov/agentic_security # installs agentic_security and agesec`</sub>
 - **[Invariant](https://github.com/invariantlabs-ai/invariant)** — Helps you build better AI agents through debuggable unit testing
   <sub>★ 481 · Python · Apache-2.0 · source · pushed 2026-01-12 · Win? · WSL2? · macOS? · Linux?</sub>

@@ -458,7 +458,7 @@ Curated by **[jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/aw
   <sub>★ 248 · Kotlin · MIT · source · pushed 2026-12-17 · WSL2? · Linux</sub>
   <sub>`git clone https://github.com/Eslamasabry/opencode-mobile-next.git`</sub>
 - **[Clave](https://github.com/antasphere/clave)** — Native macOS app for managing multiple Claude Code sessions in parallel, with split/grid layouts, session groups, SSH remote sessions, a git panel, conversation history, and usage analytics. Free, open-source (MIT), local-first
-  <sub>★ 55 · TypeScript · MIT · npx · pushed 2026-12-18 · macOS</sub>
+  <sub>★ 55 · TypeScript · MIT · npx · pushed 2026-12-19 · macOS</sub>
   <sub>`npx plugins add antasphere/clave`</sub>
 - **[Warp](https://www.warp.dev/)** — AI-powered terminal with team knowledge sharing and command suggestions
   <sub>website</sub>
@@ -500,7 +500,7 @@ Curated by **[jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/aw
   <sub>★ 17.1k · Python · MIT · pip · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install "pr-agent[github]"`</sub>
 - **[Gito](https://github.com/Nayjest/Gito)** — AI code reviewer that works with any language model, locally or in GitHub Actions
-  <sub>★ 491 · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 492 · Python · MIT · uv · pushed 2026-12-08 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uvx gito.bot setup`</sub>
 - **[CodeRabbit](https://coderabbit.ai/)** — Customizable CI to add summaries and code suggestions to PRs
   <sub>website</sub>
@@ -695,7 +695,7 @@ Curated by **[jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/aw
   <sub>★ 5.5k · Rust · MIT · choco · pushed 2026-12-19 · Win · WSL2? · Linux</sub>
   <sub>`choco install --pre mirrord`</sub>
 - **[Open Agent](https://github.com/Th0rgal/orb)** — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming
-  <sub>★ 738 · Lean · source · pushed 2026-12-18 · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 738 · Lean · source · pushed 2026-12-19 · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/Th0rgal/openagent.git`</sub>
 - **[brood-box](https://github.com/stacklok/brood-box)** — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control
   <sub>★ 82 · Go · Apache-2.0 · source · pushed 2026-12-19 · WSL2 · macOS · Linux · Docker</sub>

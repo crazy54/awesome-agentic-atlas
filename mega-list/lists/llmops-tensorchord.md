@@ -195,7 +195,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 99.1k · Python · Apache-2.0 · source · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/vllm-project/vllm.git`</sub>
 - **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** — Port of OpenAI's Whisper model in C/C++
-  <sub>★ 56.2k · C++ · MIT · pip · pushed 2026-12-11 · Win · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 56.3k · C++ · MIT · pip · pushed 2026-12-11 · Win · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install openai-whisper`</sub>
 - **[Flowise](https://github.com/FlowiseAI/Flowise)** — Drag &amp; drop UI to build your customized LLM flow using LangchainJS
   <sub>★ 55.6k · TypeScript · npm · pushed 2026-08-13 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -372,7 +372,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 904 · Python · Apache-2.0 · pip · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U mosec`</sub>
 - **[mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go)** — Open-source MCP proxy with BM25 tool filtering, quarantine security, activity logging, and web UI. Routes multiple MCP servers through single endpoint, reducing context bloat by ~97%
-  <sub>★ 462 · Go · MIT · go · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 463 · Go · MIT · go · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
   <sub>`go install github.com/smart-mcp-proxy/mcpproxy-go/cmd/mcpproxy@latest`</sub>
 - **[KubeStellar Console](https://github.com/kubestellar/console)** — AI-powered multi-cluster Kubernetes dashboard for hybrid edge and cloud. GPU monitoring, LLM inference cluster management, benchmark streaming, and 20+ CNCF integrations. CNCF Sandbox (Apache 2.0)
   <sub>★ 160 · TypeScript · Apache-2.0 · brew · pushed 2026-12-19 · Win? · WSL2 · macOS · Linux?</sub>
@@ -498,7 +498,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 7.6k · Python · pip · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install hyperopt`</sub>
 - **[AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** — AutoML tool for RAG - Boost your LLM app performance with your own data
-  <sub>★ 6.4k · TypeScript · Apache-2.0 · bun · pushed 2026-12-18 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 6.4k · TypeScript · Apache-2.0 · bun · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
   <sub>`bun install -g @autorag/librarian # or: npm install -g @autorag/librarian`</sub>
 - **[FLAML](https://github.com/microsoft/FLAML)** — Fast and lightweight AutoML (paper)
   <sub>★ 4.4k · Jupyter Notebook · MIT · pip · pushed 2026-12-19 · Win · WSL2? · macOS · Linux</sub>
@@ -660,7 +660,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 70.7k · Python · Apache-2.0 · npm · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npm install -g @mem0/cli # or: pip install mem0-cli`</sub>
 - **[FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi)** — OpenAI-compatible proxy that stacks the free tiers of 28 LLM providers (~4B free tokens/month) behind one /v1 endpoint — smart routing, automatic failover, encrypted keys
-  <sub>★ 67k · TypeScript · MIT · npx · pushed 2026-12-18 · Win · WSL2? · macOS · Linux · Docker</sub>
+  <sub>★ 67k · TypeScript · MIT · npx · pushed 2026-12-19 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`npx freellmapi setup-claude --url http://localhost:3001 --api-key <unified-key>`</sub>
 - **[LiteLLM 🚅](https://github.com/BerriAI/litellm/)** — A simple &amp; light 100 line package to standardize LLM API calls across OpenAI, Azure, Cohere, Anthropic, Replicate API Endpoints
   <sub>★ 65.3k · Python · uv · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
@@ -729,7 +729,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 3.2k · TypeScript · Apache-2.0 · pip · pushed 2026-12-16 · Win · WSL2? · macOS · Linux · Docker</sub>
   <sub>`pip install openlit`</sub>
 - **[future-agi](https://github.com/future-agi/future-agi)** — Open-source self-hostable end-to-end agent engineering and optimization platform unifying tracing, evals, simulations, datasets, gateway, and guardrails for LLM and AI agent applications
-  <sub>★ 3.1k · Python · Apache-2.0 · pip · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 3.2k · Python · Apache-2.0 · pip · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install futureagi`</sub>
 - **[Cheshire Cat AI](https://github.com/cheshire-cat-ai/core)** — Web framework to create vertical AI agents. FastAPI based, plugin system inspired to WordPress, admin panel, vector DB included
   <sub>★ 3.1k · Python · GPL-3.0 · source · pushed 2026-07-29 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -831,7 +831,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 117 · Python · MIT · pip · pushed 2024-10-21 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install promptmage`</sub>
 - **[CogniCore](https://github.com/cognicore-dev/cognicore-env)** — Structured experience memory and learning infrastructure for AI agents, providing verified experience reuse, failure learning, environment-aware validity, and cross-session/cross-agent memory
-  <sub>★ 98 · Python · Apache-2.0 · uv · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 98 · Python · Apache-2.0 · uv · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install "cognicore-env[mcp]"`</sub>
 - **[Nora](https://github.com/solomon2773/nora)** — Self-hosted control plane for deploying and operating OpenClaw and Hermes agent fleets on Docker and Kubernetes, with lifecycle management, observability, cost tracking, secrets, schedules, and REST, CLI, and MCP interfaces
   <sub>★ 64 · TypeScript · Apache-2.0 · script · pushed 2026-12-13 · Win? · WSL2 · macOS · Linux · Docker</sub>
@@ -1107,7 +1107,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 5k · Python · Apache-2.0 · source · pushed 2026-09-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/marqo-ai/marqo.git`</sub>
 - **[Infinity](https://github.com/infiniflow/infinity)** — The AI-native database built for LLM applications, providing incredibly fast vector and full-text search
-  <sub>★ 4.8k · C++ · Apache-2.0 · pip · pushed 2026-12-18 · Win? · WSL2 · macOS? · Linux · Docker</sub>
+  <sub>★ 4.8k · C++ · Apache-2.0 · pip · pushed 2026-12-19 · Win? · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`pip install infinity-sdk==0.7.5`</sub>
 - **[Omnigraph](https://github.com/ModernRelay/omnigraph)** — Typed graph database where agents branch and merge like Git. S3-native, Rust, traversal + vector + BM25 in one runtime
   <sub>★ 3.6k · Rust · MIT · npx · pushed 2026-12-19 · Win? · WSL2? · macOS · Linux</sub>
@@ -1209,7 +1209,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 12.1k · Rust · Apache-2.0 · pip · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install -U cocoindex`</sub>
 - **[Feast](https://github.com/feast-dev/feast)** — An open source feature store for machine learning
-  <sub>★ 7.4k · Python · Apache-2.0 · pip · pushed 2026-12-18 · Win? · WSL2? · macOS · Linux</sub>
+  <sub>★ 7.4k · Python · Apache-2.0 · pip · pushed 2026-12-19 · Win? · WSL2? · macOS · Linux</sub>
   <sub>`pip install feast`</sub>
 - **[distilabel](https://github.com/argilla-io/distilabel)** — distilabel is a framework for synthetic data and AI feedback for AI engineers that require high-quality outputs, full data ownership, and overall efficiency
   <sub>★ 3.5k · Python · Apache-2.0 · pip · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1329,7 +1329,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 53 · Python · Apache-2.0 · pip · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install futureagi`</sub>
 - **[LLMTraceFX](https://github.com/Siddhant-K-code/LLMTraceFX)** — Evidence-first measurement for local (MLX, llama.cpp) and OpenAI-compatible LLM inference. Every metric carries its provenance (measured, provider-reported or derived), outputs are checked with deterministic workloads, and a configuration is recommended only when the evidence supports it
-  <sub>★ 16 · Python · Apache-2.0 · uv · pushed 2026-12-14 · macOS</sub>
+  <sub>★ 16 · Python · Apache-2.0 · uv · pushed 2026-12-19 · macOS</sub>
   <sub>`uv tool install llmtracefx`</sub>
 - **[semantic-coverage](https://github.com/aashirpersonal/semantic-coverage)** — Visualizes RAG knowledge gaps and "blind spots" using 2D UMAP clustering and density detection
   <sub>★ 13 · Python · clone · pushed 2025-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1338,7 +1338,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 11 · Rust · Apache-2.0 · helm · pushed 2026-12-19 · WSL2 · Linux · Docker</sub>
   <sub>`helm install honeybeepf-llm oci://ghcr.io/honeybee-studio/charts/honeybeepf-llm --version 0.6.0 -n honeybeepf`</sub>
 - **[digline](https://github.com/digline/digline)** — Regression testing for LLM apps: approved scores, prompt and commit pinned as a versioned baseline in your repo; compare says which case got worse and by how much
-  <sub>★ 10 · Python · Apache-2.0 · npx · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 10 · Python · Apache-2.0 · npx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add digline/digline --skill operating-digline`</sub>
 - **[wobbly](https://github.com/tarunagarwal1981/wobbly)** — Metamorphic testing for LLM extraction — catch wrong outputs with no ground-truth labels: perturb inputs in ways that shouldn't change the answer, flag when they do
   <sub>★ 7 · Python · MIT · pip · pushed 2026-11-28 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1446,7 +1446,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 11 · Python · Apache-2.0 · pipx · pushed 2026-11-16 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`pipx install sentience-governor`</sub>
 - **[shim](https://github.com/GetSHIM/shim)** — Open-core AI gateway that redacts PII before prompts reach model providers (Presidio plus Turkish TCKN/VKN recognizers). The source-available enterprise edition adds a tamper-evident hash-chain audit log with daily Merkle anchors as evidence for EU AI Act and KVKK record-keeping
-  <sub>★ 10 · Python · Apache-2.0 · docker · pushed 2026-12-18 · WSL2 · Linux · Docker</sub>
+  <sub>★ 10 · Python · Apache-2.0 · docker · pushed 2026-12-19 · WSL2 · Linux · Docker</sub>
   <sub>`docker run --rm -p 8000:8000 -e SHIM_API_KEY=a-key-of-at-least-16-chars \`</sub>
 - **[PrivacyScrubber](https://github.com/moxno/privacyscrubber-mcp)** — Zero-Trust client-side PII and developer secrets sanitizer and MCP server for Cursor, Windsurf, and Claude Desktop with sub-2ms in-memory tokenization
   <sub>★ 3 · JavaScript · npx · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1455,7 +1455,7 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
   <sub>★ 1 · Python · MIT · clone · pushed 2026-10-10 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/neerazz/embedguard`</sub>
 - **[sayfirst](https://github.com/fredaime/sayfirst-control-plane)** — Local control plane an agent asks before it acts: allow, deny or suspend from a readable policy, with one-person approval and a hash-chained decision record checked offline
-  <sub>★ 1 · Python · Apache-2.0 · source · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 1 · Python · Apache-2.0 · source · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/fredaime/sayfirst-control-plane.git`</sub>
 - **[Argus](https://github.com/karmendra8386/argus)** — OpenAI-compatible gateway that enforces security policy on every LLM call: blocks secrets, redacts PII, and flags prompt injection, with a full audit log that never stores raw secrets or PII
   <sub>Python · MIT · pip · pushed 2026-12-14 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -1484,8 +1484,8 @@ Curated by **[tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome
 - **[Kurtosis](https://github.com/kurtosis-tech/kurtosis)** — A build, packaging, and run system for ephemeral multi-container environments
   <sub>★ 560 · Go · Apache-2.0 · clone · pushed 2026-12-16 · WSL2 · macOS? · Linux · Docker</sub>
   <sub>`git clone https://github.com/kurtosis-tech/kurtosis.git`</sub>
-- **[LayerSmith](https://github.com/r0lfi/layersmith)** — Self-hosted web UI, TUI, and CLI for building OCI images with Docker or Podman, including LLM training environments and air-gap bundles
-  <sub>★ 4 · Python · MIT · pipx · pushed 2026-12-11 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+- **[LayerSmith](https://github.com/Xnett-Dev/layersmith)** — Self-hosted web UI, TUI, and CLI for building OCI images with Docker or Podman, including LLM training environments and air-gap bundles
+  <sub>★ 4 · Python · MIT · pipx · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pipx install --pip-args="--no-index --find-links=$PWD/wheelhouse" layersmith-client`</sub>
 
 ## Code AI

@@ -504,7 +504,7 @@ Curated by **[e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-a
 ## Developer tools
 
 - **[MutahunterAI](https://github.com/codeintegrity-ai/mutahunter)** — Open Source, Language Agnostic Mutation Testing
-  <sub>★ 305 · Python · AGPL-3.0 · source · pushed 2026-10-20 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 306 · Python · AGPL-3.0 · source · pushed 2026-10-20 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/codeintegrity-ai/mutahunter.git`</sub>
 
 ## Tool for agents

@@ -34,7 +34,7 @@ Curated by **[ProjectRecon/awesome-ai-agents-security](https://github.com/Projec
   <sub>★ 6.5k · Python · Apache-2.0 · pip · pushed 2026-12-15 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pip install agent-sandbox`</sub>
 - **[Kubernetes Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox)** — A Kubernetes Native project providing a Sandbox Custom Resource Definition (CRD) to manage isolated, stateful workloads for AI agents
-  <sub>★ 4.9k · Go · Apache-2.0 · pip · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 5k · Go · Apache-2.0 · pip · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`pip install k8s-agent-sandbox`</sub>
 - **[SandboxAI](https://github.com/substratusai/sandboxai)** — An open-source runtime for executing AI-generated code (Python/Shell) in isolated containers with granular permission controls
   <sub>★ 144 · Go · pip · pushed 2025-02-05 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -49,10 +49,10 @@ Curated by **[ProjectRecon/awesome-ai-agents-security](https://github.com/Projec
   <sub>★ 10.5k · Python · Apache-2.0 · source · pushed 2026-12-17 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/leondz/garak.git`</sub>
 - **[Agentic Security](https://github.com/msoedov/agentic_security)** — A dedicated vulnerability scanner for agent workflows and LLMs capable of running multi-step jailbreaks and fuzzing attacks against agent logic
-  <sub>★ 2.1k · Python · Apache-2.0 · uv · pushed 2026-12-18 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.1k · Python · Apache-2.0 · uv · pushed 2026-12-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`uv tool install --python 3.15 git+https://github.com/msoedov/agentic_security # installs agentic_security and agesec`</sub>
 - **[A2A Scanner](https://github.com/cisco-ai-defense/a2a-scanner)** — A scanner by Cisco designed to inspect "Agent-to-Agent" communication protocols for threats, validating agent identities and ensuring compliance with communication specs
-  <sub>★ 171 · Python · Apache-2.0 · uv · pushed 2026-04-16 · Win? · WSL2? · macOS · Linux?</sub>
+  <sub>★ 172 · Python · Apache-2.0 · uv · pushed 2026-04-16 · Win? · WSL2? · macOS · Linux?</sub>
   <sub>`uv tool install --python 3.13 cisco-ai-a2a-scanner`</sub>
 - **[PyRIT](https://github.com/Azure/PyRIT)** — Microsoft's open-source red teaming framework for generative AI. It automates multi-turn adversarial attacks to test if an agent can be coerced into harmful behavior
   <sub>★ 133 · MIT · source · pushed 2026-03-25</sub>

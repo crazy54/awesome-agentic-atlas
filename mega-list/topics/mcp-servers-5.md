@@ -2,7 +2,7 @@
 
 The Model Context Protocol ecosystem: reference and third-party servers, inspectors, gateways, transports, and the sibling agent-to-agent protocols.
 
-**5,768 projects** · 4,839 with stars to rank by · 3,137,949 combined stars
+**5,768 projects** · 4,838 with stars to rank by · 3,138,598 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=mcp-servers)
 
@@ -10,9 +10,9 @@ The Model Context Protocol ecosystem: reference and third-party servers, inspect
 
 Page **5** of 7, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp-servers.md) · [2](mcp-servers-2.md) · [3](mcp-servers-3.md) · [4](mcp-servers-4.md) · **5** · [6](mcp-servers-6.md) · [7](mcp-servers-7.md) — [continue on page 6 →](mcp-servers-6.md)
 
-## Ranked by stars (4,839)
+## Ranked by stars (4,838)
 
-<sub>Projects 3,272–4,067 of 4,839. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 3,272–4,067 of 4,838. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Plugs into | Runs on | Install / Run | What it does |
 |--:|---|--:|--:|---|---|---|---|

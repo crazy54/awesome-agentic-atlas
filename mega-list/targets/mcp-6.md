@@ -2,7 +2,7 @@
 
 Speaks the Model Context Protocol — as a server, as a client, or as a gateway between.
 
-**7,002 projects** · 5,927 with stars to rank by · 10,582,828 combined stars
+**7,002 projects** · 5,926 with stars to rank by · 10,584,478 combined stars
 
 [← every target](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#target=mcp)
 
@@ -10,9 +10,9 @@ Speaks the Model Context Protocol — as a server, as a client, or as a gateway 
 
 Page **6** of 9, because this list is longer than the 512 KB GitHub will render in one file. In order: [1](mcp.md) · [2](mcp-2.md) · [3](mcp-3.md) · [4](mcp-4.md) · [5](mcp-5.md) · **6** · [7](mcp-7.md) · [8](mcp-8.md) · [9](mcp-9.md) — [continue on page 7 →](mcp-7.md)
 
-## Ranked by stars (5,927)
+## Ranked by stars (5,926)
 
-<sub>Projects 4,109–4,918 of 5,927. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Projects 4,109–4,918 of 5,926. The rest are on this page's other parts, linked above and below.</sub>
 
 | # | Project | ★ | Lists | Category | Runs on | Install / Run | What it does |
 |--:|---|--:|--:|---|---|---|---|

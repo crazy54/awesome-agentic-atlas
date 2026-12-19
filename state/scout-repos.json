@@ -3650,6 +3650,11 @@
    "section": "Coding Agents",
    "since": "2026-10-11"
   },
+  "SakanaAI/SakanaCode": {
+   "id": 1490772976,
+   "section": "Coding Agents",
+   "since": "2026-12-19"
+  },
   "SaladDay/pi-from-scratch": {
    "id": 1328769721,
    "section": "Coding Agents",
@@ -8714,6 +8719,11 @@
    "id": 1360943451,
    "section": "MCP Servers",
    "since": "2026-10-11"
+  },
+  "jidouqie/goldcage": {
+   "id": 1494820598,
+   "section": "Plugins, Themes & Clients",
+   "since": "2026-12-19"
   },
   "jieapi/AiCode": {
    "id": 1298110150,

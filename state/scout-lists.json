@@ -22,13 +22,13 @@
    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
    "first_seen": "2026-12-12",
    "pushed_at": "2026-12-14",
-   "stars": 1185
+   "stars": 1186
   },
   "AIshihzong/awesome-reverse-engineer-anything": {
    "description": "Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app, and which ones really used REA. Unofficial, bilingual, every case checked.",
    "first_seen": "2026-10-31",
    "pushed_at": "2026-12-18",
-   "stars": 1337
+   "stars": 1338
   },
   "AbdelStark/awesome-typesafe-jev": {
    "description": "Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SDKs, live demos, agent tools, and independent evaluations.",
@@ -220,7 +220,7 @@
    "description": "Awesome AI Memory | LLM Memory | A curated knowledge base on AI memory for LLMs and agents, covering long-term memory, reasoning, retrieval, and memory-native system design.  Awesome-AI-Memory 是一个 集中式、持续更新的 AI 记忆知识库，系统性整理了与 大模型记忆（LLM Memory）与智能体记忆（Agent Memory） 相关的前沿研究、工程框架、系统设计、评测基准与真实应用实践。",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-07",
-   "stars": 1342
+   "stars": 1343
   },
   "JSONbored/awesome-claude": {
    "description": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.",
@@ -322,7 +322,7 @@
    "description": "Curated list of awesome Claude trading resources.",
    "first_seen": "2026-12-09",
    "pushed_at": "2026-12-09",
-   "stars": 4727
+   "stars": 4728
   },
   "RongleCat/awesome-grok-bot": {
    "description": "Curated bilingual list of Grok Bot resources — always-on AI teammates with their own cloud computer.",
@@ -340,7 +340,7 @@
    "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
    "first_seen": "2026-11-28",
    "pushed_at": "2026-12-19",
-   "stars": 662
+   "stars": 663
   },
   "Sri-Krishna-V/awesome-adk-agents": {
    "description": "A curated list for building AI agents with Google's Agent Development Kit (ADK): official SDKs and recipes, templates, community projects, courses and hackathon winners. Updated for ADK 2.x.",
@@ -363,8 +363,8 @@
   "The-Web-Scraping-Insider/awesome-web-scraping-skills": {
    "description": "A curated, auto-ranked list of Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web. Stats refreshed daily.",
    "first_seen": "2026-12-09",
-   "pushed_at": "2026-12-18",
-   "stars": 235
+   "pushed_at": "2026-12-19",
+   "stars": 236
   },
   "ToseaAI/awesome-html-slide-skills": {
    "description": "A curated list of HTML slide generation skills and template libraries for Claude Code, Codex, Cursor, OpenClaw, and Hermes. 精选 HTML 演示文稿 Skill 与模板库。",
@@ -394,7 +394,7 @@
    "description": "自媒体运营 Skill（技能包）精选：小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布和数据，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for social media: Xiaohongshu (RedNote), Douyin, WeChat, X, YouTube, TikTok and LinkedIn",
    "first_seen": "2026-11-20",
    "pushed_at": "2026-12-14",
-   "stars": 438
+   "stars": 439
   },
   "ValueByte-AI/Awesome-LLM-in-Social-Science": {
    "description": "Awesome papers involving LLMs in Social Science.",
@@ -418,13 +418,13 @@
    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-11",
-   "stars": 142644
+   "stars": 142665
   },
   "VoltAgent/awesome-openclaw-skills": {
    "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-13",
-   "stars": 54330
+   "stars": 54332
   },
   "WangJingyao07/Awesome-GRPO": {
    "description": "Codebase of GRPO: Implementations and Resources of GRPO and Its Variants",
@@ -502,13 +502,13 @@
    "description": "🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-28",
-   "stars": 14101
+   "stars": 14102
   },
   "YouMind-OpenLab/awesome-seedance-2-prompts": {
    "description": "🎬 2000+ curated Seedance 2.0 video generation prompts — cinematic, anime, UGC, ads, meme styles. Includes Seedance API guides, character consistency tips, and advanced video workflows.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-28",
-   "stars": 2300
+   "stars": 2301
   },
   "YuzeHao2023/Awesome-MCP-Servers": {
    "description": "A curated list of Model Context Protocol (MCP) servers",
@@ -574,7 +574,7 @@
    "description": "🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.",
    "first_seen": "2026-12-09",
    "pushed_at": "2026-12-17",
-   "stars": 8081
+   "stars": 8082
   },
   "ai-boost/awesome-a2a": {
    "description": "Agent2Agent (A2A) – awesome A2A agents, tools, servers & clients, all in one place.",
@@ -598,7 +598,7 @@
    "description": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant — curated, safety-reviewed, and free to use. You can use for any agents.",
    "first_seen": "2026-12-08",
    "pushed_at": "2026-12-18",
-   "stars": 550
+   "stars": 552
   },
   "alexgaoth/awesome-reverse-engineered": {
    "description": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.",
@@ -676,7 +676,7 @@
    "description": "开源 AI 订阅与 API 中转站比价平台｜实时对比 Gemini (Pro/Ultra/反重力)、ChatGPT Plus/Pro、Claude Pro/Max、Grok、Cursor 全网底价、App Store 低价区与 API 倍率延迟 | Open-source AI Subscription & LLM API Price Tracker",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-06",
-   "stars": 1314
+   "stars": 1315
   },
   "cclank/lanshu-awesome-ai-video-kit": {
    "description": "做企业 AI 视频项目逼出来的工具包 · 411 prompt · 15 模型 · 7 Claude Skill · 14 篇方法论",
@@ -760,7 +760,7 @@
    "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
    "first_seen": "2026-12-15",
    "pushed_at": "2026-12-14",
-   "stars": 753
+   "stars": 759
   },
   "frankxai/awesome-motion-design-agent-skills": {
    "description": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.",
@@ -772,7 +772,7 @@
    "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-17",
-   "stars": 36767
+   "stars": 36768
   },
   "fujc683/awesome-seedance-2-5-flash-prompts": {
    "description": "140 curated Seedance 2.5 Flash video prompts with preview frames, grouped by use case.",
@@ -784,7 +784,7 @@
    "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-18",
-   "stars": 16482
+   "stars": 16497
   },
   "gavischneider/awesome-llm-wiki": {
    "description": "A curated list of foundational blueprints, functional frameworks, and technical guides for building compounding, AI-compiled knowledge bases.",
@@ -802,7 +802,7 @@
    "description": "Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects removed automatically.",
    "first_seen": "2026-12-15",
    "pushed_at": "2026-12-16",
-   "stars": 332
+   "stars": 333
   },
   "gokayfem/awesome-vlm-architectures": {
    "description": "Curated visual catalog of 200+ vision-language model (VLM/MLLM) architectures: papers, diagrams, training recipes, datasets, and a release timeline for multimodal AI agents.",
@@ -820,7 +820,7 @@
    "description": "A curated list of AI tools, agent skills, libraries, and resources for economics research, teaching, and policy analysis. Maintained by the OpenEcon team.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-11-07",
-   "stars": 754
+   "stars": 755
   },
   "haoruilee/awesome-agent-native-services": {
    "description": "A curated list of agent-native services and infrastructure for AI agents: email, browsers, memory, sandboxes, payments, and MCP tools. Includes selection criteria and onboarding guides.",
@@ -1036,7 +1036,7 @@
    "description": "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-19",
-   "stars": 1297
+   "stars": 1298
   },
   "logicrw/awesome-jev-projects": {
    "description": "Awesome Jev: source-backed open-source ecosystem radar, plain-language project discovery, and automatic GitHub sync",
@@ -1090,7 +1090,7 @@
    "description": "List of Permanent Free LLM APIs  (API Keys)",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-18",
-   "stars": 15485
+   "stars": 15488
   },
   "modoojunko/awesome-novel-agent": {
    "description": "让 AI agent成为你的小说创作搭档。从世界观搭建到角色塑造，从章节规划到正文写作，一步步陪你完成整部小说。",
@@ -1131,7 +1131,7 @@
   "naodeng/awesome-qa-skills": {
    "description": "Bilingual Agent Skills for software testing and QA workflows from requirements through release. Independently installable for Codex, Claude Code, Cursor, and compatible coding agents. Licensed under PolyForm Noncommercial 1.0.0.",
    "first_seen": "2026-10-11",
-   "pushed_at": "2026-12-18",
+   "pushed_at": "2026-12-19",
    "stars": 348
   },
   "nick7nlp/Awesome-LLM-On-Policy-Distillation": {
@@ -1144,7 +1144,7 @@
    "description": "A curated list of indie-built AI startups — bootstrapped, pre-seed, and angel-funded products only.",
    "first_seen": "2026-12-09",
    "pushed_at": "2026-12-18",
-   "stars": 240
+   "stars": 241
   },
   "nubenetes/awesome-kubernetes": {
    "description": "A curated list of awesome references collected since 2018.",
@@ -1174,7 +1174,7 @@
    "description": "A collection of remote MCP servers.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-19",
-   "stars": 6145
+   "stars": 6149
   },
   "qianlima-lab/awesome-lifelong-llm-agent": {
    "description": "TPAMI 2026 | This repository collects awesome survey, resource, and paper for lifelong learning LLM agents",
@@ -1186,7 +1186,7 @@
    "description": "Automated index of Claude Code plugins and adoption metrics across GitHub repositories, powered by a Node.js/TypeScript crawler",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-19",
-   "stars": 1819
+   "stars": 1821
   },
   "rafska/awesome-local-llm": {
    "description": "A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally",
@@ -1204,13 +1204,13 @@
    "description": "Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, English and Chinese.",
    "first_seen": "2026-10-31",
    "pushed_at": "2026-12-19",
-   "stars": 4190
+   "stars": 4192
   },
   "scadastrangelove/awesome-ai-security-tools": {
    "description": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-19",
-   "stars": 1825
+   "stars": 1827
   },
   "selfimproving-agent/Awesome-Self-Improving-Agents": {
    "description": "A curated list for Self-Improvement in Foundation Model Based Agentic Systems.",
@@ -1287,7 +1287,7 @@
   "tonyzedginidze/awesome-opensource-ai": {
    "description": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.",
    "first_seen": "2026-12-04",
-   "pushed_at": "2026-12-18",
+   "pushed_at": "2026-12-19",
    "stars": 5126
   },
   "topoteretes/awesome-ai-memory": {
@@ -1324,7 +1324,7 @@
    "description": "An index of the LangChain + LangGraph ecosystem: concepts, projects, tools, templates, and guides for LLM & multi-agent apps.",
    "first_seen": "2026-10-15",
    "pushed_at": "2026-10-15",
-   "stars": 2051
+   "stars": 2052
   },
   "w95/awesome-claude-corporate-skills": {
    "description": "166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product, data, customer success, procurement & document processing",
@@ -1348,7 +1348,7 @@
    "description": "A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-09-21",
-   "stars": 2629
+   "stars": 2628
   },
   "webfuse-com/awesome-claude": {
    "description": "A curated list of awesome things related to Anthropic Claude",
@@ -1438,7 +1438,7 @@
    "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-18",
-   "stars": 17990
+   "stars": 17993
   },
   "yueliu1999/Awesome-Jailbreak-on-LLMs": {
    "description": "Awesome-Jailbreak-on-LLMs is a collection of state-of-the-art, novel, exciting jailbreak methods on LLMs. It contains papers, codes, datasets, evaluations, and analyses.",
@@ -1480,7 +1480,7 @@
    "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
    "first_seen": "2026-10-11",
    "pushed_at": "2026-12-18",
-   "stars": 4018
+   "stars": 4021
   },
   "zhuyansen/awesome-opus-5.5-video": {
    "description": "Videos, motion graphics, 3D scenes and games made with Claude Opus 5.5 — original posts, prompts and sources. English / 中文.",

@@ -2,7 +2,7 @@
 
 Image, audio, video, voice and prose agents, and the ones that play games.
 
-**34 projects** · 33 with stars to rank by · 509,889 combined stars
+**34 projects** · 33 with stars to rank by · 509,912 combined stars
 
 [← every topic](README.md) · [← back to the mega list](../README.md) · [**filter this live →**](https://aaa.jeremyfhall.com/catalog/#topic=creative-voice-media)
 
@@ -27,7 +27,7 @@ Image, audio, video, voice and prose agents, and the ones that play games.
 | 8 | **[Rasa](https://github.com/RasaHQ/rasa)**<br><sub>RasaHQ/rasa</sub> | 21.4k | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/RasaHQ/rasa.git` | OSS conversational AI. Self-hosted. NLU training |
 | 9 | **[FunASR](https://github.com/modelscope/FunASR)**<br><sub>modelscope/FunASR</sub> | 21.3k | 1 | <sub>MCP, Codex / OpenAI</sub> | <sub>Win? · WSL2? · macOS? · Linux? · Docker</sub> | `pip install funasr` | Speech recognition toolkit with pretrained models and tools for voice activity detection, punctuation restoration, and speaker diarization |
 | 10 | **[Wan 2.1](https://github.com/Wan-Video/Wan2.1)**<br><sub>Wan-Video/Wan2.1</sub> | 17.7k | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/Wan-Video/Wan2.1.git` | Best free OSS video gen. Self-hostable. No limits |
-| 11 | **[LiveKit Agents](https://github.com/livekit/agents)**<br><sub>livekit/agents</sub> | 15.7k | 2 | <sub>Codex / OpenAI</sub> | <sub>Win · WSL2? · macOS · Linux</sub> | `npx skills add livekit/agent-skills --skill livekit-agents` | An open-source framework for building real-time, programmable participants that run on servers, enabling easy integration with LiveKit WebRTC sessions for processing or generating… |
+| 11 | **[LiveKit Agents](https://github.com/livekit/agents)**<br><sub>livekit/agents</sub> | 15.8k | 2 | <sub>Codex / OpenAI</sub> | <sub>Win · WSL2? · macOS · Linux</sub> | `npx skills add livekit/agent-skills --skill livekit-agents` | An open-source framework for building real-time, programmable participants that run on servers, enabling easy integration with LiveKit WebRTC sessions for processing or generating… |
 | 12 | **[HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo)**<br><sub>Tencent-Hunyuan/HunyuanVideo</sub> | 12.9k | 1 | <sub>—</sub> | <sub>WSL2 · Linux · Docker</sub> | `git clone https://github.com/Tencent-Hunyuan/HunyuanVideo` | Tencent OSS. Consumer GPU. Multi-style |
 | 13 | **[LTX Video](https://github.com/Lightricks/LTX-Video)**<br><sub>Lightricks/LTX-Video</sub> | 11.8k | 1 | <sub>—</sub> | <sub>Win? · WSL2? · macOS? · Linux?</sub> | `git clone https://github.com/Lightricks/LTX-Video.git` | OSS. Licensed data. Clear commercial terms |
 | 14 | **[ai-town](https://github.com/a16z-infra/ai-town)**<br><sub>a16z-infra/ai-town</sub> | 10.9k | 1 | <sub>—</sub> | <sub>Win? · WSL2 · macOS? · Linux? · Docker</sub> | `npx convex env set OLLAMA_HOST http://host.docker.internal:11434` | deployable starter kit for building and customizing your own version of AI town - a virtual town where AI characters live, chat and socialize |
