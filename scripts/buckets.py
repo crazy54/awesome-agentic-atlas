@@ -288,7 +288,7 @@ BUCKETS: dict[str, list[tuple[str, list[str]]]] = {
             "Core Development", "Language Experts", "Infrastructure", "Quality Assurance",
             "Data & AI", "Developer Experience", "Specialized Domains", "Business & Product",
             "Orchestration", "Research & Analysis"]),
-        ("Skills", ["Community Skills", "Skills", "SKY-lv Skills"]),
+        ("Skills", ["Community Agent Tools", "Community Skills", "Skills", "SKY-lv Skills"]),
         ("Commands", [
             "Git", "Testing", "Architecture", "Documentation", "Security", "Refactoring",
             "DevOps", "Workflow"]),

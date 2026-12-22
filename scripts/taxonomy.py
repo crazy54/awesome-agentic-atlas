@@ -241,6 +241,7 @@ SECTIONS: dict[tuple[str, str], str] = {
     ("llmapps", "Voice AI Agents"): "Creative, Voice & Media",
     ("llmapps", "Autonomous Game-Playing Agents"): "Creative, Voice & Media",
     ("llmapps", "AI Agent Framework Crash Courses"): "Docs, Learning & Lists",
+    ("llmapps", "Coding Agent Plugins"): "Assistants & Domain Agents",
 
     # awesome-opencode -- PROJECTS is tooling built around opencode, not standalone agents
     ("opencode", "PLUGINS"): "Plugins, Themes & Clients",
@@ -288,6 +289,9 @@ SECTIONS: dict[tuple[str, str], str] = {
     ("skills_aas", "Community"): "Agent Skills",
     ("skills_aas", "Additional Sources"): "Agent Skills",
     ("skills_aas", "Inspirations"): "Agent Skills",
+    ("skills_aas", "Start here"): "Agent Skills",
+    ("skills_aas", "About the project"): "Agent Skills",
+    ("skills_aas", "AAS for Researchers"): "Agent Skills",
 
     # The original orchestrators list. "Resting" is a liveness bucket, not a topic -- its seventeen
     # entries are orchestration projects that stopped shipping, and the status note says so.
@@ -559,6 +563,7 @@ SECTIONS: dict[tuple[str, str], str] = {
     ("cc_toolkit_rohitg00", "Examples"): "Docs, Learning & Lists",
     ("cc_toolkit_rohitg00", "Related Awesome Lists"): "Docs, Learning & Lists",
     ("cc_toolkit_rohitg00", "Resources"): "Docs, Learning & Lists",
+    ("cc_toolkit_rohitg00", "Community Agent Tools"): "Agent Skills",
 
     # jqueryscript/awesome-claude-code
     ("claudecode_jq", "Agents & Orchestration"): "Orchestrators & Multi-Agent",
