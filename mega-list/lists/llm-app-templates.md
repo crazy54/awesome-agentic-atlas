@@ -4,16 +4,16 @@ Runnable example apps. Each row is a folder inside the one repo.
 
 Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awesome-llm-apps)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-88 entries · 2 distinct repos · 12 sections
+90 entries · 1 distinct repos · 12 sections
 
 [← back to the mega list](../README.md)
 
 |   |   |   |
 |---|---|---|
-| <a href="https://github.com/accomplish-ai/coworker"><img src="https://opengraph.githubassets.com/1/accomplish-ai/coworker" width="260"></a> | <a href="https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_blog_to_podcast_agent"><img src="https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps" width="260"></a> | <a href="https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_breakup_recovery_agent"><img src="https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps" width="260"></a> |
-| **[🌐 Openwork - Open Browser Automation Agent](https://github.com/accomplish-ai/coworker)**<br>★ 10.8k | **[🎙️ AI Blog to Podcast Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_blog_to_podcast_agent)**<br>★ — | **[❤️‍🩹 AI Breakup Recovery Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_breakup_recovery_agent)**<br>★ — |
-| <a href="https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_data_analysis_agent"><img src="https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps" width="260"></a> | <a href="https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_medical_imaging_agent"><img src="https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps" width="260"></a> | <a href="https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_meme_generator_agent_browseruse"><img src="https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps" width="260"></a> |
-| **[📊 AI Data Analysis Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_data_analysis_agent)**<br>★ — | **[🩻 AI Medical Imaging Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_medical_imaging_agent)**<br>★ — | **[😂 AI Meme Generator Agent (Browser)](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_meme_generator_agent_browseruse)**<br>★ — |
+| <a href="https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_blog_to_podcast_agent"><img src="https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps" width="260"></a> | <a href="https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_breakup_recovery_agent"><img src="https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps" width="260"></a> | <a href="https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_data_analysis_agent"><img src="https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps" width="260"></a> |
+| **[🎙️ AI Blog to Podcast Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_blog_to_podcast_agent)**<br>★ — | **[❤️‍🩹 AI Breakup Recovery Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_breakup_recovery_agent)**<br>★ — | **[📊 AI Data Analysis Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_data_analysis_agent)**<br>★ — |
+| <a href="https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_medical_imaging_agent"><img src="https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps" width="260"></a> | <a href="https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_meme_generator_agent_browseruse"><img src="https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps" width="260"></a> | <a href="https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_music_generator_agent"><img src="https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps" width="260"></a> |
+| **[🩻 AI Medical Imaging Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_medical_imaging_agent)**<br>★ — | **[😂 AI Meme Generator Agent (Browser)](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_meme_generator_agent_browseruse)**<br>★ — | **[🎵 AI Music Generator Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_music_generator_agent)**<br>★ — |
 
 ## Contents
 
@@ -21,20 +21,17 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - [Always-on Agents](#always-on-agents) (2)
 - [Multi-agent Teams](#multi-agent-teams) (10)
 - [Autonomous Game-Playing Agents](#autonomous-game-playing-agents) (2)
-- [RAG (Retrieval Augmented Generation)](#rag-retrieval-augmented-generation) (12)
+- [RAG (Retrieval Augmented Generation)](#rag-retrieval-augmented-generation) (13)
 - [Agent Skills](#agent-skills) (11)
 - [MCP AI Agents](#mcp-ai-agents) (4)
 - [Voice AI Agents](#voice-ai-agents) (3)
-- [Generative UI and Agentic Frontends](#generative-ui-and-agentic-frontends) (8)
+- [Generative UI and Agentic Frontends](#generative-ui-and-agentic-frontends) (9)
 - [Standalone Apps &amp; Tools](#standalone-apps--tools) (4)
 - [AI Agent Framework Crash Courses](#ai-agent-framework-crash-courses) (2)
 - [Coding Agent Plugins](#coding-agent-plugins) (1)
 
 ## Starter AI Agents
 
-- **[🌐 Openwork - Open Browser Automation Agent](https://github.com/accomplish-ai/coworker)** — external - Open-source agent that operates a real browser
-  <sub>★ 10.8k · source · pushed 2026-08-13</sub>
-  <sub>`git clone https://github.com/accomplish-ai/coworker.git`</sub>
 - **[🎙️ AI Blog to Podcast Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/ai_blog_to_podcast_agent)** — Turn any blog URL into a narrated podcast episode
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/starter_ai_agents/ai_blog_to_podcast_agent`</sub>
@@ -68,6 +65,9 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - **[🔍 OpenAI Research Agent](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/starter_ai_agents/openai_research_agent)** — Multi-agent topic research with the OpenAI Agents SDK
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/starter_ai_agents/openai_research_agent`</sub>
+- **[🛡️ AI Agent Governance](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/advanced_ai_agents/single_agent_apps/ai_agent_governance)** — Set rules to allow, block or require human approval for agent actions
+  <sub>in-repo</sub>
+  <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/advanced_ai_agents/single_agent_apps/ai_agent_governance`</sub>
 - **[🏚️ 🍌 AI Home Renovation Agent with Nano Banana Pro](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/advanced_ai_agents/multi_agent_apps/ai_home_renovation_agent)** — Photos of your space in, renovation plan and photorealistic renders out
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/advanced_ai_agents/multi_agent_apps/ai_home_renovation_agent`</sub>
@@ -176,6 +176,9 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - **[🧬 Multimodal Agentic RAG](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/rag_tutorials/multimodal_agentic_rag)** — Search across text, PDFs, images, audio, and video
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/rag_tutorials/multimodal_agentic_rag`</sub>
+- **[🎬 Multimodal Video Moment Finder](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/advanced_llm_apps/multimodal_video_moment_finder)** — Describe a scene or upload a screenshot to jump to the matching moment in a video
+  <sub>in-repo</sub>
+  <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/advanced_llm_apps/multimodal_video_moment_finder`</sub>
 - **[🕸️ Knowledge Graph RAG with Citations](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/rag_tutorials/knowledge_graph_rag_citations)** — Follow relationships across documents with GraphRAG
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/rag_tutorials/knowledge_graph_rag_citations`</sub>
@@ -281,6 +284,9 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 - **[🧠 AI Knowledge Explorer](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/generative_ui_agents/ai-knowledge-explorer)** — Turn documents or code into a knowledge graph and double-click any node to explore it further
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/generative_ui_agents/ai-knowledge-explorer`</sub>
+- **[🎮 AI Negotiation Battle Simulator](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/advanced_ai_agents/multi_agent_apps/ai_negotiation_battle_simulator)** — Watch two AI agents negotiate a deal in real time, offer by offer
+  <sub>in-repo</sub>
+  <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/advanced_ai_agents/multi_agent_apps/ai_negotiation_battle_simulator`</sub>
 - **[🎛️ AI Shadcn Component Generator](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/generative_ui_agents/ai-shadcn-component-generator)** — Chat your way to production-ready shadcn components
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/generative_ui_agents/ai-shadcn-component-generator`</sub>
@@ -302,9 +308,9 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 
 ## Standalone Apps &amp; Tools
 
-- **[✏️ ExcaliFlow - Hand-Drawn Diagrams with Live Animated Flows &amp; MCP App](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/advanced_llm_apps/excaliflow)** — Sketch system architectures and AI agent workflows as a standalone studio or an interactive MCP App for MCP Apps–compatible clients
+- **[🎨 ExcaliFlow Live](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/voice_ai_agents/excaliflow_live)** — Talk through a system and Gemini Live draws it. Edit by hand or connect AI agents via MCP
   <sub>in-repo</sub>
-  <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/advanced_llm_apps/excaliflow`</sub>
+  <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/voice_ai_agents/excaliflow_live`</sub>
 - **[🪡 Needle - A New Way to Find](https://github.com/shubhamsaboo/awesome-llm-apps/tree/HEAD/advanced_llm_apps/needle)** — Search webpages by meaning and highlight the strongest source sentence, using a Chrome extension powered by TypeSafe Jev
   <sub>in-repo</sub>
   <sub>`git clone https://github.com/shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps/advanced_llm_apps/needle`</sub>
@@ -333,6 +339,6 @@ Curated by **[shubhamsaboo/awesome-llm-apps](https://github.com/shubhamsaboo/awe
 
 ---
 
-Snapshot 2026-12-21. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-23. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
