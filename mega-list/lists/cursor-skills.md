@@ -258,7 +258,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Code Quality &amp; Security
 
 - **[HOL Guard](https://github.com/hashgraph-online/hol-guard)** — Security harness that intercepts tool calls in AI coding agents before files change or network is contacted
-  <sub>★ 1.2k · Rust · Apache-2.0 · pipx · pushed 2026-12-23 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 1.2k · Rust · Apache-2.0 · pipx · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pipx install hol-guard`</sub>
 - **[review-pro](https://github.com/tufantunc/review-pro)** — Tiered code review: triage selects the relevant specialists, they run in parallel, synthesis returns one verdict
   <sub>★ 7 · Shell · MIT · npx · pushed 2026-12-21 · Win · WSL2? · macOS · Linux</sub>
@@ -318,7 +318,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/python-tdd-with-uv/SKILL.md`</sub>
 - **[mattpocock-tdd](https://github.com/mattpocock/skills/tree/main/tdd)** — Vertical-slice TDD for AI agents — one test, one implementation, repeat. Prevents over-engineering and speculative tests
-  <sub>Shell · MIT · in-repo · pushed 2026-12-21</sub>
+  <sub>Shell · MIT · in-repo · pushed 2026-12-23</sub>
   <sub>`git clone https://github.com/mattpocock/skills.git && cd skills/tdd`</sub>
 - **[anthropic-webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing)** — Automated browser testing for web apps with screenshot verification and interaction flows
   <sub>Python · in-repo · pushed 2026-12-22</sub>
@@ -327,16 +327,16 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/api-smoke-testing/SKILL.md`</sub>
 - **[agent-qa](https://github.com/vostride/agent-qa/tree/main/skills)** — Three Cursor-compatible Agent Skills for authoring, running, and triaging natural-language web/mobile tests with persistent execution memory
-  <sub>TypeScript · in-repo · pushed 2026-12-16</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-23</sub>
   <sub>`git clone https://github.com/vostride/agent-qa.git && cd agent-qa/skills`</sub>
 
 ## Frontend &amp; UI
 
 - **[stringers](https://github.com/komako-workshop/stringers)** — Open-source mobile UI &amp; indie app builder skill with 300+ curated UI design systems (DESIGN.md), 100 on-device 60fps SwiftUI and Expo animations with source code, 166 real iPhone onboarding/paywall flows, and a 26-rule offline App Store rejection preflight scanner. Install with npx skills add komako-workshop/stringers
-  <sub>★ 2.1k · Python · MIT · npx · pushed 2026-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.1k · Python · MIT · npx · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add komako-workshop/stringers`</sub>
 - **[anti-ui-slop](https://github.com/uizze/uizze/tree/main/skills/anti-ui-slop)** — Stop generic UI in Cursor with a product-specific design contract, required loading/empty/error states, and a hard finish gate. Install with npx skills add https://uizze.com --skill anti-ui-slop; optional authenticated MCP tools find_ui_references and find_ui_materials provide UI evidence from 800,000+ real web and iOS screens
-  <sub>JavaScript · MIT · in-repo · pushed 2026-12-22</sub>
+  <sub>JavaScript · MIT · in-repo · pushed 2026-12-24</sub>
   <sub>`git clone https://github.com/uizze/uizze.git && cd uizze/skills/anti-ui-slop`</sub>
 - **[using-ui-stack](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/using-ui-stack/SKILL.md)** — Enforce a design system (8px grid, color tokens, typography, dark mode, 5-state interactions) on every AI-generated component
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
@@ -372,7 +372,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · MIT · in-repo · pushed 2026-09-02</sub>
   <sub>`git clone https://github.com/dylnbaker15/Claude-Skills-For-Business-Intelligence.git && cd Claude-Skills-For-Business-Intelligence/honest-dataviz`</sub>
 - **[bklit-ui](https://github.com/bklit/bklit-ui/tree/main/skills)** — Four skills for Bklit UI, open-source animated chart components for React and React Native installed from the @bklit shadcn registry: install, compose and theme charts, style them from plain-language descriptions, migrate from Recharts, shadcn/ui charts or TanStack Charts, and name chart parts. Install with npx skills add bklit/bklit-ui
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-23</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-24</sub>
   <sub>`git clone https://github.com/bklit/bklit-ui.git && cd bklit-ui/skills`</sub>
 
 ## Documentation
@@ -405,19 +405,19 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Planning &amp; Architecture
 
 - **[archify](https://github.com/tt-a1i/archify)** — Interactive diagramming skill (Apache-2.0) for Cursor, Claude Code, Codex, and Devin: 10 validated self-contained HTML diagram types, offline Direct Edit, 8 presets (incl. hand-drawn), .excalidraw/.pptx export, 8-language Code Analysis, and archify-action PR drift guard
-  <sub>★ 113.5k · JavaScript · Apache-2.0 · npx · pushed 2026-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 113.8k · JavaScript · Apache-2.0 · npx · pushed 2026-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes`</sub>
 - **[@hanv89/azure-arch-skill](https://github.com/hanv89/azure-icons-for-architecture-diagrams)** — Draw Microsoft Azure and Microsoft Fabric architecture diagrams in PlantUML with references to 840 first-party-MIT icons; per-vendor INDEX.md lets the agent grep by name/tag instead of guessing filenames. Install: npx @hanv89/azure-arch-skill@latest install --agent=cursor (per-project install into /.cursor/rules/)
   <sub>★ 1 · Shell · MIT · npx · pushed 2026-07-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @hanv89/azure-arch-skill@latest install --agent=claude-code`</sub>
 - **[mattpocock-prd-to-issues](https://github.com/mattpocock/skills/tree/main/prd-to-issues)** — Convert a product requirements doc into a set of well-scoped GitHub issues
-  <sub>Shell · MIT · in-repo · pushed 2026-12-21</sub>
+  <sub>Shell · MIT · in-repo · pushed 2026-12-23</sub>
   <sub>`git clone https://github.com/mattpocock/skills.git && cd skills/prd-to-issues`</sub>
 - **[mattpocock-improve-architecture](https://github.com/mattpocock/skills/tree/main/improve-codebase-architecture)** — Analyze a codebase and propose concrete architecture improvements
-  <sub>Shell · MIT · in-repo · pushed 2026-12-21</sub>
+  <sub>Shell · MIT · in-repo · pushed 2026-12-23</sub>
   <sub>`git clone https://github.com/mattpocock/skills.git && cd skills/improve-codebase-architecture`</sub>
 - **[mattpocock-grill-me](https://github.com/mattpocock/skills/tree/main/grill-me)** — Challenge assumptions and push back on ideas before committing to an approach
-  <sub>Shell · MIT · in-repo · pushed 2026-12-21</sub>
+  <sub>Shell · MIT · in-repo · pushed 2026-12-23</sub>
   <sub>`git clone https://github.com/mattpocock/skills.git && cd skills/grill-me`</sub>
 - **[anthropic-mcp-builder](https://github.com/anthropics/skills/tree/main/skills/mcp-builder)** — Build Model Context Protocol servers from scratch with tool definitions and transport setup
   <sub>Python · in-repo · pushed 2026-12-22</sub>
@@ -435,7 +435,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Utilities
 
 - **[firecrawl](https://github.com/firecrawl/skills)** — Search the web, scrape pages to Markdown or JSON, parse PDFs and documents, crawl and map sites, and click or fill forms on dynamic pages through the Firecrawl CLI. Includes skills for adding the Firecrawl API to app code and workflows such as deep research and SEO audits. Install: npx skills add firecrawl/skills
-  <sub>★ 210 · ISC · npx · pushed 2026-12-22 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 211 · ISC · npx · pushed 2026-12-22 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add firecrawl/skills`</sub>
 - **[concise](https://github.com/Cpp1022/concise)** — Chinese-first concise mode skill. Compresses Cursor agent replies on two layers (expression + content) with auto-relax for safety, multi-step, and parameter-heavy cases. Works across Cursor, Claude Code, and Codex CLI
   <sub>★ 4 · Python · MIT · psh · pushed 2026-10-08 · Win · WSL2? · macOS? · Linux?</sub>
@@ -465,16 +465,16 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/writing-copy/SKILL.md`</sub>
 - **[orkas-video-router](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router)** — Route video briefs to composition, editing, generation, or end-to-end assembly with the MIT-licensed OrkasVideoStudio toolkit
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-13</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-24</sub>
   <sub>`git clone https://github.com/Orkas-AI/Orkas-VideoStudio.git && cd Orkas-VideoStudio/packages/skills/video-router`</sub>
 - **[last30days](https://github.com/mvanhorn/last30days-skill/blob/main/skills/last30days/SKILL.md)** — Research any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days, ranked by real engagement, and get one cited brief. Install with npx skills add mvanhorn/last30days-skill -g -a cursor
-  <sub>Python · MIT · in-repo · pushed 2026-12-23</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-24</sub>
   <sub>`git clone https://github.com/mvanhorn/last30days-skill.git && cd last30days-skill/skills/last30days/SKILL.md`</sub>
 - **[hyperframes](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes)** — Make, edit and render videos from Cursor: the agent writes the video as HTML, CSS and GSAP animation, and the open-source (Apache 2.0) HyperFrames CLI renders it to MP4. Install with npx skills add heygen-com/hyperframes -a cursor
-  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-23</sub>
+  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-24</sub>
   <sub>`git clone https://github.com/heygen-com/hyperframes.git && cd hyperframes/skills/hyperframes`</sub>
 - **[deja-search](https://github.com/vshulcz/deja-vu/blob/main/skills/deja-search/SKILL.md)** — Search the coding sessions already on your disk — Cursor, Claude Code, Codex and 20 more agents — for the fix, decision or command from an earlier session before re-deriving it; needs the deja binary
-  <sub>Go · MIT · in-repo · pushed 2026-12-23</sub>
+  <sub>Go · MIT · in-repo · pushed 2026-12-24</sub>
   <sub>`git clone https://github.com/vshulcz/deja-vu.git && cd deja-vu/skills/deja-search/SKILL.md`</sub>
 
 ## Workflow
@@ -498,7 +498,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/systematic-debugging/SKILL.md`</sub>
 - **[chatcrystal](https://github.com/ZengLiangYi/ChatCrystal/tree/main/skills)** — Local-first memory recall and writeback skills for AI coding sessions via ChatCrystal Core and MCP
-  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-23</sub>
+  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-24</sub>
   <sub>`git clone https://github.com/ZengLiangYi/ChatCrystal.git && cd ChatCrystal/skills`</sub>
 
 ## Infrastructure &amp; DevOps
@@ -561,7 +561,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/adding-feature-flags/SKILL.md`</sub>
 - **[agent-kill-switch](https://github.com/vivekchand/clawmetry/tree/main/skills/agent-kill-switch)** — Install ClawMetry to see what the coding agents on the machine are doing and spending, stop one session on request, and hold risky tool calls for approval (website)
-  <sub>Python · MIT · in-repo · pushed 2026-12-23</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-24</sub>
   <sub>`git clone https://github.com/vivekchand/clawmetry.git && cd clawmetry/skills/agent-kill-switch`</sub>
 - **[posthog-llm-analytics](https://github.com/PostHog/skills/tree/main/skills/posthog/llm-analytics)** — Instrument LLM calls with token usage, latency, cost tracking, and model comparison
   <sub>Shell · MIT · in-repo · pushed 2026-12-22</sub>
@@ -579,10 +579,10 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Tools
 
 - **[npx skills](https://github.com/vercel-labs/skills)** — CLI to search, install, and manage skills
-  <sub>★ 44.8k · TypeScript · MIT · npx · pushed 2026-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 44.9k · TypeScript · MIT · npx · pushed 2026-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add vercel-labs/agent-skills`</sub>
 - **[PostHog/context-mill](https://github.com/PostHog/context-mill)** — Assemble context for AI agents into Agent Skills-compliant packages
-  <sub>★ 73 · JavaScript · source · pushed 2026-12-22 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 73 · JavaScript · source · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/PostHog/context-mill.git`</sub>
 - **[Routed](https://github.com/bshea-1/Routed)** — Universal local router for Agent Skills across Cursor, Claude Code, Antigravity, and MCP with zero-token sub-20ms hybrid matching
   <sub>★ 32 · TypeScript · MIT · npm · pushed 2026-12-20 · Win · WSL2? · macOS · Linux</sub>
@@ -600,7 +600,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>★ 41.3k · JavaScript · CC0-1.0 · source · pushed 2026-05-30 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/PatrickJS/awesome-cursorrules.git`</sub>
 - **[sanjeed5/awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc)** — Curated .mdc format rules with a generator tool
-  <sub>★ 3.6k · Python · CC0-1.0 · clone · pushed 2026-11-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 3.6k · Python · CC0-1.0 · clone · pushed 2026-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/sanjeed5/awesome-cursor-rules-mdc.git`</sub>
 - **[tugkanboz/awesome-cursorrules](https://github.com/tugkanboz/awesome-cursorrules)** — Showcases modern Cursor Rules system with MDC format
   <sub>★ 24 · MIT · clone · pushed 2026-09-29</sub>
@@ -609,7 +609,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Directories
 
 - **[Awesome Web Scraping Skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills)** — Curated list of Agent Skills for web scraping, crawling and browser automation
-  <sub>★ 253 · Python · npm · pushed 2026-12-22 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 264 · Python · npm · pushed 2026-12-23 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g scrapeless-scraping-browser`</sub>
 - **[awesome-agentic-ai](https://github.com/adriannoes/awesome-agentic-ai)** — Learning hub of Cursor, Claude Code, and Codex skills, prompts, notebooks, and papers
   <sub>★ 116 · Jupyter Notebook · MIT · source · pushed 2026-12-06</sub>
@@ -645,6 +645,6 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 
 ---
 
-Snapshot 2026-12-23. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-24. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
