@@ -4,7 +4,7 @@ A curated list of awesome skills for Cursor
 
 Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpauly/awesome-cursor-skills)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-184 entries · 51 distinct repos · 18 sections
+186 entries · 52 distinct repos · 18 sections
 
 [← back to the mega list](../README.md)
 
@@ -23,8 +23,8 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 - [Testing](#testing) (8)
 - [Frontend &amp; UI](#frontend--ui) (14)
 - [Documentation](#documentation) (8)
-- [Planning &amp; Architecture](#planning--architecture) (9)
-- [Utilities](#utilities) (14)
+- [Planning &amp; Architecture](#planning--architecture) (10)
+- [Utilities](#utilities) (15)
 - [Workflow](#workflow) (7)
 - [Infrastructure &amp; DevOps](#infrastructure--devops) (8)
 - [Dependencies](#dependencies) (2)
@@ -42,91 +42,91 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>★ 1 · Python · MIT · npx · pushed 2026-08-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add chocolatemale/cursor-usage`</sub>
 - **[suggesting-cursor-rules](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/suggesting-cursor-rules/SKILL.md)** — If you keep correcting the agent on the same convention, it suggests a .cursor/rules/ file to encode it permanently
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/suggesting-cursor-rules/SKILL.md`</sub>
 - **[suggesting-cursor-hooks](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/suggesting-cursor-hooks/SKILL.md)** — If you keep asking the agent to run the same check (lint, types, tests), it suggests a .cursor/hooks.json hook to automate it
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/suggesting-cursor-hooks/SKILL.md`</sub>
 - **[switching-projects](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/switching-projects/SKILL.md)** — Switch the active workspace to a different project using the cursor-app-control MCP, without opening a new window
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/switching-projects/SKILL.md`</sub>
 - **[saving-workspace-context](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/saving-workspace-context/SKILL.md)** — Automatically persist research, decisions, and learnings to workspace files so knowledge survives across conversations
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/saving-workspace-context/SKILL.md`</sub>
 - **[visual-qa-testing](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/visual-qa-testing/SKILL.md)** — Open the app in Cursor's built-in browser, take screenshots, check console errors, and audit network requests after making changes
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/visual-qa-testing/SKILL.md`</sub>
 - **[verifying-in-browser](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/verifying-in-browser/SKILL.md)** — Start the dev server, open the app side-by-side with your code, and verify rendering, console, and network health
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/verifying-in-browser/SKILL.md`</sub>
 - **[profiling-performance](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/profiling-performance/SKILL.md)** — Profile CPU performance of a running app using Cursor's browser profiler to capture call stacks and identify slow functions
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/profiling-performance/SKILL.md`</sub>
 - **[screenshotting-changelog](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/screenshotting-changelog/SKILL.md)** — Generate visual before/after PR descriptions by screenshotting UI changes across branches
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/screenshotting-changelog/SKILL.md`</sub>
 - **[best-of-n-solving](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/best-of-n-solving/SKILL.md)** — Try multiple approaches to a hard problem in parallel using isolated git worktrees, then pick the best solution
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/best-of-n-solving/SKILL.md`</sub>
 - **[parallel-exploring](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/parallel-exploring/SKILL.md)** — Explore a large codebase fast by launching multiple read-only subagents that investigate different areas simultaneously
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/parallel-exploring/SKILL.md`</sub>
 - **[grinding-until-pass](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/grinding-until-pass/SKILL.md)** — Keep iterating autonomously — fix, run, check, repeat — until tests pass, the build succeeds, or linting is clean
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/grinding-until-pass/SKILL.md`</sub>
 - **[finding-dev-server-url](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/finding-dev-server-url/SKILL.md)** — Scan running terminals for dev server URLs and ports, report what's running where, and open the app in Cursor's browser
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/finding-dev-server-url/SKILL.md`</sub>
 - **[monitoring-terminal-errors](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/monitoring-terminal-errors/SKILL.md)** — Watch a running process for crashes and stack traces, navigate to the failing file, and fix it automatically
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/monitoring-terminal-errors/SKILL.md`</sub>
 - **[detecting-port-conflicts](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/detecting-port-conflicts/SKILL.md)** — Detect EADDRINUSE errors, find what's using the port, and resolve by killing the process or suggesting an alternative
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/detecting-port-conflicts/SKILL.md`</sub>
 - **[tailing-build-output](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/tailing-build-output/SKILL.md)** — Monitor a build process for warnings and errors as they stream, fix issues before the build finishes
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/tailing-build-output/SKILL.md`</sub>
 - **[responsive-testing](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/responsive-testing/SKILL.md)** — Open the app at multiple viewport sizes (mobile, tablet, desktop), screenshot each, and report layout breakage
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/responsive-testing/SKILL.md`</sub>
 - **[dark-mode-testing](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/dark-mode-testing/SKILL.md)** — Toggle between light and dark mode in the browser, screenshot both, and flag missing token mappings or contrast issues
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/dark-mode-testing/SKILL.md`</sub>
 - **[accessibility-auditing](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/accessibility-auditing/SKILL.md)** — Use the browser's aria tree to audit for missing labels, broken tab order, ARIA misuse, and contrast issues
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/accessibility-auditing/SKILL.md`</sub>
 - **[form-testing](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/form-testing/SKILL.md)** — Fill and submit every form with valid/invalid data using the browser, verifying validation, error states, and success flows
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/form-testing/SKILL.md`</sub>
 - **[parallel-test-fixing](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/parallel-test-fixing/SKILL.md)** — When multiple tests fail, assign each to a separate subagent that fixes it independently in parallel
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/parallel-test-fixing/SKILL.md`</sub>
 - **[codebase-onboarding](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/codebase-onboarding/SKILL.md)** — Launch parallel explore subagents to investigate architecture, data models, auth, APIs, and deployment — then synthesize an onboarding doc
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/codebase-onboarding/SKILL.md`</sub>
 - **[comparing-branches-visually](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/comparing-branches-visually/SKILL.md)** — Run two branches on different ports, screenshot the same pages from each, and produce a visual diff for PRs
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/comparing-branches-visually/SKILL.md`</sub>
 - **[auto-type-checking](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/auto-type-checking/SKILL.md)** — Run tsc --noEmit after file edits to catch type errors immediately. Supports Cursor hooks for automation
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/auto-type-checking/SKILL.md`</sub>
 - **[suggesting-skills](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/suggesting-skills/SKILL.md)** — When you're struggling with a task a known skill handles, the agent suggests installing it
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/suggesting-skills/SKILL.md`</sub>
 - **[parallel-ci-triage](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/parallel-ci-triage/SKILL.md)** — Fetch failing GitHub Actions logs, assign each failing job to a parallel subagent, fix independently, then merge and re-run CI
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/parallel-ci-triage/SKILL.md`</sub>
 - **[parallel-code-review](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/parallel-code-review/SKILL.md)** — Run four read-only subagents in parallel — security, performance, correctness, readability — and merge into one review report
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/parallel-code-review/SKILL.md`</sub>
 - **[network-request-auditing](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/network-request-auditing/SKILL.md)** — Use the browser's network log to flag failed requests, slowness, duplicates, and risky payloads after real user interactions
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/network-request-auditing/SKILL.md`</sub>
 - **[recording-browser-flow-as-test](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/recording-browser-flow-as-test/SKILL.md)** — Walk a flow in Cursor's browser, log each step, then emit a Playwright spec using role/name locators from the accessibility tree
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/recording-browser-flow-as-test/SKILL.md`</sub>
 - **[building-skills-from-patterns](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/building-skills-from-patterns/SKILL.md)** — Turn repeated multi-step workflows into a new SKILL.md under .cursor/skills/ so the agent can reuse them
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/building-skills-from-patterns/SKILL.md`</sub>
 
 ## Plugins
@@ -258,7 +258,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Code Quality &amp; Security
 
 - **[HOL Guard](https://github.com/hashgraph-online/hol-guard)** — Security harness that intercepts tool calls in AI coding agents before files change or network is contacted
-  <sub>★ 1.2k · Rust · Apache-2.0 · pipx · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 1.2k · Rust · Apache-2.0 · pipx · pushed 2026-12-25 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`pipx install hol-guard`</sub>
 - **[review-pro](https://github.com/tufantunc/review-pro)** — Tiered code review: triage selects the relevant specialists, they run in parallel, synthesis returns one verdict
   <sub>★ 7 · Shell · MIT · npx · pushed 2026-12-21 · Win · WSL2? · macOS · Linux</sub>
@@ -267,13 +267,13 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>★ 3 · JavaScript · MIT · uv · pushed 2026-12-01 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`uvx insomnia-mcp`</sub>
 - **[reviewing-code](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/reviewing-code/SKILL.md)** — Thorough code review focused on correctness, maintainability, performance, and best practices
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/reviewing-code/SKILL.md`</sub>
 - **[auditing-security](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/auditing-security/SKILL.md)** — Systematic security audit checking for OWASP Top 10 vulnerabilities, secrets exposure, and insecure patterns
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/auditing-security/SKILL.md`</sub>
 - **[auditing-performance](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/auditing-performance/SKILL.md)** — Audit bundle size, rendering, database queries, and Core Web Vitals
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/auditing-performance/SKILL.md`</sub>
 - **[sentry-code-simplifier](https://github.com/getsentry/skills/tree/main/plugins/sentry-skills/skills/code-simplifier)** — Refactor for clarity, consistency, and maintainability — eliminates dead code, fixes naming, and reduces complexity
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-22</sub>
@@ -294,13 +294,13 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · Apache-2.0 · in-repo · pushed 2026-12-22</sub>
   <sub>`git clone https://github.com/getsentry/skills.git && cd skills/plugins/sentry-skills/skills/skill-scanner`</sub>
 - **[verifying-markdown-formatting](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/verifying-markdown-formatting/SKILL.md)** — Verify headings, lists, links, code blocks, spacing, and style consistency in Markdown files
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/verifying-markdown-formatting/SKILL.md`</sub>
 - **[fixing-broken-links](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/fixing-broken-links/SKILL.md)** — Crawl all URLs in a file, test each for HTTP 200, and fix or replace any broken links
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/fixing-broken-links/SKILL.md`</sub>
 - **[penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera)** — Security scanner for web apps covering TLS, headers, auth hardening, secret scanning, IDOR/OAuth, and injection probes, with OWASP-mapped findings and SARIF output. Runs as a Cursor skill or CLI for authorized testing only
-  <sub>JavaScript · MIT · in-repo · pushed 2026-12-23</sub>
+  <sub>JavaScript · MIT · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/danoszz/penthera.git && cd penthera/skills/penthera`</sub>
 
 ## Testing
@@ -309,13 +309,13 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>★ 1 · TypeScript · MIT · gh-action · pushed 2026-08-27</sub>
   <sub>`uses: mcbbugu/aftertaste@main # in .github/workflows/*.yml`</sub>
 - **[adding-e2e-tests](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/adding-e2e-tests/SKILL.md)** — Set up Playwright with config, example tests, page objects, and CI integration
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/adding-e2e-tests/SKILL.md`</sub>
 - **[writing-tests](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/writing-tests/SKILL.md)** — Analyze existing code and write comprehensive unit and integration tests with proper mocking, edge cases, and assertions
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/writing-tests/SKILL.md`</sub>
 - **[python-tdd-with-uv](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/python-tdd-with-uv/SKILL.md)** — Test-driven development in Python using uv — red-green-refactor cycle with vertical slicing and fast dependency management
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/python-tdd-with-uv/SKILL.md`</sub>
 - **[mattpocock-tdd](https://github.com/mattpocock/skills/tree/main/tdd)** — Vertical-slice TDD for AI agents — one test, one implementation, repeat. Prevents over-engineering and speculative tests
   <sub>Shell · MIT · in-repo · pushed 2026-12-23</sub>
@@ -324,28 +324,28 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · in-repo · pushed 2026-12-22</sub>
   <sub>`git clone https://github.com/anthropics/skills.git && cd skills/skills/webapp-testing`</sub>
 - **[api-smoke-testing](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/api-smoke-testing/SKILL.md)** — Discover API routes from the codebase, hit every endpoint, and report which ones return errors
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/api-smoke-testing/SKILL.md`</sub>
 - **[agent-qa](https://github.com/vostride/agent-qa/tree/main/skills)** — Three Cursor-compatible Agent Skills for authoring, running, and triaging natural-language web/mobile tests with persistent execution memory
-  <sub>TypeScript · in-repo · pushed 2026-12-23</sub>
+  <sub>TypeScript · in-repo · pushed 2026-12-24</sub>
   <sub>`git clone https://github.com/vostride/agent-qa.git && cd agent-qa/skills`</sub>
 
 ## Frontend &amp; UI
 
 - **[stringers](https://github.com/komako-workshop/stringers)** — Open-source mobile UI &amp; indie app builder skill with 300+ curated UI design systems (DESIGN.md), 100 on-device 60fps SwiftUI and Expo animations with source code, 166 real iPhone onboarding/paywall flows, and a 26-rule offline App Store rejection preflight scanner. Install with npx skills add komako-workshop/stringers
-  <sub>★ 2.1k · Python · MIT · npx · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 2.2k · Python · MIT · npx · pushed 2026-12-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add komako-workshop/stringers`</sub>
 - **[anti-ui-slop](https://github.com/uizze/uizze/tree/main/skills/anti-ui-slop)** — Stop generic UI in Cursor with a product-specific design contract, required loading/empty/error states, and a hard finish gate. Install with npx skills add https://uizze.com --skill anti-ui-slop; optional authenticated MCP tools find_ui_references and find_ui_materials provide UI evidence from 800,000+ real web and iOS screens
   <sub>JavaScript · MIT · in-repo · pushed 2026-12-24</sub>
   <sub>`git clone https://github.com/uizze/uizze.git && cd uizze/skills/anti-ui-slop`</sub>
 - **[using-ui-stack](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/using-ui-stack/SKILL.md)** — Enforce a design system (8px grid, color tokens, typography, dark mode, 5-state interactions) on every AI-generated component
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/using-ui-stack/SKILL.md`</sub>
 - **[converting-css-to-tailwind](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/converting-css-to-tailwind/SKILL.md)** — Convert plain CSS stylesheets to Tailwind utility classes — selectors, media queries, pseudo-classes, animations, and arbitrary values
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/converting-css-to-tailwind/SKILL.md`</sub>
 - **[converting-css-modules-to-tailwind](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/converting-css-modules-to-tailwind/SKILL.md)** — Migrate CSS Modules to Tailwind — handles styles.xxx removal, composes, conditional classNames, SCSS features, and cleanup
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/converting-css-modules-to-tailwind/SKILL.md`</sub>
 - **[anthropic-frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)** — Generate polished, production-ready frontend UI with consistent styling and responsive layouts
   <sub>Python · in-repo · pushed 2026-12-22</sub>
@@ -366,7 +366,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>JavaScript · in-repo · pushed 2026-12-11</sub>
   <sub>`git clone https://github.com/vercel-labs/agent-skills.git && cd agent-skills/skills/composition-patterns`</sub>
 - **[react-native-patterns](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/react-native-patterns/SKILL.md)** — Build mobile apps with React Native and Expo — navigation, platform-specific code, performance, and native modules
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/react-native-patterns/SKILL.md`</sub>
 - **[honest-dataviz](https://github.com/dylnbaker15/Claude-Skills-For-Business-Intelligence/tree/main/honest-dataviz)** — Decide whether it should be a chart at all, then fix form, colour and type so the result reads at a glance, survives a colour-blind reviewer, and implies no more certainty than the data has
   <sub>Python · MIT · in-repo · pushed 2026-09-02</sub>
@@ -384,7 +384,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>★ 3 · JavaScript · MIT · npx · pushed 2026-11-03 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add dtnghla/ste-lite`</sub>
 - **[adding-api-docs](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/adding-api-docs/SKILL.md)** — Generate OpenAPI/Swagger documentation with interactive docs UI
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/adding-api-docs/SKILL.md`</sub>
 - **[anthropic-doc-coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring)** — Structured workflow for co-authoring technical documentation with an AI agent
   <sub>Python · in-repo · pushed 2026-12-22</sub>
@@ -405,8 +405,11 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Planning &amp; Architecture
 
 - **[archify](https://github.com/tt-a1i/archify)** — Interactive diagramming skill (Apache-2.0) for Cursor, Claude Code, Codex, and Devin: 10 validated self-contained HTML diagram types, offline Direct Edit, 8 presets (incl. hand-drawn), .excalidraw/.pptx export, 8-language Code Analysis, and archify-action PR drift guard
-  <sub>★ 113.8k · JavaScript · Apache-2.0 · npx · pushed 2026-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 114k · JavaScript · Apache-2.0 · npx · pushed 2026-12-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes`</sub>
+- **[Wondel.ai Skills](https://github.com/wondelai/skills)** — 67 skills that apply methods from well-known business, design and engineering books to your own product, from product discovery and pricing to interface reviews, refactoring and system design
+  <sub>★ 3.9k · Shell · MIT · npx · pushed 2026-12-25 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`npx skills add wondelai/skills --all --global`</sub>
 - **[@hanv89/azure-arch-skill](https://github.com/hanv89/azure-icons-for-architecture-diagrams)** — Draw Microsoft Azure and Microsoft Fabric architecture diagrams in PlantUML with references to 840 first-party-MIT icons; per-vendor INDEX.md lets the agent grep by name/tag instead of guessing filenames. Install: npx @hanv89/azure-arch-skill@latest install --agent=cursor (per-project install into /.cursor/rules/)
   <sub>★ 1 · Shell · MIT · npx · pushed 2026-07-27 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx @hanv89/azure-arch-skill@latest install --agent=claude-code`</sub>
@@ -423,10 +426,10 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>Python · in-repo · pushed 2026-12-22</sub>
   <sub>`git clone https://github.com/anthropics/skills.git && cd skills/skills/mcp-builder`</sub>
 - **[architecture-decision-records](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/architecture-decision-records/SKILL.md)** — Document technical decisions as ADRs with context, options considered, and rationale
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/architecture-decision-records/SKILL.md`</sub>
 - **[database-design](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/database-design/SKILL.md)** — Design database schemas — tables, relationships, indexes, constraints, and ORM setup
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/database-design/SKILL.md`</sub>
 - **[software-product-discovery](https://github.com/zhyyhz7785/software-product-discovery/tree/main/skills/software-product-discovery)** — Web-search competitors, score them, and decide what to build before writing implementation code
   <sub>MIT · in-repo · pushed 2026-09-02</sub>
@@ -435,7 +438,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Utilities
 
 - **[firecrawl](https://github.com/firecrawl/skills)** — Search the web, scrape pages to Markdown or JSON, parse PDFs and documents, crawl and map sites, and click or fill forms on dynamic pages through the Firecrawl CLI. Includes skills for adding the Firecrawl API to app code and workflows such as deep research and SEO audits. Install: npx skills add firecrawl/skills
-  <sub>★ 211 · ISC · npx · pushed 2026-12-22 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 211 · ISC · npx · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add firecrawl/skills`</sub>
 - **[concise](https://github.com/Cpp1022/concise)** — Chinese-first concise mode skill. Compresses Cursor agent replies on two layers (expression + content) with auto-relax for safety, multi-step, and parameter-heavy cases. Works across Cursor, Claude Code, and Codex CLI
   <sub>★ 4 · Python · MIT · psh · pushed 2026-10-08 · Win · WSL2? · macOS? · Linux?</sub>
@@ -444,38 +447,41 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>★ 1 · MIT · npx · pushed 2026-11-30 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add kudosity/skills`</sub>
 - **[exporting-to-png](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/exporting-to-png/SKILL.md)** — Export code snippets, diagrams, terminal output, or UI components to PNG images via headless browser or CLI tools
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/exporting-to-png/SKILL.md`</sub>
 - **[generating-images](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/generating-images/SKILL.md)** — Generate or edit images (icons, logos, blog heroes, OG images, illustrations, mockups) using OpenAI gpt-image-2. Supports text-to-image, image-to-image, masked inpainting, and parallel batch jobs
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/generating-images/SKILL.md`</sub>
 - **[prompt-engineering](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/prompt-engineering/SKILL.md)** — Write effective LLM prompts — system prompts, few-shot examples, chain-of-thought, and structured output
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/prompt-engineering/SKILL.md`</sub>
 - **[gop](https://github.com/DeAI1227/God-Of-Prompt/tree/main/skills/gop)** — Turn rough requirements into six-part XML system prompts, then execute them immediately
   <sub>MIT · in-repo · pushed 2026-08-03</sub>
   <sub>`git clone https://github.com/DeAI1227/God-Of-Prompt.git && cd God-Of-Prompt/skills/gop`</sub>
 - **[seo-auditing](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/seo-auditing/SKILL.md)** — Audit technical SEO — meta tags, structured data, Open Graph, sitemaps, and Core Web Vitals
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/seo-auditing/SKILL.md`</sub>
 - **[seo-analysis](https://github.com/nowork-studio/toprank/blob/main/seo/seo-analysis/SKILL.md)** — Full SEO audit using Search Console, URL inspection, PageSpeed, technical crawling, metadata checks, schema review, and a prioritized 30-day action plan
-  <sub>MIT · in-repo · pushed 2026-12-14</sub>
+  <sub>MIT · in-repo · pushed 2026-12-24</sub>
   <sub>`git clone https://github.com/nowork-studio/toprank.git && cd toprank/seo/seo-analysis/SKILL.md`</sub>
 - **[writing-copy](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/writing-copy/SKILL.md)** — Write marketing copy for landing pages, CTAs, emails, microcopy, and product descriptions
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/writing-copy/SKILL.md`</sub>
 - **[orkas-video-router](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router)** — Route video briefs to composition, editing, generation, or end-to-end assembly with the MIT-licensed OrkasVideoStudio toolkit
-  <sub>TypeScript · MIT · in-repo · pushed 2026-12-24</sub>
+  <sub>TypeScript · MIT · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/Orkas-AI/Orkas-VideoStudio.git && cd Orkas-VideoStudio/packages/skills/video-router`</sub>
 - **[last30days](https://github.com/mvanhorn/last30days-skill/blob/main/skills/last30days/SKILL.md)** — Research any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days, ranked by real engagement, and get one cited brief. Install with npx skills add mvanhorn/last30days-skill -g -a cursor
-  <sub>Python · MIT · in-repo · pushed 2026-12-24</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/mvanhorn/last30days-skill.git && cd last30days-skill/skills/last30days/SKILL.md`</sub>
 - **[hyperframes](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes)** — Make, edit and render videos from Cursor: the agent writes the video as HTML, CSS and GSAP animation, and the open-source (Apache 2.0) HyperFrames CLI renders it to MP4. Install with npx skills add heygen-com/hyperframes -a cursor
-  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-24</sub>
+  <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/heygen-com/hyperframes.git && cd hyperframes/skills/hyperframes`</sub>
 - **[deja-search](https://github.com/vshulcz/deja-vu/blob/main/skills/deja-search/SKILL.md)** — Search the coding sessions already on your disk — Cursor, Claude Code, Codex and 20 more agents — for the fix, decision or command from an earlier session before re-deriving it; needs the deja binary
-  <sub>Go · MIT · in-repo · pushed 2026-12-24</sub>
+  <sub>Go · MIT · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/vshulcz/deja-vu.git && cd deja-vu/skills/deja-search/SKILL.md`</sub>
+- **[free-llm-apis](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis)** — Select an LLM provider with a permanent free tier for text inference and configure the API key
+  <sub>website</sub>
+  <sub>`https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis`</sub>
 
 ## Workflow
 
@@ -483,19 +489,19 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>★ 23 · Python · MIT · npx · pushed 2026-07-25 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add mocasus/paleo`</sub>
 - **[babysitting-pr](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/babysitting-pr/SKILL.md)** — Monitor an open PR for CI failures, review comments, and merge conflicts — then fix them automatically to keep the PR merge-ready
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/babysitting-pr/SKILL.md`</sub>
 - **[creating-pr](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/creating-pr/SKILL.md)** — Create clean, review-ready pull requests with conventional titles, structured descriptions, and linked issues
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/creating-pr/SKILL.md`</sub>
 - **[writing-commit-messages](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/writing-commit-messages/SKILL.md)** — Write conventional commit messages with type prefixes, scopes, and meaningful descriptions
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/writing-commit-messages/SKILL.md`</sub>
 - **[incident-response](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/incident-response/SKILL.md)** — Handle production incidents — triage severity, mitigate, communicate status, and write blameless postmortems
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/incident-response/SKILL.md`</sub>
 - **[systematic-debugging](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/systematic-debugging/SKILL.md)** — Structured debugging methodology — reproduce, isolate, hypothesize, and verify using git bisect, binary search, and logging
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/systematic-debugging/SKILL.md`</sub>
 - **[chatcrystal](https://github.com/ZengLiangYi/ChatCrystal/tree/main/skills)** — Local-first memory recall and writeback skills for AI coding sessions via ChatCrystal Core and MCP
   <sub>TypeScript · Apache-2.0 · in-repo · pushed 2026-12-24</sub>
@@ -507,16 +513,16 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>★ 2.5k · npx · pushed 2026-11-19 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/antonbabenko/terraform-skill`</sub>
 - **[adding-docker](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/adding-docker/SKILL.md)** — Dockerize any app with a multi-stage Dockerfile, docker-compose, and .dockerignore
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/adding-docker/SKILL.md`</sub>
 - **[setting-up-ci](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/setting-up-ci/SKILL.md)** — Set up a GitHub Actions CI/CD pipeline with linting, testing, type-checking, and deployment
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/setting-up-ci/SKILL.md`</sub>
 - **[setting-up-terraform](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/setting-up-terraform/SKILL.md)** — Infrastructure-as-code with provider config, modules, remote state, and CI integration
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/setting-up-terraform/SKILL.md`</sub>
 - **[kubernetes-deploying](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/kubernetes-deploying/SKILL.md)** — Deploy to Kubernetes — Deployments, Services, Ingress, ConfigMaps, health checks, and autoscaling
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/kubernetes-deploying/SKILL.md`</sub>
 - **[dropthehassle-publish](https://github.com/bosmdavid-gif/dropthehassle-skill/tree/main/skills/dropthehassle-publish)** — Publish AI-built sites and web apps to a free HTTPS link or your own domain (buy + auto-connect, no DNS). Server part? Link it via the Backend card
   <sub>JavaScript · MIT · in-repo · pushed 2026-10-20</sub>
@@ -531,7 +537,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Dependencies
 
 - **[updating-npm-package](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/updating-npm-package/SKILL.md)** — Safely update an npm package: check npmjs.com for the latest version, read release notes, auto-apply minor updates, and for major updates find the migration guide and produce a detailed validation report
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/updating-npm-package/SKILL.md`</sub>
 - **[dependabot-triage](https://github.com/akshayrao14/git-practices/tree/main/skills/dependabot-triage)** — Defensive Dependabot triage for JS/TS repos (npm, pnpm, yarn, bun) — picks the *minimal* patched version that supersets every CVE in the cluster, maps every import site into Public/API · Client-Bundle · Internal/Dev exposure buckets, enforces npm↔pnpm lockfile parity before opening the PR, and scrapes the changelog for BREAKING / DEPRECATED / MIGRATION keywords with a safety interlock. Standard an
   <sub>Shell · MIT · in-repo · pushed 2026-09-18</sub>
@@ -543,10 +549,10 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
   <sub>★ 114 · Python · MIT · npx · pushed 2026-07-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx skills add agentrhq/authsome`</sub>
 - **[adding-auth](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/adding-auth/SKILL.md)** — Add OAuth login, session management, and protected routes with Auth.js (NextAuth)
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/adding-auth/SKILL.md`</sub>
 - **[adding-stripe](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/adding-stripe/SKILL.md)** — Integrate Stripe checkout, subscriptions, webhooks, and customer portal
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/adding-stripe/SKILL.md`</sub>
 - **[eu-einvoicing-en16931-compliance](https://github.com/usernamap/eu-b2b-compliance-mcp/tree/main/skills/eu-einvoicing-en16931-compliance)** — Validate, parse, generate, and convert EU/FR 2026 EN 16931 e-invoices (Factur-X PDF/A-3, Peppol UBL, XRechnung 3.0), run live INSEE/VIES/OpenPeppol audits, and generate/parse ISO 20022 SEPA pain.001, pain.008 &amp; camt.053/054 XML via Remote MCP
   <sub>MIT · in-repo · pushed 2026-12-17</sub>
@@ -555,13 +561,13 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Analytics &amp; Tracking
 
 - **[adding-analytics](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/adding-analytics/SKILL.md)** — Add PostHog event tracking, page views, feature flags, and session replay to any web app
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/adding-analytics/SKILL.md`</sub>
 - **[adding-feature-flags](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/adding-feature-flags/SKILL.md)** — Add feature flags for gradual rollouts and A/B testing using PostHog or a simple local implementation
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/adding-feature-flags/SKILL.md`</sub>
 - **[agent-kill-switch](https://github.com/vivekchand/clawmetry/tree/main/skills/agent-kill-switch)** — Install ClawMetry to see what the coding agents on the machine are doing and spending, stop one session on request, and hold risky tool calls for approval (website)
-  <sub>Python · MIT · in-repo · pushed 2026-12-24</sub>
+  <sub>Python · MIT · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/vivekchand/clawmetry.git && cd clawmetry/skills/agent-kill-switch`</sub>
 - **[posthog-llm-analytics](https://github.com/PostHog/skills/tree/main/skills/posthog/llm-analytics)** — Instrument LLM calls with token usage, latency, cost tracking, and model comparison
   <sub>Shell · MIT · in-repo · pushed 2026-12-22</sub>
@@ -573,13 +579,13 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Error Tracking &amp; Monitoring
 
 - **[adding-error-tracking](https://github.com/spencerpauly/awesome-cursor-skills/tree/HEAD/resources/adding-error-tracking/SKILL.md)** — Add Sentry crash reporting, performance monitoring, and source maps
-  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-21</sub>
+  <sub>Python · CC0-1.0 · in-repo · pushed 2026-12-25</sub>
   <sub>`git clone https://github.com/spencerpauly/awesome-cursor-skills.git && cd awesome-cursor-skills/resources/adding-error-tracking/SKILL.md`</sub>
 
 ## Tools
 
 - **[npx skills](https://github.com/vercel-labs/skills)** — CLI to search, install, and manage skills
-  <sub>★ 44.9k · TypeScript · MIT · npx · pushed 2026-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 45k · TypeScript · MIT · npx · pushed 2026-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add vercel-labs/agent-skills`</sub>
 - **[PostHog/context-mill](https://github.com/PostHog/context-mill)** — Assemble context for AI agents into Agent Skills-compliant packages
   <sub>★ 73 · JavaScript · source · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -609,7 +615,7 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 ## Directories
 
 - **[Awesome Web Scraping Skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills)** — Curated list of Agent Skills for web scraping, crawling and browser automation
-  <sub>★ 264 · Python · npm · pushed 2026-12-23 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 279 · Python · npm · pushed 2026-12-24 · Win · WSL2? · macOS · Linux</sub>
   <sub>`npm install -g scrapeless-scraping-browser`</sub>
 - **[awesome-agentic-ai](https://github.com/adriannoes/awesome-agentic-ai)** — Learning hub of Cursor, Claude Code, and Codex skills, prompts, notebooks, and papers
   <sub>★ 116 · Jupyter Notebook · MIT · source · pushed 2026-12-06</sub>
@@ -645,6 +651,6 @@ Curated by **[spencerpauly/awesome-cursor-skills](https://github.com/spencerpaul
 
 ---
 
-Snapshot 2026-12-24. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-25. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

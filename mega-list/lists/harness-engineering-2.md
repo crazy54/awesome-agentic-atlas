@@ -4,7 +4,7 @@ How agent harnesses are built — primitives, papers and reference implementatio
 
 Curated by **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering)** — all credit for the selection belongs there. This page adds stars, platform evidence, an install line and a screenshot to each entry.
 
-598 entries · 339 distinct repos · 21 sections
+601 entries · 342 distinct repos · 21 sections
 
 [← back to the mega list](../README.md)
 
@@ -13,28 +13,34 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 ## Contents
 
 - [Demo Harnesses](#demo-harnesses) (52)
-- [Related Awesome Lists](#related-awesome-lists) (8)
+- [Related Awesome Lists](#related-awesome-lists) (9)
 - [Production Infrastructure &amp; Operations](#production-infrastructure--operations) (25)
 - [Adjacent Collections](#adjacent-collections) (7)
 
 ## Demo Harnesses
 
-<sub>Entries 40–52 of 52. The rest are on this page's other parts, linked above and below.</sub>
+<sub>Entries 38–52 of 52. The rest are on this page's other parts, linked above and below.</sub>
 
+- **[Bello](https://github.com/Makson179/Bello)** — CLI coding harness with independently configured coder, runtime supervisor, completion reviewer and adversary roles, plus optional local distillation of tool output before the coder reads it. Useful for seeing how command risk, completion checks and context trimming can be split into separate roles on separate models, while the reviewers still read the full tool output
+  <sub>★ 449 · Python · MIT · pipx · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`pipx install bello`</sub>
+- **[Agav](https://github.com/prapaa-ai/agav)** — Single-binary TypeScript terminal coding harness (Apache-2.0) that treats token spend as a loop-level budget: /fast and /deep switch providers mid-session without dropping plans or tool history, repair-loop interruption and retry caps cut off repeated broken fixes, and plan-preserving /compact plus 97% prompt-cache reuse back a public 84.7% Terminal-Bench 2.1 submission. Complements ZeroBurn and d
+  <sub>★ 211 · TypeScript · Apache-2.0 · psh · pushed 2026-12-25 · Win · WSL2? · macOS · Linux</sub>
+  <sub>`irm https://www.agav.dev/install.ps1 | iex`</sub>
 - **[AOHP](https://github.com/aohp-os/aohp)** — Android Open Harness Project: an open-source OS-level agent harness built on AOSP that treats AI agents as first-class OS actors, redesigning service composition, agent interfaces, and information flow for personalized, efficient, and secure mobile interaction. It fills a rare gap by moving the scaffolding from an application layer down into the operating system itself, with early results reportin
   <sub>★ 165 · Python · Apache-2.0 · clone · pushed 2026-07-23 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone git@github.com:aohp-os/aohp.git`</sub>
 - **[harness9](https://github.com/ZhangShenao/harness9)** — A local-first agent harness written in Go whose runtime is also published as a public Go SDK (github.com/ZhangShenao/harness9/v2): a minimal single-method Provider interface, custom tools from plain Go functions, and typed events via Run / RunStream. Worth studying for how an embeddable harness keeps cancellation, concurrent sessions on one agent, and tool-error feedback explicit, each shown by a
-  <sub>★ 159 · Go · MIT · clone · pushed 2026-12-24 · WSL2? · macOS · Linux</sub>
+  <sub>★ 159 · Go · MIT · clone · pushed 2026-12-25 · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/ZhangShenao/harness9.git`</sub>
 - **[OMK](https://github.com/dmae97/omk)** — Open-source AI coding agent for the terminal (TypeScript, MIT): switch models mid-session, add subagents when needed, and finish a goal only when your own check passes. Worth a look as a small reference for treating "done" as an acceptance gate rather than a model claim: /goal verify runs the check you choose after each settled turn, completes the goal only when it passes on the current workspace,
-  <sub>★ 157 · TypeScript · MIT · script · pushed 2026-12-23 · WSL2 · macOS · Linux</sub>
+  <sub>★ 157 · TypeScript · MIT · script · pushed 2026-12-25 · WSL2 · macOS · Linux</sub>
   <sub>`curl -fsSL https://github.com/dmae97/omk/releases/latest/download/install.sh | sh`</sub>
 - **[Spatial Harness](https://github.com/tmlr-group/Spatial-Harness)** — NeurIPS 2026 agent harness that grounds multimodal spatial reasoning in a stateful MuJoCo physics engine instead of text-only mental rotation: a Perceiver compiles input views into an explicit 3D world state, and a Reasoner runs closed-loop Python tool calls (set_camera, turn_*, move_*, get_distances, capture_image) over a persistent simulator — also packaged as a ~200-line MCP server. A concrete
   <sub>★ 153 · Python · Apache-2.0 · clone · pushed 2026-12-16 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/tmlr-group/Spatial-Harness.git`</sub>
 - **[coleam00/your-claude-engineer](https://github.com/coleam00/your-claude-engineer)** — Agent harness with Slack, GitHub, and Linear integrations. Useful reference for how real-world tool wiring works inside a harness
-  <sub>★ 140 · Python · MIT · source · pushed 2026-02-01 · Win? · WSL2 · macOS? · Linux?</sub>
+  <sub>★ 141 · Python · MIT · source · pushed 2026-02-01 · Win? · WSL2 · macOS? · Linux?</sub>
   <sub>`git clone https://github.com/coleam00/your-claude-engineer.git`</sub>
 - **[Mercury CLI](https://github.com/Whq02/MercuryCLI)** — Apache-2.0 terminal coding agent harness in which each session writes a handoff note when it finishes and the next session reads it once at startup alongside the project's pinned rules, while parallel crewmates work in isolated git worktrees under project file leases. Useful for seeing how state between sessions and several agents sharing one repository are handled in one harness
   <sub>★ 94 · Apache-2.0 · psh · pushed 2026-12-23 · Win · WSL2? · macOS · Linux</sub>
@@ -64,10 +70,10 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 ## Related Awesome Lists
 
 - **[awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** — Collection of production LLM applications with source code across RAG, multi-agent, and tool-use patterns. Good reference for how harness primitives combine in real applications
-  <sub>★ 149.2k · Python · Apache-2.0 · npx · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>★ 149.3k · Python · Apache-2.0 · npx · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
   <sub>`npx skills add https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard`</sub>
 - **[awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** — Curated resources, tools, and workflows specifically for Claude Code users
-  <sub>★ 60.7k · Python · source · pushed 2026-12-24 · macOS</sub>
+  <sub>★ 60.7k · Python · source · pushed 2026-12-25 · macOS</sub>
   <sub>`git clone https://github.com/hesreallyhim/awesome-claude-code.git`</sub>
 - **[awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)** — Curated list of AI agents and agent frameworks, organized by use case. Useful for surveying the landscape of what harnesses are being built around
   <sub>★ 31.5k · source · pushed 2026-12-05 · Win? · WSL2? · Linux?</sub>
@@ -81,8 +87,11 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 - **[Awesome Code as Agent Harness Papers](https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers)** — Curated companion list to the *Code as Agent Harness* survey, organizing research on code-centric agentic systems across interface, mechanisms, and scaling layers. A focused research map for anyone building harnesses where code is the executable scaffold rather than just the output
   <sub>★ 788 · MIT · source · pushed 2026-05-20 · Win?</sub>
   <sub>`git clone https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers.git`</sub>
+- **[Awesome MCP Security](https://github.com/Puliczek/awesome-mcp-security)** — Papers, incident write-ups, scanners and gateways for Model Context Protocol security. Useful when deciding which MCP servers a harness can trust and how to restrict their tool calls
+  <sub>★ 758 · CC0-1.0 · source · pushed 2026-12-23 · Win? · WSL2? · macOS? · Linux?</sub>
+  <sub>`git clone https://github.com/Puliczek/awesome-mcp-security.git`</sub>
 - **[DEEP-JLU/Awesome-Graph-Engineering](https://github.com/DEEP-JLU/Awesome-Graph-Engineering)** — August 2026 survey companion on graph engineering in the era of LLM agents, organizing research from model intelligence through individual intelligence (loop architecture, runtime orchestration, memory, environment feedback) to system intelligence (task graphs, agent coordination, state management). Its loop-architecture and state-management sections are a research-grade complement to this list, a
-  <sub>★ 451 · MIT · source · pushed 2026-12-10</sub>
+  <sub>★ 452 · MIT · source · pushed 2026-12-10</sub>
   <sub>`git clone https://github.com/DEEP-JLU/Awesome-Graph-Engineering.git`</sub>
 - **[ICLR 2026 MemAgents Workshop](https://sites.google.com/view/memagent-iclr26/)** — Interdisciplinary workshop (April 27, Rio de Janeiro) covering episodic/semantic memory, knowledge graphs, vector databases, retrieval pipelines, temporal credit assignment, and context management for agentic systems. The canonical venue for memory architecture research and standards; accepts full papers (9pg), short papers (4pg), tiny papers (2pg)
   <sub>website</sub>
@@ -91,16 +100,16 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 ## Production Infrastructure &amp; Operations
 
 - **[getagentseal/codeburn](https://github.com/getagentseal/codeburn)** — Free, local tool that tracks AI coding token usage and cost across 31 tools and agents by model, project, and task. Worth including because cross-tool cost visibility is the missing prerequisite for agent FinOps in multi-tool teams — most observability tools either require cloud upload or only cover a single provider
-  <sub>★ 12.2k · TypeScript · MIT · npx · pushed 2026-12-24 · macOS</sub>
+  <sub>★ 12.2k · TypeScript · MIT · npx · pushed 2026-12-25 · macOS</sub>
   <sub>`npx codeburn`</sub>
 - **[truefoundry/trueforge](https://github.com/truefoundry/trueforge)** — TrueFoundry's open-source agent harness runtime: runs the execution loop, MCP tools, skills, sandboxing, approvals, context management, and session state, exposing it through a chat UI, HTTP API, and embeddable UI SDK. A concrete reference for turning a model-plus-tools stack into a production-grade agent without building the loop from scratch
-  <sub>★ 7.4k · TypeScript · MIT · npx · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
+  <sub>★ 7.4k · TypeScript · MIT · npx · pushed 2026-12-25 · Win? · WSL2? · macOS? · Linux? · Docker</sub>
   <sub>`npx @truefoundry/trueforge@latest`</sub>
 - **[builderz-labs/mission-control](https://github.com/builderz-labs/mission-control)** — Self-hosted orchestration dashboard for agent task dispatch, multi-agent workflow coordination, and spend monitoring across gateways. The zero-external-dependency design (SQLite, single pnpm start) makes it the most practical open-source control plane for teams that need governance and cost visibility without building infrastructure from scratch
   <sub>★ 6.6k · TypeScript · MIT · docker · pushed 2026-12-21 · Win? · WSL2 · Linux · Docker</sub>
   <sub>`docker run --rm -p 127.0.0.1:3000:3000 ghcr.io/builderz-labs/mission-control:latest`</sub>
 - **[kvcache-ai/AgentENV](https://github.com/kvcache-ai/AgentENV)** — Distributed platform for running agent environments at scale, powering Kimi K3's agentic RL training. Sub-50ms snapshot boot/resume, native fork support for parallel workflows, and overlaybd-based image loading make it the right infrastructure layer when your harness needs thousands of ephemeral sandboxes rather than a handful
-  <sub>★ 3.9k · Rust · MIT · script · pushed 2026-12-24 · WSL2 · macOS · Linux · Docker</sub>
+  <sub>★ 3.9k · Rust · MIT · script · pushed 2026-12-25 · WSL2 · macOS · Linux · Docker</sub>
   <sub>`curl -fsSL https://raw.githubusercontent.com/kvcache-ai/AgentENV/main/scripts/install.sh | sudo bash`</sub>
 - **[Claude Managed Agents: Self-Hosted Sandboxes and MCP Tunnels](https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes)** — Anthropic's May 2026 enterprise deployment pattern keeps the agent orchestration loop on Anthropic's infrastructure while moving tool execution into customer-controlled sandboxes; combined with MCP tunnels for private-network tool access, it's the reference architecture for data-residency-conscious production harnesses
   <sub>website</sub>
@@ -194,6 +203,6 @@ Page **2** of 2, because this list is longer than the 512 KB GitHub will render 
 
 ---
 
-Snapshot 2026-12-24. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-25. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).

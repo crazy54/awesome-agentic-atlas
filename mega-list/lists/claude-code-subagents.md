@@ -436,7 +436,7 @@ Curated by **[VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAg
 ## 09. Meta &amp; Orchestration
 
 - **[moai-adk](https://github.com/modu-ai/moai-adk)** — SPEC-first Agentic Development Kit orchestrating 24 specialized agents with enforced Plan→Run→Sync workflow, TRUST 5 quality gates, 52 domain-specific skills, and 16-language project support
-  <sub>★ 1.3k · Rust · Apache-2.0 · source · pushed 2026-12-24 · Win · WSL2? · macOS · Linux</sub>
+  <sub>★ 1.3k · Rust · Apache-2.0 · source · pushed 2026-12-25 · Win · WSL2? · macOS · Linux</sub>
   <sub>`git clone https://github.com/modu-ai/moai-adk.git`</sub>
 - **[taskade](https://github.com/taskade/mcp)** — AI-powered workspace with autonomous agents, real-time collaboration, and workflow automation with MCP integration
   <sub>★ 176 · TypeScript · MIT · npx · pushed 2026-12-24 · Win? · WSL2? · macOS? · Linux?</sub>
@@ -589,6 +589,6 @@ Curated by **[VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAg
 
 ---
 
-Snapshot 2026-12-24. Stars, language, licence and last-push come from the GitHub API and drift daily.
+Snapshot 2026-12-25. Stars, language, licence and last-push come from the GitHub API and drift daily.
 
 Filter the same data in the browser on the [Atlas site](https://aaa.jeremyfhall.com/catalog/). Spreadsheet edition: retired. The last copy, built 2026-10-22, stays available but is no longer updated. The website is the maintained edition. Its last workbooks: [dark](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-DARK.xlsx) · [light](https://github.com/crazy54/awesome-agentic-atlas/releases/download/v2026.10.22/Awesome-Agentic-Atlas-LIGHT.xlsx).
